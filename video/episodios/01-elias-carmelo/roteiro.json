@@ -1,0 +1,25 @@
+{
+  "serie": "Bíblia Contada",
+  "episodio": 1,
+  "slug": "01-elias-carmelo",
+  "titulo": "ELIAS: O Profeta do Fogo | 450 contra 1 (1 Reis 18)",
+  "voz": { "nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "model": "eleven_v4", "stability": 0.5, "similarity": 0.75, "style": 0 },
+  "silencio_padrao": 0.35,
+  "blocos": [
+    { "id": "C1", "tag": "gancho", "texto": "Quatrocentos e cinquenta profetas contra um homem só. E esse homem mandou jogar água no próprio altar." },
+    { "id": "C2", "texto": "Israel estava no terceiro ano sem chuva. O rei Acabe tinha trocado Deus por Baal. E o profeta Elias desafiou todos eles no Monte Carmelo." },
+    { "id": "C3", "texto": "A regra era simples. Dois altares. Dois bois. Nenhum fogo. O deus que respondesse com fogo, esse era Deus." },
+    { "id": "C4", "texto": "Os profetas de Baal começaram de manhã. Gritaram até o meio-dia. Pularam em volta do altar. Nada." },
+    { "id": "C5", "texto": "Elias zombou: Gritem mais alto! Vai ver ele está viajando. Ou dormindo." },
+    { "id": "C6", "texto": "Eles gritaram até a tarde. E ninguém respondeu." },
+    { "id": "C7", "tag": "re-gancho", "texto": "Então Elias fez uma coisa que ninguém entendeu." },
+    { "id": "C8", "texto": "Montou um altar com doze pedras. Cavou uma vala em volta. E mandou: Encham quatro jarros de água e derramem sobre a lenha. De novo. Pela terceira vez. A água encheu até a vala." },
+    { "id": "C9", "texto": "Aí ele orou. Uma oração curta: Responde-me, Senhor. Responde-me." },
+    { "id": "C10", "silencio_antes": 0.8, "texto": "E o fogo caiu do céu." },
+    { "id": "C11", "texto": "Queimou o sacrifício, a lenha, as pedras, o pó. E secou até a água da vala." },
+    { "id": "C12", "texto": "O povo caiu com o rosto no chão, gritando: O Senhor é Deus! O Senhor é Deus!" },
+    { "id": "C13", "texto": "E naquele mesmo dia, o céu escureceu. E a chuva voltou." },
+    { "id": "C14", "tag": "CTA", "texto": "Primeiro Reis, capítulo dezoito. Agora me diz: você teria coragem de encharcar o seu próprio altar antes de pedir o fogo? Comenta aqui. E manda pra alguém que está esperando um milagre." }
+  ],
+  "destaques": ["Quatrocentos e cinquenta", "fogo", "O Senhor é Deus"]
+}

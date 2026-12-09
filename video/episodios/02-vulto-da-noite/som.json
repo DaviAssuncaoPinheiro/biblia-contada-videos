@@ -1,0 +1,362 @@
+{
+ "musica": {
+  "global": [
+   "cinematic orchestral score",
+   "instrumental",
+   "dark biblical mystery",
+   "middle eastern duduk colours",
+   "no vocals lyrics"
+  ],
+  "negativo": [
+   "vocals",
+   "lyrics",
+   "pop",
+   "electronic beats",
+   "rock drums"
+  ],
+  "secoes": [
+   {
+    "nome": "Night dread",
+    "estilo": [
+     "eerie low drone",
+     "high tense violin harmonics",
+     "sparse sub pulses",
+     "horror suspense",
+     "very quiet"
+    ],
+    "ms": 9400
+   },
+   {
+    "nome": "Ancient revelation",
+    "estilo": [
+     "mysterious",
+     "low wordless choir hum",
+     "duduk motif",
+     "slow building"
+    ],
+    "ms": 11200
+   },
+   {
+    "nome": "Night vision",
+    "estilo": [
+     "tense tremolo strings",
+     "frame drum heartbeat",
+     "dread",
+     "rising"
+    ],
+    "ms": 11200
+   },
+   {
+    "nome": "The spirit passes",
+    "estilo": [
+     "horror swell",
+     "dissonant string cluster",
+     "crescendo",
+     "terrifying"
+    ],
+    "ms": 10600
+   },
+   {
+    "nome": "Silence",
+    "estilo": [
+     "almost silent",
+     "single low sustained note",
+     "empty"
+    ],
+    "ms": 5400
+   },
+   {
+    "nome": "The accusation",
+    "estilo": [
+     "ominous pulsing low strings",
+     "dark low brass",
+     "menacing"
+    ],
+    "ms": 11000
+   },
+   {
+    "nome": "The whirlwind",
+    "estilo": [
+     "massive epic orchestral storm",
+     "thundering timpani",
+     "full choir",
+     "brass fanfare",
+     "overwhelming power"
+    ],
+    "ms": 9000
+   },
+   {
+    "nome": "Samuel",
+    "estilo": [
+     "warm gentle",
+     "soft harp",
+     "tender strings",
+     "hopeful",
+     "lullaby-like duduk"
+    ],
+    "ms": 12400
+   },
+   {
+    "nome": "No condemnation",
+    "estilo": [
+     "building triumphant",
+     "choir swell",
+     "rising strings",
+     "victorious light"
+    ],
+    "ms": 10500
+   },
+   {
+    "nome": "Peace",
+    "estilo": [
+     "calm warm resolution",
+     "soft piano and strings",
+     "peaceful",
+     "gentle ending"
+    ],
+    "ms": 17600
+   }
+  ]
+ },
+ "sfx": {
+  "relogio": {
+   "prompt": "quiet analog clock ticking in a silent dark bedroom at night",
+   "s": 8,
+   "loop": true
+  },
+  "respiracao": {
+   "prompt": "heavy frightened shallow breathing of a person frozen in bed, close mic",
+   "s": 5
+  },
+  "sussurro": {
+   "prompt": "eerie ghostly breathy whisper, unintelligible, horror ambience, reverberant",
+   "s": 4
+  },
+  "sting": {
+   "prompt": "sudden horror stinger, sharp dissonant orchestral hit with a reverse whoosh",
+   "s": 2.5
+  },
+  "boom": {
+   "prompt": "deep cinematic boom hit, huge sub bass impact",
+   "s": 2.5
+  },
+  "vento_noite": {
+   "prompt": "cold desert night wind softly howling, crickets in the distance",
+   "s": 12,
+   "loop": true
+  },
+  "tremor": {
+   "prompt": "low rumble tremor with bones rattling, unsettling",
+   "s": 3
+  },
+  "passagem": {
+   "prompt": "ghostly whoosh passing close by, cold air rushing, eerie",
+   "s": 2.5
+  },
+  "redemoinho": {
+   "prompt": "massive roaring whirlwind storm, howling wind and swirling debris",
+   "s": 9,
+   "loop": true
+  },
+  "fogueira": {
+   "prompt": "small campfire crackling softly at night",
+   "s": 8,
+   "loop": true
+  },
+  "luz": {
+   "prompt": "warm heavenly shimmer, bright magical swell of light, airy angelic pad",
+   "s": 3.5
+  },
+  "dissolve": {
+   "prompt": "dark smoke dissipating with a reverse whoosh and soft sparkle",
+   "s": 2.5
+  },
+  "passaros": {
+   "prompt": "gentle morning birds chirping outside a window, peaceful",
+   "s": 10,
+   "loop": true
+  },
+  "coracao": {
+   "prompt": "slow heavy heartbeat thumping, cinematic, close",
+   "s": 6,
+   "loop": true
+  }
+ },
+ "mix": {
+  "musica_fala_db": -21,
+  "musica_silencio_db": -13,
+  "fade_final_s": 2.5,
+  "camas": [
+   {
+    "sfx": "relogio",
+    "de": 0,
+    "ate": 21,
+    "pico": -21
+   },
+   {
+    "sfx": "coracao",
+    "de": 0,
+    "ate": 10,
+    "pico": -16
+   },
+   {
+    "sfx": "respiracao",
+    "de": 6.4,
+    "ate": 10.2,
+    "pico": -18
+   },
+   {
+    "sfx": "vento_noite",
+    "de": 15,
+    "ate": 52,
+    "pico": -18
+   },
+   {
+    "sfx": "fogueira",
+    "de": 21,
+    "ate": 52,
+    "pico": -20
+   },
+   {
+    "sfx": "redemoinho",
+    "de": 61.4,
+    "ate": 68.3,
+    "pico": -13
+   },
+   {
+    "sfx": "relogio",
+    "de": 79.95,
+    "ate": 86.6,
+    "pico": -21
+   },
+   {
+    "sfx": "coracao",
+    "de": 79.95,
+    "ate": 86.6,
+    "pico": -15
+   },
+   {
+    "sfx": "passaros",
+    "de": 96,
+    "ate": 108.7,
+    "pico": -18
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "sting",
+    "t": 0.15,
+    "pico": -10,
+    "alinha": true
+   },
+   {
+    "sfx": "boom",
+    "t": 6.25,
+    "pico": -11,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh",
+    "t": 13.3,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh",
+    "t": 18.2,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "boom",
+    "t": 20.8,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "tremor",
+    "t": 28.9,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "passagem",
+    "t": 32.0,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "sussurro",
+    "t": 36.95,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "boom",
+    "t": 42.6,
+    "pico": -11,
+    "alinha": true
+   },
+   {
+    "sfx": "sussurro",
+    "t": 47.9,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "sting",
+    "t": 51.55,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "trovao",
+    "t": 58.8,
+    "pico": -11,
+    "alinha": true
+   },
+   {
+    "sfx": "boom",
+    "t": 65.05,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh",
+    "t": 68.25,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 74.7,
+    "pico": -14,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 76.05,
+    "pico": -14,
+    "alinha": true
+   },
+   {
+    "sfx": "boom",
+    "t": 80.35,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 86.25,
+    "pico": -10,
+    "alinha": true
+   },
+   {
+    "sfx": "dissolve",
+    "t": 86.45,
+    "pico": -13,
+    "alinha": true
+   }
+  ]
+ }
+}

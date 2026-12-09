@@ -1,0 +1,368 @@
+{
+ "musica": {
+  "global": [
+   "orchestral cartoon film score",
+   "instrumental",
+   "storybook",
+   "warm",
+   "high quality recording",
+   "92 bpm"
+  ],
+  "negativo": [
+   "lead vocals",
+   "lyrics",
+   "sung words",
+   "rap",
+   "spoken word",
+   "pop song",
+   "edm",
+   "dubstep",
+   "rock guitar",
+   "lo-fi beats",
+   "trailer braams",
+   "heavy war drums",
+   "cheesy",
+   "horror",
+   "scary dissonance"
+  ],
+  "secoes": [
+   {
+    "nome": "Sneaky villain",
+    "estilo": [
+     "sneaky cartoon villain theme",
+     "low pizzicato strings",
+     "bassoon",
+     "playful menace",
+     "sparse"
+    ],
+    "ms": 9500
+   },
+   {
+    "nome": "The promise",
+    "estilo": [
+     "warm reverent strings rising",
+     "hopeful",
+     "soft wordless choir",
+     "gentle"
+    ],
+    "ms": 11500
+   },
+   {
+    "nome": "Two hands",
+    "estilo": [
+     "glowing warm swell",
+     "harp glissando",
+     "bright",
+     "awe"
+    ],
+    "ms": 4500
+   },
+   {
+    "nome": "The tug",
+    "estilo": [
+     "comedic tension",
+     "plucky staccato strings building",
+     "timpani roll",
+     "cartoon chase"
+    ],
+    "ms": 6000
+   },
+   {
+    "nome": "Victory and outro",
+    "estilo": [
+     "triumphant warm resolution",
+     "full strings",
+     "then gentle ending",
+     "soft final chord"
+    ],
+    "ms": 8800
+   }
+  ]
+ },
+ "sfx": {
+  "esticar": {
+   "prompt": "cartoon rubber band stretching creak, elastic, tense",
+   "s": 1.2
+  },
+  "escorrega": {
+   "prompt": "cartoon slip, quick zip whoosh as something slides out of a grip",
+   "s": 0.8
+  },
+  "baque": {
+   "prompt": "cartoon body slamming into a wall, thud with springy wobble",
+   "s": 1.2
+  },
+  "riso_vilao": {
+   "prompt": "low sneaky cartoon villain chuckle, playful not scary",
+   "s": 1.6
+  },
+  "grito": {
+   "prompt": "short comedic cartoon monster roar, goofy, not scary",
+   "s": 1.2
+  },
+  "susto": {
+   "prompt": "cartoon jump scare sting, quick orchestral hit with cymbal, comedic",
+   "s": 1
+  }
+ },
+ "mix": {
+  "musica_fala_db": -18,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.0,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "whoosh",
+    "t": 0.6,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 0.95,
+    "pico": -15,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "riso_vilao",
+    "t": 1.53,
+    "pico": -14,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 2.31,
+    "pico": -20,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 2.76,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 4.07,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "gole",
+    "t": 4.52,
+    "pico": -16,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "tum",
+    "t": 6.6,
+    "pico": -15,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 7.85,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 8.12,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 8.39,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 9.51,
+    "pico": -13,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 9.96,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 10.31,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "riso_vilao",
+    "t": 11.8,
+    "pico": -16,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 12.76,
+    "pico": -20,
+    "alinha": false,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 16.4,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "luz_passa",
+    "t": 17.86,
+    "pico": -17,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 18.96,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 19.01,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 22.75,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 23.1,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 25.85,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 26.25,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "esticar",
+    "t": 26.43,
+    "pico": -14,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "grito",
+    "t": 27.42,
+    "pico": -14,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "susto",
+    "t": 28.4,
+    "pico": -13,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "esticar",
+    "t": 29.8,
+    "pico": -15,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "escorrega",
+    "t": 31.0,
+    "pico": -13,
+    "alinha": false,
+    "duck": -4
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 31.02,
+    "pico": -11,
+    "alinha": false,
+    "duck": -4
+   },
+   {
+    "sfx": "whoosh",
+    "t": 31.05,
+    "pico": -16,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "baque",
+    "t": 31.4,
+    "pico": -11,
+    "alinha": false,
+    "duck": -3
+   },
+   {
+    "sfx": "boing",
+    "t": 31.75,
+    "pico": -17,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pop",
+    "t": 32.53,
+    "pico": -18,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 32.98,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 33.38,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   }
+  ]
+ }
+}

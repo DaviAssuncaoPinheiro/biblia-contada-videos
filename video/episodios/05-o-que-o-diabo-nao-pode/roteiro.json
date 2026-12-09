@@ -1,0 +1,290 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 5,
+ "slug": "05-o-que-o-diabo-nao-pode",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "4 coisas que o diabo NÃO pode fazer com você (a 4ª ele tenta todo dia)",
+ "decupagem": "claude/roteiro-05-o-que-o-diabo-nao-pode.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.06
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "vilao": {
+   "nome": "Rannox Elion - Dark Villain (o diabo)",
+   "voice_id": "NvHN9pLXN2C3JhUv7ZCi",
+   "tempo": 1.04
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "O diabo tem poder. Mas tem quatro coisas que ele não pode fazer com você. Nem se quiser."
+  },
+  {
+   "id": "H2",
+   "texto": "E a quarta… ele tenta com você todo dia. E muita gente acredita nele."
+  },
+  {
+   "id": "H3",
+   "texto": "Guarda essa imagem: uma roupa suja. Ela vai voltar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "Muita gente imagina Deus e o diabo como dois lados iguais, brigando de igual pra igual. Esquece. O diabo é criatura. E criatura tem limite.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: ele não pode te arrancar da mão de Jesus.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus falou das ovelhas dele. E disse:"
+  },
+  {
+   "id": "J1",
+   "texto": "Eu dou a elas a vida eterna. Ninguém as arrebatará da minha mão. E da mão do meu Pai, ninguém pode arrebatar.",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "Ninguém. Isso inclui o diabo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1d",
+   "texto": "E repara: são duas mãos. Por cima de você."
+  },
+  {
+   "id": "I1e",
+   "texto": "Ele pode puxar. Gritar. Assustar."
+  },
+  {
+   "id": "I1f",
+   "texto": "Arrancar? Não.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: ele não pode encostar em você sem permissão.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I2b",
+   "texto": "No livro de Jó, o diabo aparece diante de Deus. E repara: ele não ataca. Ele pede."
+  },
+  {
+   "id": "I2c",
+   "texto": "E Deus põe o limite:"
+  },
+  {
+   "id": "D1",
+   "texto": "Tudo o que ele tem está em seu poder. Mas nele, não estenda a mão.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "E o diabo para exatamente ali. Nem um passo a mais.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2e",
+   "texto": "No Novo Testamento, acontece de novo. Jesus olha pra Pedro e diz:"
+  },
+  {
+   "id": "J2",
+   "texto": "Simão, Satanás pediu pra peneirar vocês como trigo. Mas eu orei por você, pra que a sua fé não desfaleça.",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2f",
+   "texto": "Pediu. De novo. O diabo tem coleira. E a ponta da coleira não tá na mão dele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "M1",
+   "texto": "Se você crê nisso, escreve aqui nos comentários: tô na mão dele.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: ele não pode ficar quando você resiste.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I3b",
+   "texto": "Jesus passou quarenta dias no deserto, sem comer. E aí o diabo veio."
+  },
+  {
+   "id": "I3c",
+   "texto": "Primeiro, mostrou uma pedra:"
+  },
+  {
+   "id": "V1",
+   "texto": "Se você é o Filho de Deus, manda essa pedra virar pão.",
+   "voz": "vilao",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J3a",
+   "texto": "Está escrito.",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3d",
+   "texto": "Depois, levou Jesus pro alto do templo:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "V2",
+   "texto": "Se joga.",
+   "voz": "vilao",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J3b",
+   "texto": "Está escrito.",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3e",
+   "texto": "Depois, mostrou todos os reinos do mundo:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "V3",
+   "texto": "Tudo isso eu te dou. É só me adorar.",
+   "voz": "vilao",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J3c",
+   "texto": "Vai embora, Satanás. Está escrito: ao Senhor teu Deus adorarás, e só a ele servirás.",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3f",
+   "texto": "E o diabo foi embora.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3g",
+   "texto": "Tiago escreveu: resista ao diabo, e ele vai fugir de você. Não é você que foge dele. É ele que foge de você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3h",
+   "texto": "E repara na arma: não foi grito. Foi a Palavra."
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A que ele tenta todo dia.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I4b",
+   "texto": "Ele não pode te condenar.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Apocalipse chama o diabo de acusador. Que acusa dia e noite."
+  },
+  {
+   "id": "I4d",
+   "texto": "É aquela voz na sua cabeça:"
+  },
+  {
+   "id": "V4",
+   "texto": "Você de novo? Depois de tudo que você fez? Deus cansou de você.",
+   "voz": "vilao",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4e",
+   "texto": "Lembra da roupa suja?",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I4f",
+   "texto": "O profeta Zacarias teve uma visão. O sumo sacerdote Josué, de pé diante do anjo do Senhor. Com a roupa imunda. E o diabo do lado, pronto pra acusar."
+  },
+  {
+   "id": "I4g",
+   "texto": "E Deus nem discute com ele. Só diz:"
+  },
+  {
+   "id": "D2",
+   "texto": "O Senhor te repreenda, Satanás.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4h",
+   "texto": "E manda tirar a roupa suja de Josué… e vestir nele roupa limpa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4i",
+   "texto": "Repara: Josué não se limpou sozinho. Foi Deus que trocou a roupa dele."
+  },
+  {
+   "id": "I4j",
+   "texto": "Paulo escreveu: agora já não há nenhuma condenação pra quem está em Cristo Jesus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4k",
+   "texto": "O diabo pode te lembrar do que você fez. Mas a sua dívida já foi pregada na cruz."
+  },
+  {
+   "id": "I4l",
+   "texto": "Ele pode acusar. Mas quem dá a sentença não é ele. E a sentença já saiu: perdoado."
+  },
+  {
+   "id": "F1",
+   "texto": "O diabo tem poder. Mas tem limite. E você tá na mão de quem não tem.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Manda esse vídeo pra alguém que vive se sentindo culpado. Essa pessoa precisa ouvir: nenhuma condenação.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F3",
+   "texto": "Segue o Bíblia Contada. O próximo é: o dia em que Miguel expulsou o diabo do céu.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

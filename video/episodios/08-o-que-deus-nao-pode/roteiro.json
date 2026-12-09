@@ -1,0 +1,245 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 8,
+ "slug": "08-o-que-deus-nao-pode",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "4 coisas que Deus NÃO PODE fazer com você (a 4ª parece contradizer a 3ª)",
+ "decupagem": "claude/roteiro-08-o-que-deus-nao-pode.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus pode tudo? Não. Tem coisa que é impossível pra Deus. Tá escrito: Hebreus seis, dezoito."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina Deus lá em cima, com uma lista dos seus erros, esperando você falhar de novo. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que Deus não pode fazer com você. E a quarta parece contradizer a terceira.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "Guarda essa lista. Ela volta no final.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: Deus não pode mentir pra você.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "Abraão tinha setenta e cinco anos quando Deus prometeu:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D1",
+   "texto": "Eu vou fazer de você uma grande nação.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1c",
+   "texto": "E ele não tinha nem um filho. Passou um ano. Dez. Vinte. Abraão fez cem anos. Sara, noventa.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1d",
+   "texto": "Aí, Gênesis vinte e um: o Senhor fez com Sara como tinha dito. Nasceu Isaque. Vinte e cinco anos depois.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1e",
+   "texto": "Hebreus usa essa história pra dizer: é impossível que Deus minta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1f",
+   "texto": "Se você tá esperando uma promessa há anos, demora não é mentira.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: Deus não pode deixar de ser fiel. Nem quando você foge dele.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Deus mandou Jonas pra Nínive. Jonas pegou um navio pro lado contrário.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "Veio a tempestade, jogaram Jonas no mar, e um grande peixe engoliu ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "Três dias depois, o peixe cuspiu Jonas na praia. E a Bíblia diz: veio a palavra do Senhor a Jonas, pela segunda vez.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2e",
+   "texto": "Deus não procurou outro profeta. Foi atrás do mesmo que fugiu.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2f",
+   "texto": "Segunda Timóteo dois, treze: se somos infiéis, ele permanece fiel. Porque não pode negar a si mesmo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "M1",
+   "texto": "Se Deus já te deu uma segunda chance, escreve aqui: segunda vez.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: Deus não pode esquecer de você.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "José foi vendido pelos irmãos e jogado na prisão por um crime que não cometeu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "Lá dentro, ajudou o copeiro do faraó, que prometeu lembrar dele. E Gênesis quarenta diz: o copeiro se esqueceu de José. Dois anos.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3d",
+   "texto": "Gente esquece. Mas o Senhor estava com José. E num único dia, ele saiu da prisão e virou governador do Egito.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3e",
+   "texto": "Isaías quarenta e nove: pode uma mãe esquecer o filho que ainda mama?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D2",
+   "texto": "Ainda que ela esqueça, eu não me esquecerei de você. Eu te gravei na palma das minhas mãos.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3g",
+   "texto": "E lembra: ele não pode mentir. Então essa promessa não quebra.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A que parece contradição.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4b",
+   "texto": "O Deus que não pode esquecer de você… escolheu esquecer uma coisa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4c",
+   "texto": "Isaías quarenta e três:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D3",
+   "texto": "Eu apago as suas transgressões. E dos seus pecados, não me lembro.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "Não é que ele perde a memória. Ele decidiu nunca mais usar isso contra você.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4e",
+   "texto": "O filho pródigo voltou pra casa com um discurso pronto: pai, eu não mereço ser chamado de seu filho.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4f",
+   "texto": "O pai viu de longe. Correu. Abraçou. E o filho nem terminou o discurso.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "PAI",
+   "texto": "Tragam a melhor roupa!",
+   "voz": "jesus",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I4g",
+   "texto": "Miqueias sete: ele lança todos os nossos pecados nas profundezas do mar.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "F1",
+   "texto": "Lembra da lista dos seus erros? Tá no fundo do mar. O que tá na mão de Deus é o seu nome.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Conhece alguém que acha que Deus esqueceu dele? Manda esse vídeo agora pra essa pessoa.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "F3",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

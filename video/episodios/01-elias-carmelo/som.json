@@ -1,0 +1,311 @@
+{
+  "musica": {
+    "global": [
+      "epic reverent biblical orchestral score",
+      "instrumental",
+      "middle eastern duduk and oud colours",
+      "low strings",
+      "frame drums",
+      "choir pads (wordless)",
+      "cinematic",
+      "no vocals lyrics"
+    ],
+    "negativo": [
+      "vocals",
+      "lyrics",
+      "pop",
+      "electronic beats",
+      "rock drums"
+    ],
+    "secoes": [
+      {
+        "nome": "Hook tension",
+        "estilo": [
+          "tense low strings ostinato",
+          "single duduk motif",
+          "sparse frame drum hits"
+        ],
+        "ms": 7400
+      },
+      {
+        "nome": "Drought and challenge",
+        "estilo": [
+          "dry desolate",
+          "oud plucks",
+          "slow building drums",
+          "minor key"
+        ],
+        "ms": 11300
+      },
+      {
+        "nome": "The rules",
+        "estilo": [
+          "steady pulse",
+          "anticipation",
+          "low brass swells"
+        ],
+        "ms": 10000
+      },
+      {
+        "nome": "Baal prophets frenzy",
+        "estilo": [
+          "frantic hand drums",
+          "rising tension",
+          "dissonant strings"
+        ],
+        "ms": 16600
+      },
+      {
+        "nome": "Nobody answered",
+        "estilo": [
+          "drums stop",
+          "hollow sustained string",
+          "empty and quiet"
+        ],
+        "ms": 4800
+      },
+      {
+        "nome": "Elias acts",
+        "estilo": [
+          "mysterious",
+          "low choir hum",
+          "slow heartbeat drum",
+          "building"
+        ],
+        "ms": 19000
+      },
+      {
+        "nome": "Prayer",
+        "estilo": [
+          "very quiet",
+          "solo duduk prayer melody",
+          "soft strings pad",
+          "reverent"
+        ],
+        "ms": 7200
+      },
+      {
+        "nome": "Fire from heaven",
+        "estilo": [
+          "huge orchestral hit",
+          "full choir",
+          "timpani",
+          "brass fanfare",
+          "triumphant"
+        ],
+        "ms": 10800
+      },
+      {
+        "nome": "The Lord is God",
+        "estilo": [
+          "triumphant worship choir",
+          "big strings",
+          "majestic"
+        ],
+        "ms": 7400
+      },
+      {
+        "nome": "Rain returns",
+        "estilo": [
+          "release",
+          "warm strings",
+          "gentle rain-like harp",
+          "hopeful"
+        ],
+        "ms": 5800
+      },
+      {
+        "nome": "Outro",
+        "estilo": [
+          "reflective",
+          "soft hopeful strings",
+          "duduk reprise",
+          "gentle ending"
+        ],
+        "ms": 16300
+      }
+    ]
+  },
+  "sfx": {
+    "vento_seco": {
+      "prompt": "dry desert wind gusting over rocky mountain, dusty, no voices",
+      "s": 12,
+      "loop": true
+    },
+    "multidao_baal": {
+      "prompt": "large crowd of men frantically chanting and shouting in an ancient ritual, rhythmic, distant, no clear words",
+      "s": 10,
+      "loop": true
+    },
+    "multidao_senhor": {
+      "prompt": "huge crowd of people shouting in awe and worship, outdoor, reverberant, no clear words",
+      "s": 6
+    },
+    "agua_derramar": {
+      "prompt": "water poured from a large clay jar onto wood and stones, heavy splash",
+      "s": 2.5
+    },
+    "trovao": {
+      "prompt": "deep rolling thunder crack, close, outdoor",
+      "s": 5
+    },
+    "fogo_cai": {
+      "prompt": "massive whoosh of fire falling from the sky, then a huge roaring fireball impact and crackling roar",
+      "s": 4.5
+    },
+    "fogo_ruge": {
+      "prompt": "large bonfire roaring and crackling intensely, steady",
+      "s": 8,
+      "loop": true
+    },
+    "vapor": {
+      "prompt": "loud hiss of water evaporating into steam on hot stones",
+      "s": 3
+    },
+    "chuva": {
+      "prompt": "heavy rain starting and pouring steadily on dry rocky ground, no thunder",
+      "s": 14,
+      "loop": true
+    },
+    "pedras": {
+      "prompt": "heavy stones placed on top of each other, stone thuds",
+      "s": 2
+    },
+    "cavar": {
+      "prompt": "digging dry soil with a wooden tool, a few scrapes",
+      "s": 2
+    },
+    "whoosh": {
+      "prompt": "soft cinematic air whoosh transition",
+      "s": 1
+    },
+    "riser": {
+      "prompt": "low ominous rising tension swell, deep sub rumble building up",
+      "s": 3
+    }
+  },
+  "mix": {
+    "_doc": "tools/mix.py: voz intacta; música 21 dB abaixo da voz na fala e 13 dB abaixo nos silêncios (envelope suave); SFX só nos vãos entre palavras (camas abaixam 24 dB sob a fala); master -14 LUFS / TP <= -1 dBTP. t em segundos; 'pico' = pico alvo no master (dBFS); 'alinha' = alinhar o pico do arquivo a t. Batidas: o PICO do arquivo cai em t (dentro de um vão sem fala; ver mix_relatorio.json -> vaos_sem_fala_s).",
+    "musica_fala_db": -21,
+    "musica_silencio_db": -13,
+    "fade_final_s": 2.5,
+    "camas": [
+      {
+        "sfx": "vento_seco",
+        "de": 0.0,
+        "ate": 19.0,
+        "pico": -14
+      },
+      {
+        "sfx": "multidao_baal",
+        "de": 0.0,
+        "ate": 5.0,
+        "pico": -13
+      },
+      {
+        "sfx": "multidao_baal",
+        "de": 28.6,
+        "ate": 36.4,
+        "pico": -13
+      },
+      {
+        "sfx": "multidao_baal",
+        "de": 45.2,
+        "ate": 48.3,
+        "pico": -14
+      },
+      {
+        "sfx": "vento_seco",
+        "de": 49.0,
+        "ate": 54.4,
+        "pico": -15
+      },
+      {
+        "sfx": "fogo_ruge",
+        "de": 76.3,
+        "ate": 101.0,
+        "pico": -13
+      },
+      {
+        "sfx": "multidao_senhor",
+        "de": 87.4,
+        "ate": 95.0,
+        "pico": -12
+      },
+      {
+        "sfx": "chuva",
+        "de": 98.0,
+        "ate": 115.4,
+        "pico": -14
+      }
+    ],
+    "batidas": [
+      {
+        "sfx": "whoosh",
+        "t": 7.1,
+        "pico": -14,
+        "alinha": true
+      },
+      {
+        "sfx": "whoosh",
+        "t": 17.85,
+        "pico": -15,
+        "alinha": true
+      },
+      {
+        "sfx": "pedras",
+        "t": 56.75,
+        "pico": -12,
+        "alinha": true
+      },
+      {
+        "sfx": "cavar",
+        "t": 58.84,
+        "pico": -13,
+        "alinha": true
+      },
+      {
+        "sfx": "agua_derramar",
+        "t": 63.86,
+        "pico": -12,
+        "alinha": true
+      },
+      {
+        "sfx": "agua_derramar",
+        "t": 64.82,
+        "pico": -12,
+        "alinha": true
+      },
+      {
+        "sfx": "agua_derramar",
+        "t": 66.6,
+        "pico": -11,
+        "alinha": true
+      },
+      {
+        "sfx": "riser",
+        "t": 76.2,
+        "pico": -14,
+        "alinha": true
+      },
+      {
+        "sfx": "fogo_cai",
+        "t": 76.34,
+        "pico": -10.6,
+        "alinha": true
+      },
+      {
+        "sfx": "vapor",
+        "t": 86.6,
+        "pico": -13,
+        "alinha": true
+      },
+      {
+        "sfx": "trovao",
+        "t": 97.92,
+        "pico": -10.6,
+        "alinha": true
+      }
+    ]
+  }
+}

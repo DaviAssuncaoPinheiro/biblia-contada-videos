@@ -1,0 +1,1142 @@
+{
+  "musica": {
+    "global": [
+      "orchestral cartoon film score",
+      "instrumental",
+      "storybook",
+      "warm",
+      "high quality recording",
+      "92 bpm"
+    ],
+    "negativo": [
+      "lead vocals",
+      "lyrics",
+      "sung words",
+      "rap",
+      "spoken word",
+      "pop song",
+      "edm",
+      "dubstep",
+      "rock guitar",
+      "lo-fi beats",
+      "trailer braams",
+      "heavy war drums",
+      "cheesy",
+      "horror",
+      "scary dissonance"
+    ],
+    "secoes": [
+      {
+        "nome": "Hook - sneaky villain",
+        "estilo": [
+          "opens instantly on the first beat",
+          "sneaky cartoon villain theme",
+          "low pizzicato strings",
+          "bassoon",
+          "playful menace"
+        ],
+        "ms": 13000
+      },
+      {
+        "nome": "Clue and limit - mystery",
+        "estilo": [
+          "soft mysterious pulse",
+          "celesta",
+          "curious",
+          "then a light comedic sting",
+          "sparse"
+        ],
+        "ms": 16200
+      },
+      {
+        "nome": "The promise - hands",
+        "estilo": [
+          "warm reverent strings rising",
+          "soft wordless choir",
+          "hopeful",
+          "tender"
+        ],
+        "ms": 18100
+      },
+      {
+        "nome": "The tug - comedic tension",
+        "estilo": [
+          "comedic tension",
+          "plucky staccato strings building",
+          "timpani roll",
+          "cartoon chase",
+          "ends on a hit"
+        ],
+        "ms": 10100
+      },
+      {
+        "nome": "Job - ancient court",
+        "estilo": [
+          "ancient middle eastern color",
+          "oud",
+          "low strings",
+          "solemn",
+          "awe",
+          "mysterious"
+        ],
+        "ms": 23600
+      },
+      {
+        "nome": "Peter and the leash",
+        "estilo": [
+          "warm reassuring strings",
+          "gentle",
+          "slightly playful at the end"
+        ],
+        "ms": 20600
+      },
+      {
+        "nome": "Comment pause",
+        "estilo": [
+          "soft warm pad",
+          "quiet",
+          "gentle harp"
+        ],
+        "ms": 5600
+      },
+      {
+        "nome": "Desert temptation",
+        "estilo": [
+          "desert",
+          "middle eastern frame drum",
+          "duduk",
+          "slow tension building",
+          "sneaky"
+        ],
+        "ms": 24400
+      },
+      {
+        "nome": "Third temptation and victory",
+        "estilo": [
+          "tension rising to a peak",
+          "then triumphant brass hit",
+          "heroic"
+        ],
+        "ms": 16400
+      },
+      {
+        "nome": "The Word - confident",
+        "estilo": [
+          "heroic warm",
+          "confident",
+          "light march",
+          "bright strings"
+        ],
+        "ms": 13500
+      },
+      {
+        "nome": "The accuser - dark",
+        "estilo": [
+          "dark tense low drone",
+          "sparse heartbeat-like pulse",
+          "sad",
+          "minor key",
+          "quiet"
+        ],
+        "ms": 19300
+      },
+      {
+        "nome": "Zechariah vision",
+        "estilo": [
+          "mystical heavenly vision",
+          "harp",
+          "soft choir",
+          "slowly building"
+        ],
+        "ms": 19400
+      },
+      {
+        "nome": "Grace - clean clothes",
+        "estilo": [
+          "tender emotional strings and piano",
+          "rising hopeful",
+          "grace",
+          "beautiful swell"
+        ],
+        "ms": 31800
+      },
+      {
+        "nome": "Finale",
+        "estilo": [
+          "triumphant warm resolution",
+          "full strings",
+          "then gentle ending",
+          "soft final chord"
+        ],
+        "ms": 24000
+      }
+    ]
+  },
+  "sfx": {
+    "pagina": {
+      "prompt": "single old paper page turning, crisp parchment flip, close",
+      "s": 1.2
+    },
+    "carimbo": {
+      "prompt": "rubber stamp pressed firmly onto paper on a wooden desk, soft thump",
+      "s": 0.8
+    },
+    "carimbo_forte": {
+      "prompt": "heavy rubber stamp slammed onto paper on wooden desk, deep thump, punchy",
+      "s": 1
+    },
+    "caneta": {
+      "prompt": "pen quickly writing and scribbling on paper, close",
+      "s": 1.5
+    },
+    "risco": {
+      "prompt": "thick marker slashing a quick stroke across paper, fast swish",
+      "s": 0.6
+    },
+    "harpa_desafinada": {
+      "prompt": "out of tune harp strum, comedic, slightly sour, short",
+      "s": 2.5
+    },
+    "sino": {
+      "prompt": "deep soft church bell with heavenly shimmering reverb tail",
+      "s": 4
+    },
+    "coral_brilho": {
+      "prompt": "angelic choir shimmer swell, ethereal, magical sparkle",
+      "s": 4
+    },
+    "martelo": {
+      "prompt": "three hammer knocks on wood, building a house, outdoors",
+      "s": 2
+    },
+    "pop": {
+      "prompt": "cute cartoon pop, light and playful",
+      "s": 0.5
+    },
+    "gole": {
+      "prompt": "comedic nervous cartoon gulp",
+      "s": 0.8
+    },
+    "tilintar": {
+      "prompt": "magical glass sparkle chime, shimmering, precious",
+      "s": 2
+    },
+    "passos_ouro": {
+      "prompt": "light footsteps on a glassy metallic golden floor, tinkling",
+      "s": 3
+    },
+    "vento_noite": {
+      "prompt": "soft night wind inside an old stone room, quiet ambience",
+      "s": 10,
+      "loop": true
+    },
+    "passaros": {
+      "prompt": "peaceful meadow ambience, birds singing, gentle breeze, stream",
+      "s": 10,
+      "loop": true
+    },
+    "vento_deserto": {
+      "prompt": "desert wind blowing over rocks on a mountain, low and hollow",
+      "s": 10,
+      "loop": true
+    },
+    "mastigar": {
+      "prompt": "comedic crunchy chewing bite",
+      "s": 1.2
+    },
+    "whoosh": {
+      "prompt": "soft airy whoosh transition",
+      "s": 1
+    },
+    "luz_passa": {
+      "prompt": "shimmering whoosh of bright holy light passing by, magical, airy, reverb",
+      "s": 3
+    },
+    "trovao_suave": {
+      "prompt": "deep distant rumble of divine presence, low thunder roll, reverent",
+      "s": 4
+    },
+    "paginas_voando": {
+      "prompt": "many book pages flipping very fast",
+      "s": 1.5
+    },
+    "tum": {
+      "prompt": "deep soft cinematic drum hit, warm low impact",
+      "s": 1.5
+    },
+    "boing": {
+      "prompt": "comedic cartoon boing, short",
+      "s": 0.7
+    },
+    "leao": {
+      "prompt": "low distant lion growl, menacing, cinematic reverb",
+      "s": 2.5
+    },
+    "porta": {
+      "prompt": "heavy wooden door bolt locking, old house",
+      "s": 1.2
+    },
+    "risadinha": {
+      "prompt": "small shy embarrassed cartoon giggle",
+      "s": 1
+    },
+    "esticar": {
+      "prompt": "cartoon rubber band stretching creak, elastic, tense",
+      "s": 1.2
+    },
+    "escorrega": {
+      "prompt": "cartoon slip, quick zip whoosh as something slides out of a grip",
+      "s": 0.8
+    },
+    "baque": {
+      "prompt": "cartoon body slamming into a wall, thud with springy wobble",
+      "s": 1.2
+    },
+    "riso_vilao": {
+      "prompt": "low sneaky cartoon villain chuckle, playful not scary",
+      "s": 1.6
+    },
+    "grito": {
+      "prompt": "short comedic cartoon monster roar, goofy, not scary",
+      "s": 1.2
+    },
+    "susto": {
+      "prompt": "cartoon jump scare sting, quick orchestral hit with cymbal, comedic",
+      "s": 1
+    },
+    "corrente": {
+      "prompt": "metal chain leash clinking and pulled taut with a snap",
+      "s": 1.2
+    },
+    "peneira": {
+      "prompt": "wooden sieve shaking wheat grain, rhythmic rustle",
+      "s": 1.6
+    },
+    "martelo_juiz": {
+      "prompt": "judge gavel banging twice on wooden block, courtroom, sharp",
+      "s": 1.2
+    },
+    "prego": {
+      "prompt": "single heavy hammer blow driving an iron nail into wood, resonant",
+      "s": 1.2
+    },
+    "pano": {
+      "prompt": "cloth robe whooshing quickly through the air, fabric flap",
+      "s": 0.8
+    },
+    "repreende": {
+      "prompt": "deep powerful holy shockwave boom with bright shimmer, cinematic but warm",
+      "s": 2
+    },
+    "pedra": {
+      "prompt": "small stone dropped on sandy ground, thud",
+      "s": 0.6
+    },
+    "rolo_papel": {
+      "prompt": "long paper scroll unrolling fast and flopping on the floor",
+      "s": 1.6
+    },
+    "sussurros": {
+      "prompt": "many low accusing whispers overlapping, creepy murmur, close",
+      "s": 4
+    },
+    "impacto_luz": {
+      "prompt": "bright holy impact hit, orchestral hit with choir and shimmer",
+      "s": 1.4
+    },
+    "corrida": {
+      "prompt": "cartoon character running away super fast, zip and scrambling feet",
+      "s": 1.2
+    },
+    "moedas": {
+      "prompt": "pile of gold coins jingling and pouring",
+      "s": 1.4
+    },
+    "parede": {
+      "prompt": "cartoon character bonking face into an invisible glass wall, comedic boing thud",
+      "s": 1
+    },
+    "pao": {
+      "prompt": "magical cartoon poof transform sparkle",
+      "s": 0.8
+    },
+    "brilho_roupa": {
+      "prompt": "magical sparkle shimmer chime as clean clothes appear, bright",
+      "s": 1.6
+    },
+    "tic_tac": {
+      "prompt": "clock ticking, close",
+      "s": 4,
+      "loop": true
+    }
+  },
+  "mix": {
+    "musica_fala_db": -18,
+    "musica_silencio_db": -10,
+    "fade_final_s": 1.4,
+    "camas": [
+      {
+        "sfx": "vento_deserto",
+        "de": 111.5,
+        "ate": 147.9,
+        "pico": -28
+      },
+      {
+        "sfx": "vento_noite",
+        "de": 81.0,
+        "ate": 96.8,
+        "pico": -30
+      },
+      {
+        "sfx": "vento_noite",
+        "de": 172.5,
+        "ate": 180.6,
+        "pico": -30
+      }
+    ],
+    "batidas": [
+      {
+        "sfx": "whoosh",
+        "t": 0.05,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "riso_vilao",
+        "t": 1.15,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 2.42,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 3.55,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tum",
+        "t": 5.28,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 9.1,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "sussurros",
+        "t": 10.6,
+        "pico": -19,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "pano",
+        "t": 14.85,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "boing",
+        "t": 18.8,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tum",
+        "t": 20.6,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "baque",
+        "t": 21.43,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "risco",
+        "t": 23.5,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo",
+        "t": 27.47,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pagina",
+        "t": 29.09,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 29.3,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 32.9,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "luz_passa",
+        "t": 33.2,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 37.55,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "tum",
+        "t": 39.6,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 42.2,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 44.54,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "gole",
+        "t": 46.4,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "luz_passa",
+        "t": 48.5,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "esticar",
+        "t": 51.6,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "grito",
+        "t": 52.5,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "susto",
+        "t": 53.6,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 54.8,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 56.05,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "baque",
+        "t": 56.45,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "escorrega",
+        "t": 56.65,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pagina",
+        "t": 57.31,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "parede",
+        "t": 59.5,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "sino",
+        "t": 63.5,
+        "pico": -19,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 64.6,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "pop",
+        "t": 68.07,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 69.97,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 74.2,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 75.12,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "parede",
+        "t": 78.4,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "porta",
+        "t": 81.0,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "peneira",
+        "t": 88.5,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 91.3,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 96.03,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "corrente",
+        "t": 97.8,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tum",
+        "t": 98.06,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "corrente",
+        "t": 98.1,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 101.6,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 103.0,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pagina",
+        "t": 107.1,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 107.3,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 112.5,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 116.2,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "riso_vilao",
+        "t": 116.7,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 118.75,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pao",
+        "t": 123.19,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 123.86,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pedra",
+        "t": 124.6,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 128.7,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 129.94,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tilintar",
+        "t": 135.05,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "moedas",
+        "t": 135.9,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "impacto_luz",
+        "t": 140.25,
+        "pico": -14,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 140.3,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 140.35,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "rolo_papel",
+        "t": 141.6,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "corrida",
+        "t": 146.0,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "corrida",
+        "t": 151.5,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 152.97,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 154.78,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 155.3,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "grito",
+        "t": 158.82,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "luz_passa",
+        "t": 159.96,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "sino",
+        "t": 160.0,
+        "pico": -19,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pagina",
+        "t": 161.39,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tic_tac",
+        "t": 163.7,
+        "pico": -19,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo",
+        "t": 165.1,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "boing",
+        "t": 166.3,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "trovao_suave",
+        "t": 169.3,
+        "pico": -20,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "sussurros",
+        "t": 172.7,
+        "pico": -19,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "rolo_papel",
+        "t": 175.1,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pano",
+        "t": 181.3,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "luz_passa",
+        "t": 183.1,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 188.25,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "rolo_papel",
+        "t": 191.2,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "riso_vilao",
+        "t": 193.1,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "risadinha",
+        "t": 194.1,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 194.94,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "repreende",
+        "t": 198.33,
+        "pico": -14,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "baque",
+        "t": 198.5,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pano",
+        "t": 201.0,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "brilho_roupa",
+        "t": 203.6,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pop",
+        "t": 205.9,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "caneta",
+        "t": 214.5,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "rolo_papel",
+        "t": 218.0,
+        "pico": -17,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "prego",
+        "t": 222.82,
+        "pico": -14,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 223.47,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "martelo_juiz",
+        "t": 230.34,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "carimbo_forte",
+        "t": 230.4,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "pagina",
+        "t": 231.9,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "corrente",
+        "t": 234.3,
+        "pico": -16,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 236.4,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "whoosh",
+        "t": 238.6,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "coral_brilho",
+        "t": 244.13,
+        "pico": -20,
+        "alinha": false,
+        "duck": -6
+      },
+      {
+        "sfx": "pagina",
+        "t": 246.03,
+        "pico": -13,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "whoosh",
+        "t": 248.1,
+        "pico": -18,
+        "alinha": false,
+        "duck": -8
+      },
+      {
+        "sfx": "tum",
+        "t": 250.07,
+        "pico": -15,
+        "alinha": false,
+        "duck": -8
+      }
+    ]
+  }
+}

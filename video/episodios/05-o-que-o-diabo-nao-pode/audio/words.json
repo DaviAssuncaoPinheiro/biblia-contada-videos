@@ -1,0 +1,3826 @@
+{
+ "total": 255.668,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 6.267,
+   "speechStart": 0.0,
+   "speechEnd": 6.264
+  },
+  {
+   "id": "H2",
+   "start": 6.387,
+   "end": 12.802,
+   "speechStart": 6.387,
+   "speechEnd": 12.877
+  },
+  {
+   "id": "H3",
+   "start": 13.002,
+   "end": 17.307,
+   "speechStart": 13.002,
+   "speechEnd": 17.304
+  },
+  {
+   "id": "H4",
+   "start": 17.507,
+   "end": 28.835,
+   "speechStart": 17.507,
+   "speechEnd": 28.828
+  },
+  {
+   "id": "I1a",
+   "start": 29.235,
+   "end": 32.937,
+   "speechStart": 29.235,
+   "speechEnd": 33.009
+  },
+  {
+   "id": "I1b",
+   "start": 33.057,
+   "end": 36.231,
+   "speechStart": 33.057,
+   "speechEnd": 36.227
+  },
+  {
+   "id": "J1",
+   "start": 36.431,
+   "end": 44.344,
+   "speechStart": 36.431,
+   "speechEnd": 44.351
+  },
+  {
+   "id": "I1c",
+   "start": 44.544,
+   "end": 47.191,
+   "speechStart": 44.544,
+   "speechEnd": 47.186
+  },
+  {
+   "id": "I1d",
+   "start": 47.311,
+   "end": 50.94,
+   "speechStart": 47.311,
+   "speechEnd": 51.009
+  },
+  {
+   "id": "I1e",
+   "start": 51.06,
+   "end": 54.613,
+   "speechStart": 51.06,
+   "speechEnd": 54.607
+  },
+  {
+   "id": "I1f",
+   "start": 54.763,
+   "end": 56.956,
+   "speechStart": 54.763,
+   "speechEnd": 56.952
+  },
+  {
+   "id": "I2a",
+   "start": 57.456,
+   "end": 61.687,
+   "speechStart": 57.456,
+   "speechEnd": 61.758
+  },
+  {
+   "id": "I2b",
+   "start": 61.807,
+   "end": 68.907,
+   "speechStart": 61.807,
+   "speechEnd": 68.977
+  },
+  {
+   "id": "I2c",
+   "start": 69.027,
+   "end": 70.841,
+   "speechStart": 69.027,
+   "speechEnd": 70.838
+  },
+  {
+   "id": "D1",
+   "start": 71.041,
+   "end": 76.193,
+   "speechStart": 71.041,
+   "speechEnd": 76.081
+  },
+  {
+   "id": "I2d",
+   "start": 76.393,
+   "end": 80.929,
+   "speechStart": 76.393,
+   "speechEnd": 80.922
+  },
+  {
+   "id": "I2e",
+   "start": 81.049,
+   "end": 86.338,
+   "speechStart": 81.049,
+   "speechEnd": 86.332
+  },
+  {
+   "id": "J2",
+   "start": 86.538,
+   "end": 94.694,
+   "speechStart": 86.538,
+   "speechEnd": 94.698
+  },
+  {
+   "id": "I2f",
+   "start": 94.894,
+   "end": 101.314,
+   "speechStart": 94.894,
+   "speechEnd": 101.385
+  },
+  {
+   "id": "M1",
+   "start": 101.614,
+   "end": 106.749,
+   "speechStart": 101.614,
+   "speechEnd": 106.746
+  },
+  {
+   "id": "I3a",
+   "start": 107.249,
+   "end": 111.483,
+   "speechStart": 107.249,
+   "speechEnd": 111.476
+  },
+  {
+   "id": "I3b",
+   "start": 111.603,
+   "end": 117.192,
+   "speechStart": 111.603,
+   "speechEnd": 117.188
+  },
+  {
+   "id": "I3c",
+   "start": 117.312,
+   "end": 119.73,
+   "speechStart": 117.312,
+   "speechEnd": 119.727
+  },
+  {
+   "id": "V1",
+   "start": 119.88,
+   "end": 123.659,
+   "speechStart": 119.88,
+   "speechEnd": 123.649
+  },
+  {
+   "id": "J3a",
+   "start": 123.859,
+   "end": 124.972,
+   "speechStart": 123.859,
+   "speechEnd": 124.979
+  },
+  {
+   "id": "I3d",
+   "start": 125.172,
+   "end": 128.498,
+   "speechStart": 125.172,
+   "speechEnd": 128.492
+  },
+  {
+   "id": "V2",
+   "start": 128.648,
+   "end": 129.738,
+   "speechStart": 128.648,
+   "speechEnd": 129.725
+  },
+  {
+   "id": "J3b",
+   "start": 129.938,
+   "end": 131.451,
+   "speechStart": 129.938,
+   "speechEnd": 131.458
+  },
+  {
+   "id": "I3e",
+   "start": 131.651,
+   "end": 134.901,
+   "speechStart": 131.651,
+   "speechEnd": 134.971
+  },
+  {
+   "id": "V3",
+   "start": 135.051,
+   "end": 138.21,
+   "speechStart": 135.051,
+   "speechEnd": 138.282
+  },
+  {
+   "id": "J3c",
+   "start": 138.41,
+   "end": 145.769,
+   "speechStart": 138.41,
+   "speechEnd": 145.85
+  },
+  {
+   "id": "I3f",
+   "start": 145.969,
+   "end": 147.859,
+   "speechStart": 145.969,
+   "speechEnd": 147.855
+  },
+  {
+   "id": "I3g",
+   "start": 148.059,
+   "end": 156.743,
+   "speechStart": 148.059,
+   "speechEnd": 156.814
+  },
+  {
+   "id": "I3h",
+   "start": 156.863,
+   "end": 160.945,
+   "speechStart": 156.863,
+   "speechEnd": 161.014
+  },
+  {
+   "id": "I4a",
+   "start": 161.545,
+   "end": 164.867,
+   "speechStart": 161.545,
+   "speechEnd": 164.866
+  },
+  {
+   "id": "I4b",
+   "start": 165.017,
+   "end": 167.286,
+   "speechStart": 165.017,
+   "speechEnd": 167.356
+  },
+  {
+   "id": "I4c",
+   "start": 167.406,
+   "end": 172.545,
+   "speechStart": 167.406,
+   "speechEnd": 172.613
+  },
+  {
+   "id": "I4d",
+   "start": 172.665,
+   "end": 174.786,
+   "speechStart": 172.665,
+   "speechEnd": 174.778
+  },
+  {
+   "id": "V4",
+   "start": 174.936,
+   "end": 180.4,
+   "speechStart": 174.936,
+   "speechEnd": 180.475
+  },
+  {
+   "id": "I4e",
+   "start": 180.8,
+   "end": 182.393,
+   "speechStart": 180.8,
+   "speechEnd": 182.385
+  },
+  {
+   "id": "I4f",
+   "start": 182.513,
+   "end": 193.991,
+   "speechStart": 182.513,
+   "speechEnd": 194.06
+  },
+  {
+   "id": "I4g",
+   "start": 194.111,
+   "end": 197.287,
+   "speechStart": 194.111,
+   "speechEnd": 197.281
+  },
+  {
+   "id": "D2",
+   "start": 197.487,
+   "end": 200.005,
+   "speechStart": 197.487,
+   "speechEnd": 199.967
+  },
+  {
+   "id": "I4h",
+   "start": 200.255,
+   "end": 205.768,
+   "speechStart": 200.255,
+   "speechEnd": 205.764
+  },
+  {
+   "id": "I4i",
+   "start": 205.888,
+   "end": 211.553,
+   "speechStart": 205.888,
+   "speechEnd": 211.548
+  },
+  {
+   "id": "I4j",
+   "start": 211.753,
+   "end": 217.943,
+   "speechStart": 211.753,
+   "speechEnd": 218.017
+  },
+  {
+   "id": "I4k",
+   "start": 218.063,
+   "end": 224.258,
+   "speechStart": 218.063,
+   "speechEnd": 224.328
+  },
+  {
+   "id": "I4l",
+   "start": 224.378,
+   "end": 231.553,
+   "speechStart": 224.378,
+   "speechEnd": 231.623
+  },
+  {
+   "id": "F1",
+   "start": 232.053,
+   "end": 238.171,
+   "speechStart": 232.053,
+   "speechEnd": 238.242
+  },
+  {
+   "id": "F2",
+   "start": 238.471,
+   "end": 245.948,
+   "speechStart": 238.471,
+   "speechEnd": 246.018
+  },
+  {
+   "id": "F3",
+   "start": 246.148,
+   "end": 252.268,
+   "speechStart": 246.148,
+   "speechEnd": 252.337
+  }
+ ],
+ "words": [
+  {
+   "text": "O",
+   "start": 0.0,
+   "end": 0.075,
+   "block": "H1"
+  },
+  {
+   "text": "diabo",
+   "start": 0.151,
+   "end": 0.604,
+   "block": "H1"
+  },
+  {
+   "text": "tem",
+   "start": 0.755,
+   "end": 0.981,
+   "block": "H1"
+  },
+  {
+   "text": "poder.",
+   "start": 1.132,
+   "end": 1.698,
+   "block": "H1"
+  },
+  {
+   "text": "Mas",
+   "start": 1.962,
+   "end": 2.113,
+   "block": "H1"
+  },
+  {
+   "text": "tem",
+   "start": 2.226,
+   "end": 2.34,
+   "block": "H1"
+  },
+  {
+   "text": "quatro",
+   "start": 2.415,
+   "end": 2.717,
+   "block": "H1"
+  },
+  {
+   "text": "coisas",
+   "start": 2.792,
+   "end": 3.17,
+   "block": "H1"
+  },
+  {
+   "text": "que",
+   "start": 3.245,
+   "end": 3.295,
+   "block": "H1"
+  },
+  {
+   "text": "ele",
+   "start": 3.346,
+   "end": 3.396,
+   "block": "H1"
+  },
+  {
+   "text": "não",
+   "start": 3.547,
+   "end": 3.774,
+   "block": "H1"
+  },
+  {
+   "text": "pode",
+   "start": 3.849,
+   "end": 4.0,
+   "block": "H1"
+  },
+  {
+   "text": "fazer",
+   "start": 4.075,
+   "end": 4.302,
+   "block": "H1"
+  },
+  {
+   "text": "com",
+   "start": 4.377,
+   "end": 4.453,
+   "block": "H1"
+  },
+  {
+   "text": "você.",
+   "start": 4.528,
+   "end": 5.057,
+   "block": "H1"
+  },
+  {
+   "text": "Nem",
+   "start": 5.283,
+   "end": 5.509,
+   "block": "H1"
+  },
+  {
+   "text": "se",
+   "start": 5.585,
+   "end": 5.66,
+   "block": "H1"
+  },
+  {
+   "text": "quiser.",
+   "start": 5.774,
+   "end": 6.264,
+   "block": "H1"
+  },
+  {
+   "text": "E",
+   "start": 6.387,
+   "end": 6.462,
+   "block": "H2"
+  },
+  {
+   "text": "a",
+   "start": 6.537,
+   "end": 6.613,
+   "block": "H2"
+  },
+  {
+   "text": "quarta…",
+   "start": 6.688,
+   "end": 7.783,
+   "block": "H2"
+  },
+  {
+   "text": "ele",
+   "start": 7.82,
+   "end": 8.047,
+   "block": "H2"
+  },
+  {
+   "text": "tenta",
+   "start": 8.085,
+   "end": 8.349,
+   "block": "H2"
+  },
+  {
+   "text": "com",
+   "start": 8.424,
+   "end": 8.5,
+   "block": "H2"
+  },
+  {
+   "text": "você",
+   "start": 8.575,
+   "end": 9.028,
+   "block": "H2"
+  },
+  {
+   "text": "todo",
+   "start": 9.104,
+   "end": 9.405,
+   "block": "H2"
+  },
+  {
+   "text": "dia.",
+   "start": 9.481,
+   "end": 10.387,
+   "block": "H2"
+  },
+  {
+   "text": "E",
+   "start": 10.5,
+   "end": 10.613,
+   "block": "H2"
+  },
+  {
+   "text": "muita",
+   "start": 10.651,
+   "end": 11.066,
+   "block": "H2"
+  },
+  {
+   "text": "gente",
+   "start": 11.104,
+   "end": 11.292,
+   "block": "H2"
+  },
+  {
+   "text": "acredita",
+   "start": 11.368,
+   "end": 11.82,
+   "block": "H2"
+  },
+  {
+   "text": "nele.",
+   "start": 11.934,
+   "end": 12.877,
+   "block": "H2"
+  },
+  {
+   "text": "Guarda",
+   "start": 13.002,
+   "end": 13.379,
+   "block": "H3"
+  },
+  {
+   "text": "essa",
+   "start": 13.455,
+   "end": 13.53,
+   "block": "H3"
+  },
+  {
+   "text": "imagem:",
+   "start": 13.606,
+   "end": 14.511,
+   "block": "H3"
+  },
+  {
+   "text": "uma",
+   "start": 14.625,
+   "end": 14.738,
+   "block": "H3"
+  },
+  {
+   "text": "roupa",
+   "start": 14.851,
+   "end": 15.04,
+   "block": "H3"
+  },
+  {
+   "text": "suja.",
+   "start": 15.191,
+   "end": 16.096,
+   "block": "H3"
+  },
+  {
+   "text": "Ela",
+   "start": 16.134,
+   "end": 16.323,
+   "block": "H3"
+  },
+  {
+   "text": "vai",
+   "start": 16.474,
+   "end": 16.625,
+   "block": "H3"
+  },
+  {
+   "text": "voltar.",
+   "start": 16.7,
+   "end": 17.304,
+   "block": "H3"
+  },
+  {
+   "text": "Muita",
+   "start": 17.507,
+   "end": 17.884,
+   "block": "H4"
+  },
+  {
+   "text": "gente",
+   "start": 17.922,
+   "end": 18.186,
+   "block": "H4"
+  },
+  {
+   "text": "imagina",
+   "start": 18.337,
+   "end": 18.639,
+   "block": "H4"
+  },
+  {
+   "text": "Deus",
+   "start": 18.79,
+   "end": 19.016,
+   "block": "H4"
+  },
+  {
+   "text": "e",
+   "start": 19.092,
+   "end": 19.111,
+   "block": "H4"
+  },
+  {
+   "text": "o",
+   "start": 19.13,
+   "end": 19.148,
+   "block": "H4"
+  },
+  {
+   "text": "diabo",
+   "start": 19.167,
+   "end": 19.62,
+   "block": "H4"
+  },
+  {
+   "text": "como",
+   "start": 19.696,
+   "end": 19.922,
+   "block": "H4"
+  },
+  {
+   "text": "dois",
+   "start": 19.998,
+   "end": 20.224,
+   "block": "H4"
+  },
+  {
+   "text": "lados",
+   "start": 20.299,
+   "end": 20.526,
+   "block": "H4"
+  },
+  {
+   "text": "iguais,",
+   "start": 20.601,
+   "end": 21.356,
+   "block": "H4"
+  },
+  {
+   "text": "brigando",
+   "start": 21.432,
+   "end": 21.884,
+   "block": "H4"
+  },
+  {
+   "text": "de",
+   "start": 21.922,
+   "end": 21.96,
+   "block": "H4"
+  },
+  {
+   "text": "igual",
+   "start": 22.073,
+   "end": 22.337,
+   "block": "H4"
+  },
+  {
+   "text": "pra",
+   "start": 22.413,
+   "end": 22.488,
+   "block": "H4"
+  },
+  {
+   "text": "igual.",
+   "start": 22.564,
+   "end": 23.394,
+   "block": "H4"
+  },
+  {
+   "text": "Esquece.",
+   "start": 23.507,
+   "end": 24.526,
+   "block": "H4"
+  },
+  {
+   "text": "O",
+   "start": 24.564,
+   "end": 24.601,
+   "block": "H4"
+  },
+  {
+   "text": "diabo",
+   "start": 24.677,
+   "end": 25.205,
+   "block": "H4"
+  },
+  {
+   "text": "é",
+   "start": 25.281,
+   "end": 25.356,
+   "block": "H4"
+  },
+  {
+   "text": "criatura.",
+   "start": 25.432,
+   "end": 26.463,
+   "block": "H4"
+  },
+  {
+   "text": "E",
+   "start": 26.514,
+   "end": 26.564,
+   "block": "H4"
+  },
+  {
+   "text": "criatura",
+   "start": 26.639,
+   "end": 27.243,
+   "block": "H4"
+  },
+  {
+   "text": "tem",
+   "start": 27.318,
+   "end": 27.394,
+   "block": "H4"
+  },
+  {
+   "text": "limite.",
+   "start": 27.469,
+   "end": 28.828,
+   "block": "H4"
+  },
+  {
+   "text": "Um:",
+   "start": 29.235,
+   "end": 29.99,
+   "block": "I1a"
+  },
+  {
+   "text": "ele",
+   "start": 30.066,
+   "end": 30.217,
+   "block": "I1a"
+  },
+  {
+   "text": "não",
+   "start": 30.292,
+   "end": 30.518,
+   "block": "I1a"
+  },
+  {
+   "text": "pode",
+   "start": 30.594,
+   "end": 30.82,
+   "block": "I1a"
+  },
+  {
+   "text": "te",
+   "start": 30.896,
+   "end": 30.934,
+   "block": "I1a"
+  },
+  {
+   "text": "arrancar",
+   "start": 30.971,
+   "end": 31.424,
+   "block": "I1a"
+  },
+  {
+   "text": "da",
+   "start": 31.462,
+   "end": 31.5,
+   "block": "I1a"
+  },
+  {
+   "text": "mão",
+   "start": 31.651,
+   "end": 31.801,
+   "block": "I1a"
+  },
+  {
+   "text": "de",
+   "start": 31.877,
+   "end": 31.952,
+   "block": "I1a"
+  },
+  {
+   "text": "Jesus.",
+   "start": 32.443,
+   "end": 33.009,
+   "block": "I1a"
+  },
+  {
+   "text": "Jesus",
+   "start": 33.057,
+   "end": 33.435,
+   "block": "I1b"
+  },
+  {
+   "text": "falou",
+   "start": 33.51,
+   "end": 33.812,
+   "block": "I1b"
+  },
+  {
+   "text": "das",
+   "start": 33.888,
+   "end": 34.038,
+   "block": "I1b"
+  },
+  {
+   "text": "ovelhas",
+   "start": 34.189,
+   "end": 34.491,
+   "block": "I1b"
+  },
+  {
+   "text": "dele.",
+   "start": 34.567,
+   "end": 35.246,
+   "block": "I1b"
+  },
+  {
+   "text": "E",
+   "start": 35.284,
+   "end": 35.322,
+   "block": "I1b"
+  },
+  {
+   "text": "disse:",
+   "start": 35.397,
+   "end": 36.227,
+   "block": "I1b"
+  },
+  {
+   "text": "Eu",
+   "start": 36.431,
+   "end": 36.671,
+   "block": "J1"
+  },
+  {
+   "text": "dou",
+   "start": 36.711,
+   "end": 36.831,
+   "block": "J1"
+  },
+  {
+   "text": "a",
+   "start": 36.911,
+   "end": 36.991,
+   "block": "J1"
+  },
+  {
+   "text": "elas",
+   "start": 37.071,
+   "end": 37.391,
+   "block": "J1"
+  },
+  {
+   "text": "a",
+   "start": 37.431,
+   "end": 37.471,
+   "block": "J1"
+  },
+  {
+   "text": "vida",
+   "start": 37.551,
+   "end": 37.791,
+   "block": "J1"
+  },
+  {
+   "text": "eterna.",
+   "start": 37.871,
+   "end": 38.431,
+   "block": "J1"
+  },
+  {
+   "text": "Ninguém",
+   "start": 38.911,
+   "end": 39.311,
+   "block": "J1"
+  },
+  {
+   "text": "as",
+   "start": 39.391,
+   "end": 39.551,
+   "block": "J1"
+  },
+  {
+   "text": "arrebatará",
+   "start": 39.591,
+   "end": 40.191,
+   "block": "J1"
+  },
+  {
+   "text": "da",
+   "start": 40.231,
+   "end": 40.271,
+   "block": "J1"
+  },
+  {
+   "text": "minha",
+   "start": 40.351,
+   "end": 40.591,
+   "block": "J1"
+  },
+  {
+   "text": "mão.",
+   "start": 40.671,
+   "end": 41.151,
+   "block": "J1"
+  },
+  {
+   "text": "E",
+   "start": 41.391,
+   "end": 41.471,
+   "block": "J1"
+  },
+  {
+   "text": "da",
+   "start": 41.511,
+   "end": 41.551,
+   "block": "J1"
+  },
+  {
+   "text": "mão",
+   "start": 41.711,
+   "end": 41.871,
+   "block": "J1"
+  },
+  {
+   "text": "do",
+   "start": 41.911,
+   "end": 41.951,
+   "block": "J1"
+  },
+  {
+   "text": "meu",
+   "start": 41.991,
+   "end": 42.191,
+   "block": "J1"
+  },
+  {
+   "text": "Pai,",
+   "start": 42.231,
+   "end": 42.751,
+   "block": "J1"
+  },
+  {
+   "text": "ninguém",
+   "start": 42.831,
+   "end": 43.311,
+   "block": "J1"
+  },
+  {
+   "text": "pode",
+   "start": 43.391,
+   "end": 43.551,
+   "block": "J1"
+  },
+  {
+   "text": "arrebatar.",
+   "start": 43.631,
+   "end": 44.351,
+   "block": "J1"
+  },
+  {
+   "text": "Ninguém.",
+   "start": 44.544,
+   "end": 45.525,
+   "block": "I1c"
+  },
+  {
+   "text": "Isso",
+   "start": 45.639,
+   "end": 45.79,
+   "block": "I1c"
+  },
+  {
+   "text": "inclui",
+   "start": 45.827,
+   "end": 46.205,
+   "block": "I1c"
+  },
+  {
+   "text": "o",
+   "start": 46.242,
+   "end": 46.28,
+   "block": "I1c"
+  },
+  {
+   "text": "diabo.",
+   "start": 46.356,
+   "end": 47.186,
+   "block": "I1c"
+  },
+  {
+   "text": "E",
+   "start": 47.311,
+   "end": 47.348,
+   "block": "I1d"
+  },
+  {
+   "text": "repara:",
+   "start": 47.386,
+   "end": 48.141,
+   "block": "I1d"
+  },
+  {
+   "text": "são",
+   "start": 48.216,
+   "end": 48.443,
+   "block": "I1d"
+  },
+  {
+   "text": "duas",
+   "start": 48.518,
+   "end": 48.82,
+   "block": "I1d"
+  },
+  {
+   "text": "mãos.",
+   "start": 48.896,
+   "end": 49.625,
+   "block": "I1d"
+  },
+  {
+   "text": "Por",
+   "start": 49.676,
+   "end": 49.726,
+   "block": "I1d"
+  },
+  {
+   "text": "cima",
+   "start": 49.801,
+   "end": 50.028,
+   "block": "I1d"
+  },
+  {
+   "text": "de",
+   "start": 50.065,
+   "end": 50.103,
+   "block": "I1d"
+  },
+  {
+   "text": "você.",
+   "start": 50.179,
+   "end": 51.009,
+   "block": "I1d"
+  },
+  {
+   "text": "Ele",
+   "start": 51.06,
+   "end": 51.286,
+   "block": "I1e"
+  },
+  {
+   "text": "pode",
+   "start": 51.324,
+   "end": 51.513,
+   "block": "I1e"
+  },
+  {
+   "text": "puxar.",
+   "start": 51.588,
+   "end": 52.494,
+   "block": "I1e"
+  },
+  {
+   "text": "Gritar.",
+   "start": 52.531,
+   "end": 53.475,
+   "block": "I1e"
+  },
+  {
+   "text": "Assustar.",
+   "start": 53.588,
+   "end": 54.607,
+   "block": "I1e"
+  },
+  {
+   "text": "Arrancar?",
+   "start": 54.763,
+   "end": 55.895,
+   "block": "I1f"
+  },
+  {
+   "text": "Não.",
+   "start": 56.046,
+   "end": 56.952,
+   "block": "I1f"
+  },
+  {
+   "text": "Dois:",
+   "start": 57.456,
+   "end": 58.361,
+   "block": "I2a"
+  },
+  {
+   "text": "ele",
+   "start": 58.437,
+   "end": 58.588,
+   "block": "I2a"
+  },
+  {
+   "text": "não",
+   "start": 58.663,
+   "end": 58.965,
+   "block": "I2a"
+  },
+  {
+   "text": "pode",
+   "start": 59.003,
+   "end": 59.192,
+   "block": "I2a"
+  },
+  {
+   "text": "encostar",
+   "start": 59.267,
+   "end": 59.72,
+   "block": "I2a"
+  },
+  {
+   "text": "em",
+   "start": 59.758,
+   "end": 59.795,
+   "block": "I2a"
+  },
+  {
+   "text": "você",
+   "start": 59.871,
+   "end": 60.248,
+   "block": "I2a"
+  },
+  {
+   "text": "sem",
+   "start": 60.324,
+   "end": 60.475,
+   "block": "I2a"
+  },
+  {
+   "text": "permissão.",
+   "start": 60.55,
+   "end": 61.758,
+   "block": "I2a"
+  },
+  {
+   "text": "No",
+   "start": 61.807,
+   "end": 61.882,
+   "block": "I2b"
+  },
+  {
+   "text": "livro",
+   "start": 61.958,
+   "end": 62.184,
+   "block": "I2b"
+  },
+  {
+   "text": "de",
+   "start": 62.26,
+   "end": 62.335,
+   "block": "I2b"
+  },
+  {
+   "text": "Jó,",
+   "start": 62.411,
+   "end": 62.964,
+   "block": "I2b"
+  },
+  {
+   "text": "o",
+   "start": 62.989,
+   "end": 63.014,
+   "block": "I2b"
+  },
+  {
+   "text": "diabo",
+   "start": 63.09,
+   "end": 63.392,
+   "block": "I2b"
+  },
+  {
+   "text": "aparece",
+   "start": 63.467,
+   "end": 63.92,
+   "block": "I2b"
+  },
+  {
+   "text": "diante",
+   "start": 63.996,
+   "end": 64.373,
+   "block": "I2b"
+  },
+  {
+   "text": "de",
+   "start": 64.448,
+   "end": 64.524,
+   "block": "I2b"
+  },
+  {
+   "text": "Deus.",
+   "start": 64.599,
+   "end": 65.392,
+   "block": "I2b"
+  },
+  {
+   "text": "E",
+   "start": 65.43,
+   "end": 65.467,
+   "block": "I2b"
+  },
+  {
+   "text": "repara:",
+   "start": 65.505,
+   "end": 66.297,
+   "block": "I2b"
+  },
+  {
+   "text": "ele",
+   "start": 66.335,
+   "end": 66.562,
+   "block": "I2b"
+  },
+  {
+   "text": "não",
+   "start": 66.599,
+   "end": 66.713,
+   "block": "I2b"
+  },
+  {
+   "text": "ataca.",
+   "start": 66.788,
+   "end": 67.656,
+   "block": "I2b"
+  },
+  {
+   "text": "Ele",
+   "start": 67.694,
+   "end": 67.996,
+   "block": "I2b"
+  },
+  {
+   "text": "pede.",
+   "start": 68.071,
+   "end": 68.977,
+   "block": "I2b"
+  },
+  {
+   "text": "E",
+   "start": 69.027,
+   "end": 69.102,
+   "block": "I2c"
+  },
+  {
+   "text": "Deus",
+   "start": 69.178,
+   "end": 69.555,
+   "block": "I2c"
+  },
+  {
+   "text": "põe",
+   "start": 69.631,
+   "end": 69.781,
+   "block": "I2c"
+  },
+  {
+   "text": "o",
+   "start": 69.819,
+   "end": 69.857,
+   "block": "I2c"
+  },
+  {
+   "text": "limite:",
+   "start": 69.97,
+   "end": 70.838,
+   "block": "I2c"
+  },
+  {
+   "text": "Tudo",
+   "start": 71.041,
+   "end": 71.361,
+   "block": "D1"
+  },
+  {
+   "text": "o",
+   "start": 71.414,
+   "end": 71.468,
+   "block": "D1"
+  },
+  {
+   "text": "que",
+   "start": 71.521,
+   "end": 71.561,
+   "block": "D1"
+  },
+  {
+   "text": "ele",
+   "start": 71.601,
+   "end": 71.761,
+   "block": "D1"
+  },
+  {
+   "text": "tem",
+   "start": 71.841,
+   "end": 72.081,
+   "block": "D1"
+  },
+  {
+   "text": "está",
+   "start": 72.241,
+   "end": 72.561,
+   "block": "D1"
+  },
+  {
+   "text": "em",
+   "start": 72.601,
+   "end": 72.641,
+   "block": "D1"
+  },
+  {
+   "text": "seu",
+   "start": 72.721,
+   "end": 72.841,
+   "block": "D1"
+  },
+  {
+   "text": "poder.",
+   "start": 72.881,
+   "end": 73.361,
+   "block": "D1"
+  },
+  {
+   "text": "Mas",
+   "start": 73.841,
+   "end": 74.081,
+   "block": "D1"
+  },
+  {
+   "text": "nele,",
+   "start": 74.161,
+   "end": 74.681,
+   "block": "D1"
+  },
+  {
+   "text": "não",
+   "start": 74.881,
+   "end": 75.041,
+   "block": "D1"
+  },
+  {
+   "text": "estenda",
+   "start": 75.121,
+   "end": 75.521,
+   "block": "D1"
+  },
+  {
+   "text": "a",
+   "start": 75.561,
+   "end": 75.601,
+   "block": "D1"
+  },
+  {
+   "text": "mão.",
+   "start": 75.681,
+   "end": 76.081,
+   "block": "D1"
+  },
+  {
+   "text": "E",
+   "start": 76.393,
+   "end": 76.431,
+   "block": "I2d"
+  },
+  {
+   "text": "o",
+   "start": 76.469,
+   "end": 76.544,
+   "block": "I2d"
+  },
+  {
+   "text": "diabo",
+   "start": 76.658,
+   "end": 77.073,
+   "block": "I2d"
+  },
+  {
+   "text": "para",
+   "start": 77.224,
+   "end": 77.374,
+   "block": "I2d"
+  },
+  {
+   "text": "exatamente",
+   "start": 77.45,
+   "end": 78.28,
+   "block": "I2d"
+  },
+  {
+   "text": "ali.",
+   "start": 78.356,
+   "end": 79.11,
+   "block": "I2d"
+  },
+  {
+   "text": "Nem",
+   "start": 79.186,
+   "end": 79.337,
+   "block": "I2d"
+  },
+  {
+   "text": "um",
+   "start": 79.45,
+   "end": 79.563,
+   "block": "I2d"
+  },
+  {
+   "text": "passo",
+   "start": 79.676,
+   "end": 79.827,
+   "block": "I2d"
+  },
+  {
+   "text": "a",
+   "start": 79.865,
+   "end": 79.941,
+   "block": "I2d"
+  },
+  {
+   "text": "mais.",
+   "start": 80.016,
+   "end": 80.922,
+   "block": "I2d"
+  },
+  {
+   "text": "No",
+   "start": 81.049,
+   "end": 81.125,
+   "block": "I2e"
+  },
+  {
+   "text": "Novo",
+   "start": 81.276,
+   "end": 81.465,
+   "block": "I2e"
+  },
+  {
+   "text": "Testamento,",
+   "start": 81.502,
+   "end": 82.332,
+   "block": "I2e"
+  },
+  {
+   "text": "acontece",
+   "start": 82.408,
+   "end": 82.936,
+   "block": "I2e"
+  },
+  {
+   "text": "de",
+   "start": 82.974,
+   "end": 83.012,
+   "block": "I2e"
+  },
+  {
+   "text": "novo.",
+   "start": 83.087,
+   "end": 83.993,
+   "block": "I2e"
+  },
+  {
+   "text": "Jesus",
+   "start": 84.068,
+   "end": 84.446,
+   "block": "I2e"
+  },
+  {
+   "text": "olha",
+   "start": 84.521,
+   "end": 84.672,
+   "block": "I2e"
+  },
+  {
+   "text": "pra",
+   "start": 84.748,
+   "end": 84.899,
+   "block": "I2e"
+  },
+  {
+   "text": "Pedro",
+   "start": 84.974,
+   "end": 85.427,
+   "block": "I2e"
+  },
+  {
+   "text": "e",
+   "start": 85.502,
+   "end": 85.578,
+   "block": "I2e"
+  },
+  {
+   "text": "diz:",
+   "start": 85.616,
+   "end": 86.332,
+   "block": "I2e"
+  },
+  {
+   "text": "Simão,",
+   "start": 86.538,
+   "end": 87.418,
+   "block": "J2"
+  },
+  {
+   "text": "Satanás",
+   "start": 87.458,
+   "end": 87.978,
+   "block": "J2"
+  },
+  {
+   "text": "pediu",
+   "start": 88.058,
+   "end": 88.298,
+   "block": "J2"
+  },
+  {
+   "text": "pra",
+   "start": 88.378,
+   "end": 88.458,
+   "block": "J2"
+  },
+  {
+   "text": "peneirar",
+   "start": 88.538,
+   "end": 89.018,
+   "block": "J2"
+  },
+  {
+   "text": "vocês",
+   "start": 89.098,
+   "end": 89.578,
+   "block": "J2"
+  },
+  {
+   "text": "como",
+   "start": 89.698,
+   "end": 89.818,
+   "block": "J2"
+  },
+  {
+   "text": "trigo.",
+   "start": 89.898,
+   "end": 90.778,
+   "block": "J2"
+  },
+  {
+   "text": "Mas",
+   "start": 90.898,
+   "end": 91.018,
+   "block": "J2"
+  },
+  {
+   "text": "eu",
+   "start": 91.098,
+   "end": 91.178,
+   "block": "J2"
+  },
+  {
+   "text": "orei",
+   "start": 91.298,
+   "end": 91.498,
+   "block": "J2"
+  },
+  {
+   "text": "por",
+   "start": 91.578,
+   "end": 91.658,
+   "block": "J2"
+  },
+  {
+   "text": "você,",
+   "start": 91.738,
+   "end": 92.378,
+   "block": "J2"
+  },
+  {
+   "text": "pra",
+   "start": 92.418,
+   "end": 92.458,
+   "block": "J2"
+  },
+  {
+   "text": "que",
+   "start": 92.538,
+   "end": 92.618,
+   "block": "J2"
+  },
+  {
+   "text": "a",
+   "start": 92.658,
+   "end": 92.698,
+   "block": "J2"
+  },
+  {
+   "text": "sua",
+   "start": 92.738,
+   "end": 92.938,
+   "block": "J2"
+  },
+  {
+   "text": "fé",
+   "start": 93.098,
+   "end": 93.258,
+   "block": "J2"
+  },
+  {
+   "text": "não",
+   "start": 93.418,
+   "end": 93.578,
+   "block": "J2"
+  },
+  {
+   "text": "desfaleça.",
+   "start": 93.698,
+   "end": 94.698,
+   "block": "J2"
+  },
+  {
+   "text": "Pediu.",
+   "start": 94.894,
+   "end": 95.8,
+   "block": "I2f"
+  },
+  {
+   "text": "De",
+   "start": 95.875,
+   "end": 95.951,
+   "block": "I2f"
+  },
+  {
+   "text": "novo.",
+   "start": 96.026,
+   "end": 96.857,
+   "block": "I2f"
+  },
+  {
+   "text": "O",
+   "start": 96.932,
+   "end": 96.97,
+   "block": "I2f"
+  },
+  {
+   "text": "diabo",
+   "start": 97.007,
+   "end": 97.385,
+   "block": "I2f"
+  },
+  {
+   "text": "tem",
+   "start": 97.46,
+   "end": 97.611,
+   "block": "I2f"
+  },
+  {
+   "text": "coleira.",
+   "start": 97.762,
+   "end": 98.592,
+   "block": "I2f"
+  },
+  {
+   "text": "E",
+   "start": 98.63,
+   "end": 98.668,
+   "block": "I2f"
+  },
+  {
+   "text": "a",
+   "start": 98.743,
+   "end": 98.819,
+   "block": "I2f"
+  },
+  {
+   "text": "ponta",
+   "start": 98.894,
+   "end": 99.121,
+   "block": "I2f"
+  },
+  {
+   "text": "da",
+   "start": 99.196,
+   "end": 99.272,
+   "block": "I2f"
+  },
+  {
+   "text": "coleira",
+   "start": 99.423,
+   "end": 99.8,
+   "block": "I2f"
+  },
+  {
+   "text": "não",
+   "start": 99.875,
+   "end": 100.102,
+   "block": "I2f"
+  },
+  {
+   "text": "tá",
+   "start": 100.177,
+   "end": 100.253,
+   "block": "I2f"
+  },
+  {
+   "text": "na",
+   "start": 100.291,
+   "end": 100.328,
+   "block": "I2f"
+  },
+  {
+   "text": "mão",
+   "start": 100.404,
+   "end": 100.555,
+   "block": "I2f"
+  },
+  {
+   "text": "dele.",
+   "start": 100.668,
+   "end": 101.385,
+   "block": "I2f"
+  },
+  {
+   "text": "Se",
+   "start": 101.614,
+   "end": 101.69,
+   "block": "M1"
+  },
+  {
+   "text": "você",
+   "start": 101.765,
+   "end": 101.992,
+   "block": "M1"
+  },
+  {
+   "text": "crê",
+   "start": 102.067,
+   "end": 102.294,
+   "block": "M1"
+  },
+  {
+   "text": "nisso,",
+   "start": 102.445,
+   "end": 102.897,
+   "block": "M1"
+  },
+  {
+   "text": "escreve",
+   "start": 102.973,
+   "end": 103.35,
+   "block": "M1"
+  },
+  {
+   "text": "aqui",
+   "start": 103.388,
+   "end": 103.577,
+   "block": "M1"
+  },
+  {
+   "text": "nos",
+   "start": 103.652,
+   "end": 103.728,
+   "block": "M1"
+  },
+  {
+   "text": "comentários:",
+   "start": 103.803,
+   "end": 104.86,
+   "block": "M1"
+  },
+  {
+   "text": "tô",
+   "start": 104.897,
+   "end": 105.011,
+   "block": "M1"
+  },
+  {
+   "text": "na",
+   "start": 105.086,
+   "end": 105.237,
+   "block": "M1"
+  },
+  {
+   "text": "mão",
+   "start": 105.312,
+   "end": 105.539,
+   "block": "M1"
+  },
+  {
+   "text": "dele.",
+   "start": 105.652,
+   "end": 106.746,
+   "block": "M1"
+  },
+  {
+   "text": "Três:",
+   "start": 107.249,
+   "end": 108.23,
+   "block": "I3a"
+  },
+  {
+   "text": "ele",
+   "start": 108.306,
+   "end": 108.457,
+   "block": "I3a"
+  },
+  {
+   "text": "não",
+   "start": 108.495,
+   "end": 108.683,
+   "block": "I3a"
+  },
+  {
+   "text": "pode",
+   "start": 108.759,
+   "end": 109.061,
+   "block": "I3a"
+  },
+  {
+   "text": "ficar",
+   "start": 109.174,
+   "end": 109.438,
+   "block": "I3a"
+  },
+  {
+   "text": "quando",
+   "start": 109.514,
+   "end": 109.74,
+   "block": "I3a"
+  },
+  {
+   "text": "você",
+   "start": 109.778,
+   "end": 110.042,
+   "block": "I3a"
+  },
+  {
+   "text": "resiste.",
+   "start": 110.193,
+   "end": 111.476,
+   "block": "I3a"
+  },
+  {
+   "text": "Jesus",
+   "start": 111.603,
+   "end": 112.056,
+   "block": "I3b"
+  },
+  {
+   "text": "passou",
+   "start": 112.169,
+   "end": 112.433,
+   "block": "I3b"
+  },
+  {
+   "text": "quarenta",
+   "start": 112.509,
+   "end": 113.037,
+   "block": "I3b"
+  },
+  {
+   "text": "dias",
+   "start": 113.113,
+   "end": 113.339,
+   "block": "I3b"
+  },
+  {
+   "text": "no",
+   "start": 113.414,
+   "end": 113.49,
+   "block": "I3b"
+  },
+  {
+   "text": "deserto,",
+   "start": 113.603,
+   "end": 114.245,
+   "block": "I3b"
+  },
+  {
+   "text": "sem",
+   "start": 114.358,
+   "end": 114.471,
+   "block": "I3b"
+  },
+  {
+   "text": "comer.",
+   "start": 114.584,
+   "end": 115.188,
+   "block": "I3b"
+  },
+  {
+   "text": "E",
+   "start": 115.452,
+   "end": 115.528,
+   "block": "I3b"
+  },
+  {
+   "text": "aí",
+   "start": 115.603,
+   "end": 115.83,
+   "block": "I3b"
+  },
+  {
+   "text": "o",
+   "start": 116.056,
+   "end": 116.131,
+   "block": "I3b"
+  },
+  {
+   "text": "diabo",
+   "start": 116.207,
+   "end": 116.584,
+   "block": "I3b"
+  },
+  {
+   "text": "veio.",
+   "start": 116.66,
+   "end": 117.188,
+   "block": "I3b"
+  },
+  {
+   "text": "Primeiro,",
+   "start": 117.312,
+   "end": 117.991,
+   "block": "I3c"
+  },
+  {
+   "text": "mostrou",
+   "start": 118.066,
+   "end": 118.444,
+   "block": "I3c"
+  },
+  {
+   "text": "uma",
+   "start": 118.519,
+   "end": 118.67,
+   "block": "I3c"
+  },
+  {
+   "text": "pedra:",
+   "start": 118.746,
+   "end": 119.727,
+   "block": "I3c"
+  },
+  {
+   "text": "Se",
+   "start": 119.88,
+   "end": 120.033,
+   "block": "V1"
+  },
+  {
+   "text": "você",
+   "start": 120.072,
+   "end": 120.418,
+   "block": "V1"
+  },
+  {
+   "text": "é",
+   "start": 120.457,
+   "end": 120.495,
+   "block": "V1"
+  },
+  {
+   "text": "o",
+   "start": 120.533,
+   "end": 120.572,
+   "block": "V1"
+  },
+  {
+   "text": "Filho",
+   "start": 120.726,
+   "end": 120.88,
+   "block": "V1"
+  },
+  {
+   "text": "de",
+   "start": 120.957,
+   "end": 121.033,
+   "block": "V1"
+  },
+  {
+   "text": "Deus,",
+   "start": 121.11,
+   "end": 121.803,
+   "block": "V1"
+  },
+  {
+   "text": "manda",
+   "start": 121.88,
+   "end": 122.11,
+   "block": "V1"
+  },
+  {
+   "text": "essa",
+   "start": 122.226,
+   "end": 122.341,
+   "block": "V1"
+  },
+  {
+   "text": "pedra",
+   "start": 122.495,
+   "end": 122.726,
+   "block": "V1"
+  },
+  {
+   "text": "virar",
+   "start": 122.803,
+   "end": 123.033,
+   "block": "V1"
+  },
+  {
+   "text": "pão.",
+   "start": 123.187,
+   "end": 123.649,
+   "block": "V1"
+  },
+  {
+   "text": "Está",
+   "start": 123.859,
+   "end": 124.179,
+   "block": "J3a"
+  },
+  {
+   "text": "escrito.",
+   "start": 124.299,
+   "end": 124.979,
+   "block": "J3a"
+  },
+  {
+   "text": "Depois,",
+   "start": 125.172,
+   "end": 125.926,
+   "block": "I3d"
+  },
+  {
+   "text": "levou",
+   "start": 126.002,
+   "end": 126.304,
+   "block": "I3d"
+  },
+  {
+   "text": "Jesus",
+   "start": 126.53,
+   "end": 126.756,
+   "block": "I3d"
+  },
+  {
+   "text": "pro",
+   "start": 126.832,
+   "end": 126.983,
+   "block": "I3d"
+  },
+  {
+   "text": "alto",
+   "start": 127.134,
+   "end": 127.285,
+   "block": "I3d"
+  },
+  {
+   "text": "do",
+   "start": 127.36,
+   "end": 127.436,
+   "block": "I3d"
+  },
+  {
+   "text": "templo:",
+   "start": 127.511,
+   "end": 128.492,
+   "block": "I3d"
+  },
+  {
+   "text": "Se",
+   "start": 128.648,
+   "end": 128.802,
+   "block": "V2"
+  },
+  {
+   "text": "joga.",
+   "start": 128.879,
+   "end": 129.725,
+   "block": "V2"
+  },
+  {
+   "text": "Está",
+   "start": 129.938,
+   "end": 130.338,
+   "block": "J3b"
+  },
+  {
+   "text": "escrito.",
+   "start": 130.498,
+   "end": 131.458,
+   "block": "J3b"
+  },
+  {
+   "text": "Depois,",
+   "start": 131.651,
+   "end": 132.405,
+   "block": "I3e"
+  },
+  {
+   "text": "mostrou",
+   "start": 132.481,
+   "end": 133.009,
+   "block": "I3e"
+  },
+  {
+   "text": "todos",
+   "start": 133.085,
+   "end": 133.386,
+   "block": "I3e"
+  },
+  {
+   "text": "os",
+   "start": 133.462,
+   "end": 133.613,
+   "block": "I3e"
+  },
+  {
+   "text": "reinos",
+   "start": 133.688,
+   "end": 133.99,
+   "block": "I3e"
+  },
+  {
+   "text": "do",
+   "start": 134.028,
+   "end": 134.066,
+   "block": "I3e"
+  },
+  {
+   "text": "mundo:",
+   "start": 134.141,
+   "end": 134.971,
+   "block": "I3e"
+  },
+  {
+   "text": "Tudo",
+   "start": 135.051,
+   "end": 135.359,
+   "block": "V3"
+  },
+  {
+   "text": "isso",
+   "start": 135.436,
+   "end": 135.59,
+   "block": "V3"
+  },
+  {
+   "text": "eu",
+   "start": 135.667,
+   "end": 135.744,
+   "block": "V3"
+  },
+  {
+   "text": "te",
+   "start": 135.821,
+   "end": 135.898,
+   "block": "V3"
+  },
+  {
+   "text": "dou.",
+   "start": 135.975,
+   "end": 136.641,
+   "block": "V3"
+  },
+  {
+   "text": "É",
+   "start": 136.693,
+   "end": 136.744,
+   "block": "V3"
+  },
+  {
+   "text": "só",
+   "start": 136.821,
+   "end": 136.975,
+   "block": "V3"
+  },
+  {
+   "text": "me",
+   "start": 137.013,
+   "end": 137.051,
+   "block": "V3"
+  },
+  {
+   "text": "adorar.",
+   "start": 137.244,
+   "end": 138.282,
+   "block": "V3"
+  },
+  {
+   "text": "Vai",
+   "start": 138.41,
+   "end": 138.57,
+   "block": "J3c"
+  },
+  {
+   "text": "embora,",
+   "start": 138.65,
+   "end": 139.17,
+   "block": "J3c"
+  },
+  {
+   "text": "Satanás.",
+   "start": 139.21,
+   "end": 140.05,
+   "block": "J3c"
+  },
+  {
+   "text": "Está",
+   "start": 140.25,
+   "end": 140.53,
+   "block": "J3c"
+  },
+  {
+   "text": "escrito:",
+   "start": 140.57,
+   "end": 141.53,
+   "block": "J3c"
+  },
+  {
+   "text": "ao",
+   "start": 141.61,
+   "end": 141.69,
+   "block": "J3c"
+  },
+  {
+   "text": "Senhor",
+   "start": 141.77,
+   "end": 142.25,
+   "block": "J3c"
+  },
+  {
+   "text": "teu",
+   "start": 142.33,
+   "end": 142.49,
+   "block": "J3c"
+  },
+  {
+   "text": "Deus",
+   "start": 142.57,
+   "end": 142.89,
+   "block": "J3c"
+  },
+  {
+   "text": "adorarás,",
+   "start": 143.01,
+   "end": 143.85,
+   "block": "J3c"
+  },
+  {
+   "text": "e",
+   "start": 143.93,
+   "end": 144.01,
+   "block": "J3c"
+  },
+  {
+   "text": "só",
+   "start": 144.17,
+   "end": 144.33,
+   "block": "J3c"
+  },
+  {
+   "text": "a",
+   "start": 144.41,
+   "end": 144.49,
+   "block": "J3c"
+  },
+  {
+   "text": "ele",
+   "start": 144.57,
+   "end": 144.81,
+   "block": "J3c"
+  },
+  {
+   "text": "servirás.",
+   "start": 144.89,
+   "end": 145.85,
+   "block": "J3c"
+  },
+  {
+   "text": "E",
+   "start": 145.969,
+   "end": 146.044,
+   "block": "I3f"
+  },
+  {
+   "text": "o",
+   "start": 146.082,
+   "end": 146.119,
+   "block": "I3f"
+  },
+  {
+   "text": "diabo",
+   "start": 146.195,
+   "end": 146.648,
+   "block": "I3f"
+  },
+  {
+   "text": "foi",
+   "start": 146.723,
+   "end": 146.836,
+   "block": "I3f"
+  },
+  {
+   "text": "embora.",
+   "start": 146.874,
+   "end": 147.855,
+   "block": "I3f"
+  },
+  {
+   "text": "Tiago",
+   "start": 148.059,
+   "end": 148.436,
+   "block": "I3g"
+  },
+  {
+   "text": "escreveu:",
+   "start": 148.512,
+   "end": 149.493,
+   "block": "I3g"
+  },
+  {
+   "text": "resista",
+   "start": 149.568,
+   "end": 150.172,
+   "block": "I3g"
+  },
+  {
+   "text": "ao",
+   "start": 150.21,
+   "end": 150.248,
+   "block": "I3g"
+  },
+  {
+   "text": "diabo,",
+   "start": 150.323,
+   "end": 151.04,
+   "block": "I3g"
+  },
+  {
+   "text": "e",
+   "start": 151.078,
+   "end": 151.116,
+   "block": "I3g"
+  },
+  {
+   "text": "ele",
+   "start": 151.153,
+   "end": 151.304,
+   "block": "I3g"
+  },
+  {
+   "text": "vai",
+   "start": 151.342,
+   "end": 151.455,
+   "block": "I3g"
+  },
+  {
+   "text": "fugir",
+   "start": 151.531,
+   "end": 151.908,
+   "block": "I3g"
+  },
+  {
+   "text": "de",
+   "start": 151.984,
+   "end": 152.059,
+   "block": "I3g"
+  },
+  {
+   "text": "você.",
+   "start": 152.097,
+   "end": 152.927,
+   "block": "I3g"
+  },
+  {
+   "text": "Não",
+   "start": 152.965,
+   "end": 153.04,
+   "block": "I3g"
+  },
+  {
+   "text": "é",
+   "start": 153.116,
+   "end": 153.153,
+   "block": "I3g"
+  },
+  {
+   "text": "você",
+   "start": 153.191,
+   "end": 153.568,
+   "block": "I3g"
+  },
+  {
+   "text": "que",
+   "start": 153.644,
+   "end": 153.719,
+   "block": "I3g"
+  },
+  {
+   "text": "foge",
+   "start": 153.757,
+   "end": 154.021,
+   "block": "I3g"
+  },
+  {
+   "text": "dele.",
+   "start": 154.135,
+   "end": 154.738,
+   "block": "I3g"
+  },
+  {
+   "text": "É",
+   "start": 154.776,
+   "end": 154.927,
+   "block": "I3g"
+  },
+  {
+   "text": "ele",
+   "start": 155.078,
+   "end": 155.229,
+   "block": "I3g"
+  },
+  {
+   "text": "que",
+   "start": 155.304,
+   "end": 155.455,
+   "block": "I3g"
+  },
+  {
+   "text": "foge",
+   "start": 155.493,
+   "end": 155.757,
+   "block": "I3g"
+  },
+  {
+   "text": "de",
+   "start": 155.795,
+   "end": 155.833,
+   "block": "I3g"
+  },
+  {
+   "text": "você.",
+   "start": 155.87,
+   "end": 156.814,
+   "block": "I3g"
+  },
+  {
+   "text": "E",
+   "start": 156.863,
+   "end": 156.939,
+   "block": "I3h"
+  },
+  {
+   "text": "repara",
+   "start": 157.052,
+   "end": 157.316,
+   "block": "I3h"
+  },
+  {
+   "text": "na",
+   "start": 157.391,
+   "end": 157.467,
+   "block": "I3h"
+  },
+  {
+   "text": "arma:",
+   "start": 157.618,
+   "end": 158.297,
+   "block": "I3h"
+  },
+  {
+   "text": "não",
+   "start": 158.373,
+   "end": 158.524,
+   "block": "I3h"
+  },
+  {
+   "text": "foi",
+   "start": 158.599,
+   "end": 158.75,
+   "block": "I3h"
+  },
+  {
+   "text": "grito.",
+   "start": 158.825,
+   "end": 159.618,
+   "block": "I3h"
+  },
+  {
+   "text": "Foi",
+   "start": 159.656,
+   "end": 159.731,
+   "block": "I3h"
+  },
+  {
+   "text": "a",
+   "start": 159.807,
+   "end": 159.882,
+   "block": "I3h"
+  },
+  {
+   "text": "Palavra.",
+   "start": 159.957,
+   "end": 161.014,
+   "block": "I3h"
+  },
+  {
+   "text": "E",
+   "start": 161.545,
+   "end": 161.62,
+   "block": "I4a"
+  },
+  {
+   "text": "a",
+   "start": 161.658,
+   "end": 161.696,
+   "block": "I4a"
+  },
+  {
+   "text": "quarta.",
+   "start": 161.847,
+   "end": 162.677,
+   "block": "I4a"
+  },
+  {
+   "text": "A",
+   "start": 162.715,
+   "end": 162.752,
+   "block": "I4a"
+  },
+  {
+   "text": "que",
+   "start": 162.828,
+   "end": 162.903,
+   "block": "I4a"
+  },
+  {
+   "text": "ele",
+   "start": 163.017,
+   "end": 163.13,
+   "block": "I4a"
+  },
+  {
+   "text": "tenta",
+   "start": 163.167,
+   "end": 163.583,
+   "block": "I4a"
+  },
+  {
+   "text": "todo",
+   "start": 163.733,
+   "end": 163.884,
+   "block": "I4a"
+  },
+  {
+   "text": "dia.",
+   "start": 163.96,
+   "end": 164.866,
+   "block": "I4a"
+  },
+  {
+   "text": "Ele",
+   "start": 165.017,
+   "end": 165.243,
+   "block": "I4b"
+  },
+  {
+   "text": "não",
+   "start": 165.318,
+   "end": 165.545,
+   "block": "I4b"
+  },
+  {
+   "text": "pode",
+   "start": 165.62,
+   "end": 165.922,
+   "block": "I4b"
+  },
+  {
+   "text": "te",
+   "start": 165.998,
+   "end": 166.073,
+   "block": "I4b"
+  },
+  {
+   "text": "condenar.",
+   "start": 166.186,
+   "end": 167.356,
+   "block": "I4b"
+  },
+  {
+   "text": "Apocalipse",
+   "start": 167.406,
+   "end": 168.236,
+   "block": "I4c"
+  },
+  {
+   "text": "chama",
+   "start": 168.311,
+   "end": 168.538,
+   "block": "I4c"
+  },
+  {
+   "text": "o",
+   "start": 168.613,
+   "end": 168.689,
+   "block": "I4c"
+  },
+  {
+   "text": "diabo",
+   "start": 168.802,
+   "end": 169.141,
+   "block": "I4c"
+  },
+  {
+   "text": "de",
+   "start": 169.179,
+   "end": 169.217,
+   "block": "I4c"
+  },
+  {
+   "text": "acusador.",
+   "start": 169.292,
+   "end": 170.374,
+   "block": "I4c"
+  },
+  {
+   "text": "Que",
+   "start": 170.399,
+   "end": 170.424,
+   "block": "I4c"
+  },
+  {
+   "text": "acusa",
+   "start": 170.575,
+   "end": 171.028,
+   "block": "I4c"
+  },
+  {
+   "text": "dia",
+   "start": 171.104,
+   "end": 171.406,
+   "block": "I4c"
+  },
+  {
+   "text": "e",
+   "start": 171.481,
+   "end": 171.557,
+   "block": "I4c"
+  },
+  {
+   "text": "noite.",
+   "start": 171.632,
+   "end": 172.613,
+   "block": "I4c"
+  },
+  {
+   "text": "É",
+   "start": 172.665,
+   "end": 172.74,
+   "block": "I4d"
+  },
+  {
+   "text": "aquela",
+   "start": 172.853,
+   "end": 173.117,
+   "block": "I4d"
+  },
+  {
+   "text": "voz",
+   "start": 173.193,
+   "end": 173.419,
+   "block": "I4d"
+  },
+  {
+   "text": "na",
+   "start": 173.495,
+   "end": 173.57,
+   "block": "I4d"
+  },
+  {
+   "text": "sua",
+   "start": 173.608,
+   "end": 173.721,
+   "block": "I4d"
+  },
+  {
+   "text": "cabeça:",
+   "start": 173.759,
+   "end": 174.778,
+   "block": "I4d"
+  },
+  {
+   "text": "Você",
+   "start": 174.936,
+   "end": 175.244,
+   "block": "V4"
+  },
+  {
+   "text": "de",
+   "start": 175.398,
+   "end": 175.475,
+   "block": "V4"
+  },
+  {
+   "text": "novo?",
+   "start": 175.552,
+   "end": 176.398,
+   "block": "V4"
+  },
+  {
+   "text": "Depois",
+   "start": 176.513,
+   "end": 176.705,
+   "block": "V4"
+  },
+  {
+   "text": "de",
+   "start": 176.859,
+   "end": 177.013,
+   "block": "V4"
+  },
+  {
+   "text": "tudo",
+   "start": 177.052,
+   "end": 177.244,
+   "block": "V4"
+  },
+  {
+   "text": "que",
+   "start": 177.321,
+   "end": 177.398,
+   "block": "V4"
+  },
+  {
+   "text": "você",
+   "start": 177.436,
+   "end": 177.705,
+   "block": "V4"
+  },
+  {
+   "text": "fez?",
+   "start": 177.782,
+   "end": 178.59,
+   "block": "V4"
+  },
+  {
+   "text": "Deus",
+   "start": 178.628,
+   "end": 178.859,
+   "block": "V4"
+  },
+  {
+   "text": "cansou",
+   "start": 178.898,
+   "end": 179.398,
+   "block": "V4"
+  },
+  {
+   "text": "de",
+   "start": 179.475,
+   "end": 179.552,
+   "block": "V4"
+  },
+  {
+   "text": "você.",
+   "start": 179.59,
+   "end": 180.475,
+   "block": "V4"
+  },
+  {
+   "text": "Lembra",
+   "start": 180.8,
+   "end": 181.102,
+   "block": "I4e"
+  },
+  {
+   "text": "da",
+   "start": 181.177,
+   "end": 181.253,
+   "block": "I4e"
+  },
+  {
+   "text": "roupa",
+   "start": 181.328,
+   "end": 181.554,
+   "block": "I4e"
+  },
+  {
+   "text": "suja?",
+   "start": 181.668,
+   "end": 182.385,
+   "block": "I4e"
+  },
+  {
+   "text": "O",
+   "start": 182.513,
+   "end": 182.588,
+   "block": "I4f"
+  },
+  {
+   "text": "profeta",
+   "start": 182.664,
+   "end": 183.041,
+   "block": "I4f"
+  },
+  {
+   "text": "Zacarias",
+   "start": 183.079,
+   "end": 183.645,
+   "block": "I4f"
+  },
+  {
+   "text": "teve",
+   "start": 183.72,
+   "end": 183.871,
+   "block": "I4f"
+  },
+  {
+   "text": "uma",
+   "start": 183.947,
+   "end": 184.022,
+   "block": "I4f"
+  },
+  {
+   "text": "visão.",
+   "start": 184.098,
+   "end": 185.117,
+   "block": "I4f"
+  },
+  {
+   "text": "O",
+   "start": 185.154,
+   "end": 185.305,
+   "block": "I4f"
+  },
+  {
+   "text": "sumo",
+   "start": 185.381,
+   "end": 185.607,
+   "block": "I4f"
+  },
+  {
+   "text": "sacerdote",
+   "start": 185.683,
+   "end": 186.286,
+   "block": "I4f"
+  },
+  {
+   "text": "Josué,",
+   "start": 186.437,
+   "end": 187.154,
+   "block": "I4f"
+  },
+  {
+   "text": "de",
+   "start": 187.192,
+   "end": 187.418,
+   "block": "I4f"
+  },
+  {
+   "text": "pé",
+   "start": 187.532,
+   "end": 187.645,
+   "block": "I4f"
+  },
+  {
+   "text": "diante",
+   "start": 187.72,
+   "end": 188.022,
+   "block": "I4f"
+  },
+  {
+   "text": "do",
+   "start": 188.098,
+   "end": 188.173,
+   "block": "I4f"
+  },
+  {
+   "text": "anjo",
+   "start": 188.249,
+   "end": 188.475,
+   "block": "I4f"
+  },
+  {
+   "text": "do",
+   "start": 188.551,
+   "end": 188.626,
+   "block": "I4f"
+  },
+  {
+   "text": "Senhor.",
+   "start": 188.739,
+   "end": 189.494,
+   "block": "I4f"
+  },
+  {
+   "text": "Com",
+   "start": 189.532,
+   "end": 189.607,
+   "block": "I4f"
+  },
+  {
+   "text": "a",
+   "start": 189.683,
+   "end": 189.758,
+   "block": "I4f"
+  },
+  {
+   "text": "roupa",
+   "start": 189.871,
+   "end": 190.06,
+   "block": "I4f"
+  },
+  {
+   "text": "imunda.",
+   "start": 190.211,
+   "end": 191.154,
+   "block": "I4f"
+  },
+  {
+   "text": "E",
+   "start": 191.192,
+   "end": 191.23,
+   "block": "I4f"
+  },
+  {
+   "text": "o",
+   "start": 191.268,
+   "end": 191.343,
+   "block": "I4f"
+  },
+  {
+   "text": "diabo",
+   "start": 191.456,
+   "end": 191.72,
+   "block": "I4f"
+  },
+  {
+   "text": "do",
+   "start": 191.796,
+   "end": 191.871,
+   "block": "I4f"
+  },
+  {
+   "text": "lado,",
+   "start": 191.947,
+   "end": 192.525,
+   "block": "I4f"
+  },
+  {
+   "text": "pronto",
+   "start": 192.576,
+   "end": 192.852,
+   "block": "I4f"
+  },
+  {
+   "text": "pra",
+   "start": 192.89,
+   "end": 192.928,
+   "block": "I4f"
+  },
+  {
+   "text": "acusar.",
+   "start": 193.117,
+   "end": 194.06,
+   "block": "I4f"
+  },
+  {
+   "text": "E",
+   "start": 194.111,
+   "end": 194.187,
+   "block": "I4g"
+  },
+  {
+   "text": "Deus",
+   "start": 194.262,
+   "end": 194.64,
+   "block": "I4g"
+  },
+  {
+   "text": "nem",
+   "start": 194.715,
+   "end": 194.866,
+   "block": "I4g"
+  },
+  {
+   "text": "discute",
+   "start": 194.941,
+   "end": 195.394,
+   "block": "I4g"
+  },
+  {
+   "text": "com",
+   "start": 195.47,
+   "end": 195.545,
+   "block": "I4g"
+  },
+  {
+   "text": "ele.",
+   "start": 195.621,
+   "end": 196.187,
+   "block": "I4g"
+  },
+  {
+   "text": "Só",
+   "start": 196.225,
+   "end": 196.375,
+   "block": "I4g"
+  },
+  {
+   "text": "diz:",
+   "start": 196.451,
+   "end": 197.281,
+   "block": "I4g"
+  },
+  {
+   "text": "O",
+   "start": 197.487,
+   "end": 197.567,
+   "block": "D2"
+  },
+  {
+   "text": "Senhor",
+   "start": 197.647,
+   "end": 198.047,
+   "block": "D2"
+  },
+  {
+   "text": "te",
+   "start": 198.127,
+   "end": 198.207,
+   "block": "D2"
+  },
+  {
+   "text": "repreenda,",
+   "start": 198.327,
+   "end": 199.007,
+   "block": "D2"
+  },
+  {
+   "text": "Satanás.",
+   "start": 199.047,
+   "end": 199.967,
+   "block": "D2"
+  },
+  {
+   "text": "E",
+   "start": 200.255,
+   "end": 200.33,
+   "block": "I4h"
+  },
+  {
+   "text": "manda",
+   "start": 200.406,
+   "end": 200.708,
+   "block": "I4h"
+  },
+  {
+   "text": "tirar",
+   "start": 200.783,
+   "end": 201.085,
+   "block": "I4h"
+  },
+  {
+   "text": "a",
+   "start": 201.123,
+   "end": 201.161,
+   "block": "I4h"
+  },
+  {
+   "text": "roupa",
+   "start": 201.274,
+   "end": 201.538,
+   "block": "I4h"
+  },
+  {
+   "text": "suja",
+   "start": 201.613,
+   "end": 201.991,
+   "block": "I4h"
+  },
+  {
+   "text": "de",
+   "start": 202.029,
+   "end": 202.066,
+   "block": "I4h"
+  },
+  {
+   "text": "Josué…",
+   "start": 202.142,
+   "end": 203.198,
+   "block": "I4h"
+  },
+  {
+   "text": "e",
+   "start": 203.274,
+   "end": 203.312,
+   "block": "I4h"
+  },
+  {
+   "text": "vestir",
+   "start": 203.349,
+   "end": 203.802,
+   "block": "I4h"
+  },
+  {
+   "text": "nele",
+   "start": 203.878,
+   "end": 204.255,
+   "block": "I4h"
+  },
+  {
+   "text": "roupa",
+   "start": 204.33,
+   "end": 204.632,
+   "block": "I4h"
+  },
+  {
+   "text": "limpa.",
+   "start": 204.708,
+   "end": 205.764,
+   "block": "I4h"
+  },
+  {
+   "text": "Repara:",
+   "start": 205.888,
+   "end": 206.869,
+   "block": "I4i"
+  },
+  {
+   "text": "Josué",
+   "start": 206.945,
+   "end": 207.397,
+   "block": "I4i"
+  },
+  {
+   "text": "não",
+   "start": 207.548,
+   "end": 207.699,
+   "block": "I4i"
+  },
+  {
+   "text": "se",
+   "start": 207.775,
+   "end": 207.85,
+   "block": "I4i"
+  },
+  {
+   "text": "limpou",
+   "start": 207.964,
+   "end": 208.228,
+   "block": "I4i"
+  },
+  {
+   "text": "sozinho.",
+   "start": 208.341,
+   "end": 209.209,
+   "block": "I4i"
+  },
+  {
+   "text": "Foi",
+   "start": 209.284,
+   "end": 209.511,
+   "block": "I4i"
+  },
+  {
+   "text": "Deus",
+   "start": 209.586,
+   "end": 209.888,
+   "block": "I4i"
+  },
+  {
+   "text": "que",
+   "start": 209.964,
+   "end": 210.039,
+   "block": "I4i"
+  },
+  {
+   "text": "trocou",
+   "start": 210.152,
+   "end": 210.341,
+   "block": "I4i"
+  },
+  {
+   "text": "a",
+   "start": 210.416,
+   "end": 210.454,
+   "block": "I4i"
+  },
+  {
+   "text": "roupa",
+   "start": 210.492,
+   "end": 210.718,
+   "block": "I4i"
+  },
+  {
+   "text": "dele.",
+   "start": 210.794,
+   "end": 211.548,
+   "block": "I4i"
+  },
+  {
+   "text": "Paulo",
+   "start": 211.753,
+   "end": 212.017,
+   "block": "I4j"
+  },
+  {
+   "text": "escreveu:",
+   "start": 212.054,
+   "end": 213.187,
+   "block": "I4j"
+  },
+  {
+   "text": "agora",
+   "start": 213.337,
+   "end": 213.866,
+   "block": "I4j"
+  },
+  {
+   "text": "já",
+   "start": 213.941,
+   "end": 214.092,
+   "block": "I4j"
+  },
+  {
+   "text": "não",
+   "start": 214.142,
+   "end": 214.243,
+   "block": "I4j"
+  },
+  {
+   "text": "há",
+   "start": 214.281,
+   "end": 214.394,
+   "block": "I4j"
+  },
+  {
+   "text": "nenhuma",
+   "start": 214.507,
+   "end": 214.922,
+   "block": "I4j"
+  },
+  {
+   "text": "condenação",
+   "start": 214.998,
+   "end": 215.677,
+   "block": "I4j"
+  },
+  {
+   "text": "pra",
+   "start": 215.753,
+   "end": 215.828,
+   "block": "I4j"
+  },
+  {
+   "text": "quem",
+   "start": 215.866,
+   "end": 215.979,
+   "block": "I4j"
+  },
+  {
+   "text": "está",
+   "start": 216.092,
+   "end": 216.243,
+   "block": "I4j"
+  },
+  {
+   "text": "em",
+   "start": 216.281,
+   "end": 216.432,
+   "block": "I4j"
+  },
+  {
+   "text": "Cristo",
+   "start": 216.47,
+   "end": 216.809,
+   "block": "I4j"
+  },
+  {
+   "text": "Jesus.",
+   "start": 216.885,
+   "end": 218.017,
+   "block": "I4j"
+  },
+  {
+   "text": "O",
+   "start": 218.063,
+   "end": 218.139,
+   "block": "I4k"
+  },
+  {
+   "text": "diabo",
+   "start": 218.214,
+   "end": 218.667,
+   "block": "I4k"
+  },
+  {
+   "text": "pode",
+   "start": 218.705,
+   "end": 218.894,
+   "block": "I4k"
+  },
+  {
+   "text": "te",
+   "start": 218.969,
+   "end": 219.044,
+   "block": "I4k"
+  },
+  {
+   "text": "lembrar",
+   "start": 219.12,
+   "end": 219.497,
+   "block": "I4k"
+  },
+  {
+   "text": "do",
+   "start": 219.573,
+   "end": 219.648,
+   "block": "I4k"
+  },
+  {
+   "text": "que",
+   "start": 219.686,
+   "end": 219.724,
+   "block": "I4k"
+  },
+  {
+   "text": "você",
+   "start": 219.761,
+   "end": 220.026,
+   "block": "I4k"
+  },
+  {
+   "text": "fez.",
+   "start": 220.101,
+   "end": 221.007,
+   "block": "I4k"
+  },
+  {
+   "text": "Mas",
+   "start": 221.082,
+   "end": 221.158,
+   "block": "I4k"
+  },
+  {
+   "text": "a",
+   "start": 221.233,
+   "end": 221.309,
+   "block": "I4k"
+  },
+  {
+   "text": "sua",
+   "start": 221.346,
+   "end": 221.535,
+   "block": "I4k"
+  },
+  {
+   "text": "dívida",
+   "start": 221.611,
+   "end": 222.063,
+   "block": "I4k"
+  },
+  {
+   "text": "já",
+   "start": 222.139,
+   "end": 222.365,
+   "block": "I4k"
+  },
+  {
+   "text": "foi",
+   "start": 222.441,
+   "end": 222.592,
+   "block": "I4k"
+  },
+  {
+   "text": "pregada",
+   "start": 222.667,
+   "end": 223.044,
+   "block": "I4k"
+  },
+  {
+   "text": "na",
+   "start": 223.12,
+   "end": 223.195,
+   "block": "I4k"
+  },
+  {
+   "text": "cruz.",
+   "start": 223.271,
+   "end": 224.328,
+   "block": "I4k"
+  },
+  {
+   "text": "Ele",
+   "start": 224.378,
+   "end": 224.604,
+   "block": "I4l"
+  },
+  {
+   "text": "pode",
+   "start": 224.679,
+   "end": 224.83,
+   "block": "I4l"
+  },
+  {
+   "text": "acusar.",
+   "start": 225.019,
+   "end": 225.887,
+   "block": "I4l"
+  },
+  {
+   "text": "Mas",
+   "start": 225.963,
+   "end": 226.113,
+   "block": "I4l"
+  },
+  {
+   "text": "quem",
+   "start": 226.189,
+   "end": 226.415,
+   "block": "I4l"
+  },
+  {
+   "text": "dá",
+   "start": 226.453,
+   "end": 226.566,
+   "block": "I4l"
+  },
+  {
+   "text": "a",
+   "start": 226.604,
+   "end": 226.642,
+   "block": "I4l"
+  },
+  {
+   "text": "sentença",
+   "start": 226.717,
+   "end": 227.396,
+   "block": "I4l"
+  },
+  {
+   "text": "não",
+   "start": 227.434,
+   "end": 227.547,
+   "block": "I4l"
+  },
+  {
+   "text": "é",
+   "start": 227.623,
+   "end": 227.698,
+   "block": "I4l"
+  },
+  {
+   "text": "ele.",
+   "start": 227.849,
+   "end": 228.491,
+   "block": "I4l"
+  },
+  {
+   "text": "E",
+   "start": 228.529,
+   "end": 228.566,
+   "block": "I4l"
+  },
+  {
+   "text": "a",
+   "start": 228.604,
+   "end": 228.679,
+   "block": "I4l"
+  },
+  {
+   "text": "sentença",
+   "start": 228.83,
+   "end": 229.208,
+   "block": "I4l"
+  },
+  {
+   "text": "já",
+   "start": 229.283,
+   "end": 229.434,
+   "block": "I4l"
+  },
+  {
+   "text": "saiu:",
+   "start": 229.51,
+   "end": 230.302,
+   "block": "I4l"
+  },
+  {
+   "text": "perdoado.",
+   "start": 230.34,
+   "end": 231.623,
+   "block": "I4l"
+  },
+  {
+   "text": "O",
+   "start": 232.053,
+   "end": 232.129,
+   "block": "F1"
+  },
+  {
+   "text": "diabo",
+   "start": 232.204,
+   "end": 232.581,
+   "block": "F1"
+  },
+  {
+   "text": "tem",
+   "start": 232.657,
+   "end": 232.808,
+   "block": "F1"
+  },
+  {
+   "text": "poder.",
+   "start": 232.846,
+   "end": 233.751,
+   "block": "F1"
+  },
+  {
+   "text": "Mas",
+   "start": 233.789,
+   "end": 234.015,
+   "block": "F1"
+  },
+  {
+   "text": "tem",
+   "start": 234.091,
+   "end": 234.166,
+   "block": "F1"
+  },
+  {
+   "text": "limite.",
+   "start": 234.317,
+   "end": 235.261,
+   "block": "F1"
+  },
+  {
+   "text": "E",
+   "start": 235.298,
+   "end": 235.374,
+   "block": "F1"
+  },
+  {
+   "text": "você",
+   "start": 235.412,
+   "end": 236.053,
+   "block": "F1"
+  },
+  {
+   "text": "tá",
+   "start": 236.129,
+   "end": 236.204,
+   "block": "F1"
+  },
+  {
+   "text": "na",
+   "start": 236.28,
+   "end": 236.355,
+   "block": "F1"
+  },
+  {
+   "text": "mão",
+   "start": 236.393,
+   "end": 236.581,
+   "block": "F1"
+  },
+  {
+   "text": "de",
+   "start": 236.657,
+   "end": 236.732,
+   "block": "F1"
+  },
+  {
+   "text": "quem",
+   "start": 236.77,
+   "end": 236.959,
+   "block": "F1"
+  },
+  {
+   "text": "não",
+   "start": 236.997,
+   "end": 237.261,
+   "block": "F1"
+  },
+  {
+   "text": "tem.",
+   "start": 237.714,
+   "end": 238.242,
+   "block": "F1"
+  },
+  {
+   "text": "Manda",
+   "start": 238.471,
+   "end": 238.773,
+   "block": "F2"
+  },
+  {
+   "text": "esse",
+   "start": 238.886,
+   "end": 238.999,
+   "block": "F2"
+  },
+  {
+   "text": "vídeo",
+   "start": 239.112,
+   "end": 239.376,
+   "block": "F2"
+  },
+  {
+   "text": "pra",
+   "start": 239.414,
+   "end": 239.452,
+   "block": "F2"
+  },
+  {
+   "text": "alguém",
+   "start": 239.527,
+   "end": 239.754,
+   "block": "F2"
+  },
+  {
+   "text": "que",
+   "start": 239.829,
+   "end": 240.056,
+   "block": "F2"
+  },
+  {
+   "text": "vive",
+   "start": 240.093,
+   "end": 240.358,
+   "block": "F2"
+  },
+  {
+   "text": "se",
+   "start": 240.433,
+   "end": 240.508,
+   "block": "F2"
+  },
+  {
+   "text": "sentindo",
+   "start": 240.622,
+   "end": 240.961,
+   "block": "F2"
+  },
+  {
+   "text": "culpado.",
+   "start": 241.075,
+   "end": 241.98,
+   "block": "F2"
+  },
+  {
+   "text": "Essa",
+   "start": 242.018,
+   "end": 242.207,
+   "block": "F2"
+  },
+  {
+   "text": "pessoa",
+   "start": 242.244,
+   "end": 242.622,
+   "block": "F2"
+  },
+  {
+   "text": "precisa",
+   "start": 242.773,
+   "end": 243.075,
+   "block": "F2"
+  },
+  {
+   "text": "ouvir:",
+   "start": 243.15,
+   "end": 244.093,
+   "block": "F2"
+  },
+  {
+   "text": "nenhuma",
+   "start": 244.131,
+   "end": 244.659,
+   "block": "F2"
+  },
+  {
+   "text": "condenação.",
+   "start": 244.773,
+   "end": 246.018,
+   "block": "F2"
+  },
+  {
+   "text": "Segue",
+   "start": 246.148,
+   "end": 246.45,
+   "block": "F3"
+  },
+  {
+   "text": "o",
+   "start": 246.525,
+   "end": 246.601,
+   "block": "F3"
+  },
+  {
+   "text": "Bíblia",
+   "start": 246.676,
+   "end": 246.978,
+   "block": "F3"
+  },
+  {
+   "text": "Contada.",
+   "start": 247.129,
+   "end": 247.884,
+   "block": "F3"
+  },
+  {
+   "text": "O",
+   "start": 247.959,
+   "end": 248.035,
+   "block": "F3"
+  },
+  {
+   "text": "próximo",
+   "start": 248.11,
+   "end": 248.563,
+   "block": "F3"
+  },
+  {
+   "text": "é:",
+   "start": 248.639,
+   "end": 249.242,
+   "block": "F3"
+  },
+  {
+   "text": "o",
+   "start": 249.318,
+   "end": 249.393,
+   "block": "F3"
+  },
+  {
+   "text": "dia",
+   "start": 249.544,
+   "end": 249.771,
+   "block": "F3"
+  },
+  {
+   "text": "em",
+   "start": 249.846,
+   "end": 249.922,
+   "block": "F3"
+  },
+  {
+   "text": "que",
+   "start": 249.959,
+   "end": 249.997,
+   "block": "F3"
+  },
+  {
+   "text": "Miguel",
+   "start": 250.073,
+   "end": 250.45,
+   "block": "F3"
+  },
+  {
+   "text": "expulsou",
+   "start": 250.563,
+   "end": 251.054,
+   "block": "F3"
+  },
+  {
+   "text": "o",
+   "start": 251.129,
+   "end": 251.167,
+   "block": "F3"
+  },
+  {
+   "text": "diabo",
+   "start": 251.205,
+   "end": 251.582,
+   "block": "F3"
+  },
+  {
+   "text": "do",
+   "start": 251.657,
+   "end": 251.808,
+   "block": "F3"
+  },
+  {
+   "text": "céu.",
+   "start": 251.884,
+   "end": 252.337,
+   "block": "F3"
+  }
+ ]
+}

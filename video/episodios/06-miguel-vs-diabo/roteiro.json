@@ -1,0 +1,238 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 6,
+ "slug": "06-miguel-vs-diabo",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "O dia em que Miguel expulsou o diabo do céu (e quem mais venceu ele)",
+ "decupagem": "claude/prompt-06-miguel-vs-diabo.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.06
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  },
+  "anjo": {
+   "nome": "Lucas - Deep & Profound Narrator (anjo de linho, Dn 10)",
+   "voice_id": "GIuLCSVfgJaUuh7hYOY8",
+   "tempo": 1.02,
+   "eco": true
+  },
+  "miguel": {
+   "nome": "Randel - Deep Epic (Miguel)",
+   "voice_id": "jkiD8IhCU1i2V7VvmNwi",
+   "tempo": 1.0
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco (voz do céu)",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "O diabo já foi expulso do céu. E Deus nem precisou levantar do trono. Mandou um anjo."
+  },
+  {
+   "id": "H2",
+   "texto": "O nome dele é Miguel. E a Bíblia mostra Miguel enfrentando o diabo três vezes."
+  },
+  {
+   "id": "H3",
+   "texto": "E na última, a Bíblia conta quem mais derrotou o diabo naquela guerra. E o seu nome pode estar nessa lista.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "Muita gente imagina Deus e o diabo como dois rivais, empatados. Esquece. Deus não tem rival. Pro diabo, basta um anjo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: a oração que demorou vinte e um dias.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I1b",
+   "texto": "O profeta Daniel orou. Três semanas de luto, sem carne, sem vinho. E nada de resposta."
+  },
+  {
+   "id": "I1c",
+   "texto": "Até que, na beira do rio Tigre, aparece um homem vestido de linho. Rosto como relâmpago. Olhos como tochas de fogo. Daniel cai no chão, sem força.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "A1",
+   "voz": "anjo",
+   "texto": "Não tenha medo, Daniel. Desde o primeiro dia, as suas palavras foram ouvidas. E eu vim por causa delas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1d",
+   "texto": "Desde o primeiro dia? Então por que demorou vinte e um?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "A2",
+   "voz": "anjo",
+   "texto": "O príncipe do reino da Pérsia me resistiu por vinte e um dias. Mas Miguel, um dos primeiros príncipes, veio me ajudar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1e",
+   "texto": "Enquanto Daniel achava que Deus estava calado, tinha uma guerra acontecendo por causa da oração dele. E Miguel entrou nela.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1f",
+   "texto": "Repara: a oração não foi ignorada. Foi respondida no primeiro dia. Só estava a caminho."
+  },
+  {
+   "id": "M1",
+   "texto": "Se você tá esperando a resposta de uma oração, escreve aqui embaixo: tá a caminho.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: a briga pelo corpo de Moisés.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I2b",
+   "texto": "Quando Moisés morreu, a Bíblia diz uma coisa estranha: foi o próprio Deus que enterrou ele. E até hoje ninguém sabe onde fica o túmulo."
+  },
+  {
+   "id": "I2c",
+   "texto": "Mas o diabo foi atrás do corpo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "A carta de Judas conta: o arcanjo Miguel disputou com o diabo pelo corpo de Moisés."
+  },
+  {
+   "id": "I2e",
+   "texto": "Pra quê? A Bíblia não diz. Muita gente acredita que ele queria transformar o túmulo num altar, pro povo adorar Moisés no lugar de Deus."
+  },
+  {
+   "id": "I2f",
+   "texto": "Agora repara no que Miguel fez. Ele não xingou. Não discutiu. Não usou a própria força. Só disse:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "MG1",
+   "voz": "miguel",
+   "texto": "O Senhor te repreenda!",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2g",
+   "texto": "E acabou ali.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2h",
+   "texto": "Nem o arcanjo enfrenta o diabo no próprio nome. Ele usa o nome de Deus. E esse nome você também pode usar."
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: o dia em que o diabo foi expulso do céu.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I3b",
+   "texto": "O apóstolo João, preso na ilha de Patmos, teve uma visão. Um grande dragão vermelho. Sete cabeças. Dez chifres. A cauda dele arrastou um terço das estrelas do céu."
+  },
+  {
+   "id": "I3c",
+   "texto": "E aí João escreve: houve guerra no céu. Miguel e os anjos dele lutaram contra o dragão. E o dragão e os anjos dele lutaram também.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3d",
+   "texto": "Mas não venceram.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3e",
+   "texto": "E perderam o lugar deles no céu. O grande dragão, a antiga serpente, o diabo, foi jogado na terra. E os anjos dele junto.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3f",
+   "texto": "Jesus falou disso. Ele disse:"
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "texto": "Eu vi Satanás caindo do céu como um raio.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3g",
+   "texto": "E uma voz forte no céu anunciou:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D1",
+   "voz": "deus",
+   "texto": "Foi expulso o acusador dos nossos irmãos. Que acusa eles dia e noite diante de Deus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R1",
+   "texto": "E agora, a parte que quase ninguém lê.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "R2",
+   "texto": "Logo depois, a Bíblia diz quem mais venceu o diabo nessa guerra. E não foram anjos."
+  },
+  {
+   "id": "R3",
+   "texto": "Eles o venceram pelo sangue do Cordeiro. E pela palavra do testemunho deles.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "R4",
+   "texto": "Gente comum, que creu em Jesus e contou o que Deus fez. Se você tá em Cristo, o seu nome tá nessa lista."
+  },
+  {
+   "id": "R5",
+   "texto": "E tem mais: o diabo desceu pra terra cheio de raiva. Sabe por quê? Porque ele sabe que tem pouco tempo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R6",
+   "texto": "Não é ele que tá ganhando. É ele que tá com pressa."
+  },
+  {
+   "id": "F1",
+   "texto": "O diabo perdeu pra um anjo. Perdeu o céu. E perdeu pro sangue do Cordeiro. Você tá do lado que já venceu.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F2",
+   "texto": "Manda esse vídeo pra alguém que tá no meio de uma batalha agora. E comenta: qual das três você não conhecia?"
+  },
+  {
+   "id": "F3",
+   "texto": "Segue o Bíblia Contada. O próximo é: como vai ser o Juízo Final."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "5 (teste de 40 s: abertura + item 1)",
+ "slug": "05-teste-dinamica",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + regras de movimento (claude/dinamica.md)",
+ "titulo": "4 coisas que o diabo não pode fazer com você (teste)",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.06
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.15,
+ "silencio_inicial": 0.5,
+ "silencio_final": 3.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "O diabo tem poder. Mas tem quatro coisas que ele não pode fazer com você."
+  },
+  {
+   "id": "H2",
+   "silencio_antes": 0.25,
+   "texto": "E a última… ele tenta todo dia."
+  },
+  {
+   "id": "I1a",
+   "silencio_antes": 0.6,
+   "texto": "Um: ele não pode te arrancar da mão de Jesus."
+  },
+  {
+   "id": "I1b",
+   "silencio_antes": 0.3,
+   "texto": "Jesus disse:"
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "silencio_antes": 0.2,
+   "texto": "Ninguém as arrebatará da minha mão. E da mão do meu Pai, ninguém pode arrebatar."
+  },
+  {
+   "id": "I1c",
+   "silencio_antes": 0.35,
+   "texto": "Repara: são duas mãos. Por cima de você."
+  },
+  {
+   "id": "I1d",
+   "silencio_antes": 0.4,
+   "texto": "Ele pode puxar. Gritar. Assustar."
+  },
+  {
+   "id": "I1e",
+   "silencio_antes": 0.45,
+   "texto": "Arrancar? Não."
+  },
+  {
+   "id": "F1",
+   "silencio_antes": 0.7,
+   "texto": "Segue o Bíblia Contada pras outras três."
+  }
+ ]
+}

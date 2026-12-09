@@ -1,0 +1,77 @@
+import { Composition } from "remotion";
+import { Perf } from "./teste/Perf";
+import { Elenco } from "./teste/Elenco";
+import { ElencoDG } from "./teste/ElencoDG";
+import { DGSet } from "./teste/DGSet";
+import { Ep1, Capa, CapaVertical, DURACAO_QUADROS, FPS } from "./episodios/01-elias-carmelo";
+import { Ep2, Capa2, DURACAO_QUADROS2 } from "./episodios/02-vulto-da-noite";
+import { Ep3, Capa3, DURACAO_QUADROS3 } from "./episodios/03-davi-golias";
+import { Fundos4 } from "./episodios/04-como-vai-ser-o-ceu/fundos";
+import FUNDOS4 from "./episodios/04-como-vai-ser-o-ceu/fundos.json";
+import { Elenco4 } from "./episodios/04-como-vai-ser-o-ceu/elenco";
+import { Ceu4, DURACAO_QUADROS4 } from "./episodios/04-como-vai-ser-o-ceu";
+import { Teste5, QUADROS5 } from "./episodios/05-teste-dinamica";
+import { CapaCeu } from "./episodios/04-como-vai-ser-o-ceu/capa";
+import { Capa5 } from "./episodios/05-o-que-o-diabo-nao-pode/capa";
+import { CorteCeu, DURACAO_CORTE } from "./episodios/04-como-vai-ser-o-ceu/corte";
+import { Ep5, QUADROS_EP5 } from "./episodios/05-o-que-o-diabo-nao-pode";
+import { Fundos5, NOMES5 } from "./episodios/05-o-que-o-diabo-nao-pode/cenas";
+import { Fundos6, NOMES6 } from "./episodios/06-miguel-vs-diabo/cenas";
+import { Fundos7, NOMES7 } from "./episodios/07-juizo-final/cenas";
+import { Fundos8, NOMES8 } from "./episodios/08-o-que-deus-nao-pode/cenas";
+import { Capa8 } from "./episodios/08-o-que-deus-nao-pode/capa";
+import { Ep8, QUADROS_EP8 } from "./episodios/08-o-que-deus-nao-pode";
+import { Elenco6 } from "./episodios/06-miguel-vs-diabo/teste";
+import { Ep6, QUADROS_EP6 } from "./episodios/06-miguel-vs-diabo";
+import { Capa6 } from "./episodios/06-miguel-vs-diabo/capa";
+import { Capa7 } from "./episodios/07-juizo-final/capa";
+import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
+export const RemotionRoot: React.FC = () => (
+  <>
+    <Composition id="Elias" component={Ep1} durationInFrames={DURACAO_QUADROS} fps={FPS} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="EliasMudo" component={Ep1} durationInFrames={DURACAO_QUADROS} fps={FPS} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Capa" component={Capa} durationInFrames={DURACAO_QUADROS} fps={FPS} width={1280} height={720} />
+    <Composition id="CapaVertical" component={CapaVertical} durationInFrames={DURACAO_QUADROS} fps={FPS} width={720} height={1280} />
+    <Composition id="Vulto" component={Ep2} durationInFrames={DURACAO_QUADROS2} fps={FPS} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="VultoMudo" component={Ep2} durationInFrames={DURACAO_QUADROS2} fps={FPS} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaVulto" component={Capa2} durationInFrames={DURACAO_QUADROS2} fps={FPS} width={720} height={1280} />
+    <Composition id="Davi" component={Ep3} durationInFrames={DURACAO_QUADROS3} fps={FPS} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="DaviMudo" component={Ep3} durationInFrames={DURACAO_QUADROS3} fps={FPS} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaDavi" component={Capa3} durationInFrames={DURACAO_QUADROS3} fps={FPS} width={720} height={1280} />
+    <Composition id="Perf" component={Perf} durationInFrames={60} fps={FPS} width={1920} height={1080} />
+    <Composition id="Ceu" component={Ceu4} durationInFrames={DURACAO_QUADROS4} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="CeuMudo" component={Ceu4} durationInFrames={DURACAO_QUADROS4} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaCeu" component={CapaCeu} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaDiabo" component={Capa5} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaDiaboVertical" component={Capa5} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="CapaCeuVertical" component={CapaCeu} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="CorteCeu" component={CorteCeu} durationInFrames={DURACAO_CORTE} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="CorteCeuMudo" component={CorteCeu} durationInFrames={DURACAO_CORTE} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="Teste5" component={Teste5} durationInFrames={QUADROS5} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Teste5Mudo" component={Teste5} durationInFrames={QUADROS5} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Fundos4" component={Fundos4} durationInFrames={FUNDOS4.length} fps={30} width={1920} height={1080} />
+    <Composition id="Diabo" component={Ep5} durationInFrames={QUADROS_EP5} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="DiaboMudo" component={Ep5} durationInFrames={QUADROS_EP5} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Fundos5" component={Fundos5} durationInFrames={NOMES5.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES5 }} />
+    <Composition id="CapaMiguel" component={Capa6} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaMiguelVertical" component={Capa6} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Juizo" component={Ep7} durationInFrames={QUADROS_EP7} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="JuizoMudo" component={Ep7} durationInFrames={QUADROS_EP7} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaJuizo" component={Capa7} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaJuizoVertical" component={Capa7} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="DeusNaoPode" component={Ep8} durationInFrames={QUADROS_EP8} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="DeusNaoPodeMudo" component={Ep8} durationInFrames={QUADROS_EP8} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaDeusNaoPode" component={Capa8} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaDeusNaoPodeVertical" component={Capa8} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Miguel" component={Ep6} durationInFrames={QUADROS_EP6} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="MiguelMudo" component={Ep6} durationInFrames={QUADROS_EP6} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Elenco6" component={Elenco6} durationInFrames={3} fps={30} width={1920} height={1080} />
+    <Composition id="Fundos8" component={Fundos8} durationInFrames={NOMES8.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES8 }} />
+    <Composition id="Fundos7" component={Fundos7} durationInFrames={NOMES7.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES7 }} />
+    <Composition id="Fundos6" component={Fundos6} durationInFrames={NOMES6.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES6 }} />
+    <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="Elenco" component={Elenco} durationInFrames={1} fps={FPS} width={1920} height={1080} />
+    <Composition id="ElencoDG" component={ElencoDG} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="DGSet" component={DGSet} durationInFrames={300} fps={30} width={1080} height={1920} />
+  </>
+);
