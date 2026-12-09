@@ -1,0 +1,236 @@
+{
+  "serie": "Bíblia Contada",
+  "episodio": 9,
+  "slug": "09-o-que-os-anjos-fazem",
+  "formato": "horizontal 1920x1080, 30 fps",
+  "estilo": "Tinta e Papel",
+  "titulo": "5 coisas que os anjos fazem por você (a 5ª acontece no dia em que você morrer)",
+  "decupagem": "claude/roteiro-09-o-que-os-anjos-fazem.md",
+  "voz": {
+    "nome": "Victor Power",
+    "voice_id": "YNOujSUmHtgN6anjqXPf",
+    "model": "eleven_v4"
+  },
+  "vozes": {
+    "narr": {
+      "nome": "Victor Power",
+      "voice_id": "YNOujSUmHtgN6anjqXPf",
+      "tempo": 1.1
+    },
+    "deus": {
+      "nome": "Victor Power grave com eco",
+      "voice_id": "YNOujSUmHtgN6anjqXPf",
+      "pitch": 0.84,
+      "eco": true
+    },
+    "jesus": {
+      "nome": "Antônio - Deep, Warm, Calm Storyteller",
+      "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+      "tempo": 1.0
+    }
+  },
+  "silencio_padrao": 0.12,
+  "silencio_inicial": 0,
+  "silencio_final": 3.6,
+  "blocos": [
+    {
+      "id": "H1",
+      "texto": "Você acha que tá sozinho agora? A Bíblia diz que não. Tem alguém do seu lado que você não tá vendo."
+    },
+    {
+      "id": "H2",
+      "texto": "Você imagina anjo como um bebezinho de asa, tocando harpa numa nuvem. Esquece. Na Bíblia, quando um anjo aparece, a primeira coisa que ele fala é: não tenha medo.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "H3",
+      "texto": "Hebreus um, catorze: Deus manda os anjos pra servir quem vai herdar a salvação. São cinco coisas que eles fazem por você. E a quinta acontece no dia em que você morrer.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "H4",
+      "texto": "Guarda essa. Ela fecha o vídeo.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I1a",
+      "texto": "Um: eles guardam você.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I1b",
+      "texto": "Daniel foi jogado numa cova cheia de leões, porque não parou de orar. Fecharam a boca da cova com uma pedra, e o rei selou com o próprio anel.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I1c",
+      "texto": "O rei não dormiu a noite inteira. De manhã, correu até a cova e gritou: Daniel, o teu Deus conseguiu te livrar?",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I1d",
+      "texto": "E Daniel respondeu lá de dentro: o meu Deus enviou o seu anjo, e fechou a boca dos leões.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I1e",
+      "texto": "Salmo noventa e um: aos seus anjos ele dará ordens a teu respeito, pra te guardarem em todos os teus caminhos.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I1f",
+      "texto": "Quantas vezes você escapou de alguma coisa e nem ficou sabendo?",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "CTA1",
+      "texto": "Pausa rápida.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "CTA2",
+      "texto": "Eu fiz a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada, livro por livro. Com mapa, árvore da família e as histórias desse vídeo. E Gênesis você lê de graça.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "CTA3",
+      "texto": "Comenta EU QUERO, que eu te mando o link no direct.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "CTA4",
+      "texto": "Agora volta, porque na segunda alguém teve os olhos abertos e viu tudo.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I2a",
+      "texto": "Dois: eles estão em volta de você. E são mais do que você imagina.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I2b",
+      "texto": "O rei da Síria mandou um exército inteiro, com cavalos e carros de guerra, pra prender um homem só: Eliseu. Cercaram a cidade de noite.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I2c",
+      "texto": "De manhã, o servo de Eliseu abriu a porta e viu o cerco. Ai, meu senhor, o que a gente vai fazer?",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I2d",
+      "texto": "Eliseu respondeu: não tenha medo. Os que estão com a gente são mais do que os que estão com eles.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I2e",
+      "texto": "E orou: Senhor, abre os olhos dele. E o servo viu o monte cheio de cavalos e carros de fogo, em volta de Eliseu.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I2f",
+      "texto": "Salmo trinta e quatro: o anjo do Senhor acampa ao redor dos que o temem, e os livra.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "M1",
+      "texto": "Se você precisava ouvir isso hoje, escreve aqui: NÃO ESTOU SOZINHO.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I3a",
+      "texto": "Três: eles abrem portas que você não consegue abrir.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I3b",
+      "texto": "Herodes tinha mandado matar Tiago. Agora prendeu Pedro. Na última noite, Pedro dormia entre dois soldados, amarrado com duas correntes.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I3c",
+      "texto": "Um anjo apareceu, a cela encheu de luz, e ele tocou Pedro: levanta depressa. E as correntes caíram das mãos dele.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I3d",
+      "texto": "Passaram pela primeira guarda, pela segunda, e chegaram no portão de ferro. E o portão abriu sozinho. Pedro só caiu em si quando já estava na rua.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I3f",
+      "texto": "Tem porta na sua vida que você já cansou de empurrar. Não é você que abre.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I4a",
+      "texto": "Quatro: eles te levantam quando você não aguenta mais.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I4b",
+      "texto": "Elias, o profeta que viu fogo descer do céu, fugiu pro deserto, sentou debaixo de uma árvore e pediu pra morrer: basta, Senhor.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I4c",
+      "texto": "Ele dormiu. E um anjo tocou nele e disse: levanta e come. Tinha um pão assado e uma jarra de água do lado da cabeça dele.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I4d",
+      "texto": "Ele comeu, e dormiu de novo. O anjo voltou, tocou de novo: levanta e come, porque o caminho é longo demais pra você.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I4e",
+      "texto": "Repara: nenhuma bronca. Comida, descanso e um toque. Duas vezes.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "I5a",
+      "texto": "E a quinta. A que acontece no dia em que você morrer.",
+      "silencio_antes": 0.35
+    },
+    {
+      "id": "I5b",
+      "texto": "Jesus contou de um homem chamado Lázaro. Pobre, cheio de feridas, jogado no portão de um rico.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I5c",
+      "texto": "Ninguém olhava pra ele. Só os cães vinham lamber as feridas.",
+      "silencio_antes": 0.2
+    },
+    {
+      "id": "I5d",
+      "texto": "Mas quando ele morreu, Jesus diz: foi levado pelos anjos pro seio de Abraão.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "I5e",
+      "texto": "Ninguém da terra acompanhou Lázaro. Mas ele não foi sozinho. Foi carregado.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "F1",
+      "texto": "Lembra do começo? Você não tá sozinho. Nem agora, nem no último dia.",
+      "silencio_antes": 0.35
+    },
+    {
+      "id": "F2",
+      "texto": "E Hebreus treze diz: alguns, sem saber, hospedaram anjos. Talvez você já tenha visto um.",
+      "silencio_antes": 0.25
+    },
+    {
+      "id": "F3",
+      "texto": "Tem alguém que tá se sentindo sozinho? Manda esse vídeo agora pra essa pessoa.",
+      "silencio_antes": 0.3
+    },
+    {
+      "id": "F4",
+      "texto": "E se você comentou EU QUERO, olha o seu direct. Segue o Bíblia Contada.",
+      "silencio_antes": 0.25
+    }
+  ]
+}
