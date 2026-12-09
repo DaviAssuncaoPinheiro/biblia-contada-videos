@@ -351,7 +351,7 @@ export const PLANOS2: Plano[] = [
   {
     de: T.I2f - 0.08, cam: (a) => camEntre(a, M.infieis, M.permanece + 0.5, [1.0, 960, 500], [1.0, 960, 560]),
     cena: (a) => {
-      const cai = ir(a, M.infieis - 0.2, M.permanece, 80, 860, Easing.in(Easing.quad));
+      const cai = ir(a, M.infieis - 0.2, M.permanece, -320, 860, Easing.in(Easing.quad));
       const mao = ir(a, M.infieis + 0.2, M.permanece - 0.05, 1500, 780, Easing.out(Easing.cubic));
       const [sx, sy] = amassa(a, [M.permanece], 0.3);
       const pousada = a >= M.permanece;
