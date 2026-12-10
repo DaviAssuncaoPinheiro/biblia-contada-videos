@@ -45,7 +45,7 @@ export const Capa10: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
           <Titulo x={540} y={330} s={0.92} />
           <Etiqueta texto="4 orações, segundo a Bíblia" x={540} y={690} tam={56} rot={2} de={-30} />
           <g transform="translate(540 1830) scale(2.4)" filter="url(#tintaFixa)"><Ovelha expr="doce" piscar maoE={[-16, -96]} maoD={[16, -96]} /></g>
-          <g transform="translate(900 1560) rotate(10)" filter="url(#tintaFixa)"><Selo n="IS 59:2" r={100} /></g>
+          <g transform="translate(880 1520) rotate(10)" filter="url(#tintaFixa)"><Selo n="59:2" r={120} /><text x={0} y={-140} textAnchor="middle" fontFamily="Lon" fontSize={44} fill={T_}>ISAÍAS</text></g>
         </svg>
       ) : (
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0 }}>
@@ -53,7 +53,7 @@ export const Capa10: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
           <Titulo x={560} y={330} s={0.95} />
           <Etiqueta texto="4 orações, segundo a Bíblia" x={560} y={690} tam={58} rot={2} de={-30} />
           <g transform="translate(1400 1090) scale(1.9)" filter="url(#tintaFixa)"><Ovelha expr="doce" piscar maoE={[-16, -96]} maoD={[16, -96]} /></g>
-          <g transform="translate(1790 860) rotate(10)" filter="url(#tintaFixa)"><Selo n="IS 59:2" r={100} /></g>
+          <g transform="translate(1730 850) rotate(10)" filter="url(#tintaFixa)"><Selo n="59:2" r={120} /><text x={0} y={-140} textAnchor="middle" fontFamily="Lon" fontSize={44} fill={T_}>ISAÍAS</text></g>
         </svg>
       )}
       <F n="papelTopo" style={{ mixBlendMode: "multiply", ...(vertical ? { width: 1080, height: 1920 } : {}) }} />
