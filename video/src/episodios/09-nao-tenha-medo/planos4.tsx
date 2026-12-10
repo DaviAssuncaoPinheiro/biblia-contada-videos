@@ -19,7 +19,7 @@ export const M4_ = {
   paulo: w("I5c", "Paulo"), corintios: w("I5c", "Coríntios"), proprio: w("I5c", "próprio"), satanas: w("I5c", "Satanás"), disfarca: w("I5c", "disfarça"), luz: w("I5c", "luz."),
   galatas: w("I5d", "Gálatas:"), mesmo: w("I5d", "mesmo"), ceu: w("I5d", "céu"), outro: w("I5d", "outro"), evangelho: w("I5d", "evangelho,"), naoA: w("I5d", "não"), aceitar: w("I5d", "aceitar."),
   mostra: w("I5e", "mostra"), deus: w("I5e", "Deus"), naoB: w("I5e", "não"), brilho: w("I5e", "brilho."), concorda: w("I5e", "concorda"), palavra: w("I5e", "Palavra."),
-  pastores: w("F1", "pastores"), comeco: w("F1", "começo?"), disse: w("F1", "disse:"),
+  pastores: w("F1", "pastores"), apavorados: w("F1", "apavorados."), disse: w("F1", "disse:"),
   temais: w("D3", "temais."), boa: w("D3", "boa"), alegria: w("D3", "alegria."), hoje: w("D3", "Hoje"), salvador: w("D3", "Salvador."),
   cinco: w("F2", "cinco"), comenta: w("F2", "Comenta"), numero: w("F2", "número."), manda: w("F2", "manda"), bebe: w("F2", "bebê"),
   quero: w("F3", "quero,"), direct: w("F3", "direct."), segue: w("F3", "Segue"),
@@ -153,7 +153,7 @@ export const PLANOS4: Plano[] = [
         </S_>
       </>
     ),
-    hud: () => <H>{ET("LEMBRA DELES?", T.F1 + 0.2, 960, 200, 76, -3, COR.verm)}</H>,
+    hud: () => <H>{ET("LEMBRA DELES?", T.F1 + 0.2, 960, 200, 76, -3, COR.verm)}<Carimbo texto="LC 2:9" de={q(M.apavorados)} /></H>,
   },
   // 51 · "Não temais. Eu vos trago boa notícia de grande alegria. Hoje vos nasceu o Salvador."
   {

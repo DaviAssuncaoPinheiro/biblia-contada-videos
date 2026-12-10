@@ -155,7 +155,7 @@ export const Olho: React.FC<{ x: number; y: number; r?: number; abre?: number; o
 };
 const BERILO = "#9fcfb8", BERILO2 = "#6fa892";
 /** Roda: centro em (0,0). gira: graus (olhos correm no aro). olhos 0..1 quantos abertos. cruz 0..1 mostra a roda de dentro. vira: fase da roda de dentro. */
-export const Roda: React.FC<{ r?: number; gira?: number; olhos?: number; cruz?: number; vira?: number; ol?: [number, number]; brilho?: number }> = ({ r = 300, gira = 0, olhos = 0, cruz = 1, vira = 0, ol = [0, 0], brilho = 0.6 }) => {
+export const Roda: React.FC<{ r?: number; gira?: number; olhos?: number; cruz?: number; vira?: number; ol?: [number, number]; brilho?: number; ro?: number }> = ({ r = 300, gira = 0, olhos = 0, cruz = 1, vira = 0, ol = [0, 0], brilho = 0.6, ro = 20 }) => {
   const n = 16, g = 46;
   const rx2 = r * (0.28 + 0.12 * Math.sin(vira));
   return (
@@ -167,7 +167,7 @@ export const Roda: React.FC<{ r?: number; gira?: number; olhos?: number; cruz?: 
       <circle cx={0} cy={0} r={r - g * 0.28} fill="none" stroke={BERILO2} strokeWidth={4} opacity={0.6} />
       {Array.from({ length: n }, (_, i) => {
         const ang = ((i / n) * 360 + gira) * (Math.PI / 180);
-        return <Olho key={i} x={Math.cos(ang) * r} y={Math.sin(ang) * r} r={20} abre={c01((olhos - i / n) * n * 0.5)} ol={ol} rot={(ang * 180) / Math.PI + 90} />;
+        return <Olho key={i} x={Math.cos(ang) * r} y={Math.sin(ang) * r} r={ro} abre={c01((olhos - i / n) * n * 0.5)} ol={ol} rot={(ang * 180) / Math.PI + 90} />;
       })}
       {/* roda de dentro, atravessada */}
       {cruz > 0 && (

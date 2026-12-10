@@ -2,21 +2,24 @@
 import React from "react";
 import { Easing } from "remotion";
 import { COR, Carimbo, XErrado } from "../../estilo/tintaPapel";
+import { Livro } from "../05-o-que-o-diabo-nao-pode/elenco";
 import { amassa, arco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
 import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola, q } from "../04-como-vai-ser-o-ceu/kit";
 import { Brilho } from "../04-como-vai-ser-o-ceu/cenas";
-import { Interroga, k01, pk, PopIn, Txt } from "../07-juizo-final/fx";
+import { k01, pk, PopIn, Txt } from "../07-juizo-final/fx";
 import { DANIEL } from "../06-miguel-vs-diabo/elenco";
 import { ZACARIAS } from "../05-o-que-o-diabo-nao-pode/elenco";
-import { Clarao, ET, F, Gloria, H, Ondas, Ov, Plano, Ps, push, S_ } from "./comum";
-import { AltarIncenso, Brasa, CartaSer, Fumaca, Incensario, ISAIAS, PASTOR, QuadroAnjinho, Serafim } from "./elenco";
+import { Ate, Clarao, ET, F, Gloria, H, Ondas, Ov, Plano, Ps, push, S_ } from "./comum";
+import { Brasa, CartaSer, Fumaca, ISAIAS, PASTOR, Querubim, Roda, Serafim } from "./elenco";
 import { T, palavra as w } from "./tempos";
 
 export const M1_ = {
-  anjo: w("H1", "anjo"), aparece: w("H1", "aparece,"), primeira: w("H1", "primeira"), fala: w("H1", "fala"), nao: w("H1", "não"), tenha: w("H1", "tenha"), medo: w("H1", "medo."), por: w("H1", "Por"),
-  pastores: w("H2", "pastores"), apavorados: w("H2", "apavorados."), zacarias: w("H2", "Zacarias"), assustou: w("H2", "assustou."), daniel: w("H2", "Daniel"), caiu: w("H2", "caiu"), chao: w("H2", "chão."),
-  bebe: w("H3", "bebê"), asinha: w("H3", "asinha"), quadros: w("H3", "quadros."), esquece: w("H3", "Esquece"),
-  cinco: w("H4", "cinco."), quinto: w("H4", "quinto"), perigoso: w("H4", "perigoso,"), bonito: w("H4", "bonito."),
+  cheia: w("H1", "cheia"), olhos: w("H1", "olhos."),
+  seisH: w("H2", "seis"), asasH: w("H2", "asas,"), cobrindo: w("H2", "cobrindo"), rostoH: w("H2", "rosto."),
+  homemH: w("H3", "homem,"), leaoH: w("H3", "leão,"), boiH: w("H3", "boi"), aguiaH: w("H3", "águia."),
+  filme: w("H4", "filme."), ta: w("H4", "Tá"), biblia: w("H4", "Bíblia."),
+  tantos: w("H5", "tantos"), anjos: w("H5", "anjos"), chegam: w("H5", "chegam"), dizendo: w("H5", "dizendo:"), nao: w("H5", "não"), tenha: w("H5", "tenha"), medo: w("H5", "medo."),
+  cinco: w("H6", "cinco."), quinto: w("H6", "quinto"), perigoso: w("H6", "perigoso,"), porque: w("H6", "porque"), bonito: w("H6", "bonito."),
   um: T.I1a, serafins: w("I1a", "serafins."),
   isaias: w("I1b", "Isaías"), senhor: w("I1b", "Senhor"), trono: w("I1b", "trono"), acima: w("I1b", "acima"), serafins2: w("I1b", "serafins."), seis: w("I1b", "seis"),
   rosto: w("I1c", "rosto,"), pes: w("I1c", "pés,"), voavam: w("I1c", "voavam."), clamavam: w("I1c", "clamavam"),
@@ -26,9 +29,22 @@ export const M1_ = {
 };
 const M = M1_;
 
-/** sombra (silhueta escura) de um desenho — usada para as 6 asas na parede */
-const Silh: React.FC<{ children: React.ReactNode; op?: number }> = ({ children, op = 0.6 }) => (
-  <div style={{ position: "absolute", inset: 0, filter: "brightness(0)", opacity: op }}>{children}</div>
+/** rolo de filme correndo com os 3 seres (gancho "Não é filme") */
+const Filme: React.FC<{ a: number }> = ({ a }) => (
+  <g>
+    <rect x={-400} y={290} width={2900} height={500} fill="#1d1612" stroke={COR.tinta} strokeWidth={6} />
+    {Array.from({ length: 30 }, (_, i) => <g key={i}><rect x={-380 + i * 100} y={308} width={52} height={30} rx={6} fill="#efe6d2" /><rect x={-380 + i * 100} y={742} width={52} height={30} rx={6} fill="#efe6d2" /></g>)}
+    {Array.from({ length: 6 }, (_, i) => (
+      <g key={i} transform={`translate(${-260 + i * 520} 540)`}>
+        <rect x={-230} y={-180} width={460} height={360} fill="#3a2f45" stroke="#efe6d2" strokeWidth={4} />
+        <g transform="translate(0 0)">
+          {i % 3 === 0 && <g transform="scale(0.5)"><Roda r={260} gira={a * 40} olhos={1.2} brilho={0.5} /></g>}
+          {i % 3 === 1 && <g transform="translate(0 40) scale(0.55)"><Serafim a={a} rosto={1} pes={1} bat={Math.sin(a * 9) * 12} brilho={0.6} /></g>}
+          {i % 3 === 2 && <g transform="translate(0 150) scale(0.42)"><Querubim rostos={4} asas={1} bat={Math.sin(a * 8) * 10} /></g>}
+        </g>
+      </g>
+    ))}
+  </g>
 );
 
 /** a cena final do item 1 (Isaías tocado pela brasa) — também é o quadro congelado da pausa */
@@ -56,162 +72,164 @@ export const cenaBrasa = (a: number) => {
 };
 
 export const PLANOS1: Plano[] = [
-  // ================================================================ GANCHO
-  // 1 · quadro 0: a ovelha enorme, iluminada de cima; atrás dela, a sombra de 6 asas se abre na parede
+  // ================================================================ GANCHO (0–23 s): 6 cortes, choque no 1º quadro
+  // 1 · "Uma roda gigante, cheia de olhos." — a roda enche a tela; todos os olhos abrem de uma vez
   {
-    de: 0, cam: (a) => camEntre(a, 0, M.primeira, [1.22, 960, 500], [1.04, 960, 540], Easing.out(Easing.cubic)),
+    de: 0, cam: (a) => a < M.cheia ? camEntre(a, 0, M.cheia, [1.45, 960, 540], [1.12, 960, 540], Easing.out(Easing.cubic)) : camEntre(a, M.cheia, M.olhos + 0.25, [1.12, 960, 540], [1.32, 960, 560], Easing.out(Easing.back(1.6))),
     cena: (a) => {
-      const abre = ir(a, 0, M.aparece + 0.3, 0.35, 1, Easing.out(Easing.cubic));
-      const arrepio = a > M.aparece ? Math.sin(a * 60) * 3 * (1 - k01(a, M.aparece, M.aparece + 0.8)) : 0;
+      const abre = ir(a, M.cheia - 0.05, M.olhos + 0.05, 0, 1.25, Easing.in(Easing.quad));
+      const lux = 0.35 + 0.5 * k01(a, M.olhos - 0.05, M.olhos + 0.1);
       return (
         <>
           <F n="breu" />
-          <Silh op={0.55 * abre + 0.15}>
-            <S_><Em x={960} y={430} s={1.2 * (0.7 + 0.3 * abre)}><Serafim a={a} rosto={1 - abre * 0.2} pes={1} bat={Math.sin(a * 5) * 10 * abre} brilho={0} /></Em></S_>
-          </Silh>
           <S_>
-            <Brilho cx={960} cy={-60} rx={700} ry={900} cor="#fff3c4" op={0.55 + 0.35 * k01(a, M.aparece - 0.05, M.aparece + 0.1)} />
-            <path d="M700 -40 L1220 -40 L1420 1120 L500 1120 Z" fill="#fff6d8" opacity={0.18 + 0.12 * k01(a, M.aparece, M.aparece + 0.2)} />
-            <Ov a={a} x={960 + arrepio} y={1150} s={2.3} expr={a > M.aparece ? "boquiaberta" : "surpresa"} olho={[0, -16]} suor={a > M.aparece}
-              maoE={a > M.aparece ? [-120, -200] : [-80, -150]} maoD={a > M.aparece ? [120, -200] : [80, -150]} reacao={a > M.aparece} />
+            <Brilho cx={960} cy={540} rx={900} ry={700} cor="#d9fff0" op={lux} />
+            <Em x={960} y={540} s={1.95}><Roda r={250} ro={30} gira={a * 38} olhos={abre} vira={a * 1.4} ol={a > M.olhos ? [0, 0] : [Math.sin(a * 7) * 0.6, 0.3]} brilho={0.4 + 0.6 * lux} /></Em>
+            <QuadroImpacto a={a} t={M.olhos} x={960} y={540} r={520} />
+            <Impacto a={a} de={0.1} x={960} y={540} r={420} n={12} />
           </S_>
-          <Clarao a={a} t={M.aparece} dur={0.5} />
+          <Clarao a={a} t={0.12} dur={0.3} />
         </>
       );
     },
-    tremor: (a) => tremor(a, [M.aparece], 12, 0.4),
+    tremor: (a) => tremor(a, [0.12, M.olhos], 22, 0.4),
+    hud: () => <H><Carimbo texto="EZ 1:18" de={q(M.olhos)} /></H>,
   },
-  // 2 · "…a primeira coisa que ele fala é: não tenha medo. Por quê?" — a voz desce do alto, o texto bate
+  // 2 · "Um ser de seis asas, cobrindo o rosto." — clarão, o serafim gigante; as asas fecham sobre o rosto
   {
-    de: M.primeira - 0.1, cam: (a) => camEntre(a, M.nao - 0.1, M.nao + 0.12, [1.14, 960, 560], [1.0, 960, 540], Easing.out(Easing.cubic)),
+    de: T.H2 - 0.08, cam: (a) => camEntre(a, T.H2, M.rostoH + 0.4, [1.0, 960, 560], [1.22, 960, 430], Easing.inOut(Easing.cubic)),
+    cena: (a) => (
+      <>
+        <F n="nuvemFogo" />
+        <S_>
+          <Em x={960} y={600} s={1.25 * (0.85 + 0.15 * mola(a, T.H2 - 0.05, { damping: 11, stiffness: 160 }))}>
+            <Serafim a={a} rosto={ir(a, M.cobrindo - 0.1, M.rostoH + 0.15, 0, 1, Easing.inOut(Easing.cubic))} pes={1} bat={Math.sin(a * 11) * 16 * k01(a, M.seisH, M.asasH + 0.2)} brilho={1} />
+          </Em>
+          <Impacto a={a} de={M.rostoH + 0.1} x={960} y={360} r={200} />
+        </S_>
+        <Clarao a={a} t={T.H2 - 0.04} dur={0.4} cor="#ffe6a8" />
+      </>
+    ),
+    tremor: (a) => tremor(a, [T.H2, M.seisH], 16, 0.35),
+    hud: () => <H>{ET("6 ASAS", M.seisH, 1520, 300, 96, 4, COR.verm)}<Carimbo texto="IS 6:2" de={q(M.seisH)} /></H>,
+  },
+  // 3 · "Quatro rostos: homem, leão, boi e águia." — um rosto estoura a cada palavra
+  {
+    de: T.H3 - 0.08, cam: (a) => camEntre(a, T.H3, M.aguiaH + 0.4, [1.1, 960, 520], [1.0, 960, 560]),
+    cena: (a) => {
+      const ts = [M.homemH, M.leaoH, M.boiH, M.aguiaH];
+      const n = ts.reduce((s, t, i) => s + ir(a, t - 0.06, t + 0.12, 0, 1), 0);
+      return (
+        <>
+          <F n="nuvemFogo" />
+          <S_>
+            <Em x={960} y={1380} s={2.05}><Querubim rostos={n} asas={1} bat={Math.sin(a * 9) * 12} pes={0} /></Em>
+            {ts.map((t, i) => <Impacto key={i} a={a} de={t} x={[960, 1200, 720, 960][i]} y={[620, 580, 580, 400][i]} r={110} />)}
+          </S_>
+          <Clarao a={a} t={T.H3 - 0.04} dur={0.3} cor="#ffe6a8" />
+        </>
+      );
+    },
+    tremor: (a) => tremor(a, [M.homemH, M.leaoH, M.boiH, M.aguiaH], 9, 0.2),
+    hud: () => <H>{ET("4 ROSTOS", T.H3 + 0.05, 960, 150, 96, -3, COR.verm)}{ET("HOMEM", M.homemH, 960, 860, 64, -3)}{ET("LEÃO", M.leaoH, 1420, 620, 64, 3)}{ET("BOI", M.boiH, 500, 620, 64, -2)}{ET("ÁGUIA", M.aguiaH, 1340, 330, 64, 2)}<Carimbo texto="EZ 1:10" de={q(M.homemH)} /></H>,
+  },
+  // 4 · "Não é filme. Tá na Bíblia." — rolo de filme com os 3 seres leva um X; a Bíblia aberta bate na tela
+  {
+    de: T.H4 - 0.08, cam: (a) => a < M.ta ? push(1.0, 1.04)(a, T.H4, M.ta) : camEntre(a, M.ta, M.biblia + 0.3, [1.06, 960, 540], [1.0, 960, 540], Easing.out(Easing.back(2))),
+    cena: (a) => {
+      const sai = M.ta - 0.1;
+      const fy = a < sai ? 0 : ir(a, sai, sai + 0.3, 0, -1200, Easing.in(Easing.cubic));
+      return (
+        <>
+          <F n="breu" />
+          <S_>
+            <g transform={`translate(${-((a - T.H4) * 260) % 520} ${fy})`}>
+              <Filme a={a} />
+            </g>
+            {a > M.ta - 0.05 && <Em x={960} y={560} s={1.9 * (2 - mola(a, M.ta - 0.05, { damping: 11, stiffness: 230 }))} rot={-4}><Livro aberto={1} brilho={1} /></Em>}
+            <Impacto a={a} de={M.ta + 0.08} x={960} y={560} r={380} n={12} />
+            <QuadroImpacto a={a} t={M.biblia} x={960} y={560} r={420} />
+          </S_>
+          <S_ tinta={false}>{a > M.filme - 0.05 && a < sai && <XErrado cx={960} cy={540} tam={560} de={q(M.filme)} />}</S_>
+        </>
+      );
+    },
+    tremor: (a) => tremor(a, [M.ta + 0.08], 24, 0.45),
+    hud: () => <H><Ate t={M.ta - 0.1}>{ET("FILME?", T.H4, 960, 170, 90, -3)}</Ate>{ET("TÁ NA BÍBLIA", M.ta, 960, 170, 100, -3, COR.verm)}</H>,
+  },
+  // 5 · "Por isso tantos anjos chegam dizendo:" — 3 quadros: pastores, Zacarias e Daniel caem, um por palavra
+  {
+    de: T.H5 - 0.08, cam: push(1.0, 1.05, 960, 540),
+    cena: (a) => {
+      const ts = [M.tantos, M.anjos, M.chegam];
+      return (
+        <>
+          <F n="breu" />
+          {[0, 1, 2].map((i) => {
+            const t = ts[i], ent = mola(a, T.H5 - 0.08 + i * 0.1, { damping: 13, stiffness: 180 });
+            const cai = ir(a, t + 0.05, t + 0.35, 0, [24, -70, 78][i], Easing.in(Easing.quad));
+            const luz = k01(a, t - 0.06, t + 0.08);
+            return (
+              <div key={i} style={{ position: "absolute", left: i * 640 + 8, top: 40, width: 624, height: 1000, overflow: "hidden", transform: `translateY(${(1 - ent) * 1100}px) rotate(${[-1.5, 1, -1][i]}deg)`, border: "8px solid #2b1d17", background: "#000" }}>
+                <div style={{ position: "absolute", left: -648, top: -40, width: 1920, height: 1080 }}>
+                  <F n={["campoGloria", "santuario", "ep6/rio"][i]} />
+                  <S_>
+                    <Brilho cx={960} cy={160} rx={420} ry={520} cor="#fff6d8" op={0.95 * luz} />
+                    {i === 0 && <Ps id="pas1" a={a} k={1} {...PASTOR(1)} x={960} y={980} s={1.2} rot={cai} esp expr={a > t ? "espanto" : "calmo"} olho={[0, -14]} maoE={[-110, -300]} maoD={[110, -300]} />}
+                    {i === 1 && <Ps id="zac" a={a} {...ZACARIAS} x={960} y={1000} s={1.2} rot={cai * 0.15} expr={a > t ? "espanto" : "calmo"} olho={[0, -10]} maoE={[-90, -320]} maoD={[120, -320]} />}
+                    {i === 2 && <Ps id="dan" a={a} {...DANIEL} x={960} y={980} s={1.2} rot={cai} esp expr={a > t ? "espanto" : "calmo"} olho={[0, -12]} maoE={[-150, -120]} maoD={[150, -140]} />}
+                  </S_>
+                  <Clarao a={a} t={t} dur={0.35} cor="#fff3c4" />
+                </div>
+              </div>
+            );
+          })}
+        </>
+      );
+    },
+    tremor: (a) => tremor(a, [M.tantos + 0.35, M.anjos + 0.35, M.chegam + 0.35], 12, 0.25),
+    hud: () => <H><Carimbo texto="LC 2:9" de={q(M.tantos)} x={340} y={960} /><Carimbo texto="LC 1:12" de={q(M.anjos)} x={980} y={960} /><Carimbo texto="DN 10:9" de={q(M.chegam)} x={1620} y={960} /></H>,
+  },
+  // 6 · "…não tenha medo." — a voz desce do alto, o carimbo bate
+  {
+    de: M.dizendo + 0.25, cam: (a) => camEntre(a, M.nao - 0.1, M.nao + 0.12, [1.14, 960, 560], [1.0, 960, 540], Easing.out(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="breu" />
         <S_>
           <Brilho cx={960} cy={-80} rx={760} ry={820} cor="#fff3c4" op={0.75} />
           <g transform={`rotate(${a * 5} 960 -60)`}><g opacity={0.5}><Gloria a={a} x={960} y={-60} r={260} /></g></g>
-          <Ondas a={a} x={960} y={-40} ts={[M.primeira, M.fala, M.nao, M.tenha, M.medo]} r={420} />
+          <Ondas a={a} x={960} y={-40} ts={[M.nao, M.tenha, M.medo]} r={420} />
           <Ov a={a} x={960} y={1160} s={2.0} expr={a > M.nao ? "boquiaberta" : "nervosa"} olho={[0, -16]} suor maoE={[-120, -220]} maoD={[120, -220]} reacao={a > M.nao} />
-          {a > M.nao - 0.03 && <Em x={960} y={380}><g transform={`scale(${(2.2 - 1.2 * mola(a, M.nao - 0.03, { damping: 10, stiffness: 240 })) * 1})`}>
+          {a > M.nao - 0.03 && <Em x={960} y={380}><g transform={`scale(${2.2 - 1.2 * mola(a, M.nao - 0.03, { damping: 10, stiffness: 240 })})`}>
             <CarimboGrande texto="NÃO TENHA MEDO" a={a} de={M.nao} x={0} y={0} rot={-5} s={1.05} />
           </g></Em>}
           <QuadroImpacto a={a} t={M.nao} x={960} y={380} r={380} />
-          {a > M.por - 0.05 && <Em x={1560} y={330} s={1.6 * pk(a, M.por - 0.05)} rot={10}><Interroga /></Em>}
         </S_>
+        <Clarao a={a} t={M.dizendo + 0.28} dur={0.3} cor="#fff3c4" />
       </>
     ),
     tremor: (a) => tremor(a, [M.nao, M.medo], 22, 0.45),
   },
-  // 3 · "Os pastores de Belém ficaram apavorados." — clarão no campo à noite
+  // 7 · "São cinco. E o quinto é o mais perigoso, porque é bonito."
   {
-    de: T.H2 - 0.08, cam: push(1.04, 1.0, 960, 560),
-    cena: (a) => {
-      const luz = M.pastores + 0.2, cai = M.apavorados;
-      return (
-        <>
-          <F n={a < luz ? "campoNoite" : "campoGloria"} />
-          <S_>
-            {[0, 1, 2].map((i) => {
-              const x = [620, 960, 1300][i], rot = a > cai ? -ir(a, cai + i * 0.06, cai + 0.3 + i * 0.06, 0, [28, -22, 34][i], Easing.out(Easing.back(2))) : 0;
-              return <Ps key={i} id={`pas${i}`} a={a} k={i} {...PASTOR(i)} x={x} y={960} s={1.05} rot={rot} esp={i === 1}
-                expr={a > luz ? "espanto" : "calmo"} olho={[0, -14]} maoE={a > luz ? [-110, -300] : [-70, -110]} maoD={a > luz ? [110, -300] : [70, -110]} />;
-            })}
-            <Ov a={a} x={1660} y={1000} s={0.8} expr={a > luz ? "boquiaberta" : "tedio"} olho={[-10, -12]} />
-          </S_>
-          <Clarao a={a} t={luz} dur={0.6} cor="#fff3c4" />
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.pastores + 0.2], 14, 0.4),
-    hud: () => <H>{ET("APAVORADOS", M.apavorados, 960, 230, 80, -3, COR.verm)}<Carimbo texto="LC 2:9" de={q(M.apavorados)} x={200} /></H>,
-  },
-  // 4 · "Zacarias se assustou." — o incensário cai
-  {
-    de: M.zacarias - 0.08, cam: push(1.08, 1.0, 1000, 540),
-    cena: (a) => {
-      const luz = M.zacarias + 0.12, solta = M.assustou;
-      const [ix, iy] = arco(a, solta, solta + 0.45, [820, 700], [700, 960], 60, Easing.in(Easing.quad));
-      return (
-        <>
-          <F n="santuario" />
-          <S_>
-            <Em x={1180} y={960}><AltarIncenso a={a} /></Em>
-            <Brilho cx={1500} cy={500} rx={360} ry={420} cor="#fff6d8" op={0.9 * k01(a, luz - 0.05, luz + 0.2)} />
-            <Ps id="zac" a={a} {...ZACARIAS} x={a > solta ? ir(a, solta, solta + 0.3, 900, 760, Easing.out(Easing.cubic)) : 900} y={980} s={1.15} rot={a > solta ? -8 : 0}
-              expr={a > luz ? "espanto" : "calmo"} olho={[14, -8]} maoE={[-70, -150]} maoD={a > solta ? [140, -320] : [-80, -220]} />
-            {a < solta ? <Em x={820} y={700}><Incensario a={a} /></Em> : <Em x={ix} y={iy} rot={ir(a, solta, solta + 0.45, 0, -110)}><Incensario a={a} fumaca={0.4} /></Em>}
-          </S_>
-          <Clarao a={a} t={luz} dur={0.5} />
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.assustou + 0.45], 12, 0.3),
-    hud: () => <H>{ET("SE ASSUSTOU", M.assustou, 760, 230, 76, 2, COR.verm)}<Carimbo texto="LC 1:12" de={q(M.assustou)} /></H>,
-  },
-  // 5 · "Daniel caiu com o rosto no chão." — à beira do rio
-  {
-    de: M.daniel - 0.08, cam: (a) => camEntre(a, M.caiu, M.caiu + 0.5, [1.0, 960, 540], [1.12, 960, 640]),
-    cena: (a) => {
-      const luz = M.daniel + 0.1, cai = M.caiu;
-      const r = ir(a, cai, cai + 0.4, 0, 78, Easing.in(Easing.quad));
-      const [sx, sy] = amassa(a, [cai + 0.4], 0.3);
-      return (
-        <>
-          <F n="ep6/rio" />
-          <S_>
-            <Brilho cx={1500} cy={300} rx={500} ry={420} cor="#fff6d8" op={0.95 * k01(a, luz - 0.05, luz + 0.2)} />
-            <Ps id="dan" a={a} {...DANIEL} x={820} y={960} s={1.15} ss={[sx, sy]} rot={r} esp
-              expr={a > luz ? "espanto" : "calmo"} olho={[16, -10]} maoE={a > cai ? [-150, -120] : [-70, -110]} maoD={a > cai ? [150, -140] : [70, -110]} />
-          </S_>
-          <Clarao a={a} t={luz} dur={0.5} />
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.caiu + 0.4], 16, 0.35),
-    hud: () => <H>{ET("CAIU COM O ROSTO NO CHÃO", M.chao - 0.4, 960, 230, 66, -2, COR.verm)}<Carimbo texto="DN 10:9" de={q(M.caiu + 0.3)} /></H>,
-  },
-  // 6 · "Porque os anjos da Bíblia não se parecem com o bebê gordinho de asinha dos quadros. Esquece essa imagem."
-  {
-    de: T.H3 - 0.1, cam: (a) => a < M.esquece ? camEntre(a, T.H3, M.quadros, [1.0, 960, 520], [1.18, 960, 470]) : camEntre(a, M.esquece, M.esquece + 0.25, [1.18, 960, 470], [1.0, 960, 540], Easing.out(Easing.cubic)),
-    cena: (a) => {
-      const cai = M.esquece + 0.25;
-      const y = a < cai ? 460 : ir(a, cai, cai + 0.35, 460, 900, Easing.in(Easing.quad));
-      const rot = a < cai ? 0 : ir(a, cai, cai + 0.35, 0, 16, Easing.in(Easing.quad));
-      return (
-        <>
-          <F n="galeria" />
-          <S_>
-            <Em x={960} y={y} rot={rot} s={0.62}><QuadroAnjinho a={a} racha={k01(a, cai + 0.35, cai + 0.4)} /></Em>
-            <Impacto a={a} de={cai + 0.35} x={960} y={900} r={200} />
-            <Ov a={a} x={1420} y={1000} s={1.0} expr={a > M.esquece ? "sem-graca" : "doce"} olho={[-16, -12]} maoE={[-70, -140]} maoD={[80, -140]} />
-          </S_>
-          <S_ tinta={false}>{a > M.esquece - 0.05 && a < cai + 0.1 && <XErrado cx={960} cy={460} tam={520} de={q(M.esquece)} />}</S_>
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.esquece + 0.6], 20, 0.4),
-    hud: () => <H>{ET("O QUE A GENTE IMAGINA", T.H3 + 0.3, 960, 140, 62, -2)}{ET("BEBÊ DE ASINHA?", M.bebe, 520, 640, 64, 4, COR.verm)}</H>,
-  },
-  // 7 · "A Bíblia descreve cinco. E o quinto é o mais perigoso, justamente porque é o mais bonito."
-  {
-    de: T.H4 - 0.1, cam: (a) => a < M.quinto ? push(1.0, 1.04)(a, T.H4, M.quinto) : camEntre(a, M.quinto, M.perigoso + 0.4, [1.04, 960, 540], [1.55, 1500, 520], Easing.inOut(Easing.cubic)),
+    de: T.H6 - 0.1, cam: (a) => a < M.quinto ? push(1.0, 1.04)(a, T.H6, M.quinto) : camEntre(a, M.quinto, M.perigoso + 0.4, [1.04, 960, 540], [1.55, 1500, 520], Easing.inOut(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="breu" />
         <S_>
           {[0, 1, 2, 3, 4].map((i) => (
-            <PopIn key={i} a={a} t={M.cinco - 0.6 + i * 0.14} x={420 + i * 270} y={500} rot={[-4, 3, -2, 4, -3][i]}>
+            <PopIn key={i} a={a} t={M.cinco - 0.3 + i * 0.12} x={420 + i * 270} y={500} rot={[-4, 3, -2, 4, -3][i]}>
               <CartaSer n={i + 1} dourada={i === 4 && a > M.quinto} a={a} />
             </PopIn>
           ))}
-          {a > M.bonito && <Brilhos a={a} pts={[[1420, 340, 26], [1590, 400, 22], [1500, 280, 30], [1620, 600, 20]]} />}
+          {a > M.bonito - 0.05 && <Brilhos a={a} pts={[[1420, 340, 26], [1590, 400, 22], [1500, 280, 30], [1620, 600, 20]]} />}
         </S_>
       </>
     ),
-    tremor: (a) => tremor(a, [M.perigoso], 10, 0.3),
-    hud: () => <H>{ET("A BÍBLIA DESCREVE 5", M.cinco - 0.3, 960, 170, 70, -2)}{ET("O 5º É O MAIS PERIGOSO", M.perigoso, 1240, 860, 62, 2, COR.verm)}</H>,
+    tremor: (a) => tremor(a, [M.perigoso], 12, 0.3),
+    hud: () => <H>{ET("SÃO 5", M.cinco - 0.2, 960, 170, 84, -2)}{ET("O 5º É O MAIS PERIGOSO", M.perigoso, 1240, 860, 62, 2, COR.verm)}</H>,
   },
-
   // ================================================================ ITEM 1 · SERAFINS
   // 8 · "Um: os serafins." — virada; o serafim aparece no templo
   {

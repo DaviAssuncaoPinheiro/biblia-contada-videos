@@ -19,14 +19,16 @@ Pesquisa do tema: `claude/pesquisa-temas-ep9.md` ("A verdadeira aparência dos a
 
 ## 3. Roteiro (narração + tela)
 
-### Gancho (0:00–0:25)
+### Gancho (0:00–0:23) — 6 cortes, choque visual no 1º quadro
 
 | Bloco | Narração | Tela |
 |---|---|---|
-| H1 | Na Bíblia, quando um anjo aparece, muitas vezes a primeira coisa que ele fala é: não tenha medo. Por quê? | **Quadro 0:** ovelha GRANDE, central, de frente, iluminada de cima por um clarão; a lã arrepia. Atrás dela, uma sombra de 6 asas se abre na parede. No "não tenha medo", o texto bate com tremor. No "Por quê?", ponto de interrogação vermelho. |
-| H2 | Os pastores de Belém ficaram apavorados. Zacarias se assustou. Daniel caiu com o rosto no chão. | 3 cortes secos (~1,5 s cada), cada um com clarão: pastores caindo para trás no campo à noite ("LC 2:9"); Zacarias derruba o incensário no templo ("LC 1:12"); Daniel cai à beira do rio ("DN 10:9"). |
-| H3 | Porque os anjos da Bíblia não se parecem com o bebê gordinho de asinha dos quadros. Esquece essa imagem. | Moldura dourada com o anjinho bochechudo tocando harpa numa nuvem. No "Esquece", X vermelho + a moldura cai e quebra. |
-| H4 | A Bíblia descreve cinco. E o quinto é o mais perigoso, justamente porque é o mais bonito. | Fundo escuro; 5 cartas-silhueta viradas para baixo. A 5ª brilha bonita, dourada, mas a sombra dela treme. HUD entra com 5 bolinhas. |
+| H1 | Uma roda gigante, cheia de olhos. | **Quadro 0:** roda cor de berilo enchendo a tela, girando; clarão + tremor. No "cheia de olhos", todos os olhos abrem de uma vez e olham para a câmera. "EZ 1:18" |
+| H2 | Um ser de seis asas, cobrindo o rosto. | Corte com clarão: serafim gigante na nuvem de fogo; etiqueta "6 ASAS"; as asas de cima fecham sobre o rosto. "IS 6:2" |
+| H3 | Quatro rostos: homem, leão, boi e águia. | Querubim em close; um rosto estoura a cada palavra, com etiqueta. "EZ 1:10" |
+| H4 | Não é filme. Tá na Bíblia. | Rolo de filme com os 3 seres correndo; X vermelho no "filme". No "Tá na Bíblia", a Bíblia aberta bate na tela com impacto. |
+| H5 | Por isso tantos anjos chegam dizendo: não tenha medo. | 3 quadros lado a lado (pastores "LC 2:9", Zacarias "LC 1:12", Daniel "DN 10:9"), um clarão e uma queda por palavra. No "não tenha medo", a ovelha sob a luz e o carimbo grande. |
+| H6 | São cinco. E o quinto é o mais perigoso, porque é bonito. | 5 cartas viradas; a 5ª fica dourada e brilha; câmera vai até ela. |
 
 ### Item 1: serafins (0:25–1:05)
 
@@ -91,7 +93,7 @@ Idêntica ao ep. 8 (texto, voz, música, efeitos e planos): congela o último qu
 
 | Bloco | Narração | Tela |
 |---|---|---|
-| F1 | E os pastores apavorados do começo? O anjo disse: | Callback: o mesmo campo à noite do H2; os pastores ainda no chão. |
+| F1 | E os pastores de Belém? Quando o anjo apareceu, eles ficaram apavorados. E o anjo disse: | Callback: o campo à noite com os pastores do quadro do gancho, caídos de medo. "LC 2:9" |
 | D3 | Não temais. Eu vos trago boa notícia de grande alegria. Hoje vos nasceu o Salvador. | O céu se abre em luz dourada; os pastores levantam o rosto; ao longe, a luz da manjedoura em Belém. "LC 2:10-11" |
 | F2 | Qual desses cinco você não sabia que tava na Bíblia? Comenta o número. E manda esse vídeo pra quem ainda acha que anjo é bebê de asinha. | Lista 1–5 com ícones e "COMENTA O NÚMERO"; depois o quadro do anjinho com "MANDA PRA QUEM ACHA QUE ANJO É ASSIM" + avião de papel. |
 | F3 | E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada. | **EU QUERO** pequeno + "Segue o Bíblia Contada"; 3,6 s de silêncio final. |

@@ -25,18 +25,17 @@ const A = M1_, B = M2_, C = M3_, D = M4_;
 
 export const APOIO9 = montaApoio([
   // gancho
-  { t: 0, txt: "QUANDO UM *ANJO* APARECE…" },
-  { t: A.primeira - 0.2, txt: "A 1ª COISA QUE ELE FALA:" },
+  { t: 0, txt: "UMA RODA *CHEIA DE OLHOS*" },
+  { t: T.H2, txt: "UM SER DE *6 ASAS*" },
+  { t: A.cobrindo - 0.1, txt: "COBRINDO O *ROSTO*" },
+  { t: T.H3, txt: "*4 ROSTOS*" },
+  { t: A.homemH - 0.1, txt: "HOMEM, LEÃO, BOI E *ÁGUIA*" },
+  { t: T.H4, txt: "NÃO É FILME. *TÁ NA BÍBLIA*" },
+  { t: T.H5, txt: "POR ISSO OS ANJOS DIZEM:" },
   { t: A.nao, txt: "*NÃO TENHA MEDO*" },
-  { t: A.por - 0.1, txt: "POR *QUÊ*?" },
-  { t: T.H2, txt: "OS PASTORES: *APAVORADOS*" },
-  { t: A.zacarias - 0.1, txt: "ZACARIAS: *SE ASSUSTOU*" },
-  { t: A.daniel - 0.1, txt: "DANIEL: *CAIU NO CHÃO*" },
-  { t: T.H3, txt: "ANJO NÃO É *BEBÊ DE ASINHA*" },
-  { t: A.esquece - 0.1, txt: "*ESQUECE* ESSA IMAGEM" },
-  { t: T.H4, txt: "A BÍBLIA DESCREVE *5*" },
+  { t: T.H6, txt: "SÃO *5*" },
   { t: A.quinto - 0.2, txt: "O 5º É O MAIS *PERIGOSO*…" },
-  { t: A.bonito - 1.3, txt: "…PORQUE É O MAIS *BONITO*" },
+  { t: A.porque - 0.1, txt: "…PORQUE É *BONITO*" },
   // item 1
   { t: T.I1a, txt: "1: OS *SERAFINS*" },
   { t: T.I1b, txt: "ISAÍAS VIU UM *TRONO ALTO*" },
@@ -113,7 +112,8 @@ export const APOIO9 = montaApoio([
   { t: T.I5e, txt: "NÃO É O *BRILHO*" },
   { t: D.concorda - 0.3, txt: "É SE CONCORDA COM A *PALAVRA*" },
   // final
-  { t: T.F1, txt: "E OS *PASTORES* DO COMEÇO?" },
+  { t: T.F1, txt: "E OS *PASTORES* DE BELÉM?" },
+  { t: D.apavorados - 0.6, txt: "FICARAM *APAVORADOS*" },
   { t: T.D3, txt: "“*NÃO TEMAIS*”" },
   { t: D.boa - 0.1, txt: "BOA NOTÍCIA DE *GRANDE ALEGRIA*" },
   { t: D.hoje - 0.1, txt: "HOJE NASCEU O *SALVADOR*" },
