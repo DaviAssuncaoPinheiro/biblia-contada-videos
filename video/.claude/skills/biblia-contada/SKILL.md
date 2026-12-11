@@ -61,6 +61,14 @@ ffmpeg -f concat -safe 0 -i lista.txt -i episodios/NN-slug/audio/mix.wav -map 0:
 ```
 - Conferir: número de quadros = duração×30, áudio até o fim (usar `apad` + `-shortest`), 8–10 quadros espalhados.
 - Capa 16:9 e 9:16 (título curto em Londrina + subtítulo à mão + ovelha + elemento do tema), em `video/entrega/capa_NN-slug.jpg`.
-- `video/entrega/titulo_NN-slug.txt`: título + legenda curta com pergunta + hashtags.
+- `video/entrega/titulo_NN-slug.txt`: título + descrição com capítulos + comentário fixado + **legenda curta e direta** (preferência do dono do canal), sempre neste formato, sem mais nada:
+  ```
+  Comenta EU QUERO e eu te mando o link da Bíblia inteira explicada 👇
+
+  Manda esse vídeo pra quem <frase ligada ao tema do episódio>.
+
+  #biblia #<tema> #fé #jesus #cristao
+  ```
 - Só fazer corte vertical se pedirem.
-- Commit + push no branch de trabalho.
+- Commit + push no branch de trabalho **e também na `main` do remoto** (`git push origin HEAD:main`, avanço rápido) a cada vídeo entregue, por pedido do dono do canal.
+- Enviar ao usuário: `_envio.mp4` (crf 19), as 2 capas e o `titulo_*.txt`.
