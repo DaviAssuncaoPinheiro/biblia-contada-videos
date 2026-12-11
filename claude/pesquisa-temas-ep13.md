@@ -1,73 +1,83 @@
-# Tema do ep. 13 (11/12/2026)
+# Tema do ep. 13 (11/12/2026), versão 2: emocional
 
-Base: views do perfil no Reels (print de 11/12/2026), roteiros e `playbook-viral-biblia.md`.
+Base: views do perfil (print de 11/12/2026) e a narração completa de cada episódio (`roteiro.json`).
+A versão 1, "Isso não tá na Bíblia", foi descartada: é curiosidade, não emoção.
 
-## 1. Ranking do perfil
+## 1. O que cada vídeo fez a pessoa sentir
 
-| # | Vídeo (capa) | Views | Tem "NÃO" no título? | Tipo de gancho |
+| Views | Vídeo | Emoção central | Frase que pega | Pedido de compartilhar |
 |---|---|---|---|---|
-| 1 | DEUS NÃO OUVE | 2,9 mi | sim | medo + pessoal ("a sua oração") |
-| 2 | O CÉU NÃO É NUVEM | 1,4 mi | sim | quebra de crença |
-| 3 | O DIABO NÃO PODE | 1,3 mi | sim | limite + proteção |
-| 4 | DEUS NÃO PODE (fazer com você) | 1 mi | sim | limite + pessoal |
-| 5 | JUÍZO FINAL | 444 mil | não | medo, sem "você" |
-| 6 | DEUS ODEIA | 156 mil | não | lista de pecado |
-| 7 | MIGUEL VS DIABO | 145 mil | não | batalha / narrativa |
-| 8 | DEPOIS DA MORTE | 131 mil | não (só no subtítulo) | mistério |
-| 9 | JESUS BRAVO | 19,6 mil | não | narrativa (postado hoje, ainda em distribuição) |
+| **2,9 mi** | Deus NÃO ouve | **medo de estar cortado de Deus** e **culpa** (pecado guardado, mágoa) → alívio ("ouve coração quebrado") | "Pecado escondido trava a oração. Pecado confessado, Deus perdoa." | "pra quem precisa ouvir a primeira. **Você sabe quem é.**" (recado indireto) |
+| **1,4 mi** | O céu NÃO é nuvem | **saudade / luto** → esperança de reencontro | "quem é a primeira pessoa que você quer abraçar lá?" | "alguém que perdeu uma pessoa esse ano" |
+| **1,3 mi** | O diabo NÃO pode | **culpa e acusação** ("Deus cansou de você") → "nenhuma condenação" | "Você de novo? Depois de tudo que você fez?" | "alguém que vive se sentindo culpado" |
+| **1 mi** | Deus NÃO pode | **medo de ser esquecido / rejeitado** → "teus pecados no fundo do mar" | "Ele decidiu nunca mais usar isso contra você." | "alguém que acha que Deus esqueceu dele" |
+| 444 mil | Juízo Final | medo coletivo, impessoal | "tudo que você falou em segredo" | "alguém que você quer ver do lado direito" |
+| 156 mil | Deus ODEIA | dedo apontado (sermão), sem alívio até o fim | "pelo menos uma você fez essa semana" | "quem precisa ouvir a sétima" |
+| 145 mil | Miguel vs diabo | espetáculo / batalha | — | "alguém no meio de uma batalha" |
+| 131 mil | Depois da morte | luto pesado, sem quebra de crença no título | "Eu vou até ele. Mas ele não volta pra mim." | "alguém com saudade" |
+| 19,6 mil | Jesus BRAVO | (postado hoje) | — | — |
 
-## 2. Padrão
+## 2. O padrão emocional
 
-- **4 de 4 vídeos acima de 1 mi têm "NÃO" no título grande. Nenhum dos 5 abaixo de 500 mil tem.**
-- Fórmula vencedora: **[sujeito forte] + NÃO + [verbo]** + número no subtítulo + algo que o espectador acreditava e está errado, ou que afeta ele.
-- Os que caíram contam uma história (Miguel, Jesus bravo) ou listam pecado (Deus odeia) sem quebrar uma crença.
+1. **Os 4 vídeos acima de 1 mi mexem na relação da pessoa com Deus.** As perguntas por trás deles são: "Deus me ouve?", "Deus me esqueceu?", "O diabo pode me pegar?", "Vou ver quem eu perdi?".
+2. **3 dos 4 resolvem CULPA no clímax:**
+   - pecado confessado (Deus não ouve);
+   - roupa suja trocada / "nenhuma condenação" (Diabo não pode);
+   - pecados no fundo do mar (Deus não pode).
 
-## 3. Escolha: ISSO NÃO TÁ NA BÍBLIA
+   **Culpa → perdão é o gatilho mais forte do perfil.**
+3. **Ameaça no gancho, abraço no final.** Começa com "NÃO" (medo) e termina com alívio. "Deus odeia" fez o contrário: acusou o tempo todo e só aliviou no fim. Caiu.
+4. **Compartilhar como recado indireto.** "Você sabe quem é" ou "alguém que acha que…" faz a pessoa mandar o vídeo para quem ela quer atingir ou consolar.
+5. **Personagens reais com falha real** (Jonas fugiu, José esquecido, Davi calado, Pedro peneirado). Narrativa de batalha (Miguel) não gera identificação.
 
-**Capa:** "ISSO **NÃO TÁ** NA BÍBLIA" ("NÃO TÁ" em vermelho). Subtítulo à mão: "5 coisas que você jura que tá". Ovelha de frente segurando uma maçã com um carimbo vermelho "X". Selo "GN 3:6".
-**HUD:** "5 coisas que não tão na Bíblia", 5 bolinhas.
+## 3. Escolha: O QUE DEUS NÃO PERDOA
 
-Por que este tema:
-- Usa a fórmula dos 4 virais: "NÃO" no título e quebra de crença, o mesmo gatilho de "O céu não é nuvem" (1,4 mi).
-- É pessoal: "você jura que tá". Quem assiste foi enganado, e isso gera comentário de discussão e compartilhamento para corrigir alguém.
-- Não repete nenhum dos 12 episódios.
-- Tudo é conferível no texto e funciona para qualquer denominação.
+Fórmula completa: **NÃO** no título + ameaça pessoal ("e se for o meu?") + culpa → perdão + recado indireto.
+É a pergunta que mais pesa em quem já errou feio: **"o que eu fiz tem perdão?"**
 
-### Gancho (0:00–0:25)
-- 0,0 s: ovelha de frente + tese no topo. Narração: **"A maçã não tá na Bíblia."**
-- Carimbo "NÃO TÁ" em cerca de 2 s. Batida do **"Esquece."**
-- Loop aberto: **"E a 5ª você já postou achando que era versículo."**
-- No máximo 3 a 9 efeitos no gancho, como nos vencedores.
+**Capa:** "O QUE DEUS **NÃO PERDOA**" ("NÃO PERDOA" em vermelho). Subtítulo à mão: "segundo Jesus". Ovelha de frente, de cabeça baixa, segurando um papel de dívida enorme. Selo "MC 3:29".
+**HUD:** "o que Deus não perdoa", 5 bolinhas (4 + 1).
 
-### Os 5 itens
-| # | Crença | O texto diz | Referência |
-|---|---|---|---|
-| 1 | Eva comeu uma maçã | "fruto". A espécie não é dita. | Gn 3:6 |
-| 2 | Adão estava longe quando Eva comeu | "deu também a seu marido, **que estava com ela**". Ele estava do lado. | Gn 3:6 (NVI) |
-| 3 | 3 reis magos na manjedoura | São "magos", não reis, e o número não é dito (3 é o número de presentes). Eles encontram o menino numa **casa**, e Herodes mata os de até 2 anos. | Mt 2:1, 2:11, 2:16 |
-| 4 | O diabo é vermelho, tem chifre, tridente e manda no inferno | Ele se disfarça de anjo de luz. O fogo foi preparado **para** ele, como castigo, e não para ele reinar. | 2Co 11:14; Mt 25:41; Ap 20:10 |
-| 5 | "Deus ajuda quem se ajuda" | Não está na Bíblia. O texto diz o contrário: Cristo morreu por nós "quando ainda éramos fracos". | Rm 5:6; 2Co 12:9 |
+### Gancho (0:00–0:28)
+- **H1:** "Tem pecado que Deus não perdoa? Tem. Um. Foi Jesus que disse: Marcos três, vinte e nove."
+- **H2:** "Você acha que o que você fez é pesado demais pra Deus. Esquece."
+- **H3:** "Separei quatro pessoas da Bíblia que fizeram coisa pior do que você imagina. E foram perdoadas."
+- **H4:** "E no final, o único que não tem perdão. E por que, se você tem medo de ter cometido… você provavelmente não cometeu."
 
-- **Pausa EU QUERO** depois do item 2, igual ao ep. 8 (`tools/cola_pausa.py` + `src/estilo/pausaEuQuero.tsx`).
-- **Final com esperança:** "Deus não ajuda quem se ajuda. Ele ajuda quem não consegue" (2Co 12:9). Aviãozinho de "manda pra quem posta isso", seguido de EU QUERO e Segue.
+### Os 4 "imperdoáveis" que Deus perdoou
+| # | O que fez | O perdão | Referência | Imagem forte |
+|---|---|---|---|---|
+| 1 | **Traiu e mandou matar.** Davi dormiu com a mulher de outro e mandou matar o marido. | "O Senhor perdoou o teu pecado." | 2Sm 11; 12:13; Sl 51:10 | coroa no chão; Davi chorando no salmo |
+| — | **Pausa EU QUERO** (igual ao ep. 8) | | | |
+| 2 | **Negou Jesus 3 vezes**, o melhor amigo, na noite em que ele mais precisou. | Jesus olha pra ele. Depois, na praia, pergunta 3 vezes: "Você me ama?" Uma pergunta para cada negação. | Lc 22:61-62; Jo 21:15-17 | galo cantando; olhar; fogueira na praia |
+| 3 | **Perseguiu e prendeu cristãos** e aprovou a morte de Estêvão. | "Eu sou o pior dos pecadores, mas alcancei misericórdia… para servir de exemplo." | At 8:1-3; 1Tm 1:13-16 | Saulo segurando as capas; luz na estrada |
+| 4 | **O pior rei de Judá.** Manassés queimou os próprios filhos em sacrifício e encheu Jerusalém de sangue inocente. | Preso, ele se humilhou e orou. "E Deus ouviu a sua súplica e o trouxe de volta." | 2Cr 33:6, 2Rs 21:16; 2Cr 33:12-13 | rei acorrentado → coroa devolvida |
 
-### Cuidados
-- Jonas e a baleia fica de fora: a ARC traz "baleia" em Mt 12:40.
-- Maria Madalena prostituta fica de fora: é sensível entre denominações.
-- No item 2, citar a NVI. A ARA não traz "que estava com ela".
+- **M1 (depois do item 2):** "Se Deus já te perguntou 'você me ama?' depois de você cair, escreve aqui: perdoado."
+- **Rodada final (item 5): o único sem perdão.**
+  - Mc 3:22, 28-30: os líderes viam Jesus libertar gente e diziam que era obra do diabo.
+  - Não foi um pecado num momento de fraqueza. Foi olhar para Deus agindo, chamar de demônio e fechar o coração de vez.
+  - Explicação pastoral comum, dita como tal: "Quem fechou o coração assim não sente medo nenhum. Se você tá com medo de ter cometido, é porque Deus ainda tá falando com você."
+
+### Final (abraço)
+- Is 1:18: "Ainda que os seus pecados sejam como escarlate, ficarão brancos como a neve."
+- 1Jo 1:9: "Se confessarmos, ele é fiel e justo para perdoar."
+- Volta ao papel de dívida da capa: ele é rasgado e pregado na cruz (Cl 2:14, mesma imagem do ep. 7).
+- **F:** "Manda esse vídeo pra quem acha que o que fez não tem perdão. Você sabe quem é."
+- EU QUERO e Segue, iguais ao ep. 8.
+
+### Cuidados (neutralidade)
+- Não dizer que Deus "perdoa tudo sem arrependimento": todos os exemplos mostram o arrependimento.
+- O item 5 cita o texto e o contexto (Mc 3:30, "porque diziam: está possesso"). A frase "se tem medo, não cometeu" vai como explicação pastoral, não como versículo.
+- Mt 6:15 (quem não perdoa) fica de fora: já foi o item 4 do ep. 10.
 
 ### Legenda
 ```
 Comenta EU QUERO e eu te mando o link da Bíblia inteira explicada 👇
-Manda esse vídeo pra quem jura que a maçã tá na Bíblia.
-#biblia #curiosidades #fé #jesus #cristao
+Manda esse vídeo pra quem acha que o que fez não tem perdão.
+#biblia #perdão #fé #jesus #cristao
 ```
 
-## 4. Reserva para o ep. 14: DEUS NÃO ESQUECE
-
-4 coisas que Deus nunca esquece e 1 que Ele faz questão de esquecer.
-- Is 49:15: você.
-- Sl 56:8: suas lágrimas.
-- Hb 6:10: o que você fez.
-- Ml 3:16: o livro de memórias.
-- A virada: Is 43:25 / Hb 8:12, os seus pecados.
+## 4. Reservas com o mesmo gatilho emocional
+1. **DEUS NÃO DESISTE:** 4 pessoas que fugiram ou caíram e Deus foi buscar (Elias debaixo do zimbro, Agar no deserto, o pródigo, Tomé). Emoção: abandono.
+2. **QUANDO DEUS NÃO RESPONDE:** o silêncio de Deus (Jó, Habacuque, Lázaro "esperou dois dias", Ana). Emoção: espera e dúvida. É a continuação natural do ep. 10, de 2,9 mi.
