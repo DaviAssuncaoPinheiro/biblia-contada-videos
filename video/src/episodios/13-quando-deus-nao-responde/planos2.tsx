@@ -15,14 +15,14 @@ import { AlmaDerramada, ANA, BalaoMudo, ChifreAzeite, DAVI_MENINO, ELI, Jarra, P
 import { fala, T, palavra as w } from "./tempos";
 
 export const M2_ = {
-  anos: w("I2a", "anos"),
+  anos: w("I2a", "esquecimento"),
   ana: w("I2b", "Ana"), filho: w("I2b", "filho"), ano: w("I2b", "Ano"), apos: w("I2b", "após"), ano2: w("I2b", "ano"), nada: w("I2b", "nada"),
   outra: w("I2c", "outra"), cheia: w("I2c", "cheia"), filhos: w("I2c", "filhos"), humilhava: w("I2c", "humilhava"), chorar: w("I2c", "chorar"), comer: w("I2c", "comer"),
   templo: w("I2d", "templo"), orou: w("I2d", "orou"), estranho: w("I2d", "estranho"), labios: w("I2d", "lábios"), mexiam: w("I2d", "mexiam"), voz: w("I2d", "voz"), saia: w("I2d", "saía"),
   sacerdote: w("I2e", "sacerdote"), bebada: w("I2e", "bêbada"), disse: w("I2e", "disse"),
   naoA: w("AN1", "Não"), derramando: w("AN1", "derramando"), alma: w("AN1", "alma"), diante: w("AN1", "diante"), senhorA: w("AN1", "Senhor", 2),
   foi: w("I2f", "foi"), comeu: w("I2f", "comeu"), rosto: w("I2f", "rosto"), triste: w("I2f", "triste"), antes: w("I2f", "Antes"), resposta: w("I2f", "resposta"),
-  respostaG: w("I2g", "resposta"), veio: w("I2g", "veio"), samuel: w("I2g", "Samuel"), porque: w("I2g", "Porque"), pedi: w("I2g", "pedi"),
+  lembrou: w("I2g", "lembrou"), nasceu: w("I2g", "Nasceu"), samuel: w("I2g", "Samuel"), porque: w("I2g", "Porque"), pedi: w("I2g", "pedi"),
   pediu: w("I2h", "pediu"), filhoH: w("I2h", "filho"), deus: w("I2h", "Deus"), preparando: w("I2h", "preparando"), profeta: w("I2h", "profeta"), ungir: w("I2h", "ungir"), rei: w("I2h", "rei"), davi: w("I2h", "Davi"),
   vezes: w("I2i", "vezes"), silencio: w("I2i", "silêncio"), maior: w("I2i", "maior"), pedido: w("I2i", "pedido"),
   ora: w("M1", "ora"), anosM: w("M1", "anos"), escreve: w("M1", "escreve"), ainda: w("M1", "ainda"), espero: w("M1", "espero"), fica: w("M1", "fica"), quarta: w("M1", "quarta"), forte: w("M1", "forte"),
@@ -52,7 +52,7 @@ export const cenaAna = (a: number, o: { conta0?: number; triste?: boolean } = {}
 };
 
 export const PLANOS2: Plano[] = [
-  // 25 · "Dois: o silêncio de anos." — selo 2 sobre a casa; a folhinha conta rápido
+  // 25 · "Dois: o silêncio de Deus não é esquecimento." — selo 2 sobre a casa; a folhinha conta rápido
   {
     de: T.I2a - 0.12, virada: true, cam: push(1.0, 1.06, 960, 540),
     cena: (a) => (
@@ -167,18 +167,18 @@ export const PLANOS2: Plano[] = [
       );
     },
   },
-  // 32 · "E a resposta veio: Samuel. Porque do Senhor eu o pedi." — o bebê no colo; selo 1SM 1:20
+  // 32 · "E o Senhor se lembrou dela. Nasceu Samuel. Porque do Senhor eu o pedi." — o bebê no colo; selo 1SM 1:20
   {
     de: T.I2g - 0.12, cam: (a) => camEntre(a, T.I2g, M.pedi + 0.6, [1.0, 960, 560], [1.1, 900, 520]),
     cena: (a) => {
-      const chega = mola(a, M.veio);
+      const chega = mola(a, M.nasceu);
       return (
         <>
           <F n="ep8/amanhecer" />
           <S_>
-            <Brilho cx={900} cy={600} rx={420 + 200 * chega} ry={460} cor="#fff1c4" op={0.75 * chega} />
+            <Brilho cx={900} cy={600} rx={420 + 200 * chega} ry={460} cor="#fff1c4" op={0.75 * Math.max(chega, k01(a, M.lembrou, M.lembrou + 0.5))} />
             <Ps id="ana32" a={a} x={900} y={1080} s={1.6} {...ANA} expr={a > M.samuel ? "choro-alegre" : "sorriso"} olho={[14, 10]} maoE={[-30, -170]} maoD={[70, -170]}
-              frente={a > M.veio - 0.1 ? <g transform={`translate(10 -128) scale(${0.62 * chega})`}><Bebe ri={a > M.samuel} /></g> : undefined} />
+              frente={a > M.nasceu - 0.1 ? <g transform={`translate(10 -128) scale(${0.62 * chega})`}><Bebe ri={a > M.samuel} /></g> : undefined} />
             <PopIn a={a} t={M.samuel} x={1340} y={340} s={1} rot={-4}>
               <g><path d="M-190 -60 L190 -66 L196 56 L-194 62 Z" fill="#fbf8f1" stroke={COR.tinta} strokeWidth={6} /><text x={0} y={30} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={84} fill={COR.verm}>SAMUEL</text></g>
             </PopIn>
@@ -270,5 +270,5 @@ export const PLANOS2: Plano[] = [
   },
 ];
 void M.ana; void M.filho; void M.apos; void M.ano2; void M.outra; void M.templo; void M.mexiam; void M.sacerdote; void M.disse; void M.naoA; void M.alma; void M.diante;
-void M.foi; void M.respostaG; void M.porque; void M.pediu; void M.filhoH; void M.preparando; void M.vezes; void M.ora; void M.anosM; void M.espero; void M.forte;
+void M.foi; void M.porque; void M.pediu; void M.filhoH; void M.preparando; void M.vezes; void M.ora; void M.anosM; void M.espero; void M.forte;
 void CarimboGrande; void q; void ET; void H;

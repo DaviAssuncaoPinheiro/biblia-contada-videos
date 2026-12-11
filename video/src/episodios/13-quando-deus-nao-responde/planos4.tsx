@@ -10,13 +10,13 @@ import { Celular } from "../05-o-que-o-diabo-nao-pode/elenco";
 import { k01, pk, PopIn, Silhueta } from "../07-juizo-final/fx";
 import { Aviao, BalaoComentario, Navegador } from "../08-o-que-deus-nao-pode/elenco";
 import { Bilhete } from "../10-oracao-que-deus-nao-ouve/elenco";
-import { Escuro, F, Gloria, Ov, ORA_O, Plano, Ps, push, S_ } from "./comum";
+import { Escuro, F, Gloria, Ov, Plano, Ps, push, S_ } from "./comum";
 import { ANA, DiaSemana, HABACUQUE, LAZARO, Moldura } from "./elenco";
 import { T, palavra as w } from "./tempos";
 
 export const M4_ = {
   lazaro: w("F1", "Lázaro"), ana: w("F1", "Ana"), habacuque: w("F1", "Habacuque"), deus: w("F1", "Deus"), calado: w("F1", "calado"), mas: w("F1", "Mas"), nunca: w("F1", "nunca"), ausente: w("F1", "ausente"),
-  talvez: w("F2", "Talvez"), sabado: w("F2", "sábado"), silencio: w("F2", "silêncio"), ausencia: w("F2", "ausência"), domingo: w("F2", "domingo"), chegando: w("F2", "chegando"),
+  lembra: w("F2", "Lembra"), bilhete: w("F2", "bilhete"), talvez: w("F2", "Talvez"), sabado: w("F2", "sábado"), silencio: w("F2", "silêncio"), ausencia: w("F2", "ausência"), domingo: w("F2", "domingo"), chegando: w("F2", "chegando"),
   manda: w("F3", "Manda"), orando: w("F3", "orando"), anos: w("F3", "anos"), resposta: w("F3", "resposta"), sabe: w("F3", "sabe"), quem: w("F3", "quem", 2),
   quero: w("F4", "quero"), direct: w("F4", "direct"), segue: w("F4", "Segue"),
 };
@@ -51,7 +51,7 @@ export const PLANOS4: Plano[] = [
       );
     },
   },
-  // 55 · "Talvez você esteja no sábado agora. O silêncio de Deus não é ausência. É domingo chegando." — a ovelha à noite; a folhinha vira DOMINGO; o sol entra
+  // 55 · "Lembra do bilhete sem resposta? Talvez você esteja no sábado agora. O silêncio de Deus não é ausência. É domingo chegando." — a ovelha à noite com o bilhete; a folhinha vira DOMINGO; o sol entra e o bilhete fica dourado
   {
     de: T.F2 - 0.12, cam: (a) => camEntre(a, T.F2, M.chegando + 0.8, [1.08, 860, 600], [1.0, 960, 540]),
     cena: (a) => {
@@ -65,7 +65,8 @@ export const PLANOS4: Plano[] = [
             <Escuro k={0.45 * (1 - sol)} cor="#1d2240" />
             {sol > 0 && <Brilho cx={1500} cy={360} rx={700 * sol} ry={600 * sol} cor="#ffe6a8" op={0.75 * sol} />}
             {sol > 0 && <g transform={`rotate(${a * 4} 1500 360)`} opacity={sol}><Raios cx={1500} cy={360} de={0} ate={360} n={36} r0={160} r1={900} op={0.3} achata={1} seed={13} /></g>}
-            <Ov a={a} x={720} y={1070} s={1.5} expr={sol > 0.4 ? "doce" : "triste"} olho={sol > 0.4 ? [16, -18] : [0, 12]} {...(sol > 0.4 ? { maoE: [-70, -140] as [number, number], maoD: [90, -160] as [number, number] } : ORA_O)} />
+            <Ov a={a} x={720} y={1070} s={1.5} expr={sol > 0.4 ? "doce" : "triste"} olho={sol > 0.4 ? [16, -18] : [0, 12]} maoE={sol > 0.4 ? [-70, -140] : [-60, -130]} maoD={[80 + 60 * sol, -170 - 130 * sol]}
+              objD={<g transform={`translate(20 -30) scale(${0.75 + 0.35 * (1 - mola(a, M.bilhete - 0.1)) * k01(a, M.bilhete - 0.1, M.bilhete + 0.6)})`}><Bilhete s={0.75} rot={-8} dourado={sol > 0.5} brilho={sol} /></g>} />
             <Em x={1360} y={420} s={0.9} rot={4}>
               <g>
                 <g transform={`scale(${mola(a, M.sabado - 0.2)})`}><DiaSemana dia={dom ? "DOMINGO" : "SÁBADO"} cor={dom ? COR.ouro : "#4f5a7a"} brilho={dom ? sol : 0} /></g>

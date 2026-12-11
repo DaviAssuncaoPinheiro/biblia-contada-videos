@@ -19,7 +19,7 @@ import { AmeiasTorre, CHAO_Y, PEDRA_X, PEDRA_Y, TORRE_X, TORRE_Y } from "./cenas
 import { fala, T, palavra as w } from "./tempos";
 
 export const M3_ = {
-  gritar: w("I3a", "gritar"),
+  gritar: w("I3a", "perguntar"),
   livro: w("I3b", "livro"), comeca: w("I3b", "começa"), reclamacao: w("I3b", "reclamação"), profeta: w("I3b", "profeta"), habacuque: w("I3b", "Habacuque"), gritou: w("I3b", "gritou"),
   ate: w("HB1", "Até"), quando: w("HB1", "quando"), senhor: w("HB1", "Senhor"), clamar: w("HB1", "clamar"), tu: w("HB1", "tu"), ouvir: w("HB1", "ouvir"),
   apagou: w("I3c", "apagou"), pergunta: w("I3c", "pergunta"), biblia: w("I3c", "Bíblia"), pra: w("I3c", "Pra"), pode: w("I3c", "pode"), perguntar: w("I3c", "perguntar"),
@@ -57,7 +57,7 @@ const ceuEscuro = (a: number) => k01(a, M.ceu, M.escureceu + 0.9) * 0.62;
 
 export const PLANOS3: Plano[] = [
   // ================================================================ ITEM 3 · O SILÊNCIO QUE DÁ VONTADE DE GRITAR (Habacuque)
-  // 36 · "Três: o silêncio que dá vontade de gritar." — selo 3; a ovelha aperta os punhos
+  // 36 · "Três: o silêncio de Deus não te proíbe de perguntar." — selo 3; a ovelha aperta os punhos
   {
     de: T.I3a - 0.12, virada: true, cam: push(1.0, 1.06, 960, 540),
     cena: (a) => {

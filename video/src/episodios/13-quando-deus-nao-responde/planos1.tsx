@@ -2,7 +2,7 @@
 // Regras: uma ideia por tela, objeto principal grande e central, nada de etiqueta repetindo a faixa de apoio.
 import React from "react";
 import { Easing } from "remotion";
-import { COR, FONTE, XErrado } from "../../estilo/tintaPapel";
+import { COR, XErrado } from "../../estilo/tintaPapel";
 import { acao, amassa, arco, congela, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
 import { DISCIPULO, JESUS } from "../../estilo/personagens";
 import { Brilhos, camEntre, CarimboGrande, Em, IconeHospital, Impacto, ir, mola, passo, Poeira, q } from "../04-como-vai-ser-o-ceu/kit";
@@ -24,19 +24,18 @@ export const M1_ = {
   sempre: w("H1", "sempre"), responde: w("H1", "responde"), ora: w("H1", "ora"), nao: w("H1", "Não"), tem: w("H1", "Tem"), fica: w("H1", "fica"), silencio: w("H1", "silêncio"),
   de: w("H1", "De"), proposito: w("H1", "propósito"), escrito: w("H1", "escrito"), joao: w("H1", "João"), seis: w("H1", "seis"),
   voce2: w("H2", "Você"), imagina: w("H2", "imagina"), deus2: w("H2", "Deus"), calado: w("H2", "calado"), porque: w("H2", "porque"), naoOuviu: w("H2", "não"), ouviu: w("H2", "ouviu"), esquece: w("H2", "Esquece"),
-  quatro: w("H3", "quatro"), silencios: w("H3", "silêncios"), biblia: w("H3", "Bíblia"), pelo: w("H3", "pelo"), um: w("H3", "um"), voce3: w("H3", "você"), vivendo: w("H3", "vivendo"), agora: w("H3", "agora"),
-  quarto: w("H4", "quarto"), foi: w("H4", "foi"), proprio: w("H4", "próprio"), jesus4: w("H4", "Jesus"),
+  quatro: w("H3", "quatro"), silencios: w("H3", "silêncios"), biblia: w("H3", "Bíblia"), primeiro: w("H3", "primeiro"), alguem: w("H3", "alguém"), amava3: w("H3", "amava"),
+  guarda: w("H4", "Guarda"), bilhete: w("H4", "bilhete"), volta: w("H4", "volta"), final: w("H4", "final"), quarto: w("H4", "quarto"), foi: w("H4", "foi"), proprio: w("H4", "próprio"), jesus4: w("H4", "Jesus"),
   atraso: w("I1a", "atraso"),
-  marta: w("I1b", "Marta"), mandaram: w("I1b", "mandaram"), senhorB: w("I1b", "Senhor"), amas: w("I1b", "amas"), doente: w("I1b", "doente"),
-  amava: w("I1c", "amava"), tres: w("I1c", "três"), soube: w("I1c", "soube"), ficouC: w("I1c", "ficou"), doisC: w("I1c", "dois"), estava: w("I1c", "estava"),
+  avisaram: w("I1b", "Avisaram"), amas: w("I1b", "amas"), doente: w("I1b", "doente"), ficouC: w("I1b", "ficou"), doisC: w("I1b", "dois"), dias: w("I1b", "dias"),
   chegou: w("I1d", "chegou"), lazaro: w("I1d", "Lázaro"), tumulo: w("I1d", "túmulo"), quatroD: w("I1d", "quatro"), martaD: w("I1d", "Marta"), disse: w("I1d", "disse"),
   aqui: w("MA1", "aqui"), irmao: w("MA1", "irmão"), morrido: w("MA1", "morrido"),
   quantas: w("I1e", "Quantas"), isso: w("I1e", "isso"),
-  sermao: w("I1f", "sermão"), ai: w("I1f", "Aí"), versiculo: w("I1f", "versículo"), jesusF: w("I1f", "Jesus", 2), chorou: w("I1f", "chorou"),
+  jesusF: w("I1f", "Jesus"), chorou: w("I1f", "chorou"),
   sabia: w("I1g", "sabia"), fazer: w("I1g", "fazer"), chorouG: w("I1g", "chorou"), assim: w("I1g", "assim"),
   mandou: w("I1h", "mandou"), pedra: w("I1h", "pedra"), gritouH: w("I1h", "gritou"),
   lazaroJ: w("J1", "Lázaro"), vem: w("J1", "vem"), fora: w("J1", "fora"),
-  morto: w("I1i", "morto"), saiu: w("I1i", "saiu"), hora: w("I1i", "hora"), curar: w("I1i", "curar"), doenteI: w("I1i", "doente"), atrasado: w("I1i", "Atrasado"), ressuscitou: w("I1i", "ressuscitou"), mortoI: w("I1i", "morto", 2),
+  morto: w("I1i", "morto"), saiu: w("I1i", "saiu"),
   demora: w("I1j", "demora"), descaso: w("I1j", "descaso"), espaco: w("I1j", "espaço"), milagre: w("I1j", "milagre"), maior: w("I1j", "maior"),
 };
 const M = M1_;
@@ -221,7 +220,7 @@ export const PLANOS1: Plano[] = [
   },
   // 7 · "São quatro silêncios de Deus na Bíblia." — pergaminho; os 4 selos batem um atrás do outro
   {
-    de: T.H3 - 0.05, cam: push(1.0, 1.06, 960, 540),
+    de: T.H3 - 0.05, cam: push(1.0, 1.05, 960, 540),
     cena: (a) => (
       <>
         <F n="ep8/escrivaninha" />
@@ -229,30 +228,56 @@ export const PLANOS1: Plano[] = [
       </>
     ),
   },
-  // 8 · "E pelo menos um deles você tá vivendo agora." — a ovelha sozinha à noite, de frente, com o bilhete na mão; a câmera fecha no "você"
+  // 8 · "E o primeiro foi com alguém que Jesus amava." — o selo 1 vem pra frente; o retrato de Lázaro com o coração
   {
-    de: M.pelo - 0.12, cam: (a) => camEntre(a, M.voce3 - 0.1, M.voce3 + 0.15, [1.0, 960, 560], [1.3, 960, 500], Easing.out(Easing.cubic)),
+    de: M.primeiro - 0.15, cam: (a) => camEntre(a, M.primeiro - 0.1, M.alguem, [1.0, 960, 540], [1.5, 480, 580], Easing.inOut(Easing.cubic)),
+    cena: (a) => (
+      <>
+        <F n="ep8/escrivaninha" />
+        <S_><Pergaminho4 a={a} ts={[-9, -9, -9, -9]} titulo="OS 4 SILÊNCIOS DE DEUS" foco={0} brilha={a > M.primeiro ? [0] : []} /></S_>
+      </>
+    ),
+  },
+  {
+    de: M.alguem - 0.1, cam: push(1.0, 1.06, 960, 540),
+    cena: (a) => (
+      <>
+        <F n="ep7/vila" />
+        <S_>
+          <PopIn a={a} t={M.alguem} x={960} y={540} s={1.6} rot={-3}>
+            <g>
+              <Moldura id="r8" r={150}><Ps id="p8" a={a} x={0} y={360} s={1.25} {...LAZARO} expr="sorriso" olho={[0, 0]} /></Moldura>
+              <PopIn a={a} t={M.amava3 - 0.05} x={120} y={150} s={1.4}><IcCoracao /></PopIn>
+            </g>
+          </PopIn>
+          <Impacto a={a} de={M.amava3} x={1150} y={780} r={110} />
+        </S_>
+      </>
+    ),
+  },
+  // 9 · "Guarda esse bilhete. Ele volta no final." — a ovelha de frente mostra o bilhete pra câmera; ele brilha um instante
+  {
+    de: T.H4 - 0.1, cam: (a) => camEntre(a, M.guarda, M.bilhete + 0.3, [1.0, 960, 560], [1.18, 1040, 500], Easing.out(Easing.cubic)),
     cena: (a) => {
-      const vira = a > M.voce3;
+      const sobe = mola(a, M.guarda - 0.05);
+      const pisca = k01(a, M.final - 0.1, M.final + 0.15) * (1 - k01(a, M.final + 0.4, M.final + 0.8));
       return (
         <>
           <F n="ep9/campoNoite" />
           <S_>
             <Escuro k={0.25} cor="#10121f" />
-            <Brilho cx={960} cy={640} rx={520} ry={460} cor="#f2d6a0" op={0.22} />
-            <Ov a={a} x={960} y={1130} s={2.1} expr={vira ? "triste" : "nervosa"} olho={vira ? [0, 0] : [-18, -10]} reacao={vira}
-              maoE={[-70, -150]} maoD={[90, -170]} objD={<g transform="translate(10 -20)"><Bilhete s={0.7} rot={-8} /></g>} />
-            <PopIn a={a} t={M.agora - 0.05} x={1340} y={360} s={1.2}><BalaoMudo a={a} /></PopIn>
-            <Impacto a={a} de={M.voce3} x={960} y={560} r={140} />
+            <Brilho cx={1200} cy={500} rx={520} ry={460} cor="#f2d6a0" op={0.22 + 0.3 * pisca} />
+            <Ov a={a} x={760} y={1150} s={2.0} expr="nervosa" olho={[0, 0]} maoE={[-70, -150]} maoD={[120 + 60 * sobe, -220 - 120 * sobe]} />
+            <Em x={1180 + 60 * sobe} y={700 - 220 * sobe} rot={8 + Math.sin(a * 2.5) * 4}><Bilhete s={1.3 + 0.4 * sobe} brilho={pisca} /></Em>
+            <Impacto a={a} de={M.final} x={1240} y={480} r={150} />
           </S_>
         </>
       );
     },
-    tremor: (a) => tremor(a, [M.voce3], 10, 0.25),
   },
-  // 9 · "E o quarto…" — o selo 4 vem pra frente
+  // 10 · "E o quarto…" — o selo 4 vem pra frente
   {
-    de: T.H4 - 0.1, cam: (a) => camEntre(a, M.quarto - 0.1, M.foi, [1.0, 960, 540], [1.5, 1440, 580], Easing.inOut(Easing.cubic)),
+    de: M.quarto - 0.2, cam: (a) => camEntre(a, M.quarto - 0.1, M.foi, [1.0, 960, 540], [1.5, 1440, 580], Easing.inOut(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="ep8/escrivaninha" />
@@ -260,7 +285,7 @@ export const PLANOS1: Plano[] = [
       </>
     ),
   },
-  // 10 · "foi com o próprio Jesus." — a cruz contra o céu escuro; o grito sobe; a ovelha arregala os olhos
+  // 11 · "foi com o próprio Jesus." — a cruz contra o céu escuro; o grito sobe; a ovelha arregala os olhos
   {
     de: M.foi - 0.12, cam: (a) => camEntre(a, M.foi, M.jesus4 + 0.8, [1.0, 960, 540], [1.12, 960, 500]),
     cena: (a) => (
@@ -294,56 +319,34 @@ export const PLANOS1: Plano[] = [
     ),
     tremor: (a) => tremor(a, [T.I1a + 0.2], 14, 0.3),
   },
-  // 11 · "Marta e Maria mandaram avisar Jesus: Senhor, aquele que tu amas está doente." — dentro de casa; Lázaro doente; o recado sai correndo
+  // 11 · "Avisaram Jesus: aquele que tu amas está doente." — dentro de casa; Lázaro doente; o recado sai correndo
   {
     de: T.I1b - 0.12, cam: (a) => camEntre(a, T.I1b, M.doente + 0.6, [1.0, 960, 560], [1.06, 900, 560]),
     cena: (a) => {
-      const sai = ir(a, M.mandaram + 0.3, M.senhorB + 0.4, 0, 1, Easing.in(Easing.quad));
+      const sai = ir(a, M.avisaram + 0.25, M.amas + 0.2, 0, 1, Easing.in(Easing.quad));
       return (
         <>
           <F n="ep7/casa" />
           <S_>
             <CamaLazaro a={a} x={1480} y={1020} s={1.15} />
-            <Ps id="mt11" a={a} x={560} y={1070} s={1.45} {...MARTA} expr="triste" olho={[16, -6]} maoE={[-60, -150]} maoD={a < M.mandaram + 0.3 ? [140, -200] : [80, -140]} />
+            <Ps id="mt11" a={a} x={560} y={1070} s={1.45} {...MARTA} expr="triste" olho={[16, -6]} maoE={[-60, -150]} maoD={a < M.avisaram + 0.25 ? [140, -200] : [80, -140]} />
             <Ps id="mr11" a={a} x={860} y={1080} s={1.4} k={2} {...MARIA_B} expr="triste" olho={[16, 6]} maoE={[-14, -196]} maoD={[14, -196]} />
-            {a < M.senhorB + 0.4 && (
+            {a < M.amas + 0.2 && (
               <Ps id="ms11" a={a} x={320 - sai * 900} y={1080 - passo(a, 4) * 14 * sai} s={1.4} rot={-sai * 6} {...MENSAGEIRO} expr="espanto" olho={[-16, -6]}
                 maoE={[-130, -180]} maoD={[60, -120]} objE={<g transform="translate(-10 -20)"><Bilhete s={0.55} rot={-10} /></g>} />
             )}
-            {a > M.mandaram + 0.3 && a < M.senhorB + 0.4 && <Rastro a={a} pos={(t) => [320 - ir(t, M.mandaram + 0.3, M.senhorB + 0.4, 0, 1, Easing.in(Easing.quad)) * 900, 860]} larg={34} />}
+            {a > M.avisaram + 0.25 && a < M.amas + 0.2 && <Rastro a={a} pos={(t) => [320 - ir(t, M.avisaram + 0.25, M.amas + 0.2, 0, 1, Easing.in(Easing.quad)) * 900, 860]} larg={34} />}
           </S_>
         </>
       );
     },
   },
-  // 12 · "Jesus amava os três." — três retratos com coração
+  // 13 · "E ele ficou mais dois dias." — o recado chega; Jesus lê e fica; o dia vira noite duas vezes
   {
-    de: T.I1c - 0.12, cam: push(1.0, 1.05, 960, 540),
+    de: M.ficouC - 0.3, cam: (a) => camEntre(a, M.ficouC, M.dias + 0.8, [1.0, 960, 560], [1.08, 1000, 540]),
     cena: (a) => {
-      const pre = [MARTA, MARIA_B, LAZARO];
-      return (
-        <>
-          <F n="ep8/escrivaninha" />
-          <S_>
-            {pre.map((p, i) => (
-              <PopIn key={i} a={a} t={T.I1c + 0.05 + i * 0.22} x={520 + i * 440} y={520} rot={[-5, 3, -3][i]} s={1.05}>
-                <g>
-                  <Moldura id={`r12${i}`} r={150}><Ps id={`p12${i}`} a={a} k={i} x={0} y={360} s={1.25} {...p} expr="sorriso" olho={[0, 0]} /></Moldura>
-                  <PopIn a={a} t={M.tres - 0.1 + i * 0.12} x={110} y={150} s={1.2}><IcCoracao /></PopIn>
-                </g>
-              </PopIn>
-            ))}
-          </S_>
-        </>
-      );
-    },
-  },
-  // 13 · "E, quando soube, ficou mais dois dias onde estava." — o recado chega; Jesus lê e fica; o dia vira noite duas vezes
-  {
-    de: M.soube - 0.5, cam: (a) => camEntre(a, M.soube, M.estava + 0.6, [1.0, 960, 560], [1.08, 1000, 540]),
-    cena: (a) => {
-      const k = diaNoite(a, M.ficouC, M.estava + 0.6, 2);
-      const le = k01(a, M.soube - 0.3, M.soube + 0.1);
+      const k = diaNoite(a, M.ficouC, M.dias + 0.9, 2);
+      const le = 1;
       return (
         <>
           <F n="ep6/rio" />
@@ -359,7 +362,7 @@ export const PLANOS1: Plano[] = [
       );
     },
   },
-  // 14 · "Quando ele chegou, Lázaro tava no túmulo fazia quatro dias. E Marta disse:" — Betânia, o túmulo fechado; folhinha 4 DIAS; Marta corre
+  // 14 · "Quando chegou, Lázaro tava no túmulo fazia quatro dias. E Marta disse:" — Betânia, o túmulo fechado; folhinha 4 DIAS; Marta corre
   {
     de: T.I1d - 0.12, cam: (a) => camEntre(a, M.chegou, M.quatroD + 0.4, [1.0, 960, 540], [1.08, 1100, 560]),
     cena: (a) => {
@@ -409,26 +412,9 @@ export const PLANOS1: Plano[] = [
       </>
     ),
   },
-  // 17 · "E Jesus não deu sermão." — Jesus chega perto de Marta e põe a mão no ombro dela
+  // 18 · "E Jesus chorou." — close no rosto; a lágrima desce; carimbo JO 11:35
   {
-    de: T.I1f - 0.12, cam: push(1.0, 1.06, 960, 560),
-    cena: (a) => {
-      const mao = k01(a, M.sermao - 0.3, M.sermao + 0.2);
-      return (
-        <>
-          <F n="ep13/tumulo" />
-          <S_>
-            <Em x={PEDRA_X} y={PEDRA_Y} s={1}><PedraRedonda /></Em>
-            <Ps id="mt17" a={a} x={1060} y={1080} s={1.5} esp {...MARTA} expr="triste" olho={[-14, 6]} maoE={[-14, -196]} maoD={[14, -196]} frente={<LagrimaP />} />
-            <Ps id="j17" a={a} x={820} y={1080} s={1.55} {...JESUS} expr="triste" olho={[16, 4]} maoE={[-60, -120]} maoD={[60 + 90 * mao, -120 - 90 * mao]} />
-          </S_>
-        </>
-      );
-    },
-  },
-  // 18 · "Aí vem o versículo mais curto da Bíblia: Jesus chorou." — close no rosto; a lágrima desce; carimbo JO 11:35
-  {
-    de: M.ai - 0.12, cam: (a) => camEntre(a, M.ai, M.chorou + 0.8, [1.6, 960, 360], [2.0, 960, 330], Easing.inOut(Easing.cubic)),
+    de: T.I1f - 0.12, cam: (a) => camEntre(a, T.I1f, M.chorou + 0.8, [1.6, 960, 360], [2.0, 960, 330], Easing.inOut(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="ep13/tumulo" />
@@ -524,46 +510,11 @@ export const PLANOS1: Plano[] = [
       );
     },
   },
-  // 23 · "Na hora, Jesus ia curar um doente. Atrasado, ressuscitou um morto." — dois quadros: o pequeno encolhe, o grande cresce
-  {
-    de: M.hora - 0.4, cam: push(1.0, 1.04, 960, 540),
-    cena: (a) => {
-      const g = mola(a, M.atrasado - 0.05);
-      const s1 = 1 - 0.25 * g;
-      return (
-        <>
-          <F n="ep8/escrivaninha" />
-          <S_>
-            <PopIn a={a} t={M.hora - 0.2} x={520 - 60 * g} y={520} s={0.95 * s1} rot={-4}>
-              <g>
-                <path d="M-330 -260 L330 -268 L340 250 L-336 258 Z" fill={COR.papelClaro} stroke={COR.tinta} strokeWidth={7} />
-                <text x={0} y={-190} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={64} fill={COR.tinta}>NA HORA</text>
-                <CamaLazaro a={a} x={0} y={200} s={0.8} cura={k01(a, M.curar, M.doenteI)} />
-              </g>
-            </PopIn>
-            <PopIn a={a} t={M.atrasado - 0.1} x={1340} y={520} s={0.95 + 0.2 * g} rot={3}>
-              <g>
-                <path d="M-330 -260 L330 -268 L340 250 L-336 258 Z" fill="#fff6dc" stroke={COR.tinta} strokeWidth={7} />
-                <Brilho cx={0} cy={60} rx={300} ry={200} cor="#fff1c4" op={0.8} />
-                <text x={0} y={-190} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={64} fill={COR.verm}>ATRASADO</text>
-                <g transform="translate(0 220) scale(0.55)">
-                  <path d="M-260 0 L-260 -200 A260 260 0 0 1 260 -200 L260 0 Z" fill="#a8957a" stroke={COR.tinta} strokeWidth={10} />
-                  <path d="M-150 0 L-150 -170 A150 150 0 0 1 150 -170 L150 0 Z" fill="#1f1a1c" stroke={COR.tinta} strokeWidth={10} />
-                  <Ps id="lz23" a={a} x={0} y={30} s={1.1} {...LAZARO_LINHO} expr="sorriso" olho={[0, 0]} maoE={[-140, -300]} maoD={[140, -300]} frente={<Faixas solta={1} />} />
-                </g>
-              </g>
-            </PopIn>
-            <Impacto a={a} de={M.ressuscitou} x={1340} y={420} r={200} />
-          </S_>
-        </>
-      );
-    },
-  },
-  // 24 · "A demora não era descaso. Era espaço pra um milagre maior." — a ampulheta vira luz
+  // 24 · "A demora não é descaso. É espaço pra um milagre maior." — a ampulheta vira luz
   {
     de: T.I1j - 0.12, cam: (a) => camEntre(a, T.I1j, M.maior + 0.6, [1.0, 960, 560], [1.08, 1000, 520]),
     cena: (a) => cenaMilagre(a),
   },
 ];
-void M.sempre; void M.responde; void M.ora; void M.voce2; void M.um; void M.vivendo; void M.ouviu; void M.silencios; void BolhaPensa; void M.marta; void M.amas;
-void M.amava; void M.tumulo; void M.versiculo; void M.fazer; void M.vem; void M.demora; void M.milagre; void M.joao; void BOCA_R; void Interroga;
+void M.sempre; void M.responde; void M.ora; void M.voce2; void M.ouviu; void M.silencios; void M.volta; void M.amas; void M.doente;
+void M.tumulo; void M.fazer; void M.vem; void M.demora; void M.milagre; void M.joao; void BOCA_R; void Interroga; void BolhaPensa; void DISCIPULO;
