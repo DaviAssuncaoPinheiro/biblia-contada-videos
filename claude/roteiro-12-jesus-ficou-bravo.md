@@ -1,35 +1,38 @@
-# Ep. 12: As 4 vezes que Jesus ficou BRAVO (nenhuma foi por causa dele)
+# Ep. 12: 4 coisas que deixam Jesus BRAVO (a 4ª termina com ele chorando)
 
-Formato: horizontal 1920×1080, cerca de 3:52, estilo Tinta e Papel. Narrador Victor Power; falas de Jesus (Jo 2:16, Mc 10:14, Mt 23:37) com Antônio (`jesus`).
+Formato: horizontal 1920×1080, cerca de 4:12, estilo Tinta e Papel. Narrador Victor Power; falas de Jesus (Jo 2:16, Mc 10:14, Mt 23:13, Mt 23:37) com Antônio (`jesus`).
 Texto exato da narração: `video/episodios/12-jesus-ficou-bravo/roteiro.json`. Código: `video/src/episodios/12-jesus-ficou-bravo/`. Pesquisa do tema: `claude/pesquisa-temas-ep12.md`.
 
-## 1. Gancho
+Versão 2 (refeita): a 1ª versão foi recusada (gancho fraco, texto repetido entre faixa e etiquetas, elementos sobrepostos). Esta segue a fórmula do ep. 8.
 
-- Jesus com o chicote nos 2 primeiros segundos; tese "JESUS FICOU BRAVO?" no topo desde o quadro 0.
-- Primeira frase é a cena mais forte (chicote, templo, Jo 2:15), depois quebra a crença ("Jesus era só calmo… Esquece.").
-- Loop aberto: "nenhuma foi por causa dele mesmo" e "a quarta termina do jeito que ninguém espera". Fecha em 3:00 (a raiva vira dor) e no final (1Pe 2:23).
-- Efeitos no gancho: estalo de chicote, mesa batendo, moedas, pombas, baque no "Esquece", 4 cartões.
+## 1. Gancho (mesma estrutura do ep. 8)
+
+- H1: pergunta + resposta de uma palavra + fato concreto + "Tá escrito": "Jesus fica bravo? Fica. Ele fez um chicote e virou as mesas do templo. Tá escrito: João 2:15." Na tela: o rosto bravo de Jesus no quadro 0, "FICA." carimbado, estalo do chicote, mesa virando, selo 2:15 no livro.
+- H2: "Você imagina Jesus de cara fechada pra você, toda vez que você erra. Esquece." X vermelho no rosto fechado, que vira sorriso.
+- H3: lista de 4 + o que une as 4 ("em nenhuma delas ele tava bravo com quem queria chegar perto dele"). Pergaminho com 4 selos.
+- H4: loop aberto "E a quarta… termina com ele chorando." Fecha em 3:28 (Lc 19:41).
 
 ## 2. Regras deste episódio
 
-- **Fiel ao texto.** Cada vez tem referência carimbada: Jo 2:13-17; Mc 3:1-5 (raiva e tristeza pela dureza do coração); Mc 10:13-16 (indignado); Mt 23:13-37 (ai de vocês, hipócritas, guias cegos, sepulcros caiados, raça de víboras, a galinha e os pintinhos).
-- Fio da meada (conclusão tirada das 4 cenas, não um versículo): em todas alguém atrapalhava o caminho de outras pessoas até Deus. Contraponto: quando o atacaram, ele não revidou (1Pe 2:23).
-- **Pedido de comentário no meio** (2:12, "comenta: eu não sabia") e **a pausa "EU QUERO" igual à do ep. 8** (vozes P1–P4 copiadas, áudio colado com `tools/cola_pausa.py`, planos de `src/estilo/pausaEuQuero.tsx`).
+- **Fiel ao texto.** Referências: Jo 2:13-17; Mc 3:1-5 (raiva e tristeza pela dureza do coração); Mc 10:13-16 (indignado); Mt 23:13-37 (ai de vocês, hipócritas, guias cegos, sepulcros caiados, raça de víboras, a galinha e os pintinhos); Lc 19:41 (chorou sobre a cidade); Jo 6:37.
+- Cada item é sobre "você" (aplicação pessoal no fim de cada um), como no ep. 8.
+- Uma ideia por tela, objeto principal grande; a faixa de apoio não é repetida por etiquetas.
+- **Pedido de comentário no meio** (2:35, "escreve aqui: eu tenho lugar") e **a pausa "EU QUERO" igual à do ep. 8**.
 
 ## 3. Título, capa e HUD
 
-- **Capa 16:9 e 9:16:** **JESUS FICOU BRAVO** ("BRAVO" em vermelho), subtítulo "4 vezes, segundo a Bíblia", Jesus com o chicote erguido, mesa virando com moedas, ovelha boquiaberta, selo "JOÃO 2:15".
-- **HUD:** "4 vezes que Jesus ficou bravo", 4 bolinhas.
+- **Capa 16:9 e 9:16:** "4 COISAS QUE DEIXAM / JESUS BRAVO", etiqueta "a 4ª termina com ele chorando", Jesus com o chicote, mesa virando, ovelha boquiaberta, 4 selos (o 4º com "?").
+- **HUD:** "4 coisas que deixam Jesus bravo", 4 bolinhas; letreiros VIROU COMÉRCIO / A REGRA ACIMA DE VOCÊ / PEQUENO DEMAIS / A PORTA FECHADA.
 
 ## 4. Decupagem (resumo)
 
-| Trecho | Narração | Tela |
-|---|---|---|
-| Gancho 0:00–0:23 | Chicote, templo, Jo 2:15; "só calmo… Esquece"; 4 vezes; a 4ª | Jesus estala o chicote; mesa vira, pombas voam; placa "JESUS NUNCA FICA BRAVO" riscada; 4 cartões; o 4º com "?". |
-| 1. No templo 0:23–0:52 | Jo 2:13-17 | Pátio como feira (bois, ovelhas, pombas, mesas); carimbo "FEIRA"; Jesus trança o chicote; mesas viram, moedas voam; "não é mercado"; o zelo pela tua casa. |
-| Pausa 0:52–1:19 | igual ao ep. 8 | igual ao ep. 8 |
-| 2. Na sinagoga 1:19–1:47 | Mc 3:1-5 | Homem da mão seca; religiosos esperando pra acusar; close: raiva e tristeza; "estende a mão"; a mão fica boa; "REGRA" x homem. |
-| 3. Com os discípulos 1:47–2:12 | Mc 10:13-16 | Crianças trazidas; discípulos "AGORA NÃO!"; Jesus indignado; "deixem as crianças virem a mim"; o reino; colo e bênção. |
-| Comenta 2:12–2:22 | Você sabia disso? | Ovelha com o balão "EU NÃO SABIA"; o cartão 4 cai pesado. |
-| 4. Com os religiosos 2:22–3:09 | Mt 23 | Líderes nos degraus; 7 carimbos "AI DE VOCÊS"; "HIPÓCRITAS"; guias cegos; sepulcro em raio X; víbora; portão fechado pelos líderes; o livro de Mateus e a lupa no v. 37; Jesus chorando sobre a cidade; a galinha e os pintinhos; a raiva vira dor. |
-| Final 3:09–3:52 | 1Pe 2:23 | Os 4 cartões; 4 cancelas no caminho até a luz; Jesus não revida; cruz; o portão se abre e a ovelha entra; aviãozinho e "ABERTA"; EU QUERO e Segue (igual ao ep. 8). |
+| Trecho | Tela |
+|---|---|
+| Gancho 0:00–0:25 | Rosto bravo + "FICA."; chicote e mesa; selo 2:15; cara fechada nas nuvens com X dos erros → "Esquece" vira sorriso; pergaminho com 4 selos; ovelha chega e ele abre os braços; selo 4 com lágrima. |
+| 1. Comércio 0:25–0:58 | Selo 1; homem orando e a feira pipocando em volta; chicote trançado; mesas viram; vendedores fogem; ovelha dá de cara com um balcão "OFERTA DO DIA!"; cancela "PAGUE AQUI" sobe, "DE GRAÇA". |
+| Pausa 0:58–1:24 | igual ao ep. 8 |
+| 2. A regra 1:24–2:04 | Balança: o livro de REGRAS pesa mais que a ovelha; homem da mão seca; religiosos com o rolo de acusação; "FAZER O BEM OU O MAL?" e "…"; raiva → tristeza (MC 3:5); a mão cura; a etiqueta "CASO" cai e Jesus põe a mão no ombro. |
+| 3. Pequeno demais 2:04–2:35 | Selo 3; régua "ALTURA MÍNIMA" com a ovelha abaixo da linha; crianças correm; "AGORA NÃO!"; indignado (MC 10:14); "deixem vir"; colo; placa "OCUPADO" cai e ele abre os braços pra ovelha. |
+| Comenta 2:35–2:45 | Balão de comentário "EU TENHO LUGAR"; o selo 4 despenca. |
+| 4. A porta 2:45–3:34 | Selo 4; a porta bate na cara da ovelha; os líderes respeitados (MT 23); 7 "AI DE VOCÊS" + "HIPÓCRITAS"; guias cegos; sepulcro em raio-x; víbora; líderes barrando a porta (MT 23:13); livro de Mateus; Jesus olha a cidade (MT 23:37); galinha e pintinhos que fogem; close: ele chora (LC 19:41). |
+| Final 3:34–4:12 | Pergaminho volta, selos brilham; 4 retratos (quem orava, a mão seca, as crianças, quem ficou fora); ele quebra a cancela do líder; abraço (JO 6:37); aviãozinho pra quem acha que Jesus tá bravo; EU QUERO / segue (igual ao ep. 8). |

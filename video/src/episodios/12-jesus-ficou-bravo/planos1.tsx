@@ -1,279 +1,324 @@
-// Planos do ep. 12 — gancho (0–23,8 s) e vez 1 "no templo" (Jo 2:13-17).
+// Planos do ep. 12 — gancho (0–25 s) e item 1 "quando transformam a casa de Deus em comércio" (Jo 2:13-17).
+// Regras desta versão: uma ideia por tela, objeto principal grande e central, nada de etiqueta repetindo a faixa de apoio.
 import React from "react";
 import { Easing } from "remotion";
-import { COR, Carimbo, FONTE, XErrado } from "../../estilo/tintaPapel";
-import { acao, amassa, arco, balanco, congela, QuadroImpacto, tremor } from "../../estilo/dinamica";
-import { DISCIPULO, JESUS } from "../../estilo/personagens";
+import { COR, FONTE, XErrado } from "../../estilo/tintaPapel";
+import { acao, amassa, arco, congela, QuadroImpacto, tremor } from "../../estilo/dinamica";
+import { JESUS } from "../../estilo/personagens";
 import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola, q } from "../04-como-vai-ser-o-ceu/kit";
+import { Brilho } from "../04-como-vai-ser-o-ceu/cenas";
 import { Balao } from "../05-o-que-o-diabo-nao-pode/comum";
-import { Carneiro, Pergaminho } from "../05-o-que-o-diabo-nao-pode/elenco";
-import { Interroga, k01, Placa, PopIn } from "../07-juizo-final/fx";
-import { Boi } from "../11-coisas-que-deus-odeia/elenco";
+import { Carneiro } from "../05-o-que-o-diabo-nao-pode/elenco";
+import { POVO } from "../06-miguel-vs-diabo/elenco";
+import { LivroGrande } from "../07-juizo-final/elenco";
+import { k01, PopIn } from "../07-juizo-final/fx";
+import { Selo } from "../08-o-que-deus-nao-pode/elenco";
+import { Cancela } from "../10-oracao-que-deus-nao-ouve/elenco";
+import { Boi, Gota } from "../11-coisas-que-deus-odeia/elenco";
 import { ET, F, H, Ov, Plano, Ps, push, S_ } from "./comum";
-import { Bravo, CAMBISTA, CartaoVez, Chicote, Gaiola, MesaCambista, MoedasVoando, Pomba, CRIANCA, Sepulcro } from "./elenco";
+import { Bravo, CAMBISTA, Chicote, Gaiola, MesaCambista, MoedasVoando, Pomba } from "./elenco";
 import { fala, T, palavra as w } from "./tempos";
 
 export const M1_ = {
-  chicote: w("H1", "chicote"), maos: w("H1", "mãos."), expulsou: w("H1", "expulsou"), templo: w("H1", "templo."), joao: w("H1", "João"), quinze: w("H1", "quinze."),
-  aprendeu: w("H2", "aprendeu"), calmo: w("H2", "calmo,"), nunca: w("H2", "nunca"), voz: w("H2", "voz."), esquece: w("H2", "Esquece."),
-  quatro: w("H3", "quatro"), bravo: w("H3", "bravo."), nenhuma: w("H3", "nenhuma"), causa: w("H3", "causa"), dele: w("H3", "dele"), mesmo: w("H3", "mesmo."),
-  quarta: w("H4", "quarta…"), termina: w("H4", "termina"), ninguem: w("H4", "ninguém"), espera: w("H4", "espera."),
-  templo1: w("I1a", "templo."),
-  pascoa: w("I1b", "Páscoa."), patio: w("I1b", "pátio"), lotado: w("I1b", "lotado"), bois: w("I1b", "bois,"), ovelhas: w("I1b", "ovelhas,"), pombas: w("I1b", "pombas"), mesas: w("I1b", "mesas"), dinheiro: w("I1b", "dinheiro."), tinha: w("I1b", "Tinha"), feira: w("I1b", "feira."),
-  trancou: w("I1c", "trançou"), chicoteC: w("I1c", "chicote"), cordas: w("I1c", "cordas,"), virou: w("I1c", "virou"), mesasC: w("I1c", "mesas,"), espalhou: w("I1c", "espalhou"), moedas: w("I1c", "moedas"), chao: w("I1c", "chão"), disse: w("I1c", "disse:"),
-  tirem: w("J1", "Tirem"), daqui: w("J1", "daqui."), naoJ: w("J1", "Não"), casa: w("J1", "casa"), pai: w("J1", "Pai"), mercado: w("J1", "mercado."),
-  discipulos: w("I1d", "discípulos"), lembraram: w("I1d", "lembraram"), escrito: w("I1d", "escrito:"), zelo: w("I1d", "zelo"), consumir: w("I1d", "consumir."), joaoD: w("I1d", "João"),
+  fica: w("H1", "Fica.", 2), chicote: w("H1", "chicote"), mesas: w("H1", "mesas"), escrito: w("H1", "escrito:"), joao: w("H1", "João"), dois: w("H1", "dois,"),
+  imagina: T.H2, cara: w("H2", "cara"), toda: w("H2", "toda"), erra: w("H2", "erra."), esquece: w("H2", "Esquece."),
+  quatro: w("H3", "quatro"), nenhuma: w("H3", "nenhuma"), chegar: w("H3", "chegar"), dele: w("H3", "dele."),
+  quarta: w("H4", "quarta…"), chorando: w("H4", "chorando."),
+  comercio: w("I1a", "comércio."),
+  orar: w("I1b", "orar,"), bois: w("I1b", "bois,"), ovelhas: w("I1b", "ovelhas,"), pombas: w("I1b", "pombas"), dinheiro: w("I1b", "dinheiro."),
+  trancou: w("I1c", "trançou"), cordas: w("I1c", "cordas,"), virou: w("I1c", "virou"), mesasC: w("I1c", "mesas,"), espalhou: w("I1c", "espalhou"), chao: w("I1c", "chão"), disse: w("I1c", "disse:"),
+  tirem: w("J1", "Tirem"), daqui: w("J1", "daqui."), mercado: w("J1", "mercado."),
+  encontrar: w("I1d", "encontrar"), cara1: w("I1d", "cara"), feira: w("I1d", "feira."),
+  pagar: w("I1e", "pagar"), nao: w("I1e", "não"), precisa: w("I1e", "precisa.", 2),
 };
 const M = M1_;
 
-/** os 4 cartões das "vezes" (ícone de cada uma) */
-export const ICONES: React.ReactNode[] = [
-  <g key={0} transform="translate(0 40) scale(0.55)"><MesaCambista vira={0.35} moedas={false} /></g>,
-  <g key={1} transform="translate(0 -10)"><path d="M-60 30 C-60 -40 60 -40 60 30 M-60 30 L60 30" stroke={COR.tinta} strokeWidth={6} fill={COR.pele} /><path d="M-40 -10 L-40 -60 M-15 -18 L-15 -70 M10 -18 L10 -66 M35 -10 L35 -50" stroke={COR.tinta} strokeWidth={14} strokeLinecap="round" /><path d="M-40 -10 L-40 -60 M-15 -18 L-15 -70 M10 -18 L10 -66 M35 -10 L35 -50" stroke={COR.pele} strokeWidth={7} strokeLinecap="round" /></g>,
-  <g key={2} transform="translate(0 90) scale(0.42)"><g transform="translate(-80 0)"><PsIcone i={0} /></g><g transform="translate(80 0)"><PsIcone i={1} /></g></g>,
-  <g key={3} transform="translate(0 80) scale(0.4)"><Sepulcro /></g>,
-];
-function PsIcone({ i }: { i: number }) {
-  return <Ps id={`ic${i}`} a={0} x={0} y={0} {...CRIANCA(i)} expr="sorriso" />;
-}
-export const TITULOS4 = ["NO TEMPLO", "NA SINAGOGA", "COM OS DISCÍPULOS", "COM OS RELIGIOSOS"];
-
-/** pátio do templo como feira (bois, ovelhas, pombas, mesas); `vazio` 0..1 tira tudo */
-const Feira: React.FC<{ a: number; ts?: number[] }> = ({ a, ts = [-9, -9, -9, -9] }) => (
+/** os 4 selos no pergaminho (gancho e final) */
+export const SELOS: [number, number][] = [[480, 520], [800, 500], [1120, 520], [1440, 500]];
+export const Pergaminho4: React.FC<{ a: number; ts: number[]; titulo?: string; foco?: number; brilha?: number[] }> = ({ a, ts, titulo = "QUANDO JESUS FICOU BRAVO", foco = -1, brilha = [] }) => (
   <g>
-    <PopIn a={a} t={ts[0]} x={330} y={900} s={0.95}><Boi a={a} /></PopIn>
-    <PopIn a={a} t={ts[1]} x={700} y={930} s={1.6}><Carneiro /></PopIn>
-    <PopIn a={a} t={ts[1] + 0.1} x={820} y={960} s={1.4}><Carneiro esp /></PopIn>
-    <PopIn a={a} t={ts[2]} x={1060} y={860} s={1.1}><Gaiola a={a} /></PopIn>
-    <PopIn a={a} t={ts[3]} x={1460} y={1000}><MesaCambista /></PopIn>
-    <PopIn a={a} t={ts[3] + 0.05} x={1700} y={1020} s={0.9}><Ps id="cb1" a={a} x={0} y={0} {...CAMBISTA(0)} expr="sorriso" maoE={[-100, -150]} maoD={[60, -120]} /></PopIn>
+    <path d="M240 330 L1680 316 L1690 730 L232 742 Z" fill="#f2e3c0" stroke={COR.tinta} strokeWidth={6} />
+    <text x={960} y={400} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={58} fill={COR.tinta}>{titulo}</text>
+    {SELOS.map(([x, y], i) => {
+      const t = ts[i];
+      if (a < t) return null;
+      const k = mola(a, q(t) / 30, { damping: 10, stiffness: 240 });
+      const op = foco >= 0 && foco !== i ? 0.35 : 1;
+      return (
+        <g key={i} opacity={op}>
+          {brilha.includes(i) && <Brilho cx={x} cy={y + 60} rx={170} ry={170} cor="#fff1c4" op={0.85} />}
+          <Em x={x} y={y + 60}><g transform={`scale(${2 - k})`}><Selo n={i + 1} r={110} rot={[-8, 6, -4, 9][i]} /></g></Em>
+          <Impacto a={a} de={t} x={x} y={y + 60} r={90} n={6} />
+        </g>
+      );
+    })}
   </g>
 );
 
-/** cena do fim da vez 1 (também é o quadro congelado da pausa): discípulos lembram "o zelo pela tua casa" */
-export const cenaZelo = (a: number) => {
-  const rolo = mola(a, M.escrito - 0.1, { damping: 12, stiffness: 180 });
+/** selo grande que carimba no centro da tela (abertura de cada item) */
+export const SeloItem: React.FC<{ a: number; t: number; n: number; x?: number; y?: number; s?: number }> = ({ a, t, n, x = 960, y = 430, s = 1.5 }) => {
+  if (a < t) return null;
+  const k = mola(a, q(t) / 30, { damping: 10, stiffness: 220 });
+  return (
+    <g>
+      <Brilho cx={x} cy={y} rx={330} ry={330} cor="#fff1c4" op={0.55} />
+      <Em x={x} y={y}><g transform={`scale(${(2.2 - 1.2 * k) * s})`}><Selo n={n} r={110} rot={-6} /></g></Em>
+      <Impacto a={a} de={t} x={x} y={y} r={170} />
+    </g>
+  );
+};
+
+/** homem que vinha orar (aparece de novo no final) */
+export const Orante: React.FC<{ a: number; x: number; y: number; s?: number; expr?: "olhos-fechados" | "triste" | "surpresa" | "sorriso"; id?: string }> = ({ a, x, y, s = 1.2, expr = "olhos-fechados", id = "or" }) => (
+  <Ps id={id} a={a} x={x} y={y} s={s} {...POVO(2)} expr={expr} olho={[0, -10]} maoE={[-70, -260]} maoD={[70, -260]} />
+);
+
+/** placa "PAGUE AQUI" */
+const PlacaPreco: React.FC<{ txt?: string }> = ({ txt = "PAGUE AQUI" }) => (
+  <g>
+    <rect x={-8} y={0} width={16} height={260} fill="#8a6440" stroke={COR.tinta} strokeWidth={5} />
+    <g transform="rotate(-4)">
+      <rect x={-190} y={-110} width={380} height={120} rx={10} fill="#f2e3c0" stroke={COR.tinta} strokeWidth={6} />
+      <text x={0} y={-28} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={62} fill={COR.verm}>{txt}</text>
+    </g>
+  </g>
+);
+
+/** cena do fim do item 1 (também é o quadro congelado da pausa): a cancela "PAGUE AQUI" sobe; DE GRAÇA */
+export const cenaGraca = (a: number) => {
+  const sobe = k01(a, M.nao - 0.05, M.nao + 0.35);
+  const luz = k01(a, M.nao, M.precisa + 0.4);
   return (
     <>
-      <F n="ep9/patio" />
+      <F n="ep5/templo" />
       <S_>
-        <Ps id="dz1" a={a} x={300} y={1060} s={1.2} {...DISCIPULO(0)} expr="surpresa" olho={[14, -10]} maoE={[-60, -120]} maoD={[90, -200]} />
-        <Ps id="dz2" a={a} x={520} y={1080} s={1.25} {...DISCIPULO(1)} expr={a > M.zelo ? "sorriso" : "calmo"} olho={[10, -12]} k={2} />
-        {rolo > 0 && <Em x={1220} y={250 + (1 - rolo) * 200} s={0.95 * rolo} rot={-2}><Pergaminho linhas={["O ZELO PELA", "TUA CASA", "VAI ME CONSUMIR"]} mostra={k01(a, M.zelo - 0.2, M.consumir + 0.4)} w={760} /></Em>}
-        <Ps id="jz" a={a} x={1500} y={1070} s={1.3} {...JESUS} expr="calmo" olho={[-14, 0]} maoE={[-90, -140]} maoD={[60, -110]} objE={<g transform="rotate(-160) scale(0.8)"><Chicote a={a} /></g>} />
+        {luz > 0 && <Brilho cx={1180} cy={620} rx={300 + 300 * luz} ry={420} cor="#fff1c4" op={0.75 * luz} />}
+        <Em x={820} y={900} rot={-75 * sobe}><Cancela baixa={1} comp={760} /></Em>
+        <Em x={700} y={620} rot={-8 * sobe}><PlacaPreco /></Em>
+        <Ov a={a} x={420} y={1080} s={1.45} expr={luz > 0.4 ? "feliz" : "triste"} olho={luz > 0.4 ? [16, -14] : [10, 6]} maoE={[-70, -140]} maoD={luz > 0.4 ? [130, -250] : [60, -110]} />
+        <CarimboGrande texto="DE GRAÇA" a={a} de={M.nao} x={1300} y={330} rot={-6} s={0.62} />
+        <QuadroImpacto a={a} t={M.nao} x={1300} y={330} r={280} />
+        <Brilhos a={a} pts={luz > 0.5 ? [[1100, 520, 22], [1320, 640, 18], [1200, 760, 16]] : []} />
       </S_>
     </>
   );
 };
 
+/** pátio virando feira em volta de quem veio orar */
+const Feira: React.FC<{ a: number; ts: number[] }> = ({ a, ts }) => (
+  <g>
+    <PopIn a={a} t={ts[0]} x={300} y={940} s={0.95}><Boi a={a} /></PopIn>
+    <PopIn a={a} t={ts[1]} x={600} y={860} s={1.9}><Carneiro /></PopIn>
+    <PopIn a={a} t={ts[1] + 0.12} x={1310} y={870} s={1.8}><Carneiro esp /></PopIn>
+    <PopIn a={a} t={ts[2]} x={1500} y={840} s={1.1}><Gaiola a={a} /></PopIn>
+    <PopIn a={a} t={ts[3]} x={1640} y={1030}><MesaCambista /></PopIn>
+  </g>
+);
+
 export const PLANOS1: Plano[] = [
   // ================================================================ GANCHO
-  // 1 · quadro 0: Jesus com o chicote erguido; estala no "chicote"; ovelha boquiaberta na frente
+  // 1 · quadro 0: o rosto de Jesus, bravo, olhando pra você. "JESUS FICA BRAVO?" já na tela; "FICA." carimbado
   {
-    de: 0, cam: (a) => camEntre(a, 0, M.maos + 0.4, [1.22, 900, 470], [1.04, 960, 520], Easing.out(Easing.cubic)),
+    de: 0, cam: (a) => camEntre(a, M.fica - 0.1, M.fica + 0.15, [1.06, 960, 520], [1.0, 960, 540], Easing.out(Easing.cubic)),
     cena: (a) => {
-      const hit = M.chicote + 0.12;
-      const ang = acao(a, hit - 0.05, -60, 70, { prep: 0.25, dur: 0.14, recuo: 0.2 });
-      const [sx, sy] = amassa(a, [hit], 0.25);
+      const hit = M.fica;
+      const [sx, sy] = amassa(a, [hit], 0.3);
       return (
         <>
           <F n="ep9/patio" />
           <S_>
-            <Ps id="j1" a={a} x={760} y={1060} s={1.75} ss={[sx, sy]} {...JESUS} expr="fala" boca={0.2} olho={[16, -4]} maoE={[-90, -140]} maoD={[150, -360]}
-              frente={<Bravo k={k01(a, hit - 0.2, hit)} />} objD={<g transform="translate(0 -10)"><Chicote ang={ang} a={a} /></g>} />
-            <Impacto a={a} de={hit + 0.08} x={1010} y={330} r={120} n={10} />
-            <QuadroImpacto a={a} t={hit + 0.08} x={1010} y={330} r={260} />
-            <Ov a={a} x={1500} y={1130} s={1.9} expr={a > hit ? "boquiaberta" : "doce"} reacao={a > hit} olho={[-16, -14]} maoE={a > hit ? [-130, -240] : [-70, -120]} maoD={a > hit ? [130, -240] : [70, -120]} />
+            <Ps id="j1" a={a} x={820} y={1720} s={3.1} ss={[sx, sy]} {...JESUS} expr="calmo" olho={[0, 2]} frente={<Bravo />} />
+            <CarimboGrande texto="FICA." a={a} de={hit} x={1460} y={470} rot={-8} s={0.95} />
+            <QuadroImpacto a={a} t={hit} x={1460} y={470} r={300} />
           </S_>
         </>
       );
     },
-    tremor: (a) => tremor(a, [M.chicote + 0.2], 22, 0.4),
-    hud: () => <H>{ET("JESUS FICOU BRAVO?", -0.4, 960, 120, 84, -3)}</H>,
+    tremor: (a) => tremor(a, [M.fica], 24, 0.45),
+    hud: () => <H>{ET("JESUS FICA BRAVO?", -0.4, 960, 110, 92, -3)}</H>,
   },
-  // 2 · "E expulsou todo mundo do templo. João 2:15" — mesa tomba, pombas voam, cambista foge
+  // 2 · "Ele fez um chicote e virou as mesas do templo." — estalo do chicote; a mesa tomba; pombas e moedas voam
   {
-    de: M.expulsou - 0.12, cam: push(1.0, 1.08, 960, 560),
+    de: M.fica + 0.75, cam: push(1.0, 1.06, 960, 560),
     cena: (a) => {
-      const hit = M.expulsou + 0.15;
+      const crack = M.chicote + 0.12, hit = M.mesas + 0.05;
+      const ang = acao(a, crack - 0.05, -60, 70, { prep: 0.22, dur: 0.14, recuo: 0.2 });
       const vira = ir(a, hit, hit + 0.3, 0, 1, Easing.in(Easing.quad));
-      const foge = ir(a, hit + 0.1, M.joao, 0, 1, Easing.in(Easing.quad));
-      const ang = acao(a, hit - 0.05, -50, 60, { prep: 0.2, dur: 0.12 });
+      const foge = ir(a, hit + 0.1, hit + 1.4, 0, 1, Easing.in(Easing.quad));
       return (
         <>
           <F n="ep9/patio" />
           <S_>
             <Em x={1180} y={1010}><MesaCambista vira={vira} /></Em>
-            <Em x={1330} y={890}><MoedasVoando k={a - hit} /></Em>
+            <Em x={1330} y={890}><MoedasVoando k={a - hit} n={14} /></Em>
             {[0, 1, 2].map((i) => {
               const [px, py, pr] = arco(a, hit + i * 0.1, hit + 1.2 + i * 0.1, [1000 + i * 40, 820], [1700 + i * 80, 160 + i * 60], 200);
               return a > hit + i * 0.1 ? <Em key={i} x={px} y={py} rot={pr * 0.3 - 10} s={0.9}><Pomba a={a} voa /></Em> : null;
             })}
-            <Ps id="cb2" a={a} x={1450 + foge * 600} y={1060} s={1.15} rot={foge * 8} {...CAMBISTA(1)} expr="medo" olho={[-14, -6]} maoE={[-150, -320]} maoD={[150, -320]} />
-            <Ps id="j2" a={a} x={720} y={1060} s={1.45} {...JESUS} expr="fala" boca={0.3} olho={[16, 0]} maoE={[-80, -130]} maoD={[170, -300]}
-              frente={<Bravo />} objD={<Chicote ang={ang} a={a} />} />
+            <Ps id="cb2" a={a} x={1500 + foge * 600} y={1060} s={1.15} rot={foge * 8} {...CAMBISTA(1)} expr={a > hit ? "medo" : "sorriso"} olho={[-14, -6]}
+              maoE={a > hit ? [-150, -320] : [-60, -120]} maoD={a > hit ? [150, -320] : [60, -120]} />
+            <Ps id="j2" a={a} x={640} y={1060} s={1.5} {...JESUS} expr="fala" boca={0.3} olho={[16, 0]} maoE={[-80, -130]} maoD={[160, -330]}
+              frente={<Bravo />} objD={<g transform="translate(0 -10)"><Chicote ang={ang} a={a} /></g>} />
+            <Impacto a={a} de={crack + 0.06} x={900} y={330} r={110} n={10} />
             <QuadroImpacto a={a} t={hit} x={1180} y={900} r={240} />
           </S_>
         </>
       );
     },
-    tremor: (a) => tremor(a, [M.expulsou + 0.15], 18, 0.4),
-    hud: () => <H><Carimbo texto="JO 2:15" de={q(M.joao)} /></H>,
+    tremor: (a) => tremor(a, [M.chicote + 0.18, M.mesas + 0.05], 18, 0.4),
   },
-  // 3 · "Você aprendeu que Jesus era só calmo, que nunca levantou a voz." — Jesus sereno; a ovelha levanta a placa
+  // 3 · "Tá escrito: João 2:15." — o livro de João abre na escrivaninha; o selo 2:15 cai na página
   {
-    de: T.H2 - 0.12, cam: (a) => camEntre(a, T.H2, M.esquece, [1.0, 960, 560], [1.08, 960, 520]),
+    de: M.escrito - 0.3, cam: (a, de) => camEntre(a, de, M.dois + 1.0, [1.0, 960, 560], [1.14, 960, 520]),
     cena: (a) => {
-      const placa = mola(a, M.calmo - 0.1, { damping: 10, stiffness: 220 });
-      return (
-        <>
-          <F n="ep7/pasto" />
-          <S_>
-            <Ps id="j3" a={a} x={1380} y={1050} s={1.4} {...JESUS} expr="sorriso" olho={[-10, 4]} piscar={Math.floor(a * 2) % 3 === 0} maoE={[-70, -120]} maoD={[70, -120]} />
-            {placa > 0 && <Em x={700} y={430 + (1 - placa) * 220} rot={-4 + Math.sin(a * 3) * 3}><Placa texto="JESUS NUNCA FICA BRAVO" tam={56} /></Em>}
-            <Ov a={a} x={600} y={1060} s={1.5} expr={a > M.nunca ? "ri" : "doce"} olho={[16, -14]} maoE={[-80, -160]} maoD={placa > 0.3 ? [150, -320] : [80, -160]} />
-          </S_>
-        </>
-      );
-    },
-    hud: () => <H>{ET("SÓ CALMO?", M.calmo - 0.1, 1380, 360, 64, 3)}</H>,
-  },
-  // 4 · "Esquece." — X vermelho na placa, ela cai
-  {
-    de: M.esquece - 0.06, cam: push(1.08, 1.0, 960, 520, 960, 540),
-    cena: (a) => {
-      const hit = M.esquece + 0.08;
-      const lt = congela(a, [hit], 5);
-      const [px, py, pr] = arco(lt, hit + 0.15, hit + 0.9, [700, 430], [820, 1180], 60, Easing.in(Easing.quad));
-      return (
-        <>
-          <F n="ep7/pasto" />
-          <S_>
-            <Ps id="j4" a={a} x={1380} y={1050} s={1.4} {...JESUS} expr="calmo" olho={[-10, 4]} />
-            <Em x={px} y={py} rot={-4 + pr * 4}><Placa texto="JESUS NUNCA FICA BRAVO" tam={56} /></Em>
-            {a < hit + 0.3 && <XErrado cx={700} cy={430} tam={380} de={q(hit)} />}
-            <Ov a={a} x={600} y={1060} s={1.5} expr="boquiaberta" olho={[16, -14]} maoE={[-140, -250]} maoD={[140, -250]} reacao />
-            <QuadroImpacto a={a} t={hit} x={700} y={430} r={320} />
-          </S_>
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.esquece + 0.08], 24, 0.45),
-    hud: () => <H>{ET("ESQUECE.", M.esquece + 0.08, 1100, 860, 96, -3, COR.verm)}</H>,
-  },
-  // 5 · "A Bíblia mostra quatro vezes que Jesus ficou bravo." — 4 cartões pipocam
-  {
-    de: T.H3 - 0.05, cam: push(1.0, 1.06, 960, 560),
-    cena: (a) => (
-      <>
-        <F n="ep8/escrivaninha" />
-        <S_>
-          {[0, 1, 2, 3].map((i) => (
-            <PopIn key={i} a={a} t={M.quatro + 0.05 + i * 0.18} x={330 + i * 420} y={600 + (i % 2) * 30} rot={[-5, 4, -3, 6][i]}>
-              <CartaoVez n={i + 1} txt={TITULOS4[i]}>{ICONES[i]}</CartaoVez>
-            </PopIn>
-          ))}
-        </S_>
-      </>
-    ),
-    hud: () => <H>{ET("4 VEZES", M.quatro, 960, 190, 100, -2, COR.verm)}</H>,
-  },
-  // 6 · "E nenhuma delas foi por causa dele mesmo." — Jesus aponta para fora de si; a ovelha se pergunta
-  {
-    de: M.nenhuma - 0.2, cam: (a) => camEntre(a, M.nenhuma, M.mesmo + 0.5, [1.0, 960, 560], [1.12, 900, 520]),
-    cena: (a) => {
-      const aponta = mola(a, M.causa - 0.1);
-      return (
-        <>
-          <F n="ep8/ceuAberto" />
-          <S_>
-            <Ps id="j6" a={a} x={760} y={1060} s={1.5} {...JESUS} expr="calmo" olho={[16, 0]} maoE={[-60, -130]} maoD={[80 + 130 * aponta, -170 - 60 * aponta]} dedoD={aponta > 0.5} />
-            <PopIn a={a} t={M.dele} x={1400} y={420} s={1.1}><Interroga /></PopIn>
-            <Ov a={a} x={1440} y={1080} s={1.5} expr="surpresa" olho={[-16, -16]} maoE={[-70, -150]} maoD={[90, -210]} />
-          </S_>
-        </>
-      );
-    },
-    hud: () => <H>{ET("NENHUMA POR ELE MESMO", M.nenhuma, 960, 170, 76, -2, COR.verm)}</H>,
-  },
-  // 7 · "E a quarta… termina do jeito que ninguém espera." — o cartão 4 treme e ganha um "?"
-  {
-    de: T.H4 - 0.12, cam: (a) => camEntre(a, T.H4, M.espera + 0.6, [1.0, 960, 560], [1.3, 960, 560], Easing.inOut(Easing.cubic)),
-    cena: (a) => {
-      const treme = a > M.termina ? Math.sin(a * 40) * 4 : 0;
+      const de = M.escrito - 0.3;
+      const abre = ir(a, de, de + 0.45, 0, 1, Easing.out(Easing.back(1.4)));
+      const t = M.dois;
       return (
         <>
           <F n="ep8/escrivaninha" />
           <S_>
-            {[0, 1, 2].map((i) => <Em key={i} x={330 + i * 420} y={600 + (i % 2) * 30} rot={[-5, 4, -3][i]} op={0.35}><CartaoVez n={i + 1} txt={TITULOS4[i]}>{ICONES[i]}</CartaoVez></Em>)}
-            <Em x={1590 - 630 * k01(a, M.quarta - 0.1, M.quarta + 0.4) + treme} y={630 - 70 * k01(a, M.quarta - 0.1, M.quarta + 0.4)} rot={6} s={1 + 0.35 * k01(a, M.quarta - 0.1, M.quarta + 0.4)}>
-              <CartaoVez n={4} txt={TITULOS4[3]}>{ICONES[3]}</CartaoVez>
-              {a > M.ninguem && <g transform={`translate(110 -40) scale(${mola(a, M.ninguem) * 0.7})`}><Interroga /></g>}
-            </Em>
+            <Em x={960} y={560}><LivroGrande w={980} h={520} abre={abre} titulo="JOÃO" capa="#6b3a2a" brilho={0.6 * k01(a, t, t + 0.4)} /></Em>
+            {a > t && <Em x={1190} y={560} s={0.9}><g transform={`scale(${1 + 0.6 * (1 - mola(a, t))})`}><Selo n="2:15" r={130} rot={-8} /></g></Em>}
+            <Impacto a={a} de={t} x={1190} y={560} r={120} />
           </S_>
         </>
       );
     },
-    hud: () => <H>{ET("A 4ª…", M.quarta, 960, 180, 90, -2, COR.verm)}</H>,
+    tremor: (a) => tremor(a, [M.dois], 12, 0.3),
   },
-
-  // ================================================================ VEZ 1 · NO TEMPLO
-  // 8 · "Um: no templo." — Jesus chega com os discípulos
+  // 4 · "Você imagina Jesus de cara fechada pra você, toda vez que você erra." — o rosto bravo nas nuvens; a ovelha pequena
   {
-    de: T.I1a - 0.12, virada: true, cam: push(1.0, 1.08, 960, 560, 900, 540),
+    de: M.imagina - 0.1, cam: (a) => camEntre(a, M.imagina, M.esquece, [1.0, 960, 540], [1.1, 960, 500]),
     cena: (a) => {
-      const anda = ir(a, T.I1a, T.I1b, 0, 1);
+      const sobe = ir(a, M.imagina, M.cara + 0.3, 300, 0, Easing.out(Easing.cubic));
+      const erros = [M.toda, M.toda + 0.4, M.erra];
       return (
         <>
-          <F n="ep5/templo" />
+          <F n="ep8/ceuAberto" />
           <S_>
-            {[0, 1, 2].map((i) => <Ps key={i} id={`d8${i}`} a={a} k={i} x={200 + anda * 300 - i * 150} y={1060 + (i % 2) * 10} s={1.1} {...DISCIPULO(i)} expr="calmo" olho={[14, 0]} rot={Math.sin(a * 9 + i) * 2} />)}
-            <Ps id="j8" a={a} x={560 + anda * 320} y={1060} s={1.3} {...JESUS} expr="calmo" olho={[16, -4]} rot={Math.sin(a * 9) * 2} />
+            <g opacity={0.92}><Ps id="j4" a={a} x={1180} y={1500 + sobe} s={2.7} {...JESUS} expr="calmo" olho={[-14, 16]} frente={<Bravo />} /></g>
+            {erros.map((t, i) => (
+              <PopIn key={i} a={a} t={t} x={[200, 640, 420][i]} y={[560, 520, 330][i]} s={1.6} rot={[-10, 8, -4][i]}>
+                <g><path d="M-40 -40 L40 40 M40 -40 L-40 40" stroke={COR.verm} strokeWidth={16} strokeLinecap="round" /></g>
+              </PopIn>
+            ))}
+            <Ov a={a} x={400} y={1070} s={1.25} expr={a > M.toda ? "nervosa" : "triste"} suor={a > M.erra} olho={[16, -16]} maoE={[-70, -140]} maoD={[60, -150]} />
           </S_>
         </>
       );
     },
   },
-  // 9 · "Era Páscoa. E o pátio do templo tava lotado de bois, ovelhas, pombas e mesas de dinheiro."
+  // 5 · "Esquece." — X vermelho na cara fechada; o rosto vira sorriso
   {
-    de: T.I1b - 0.12, cam: (a) => camEntre(a, T.I1b, M.dinheiro + 0.5, [1.12, 760, 600], [1.0, 960, 540]),
+    de: M.esquece - 0.06, cam: push(1.1, 1.0, 960, 500, 960, 540),
+    cena: (a) => {
+      const lt = congela(a, [M.esquece], 5);
+      const sorri = k01(lt, M.esquece + 0.45, M.esquece + 0.8);
+      return (
+        <>
+          <F n="ep8/ceuAberto" />
+          <S_>
+            {sorri > 0 && <Brilho cx={1180} cy={640} rx={420 * sorri} ry={420 * sorri} cor="#fff1c4" op={0.7} />}
+            <g opacity={0.92}><Ps id="j5" a={a} x={1180} y={1500} s={2.7} {...JESUS} expr={sorri > 0.5 ? "sorriso" : "calmo"} olho={[-14, 16]} frente={<Bravo k={1 - sorri} />} /></g>
+            {sorri < 1 && <g opacity={1 - sorri}><XErrado cx={1180} cy={640} tam={560} de={q(M.esquece)} /></g>}
+            <Ov a={a} x={400} y={1070} s={1.25} expr={sorri > 0.5 ? "feliz" : "boquiaberta"} olho={[16, -16]} maoE={[-70, -140]} maoD={[60, -150]} />
+            <QuadroImpacto a={a} t={M.esquece} x={1180} y={640} r={320} />
+          </S_>
+        </>
+      );
+    },
+    tremor: (a) => tremor(a, [M.esquece], 18, 0.4),
+  },
+  // 6 · "Separei quatro vezes que Jesus ficou bravo." — pergaminho; os 4 selos carimbam
+  {
+    de: T.H3 - 0.05, cam: push(1.0, 1.05, 960, 540),
     cena: (a) => (
       <>
-        <F n="ep9/patio" />
-        <S_><Feira a={a} ts={[M.bois - 0.05, M.ovelhas - 0.05, M.pombas - 0.05, M.mesas - 0.05]} /></S_>
+        <F n="ep8/escrivaninha" />
+        <S_><Pergaminho4 a={a} ts={[0, 1, 2, 3].map((i) => M.quatro + 0.1 + i * 0.3)} /></S_>
       </>
     ),
-    hud: () => <H>{ET("PÁSCOA", M.pascoa - 0.1, 1400, 380, 70, 3)}{ET("BOIS", M.bois, 330, 560, 54, -3)}{ET("OVELHAS", M.ovelhas, 760, 680, 54, 2)}{ET("POMBAS", M.pombas, 1060, 620, 54, -2)}{ET("DINHEIRO", M.mesas + 0.1, 1460, 760, 54, 3)}</H>,
   },
-  // 10 · "Tinha virado feira." — carimbo FEIRA; o cambista grita o preço
+  // 7 · "E em nenhuma delas ele tava bravo com quem queria chegar perto dele." — a ovelha chega perto; ele abre os braços
   {
-    de: M.tinha - 0.12, cam: push(1.0, 1.06, 960, 560),
+    de: M.nenhuma - 0.3, cam: (a) => camEntre(a, M.nenhuma, M.dele + 0.6, [1.0, 960, 560], [1.1, 1040, 540]),
+    cena: (a) => {
+      const anda = ir(a, M.nenhuma - 0.2, M.dele, 0, 1, Easing.inOut(Easing.cubic));
+      const abre = mola(a, M.chegar - 0.2);
+      return (
+        <>
+          <F n="ep7/pasto" />
+          <S_>
+            {abre > 0.3 && <Brilho cx={1300} cy={760} rx={360} ry={360} cor="#fff1c4" op={0.5 * abre} />}
+            <Ps id="j7" a={a} x={1360} y={1060} s={1.5} {...JESUS} expr="sorriso" olho={[-16, 4]} maoE={[-80 - 120 * abre, -140 - 100 * abre]} maoD={[80 + 60 * abre, -140 - 80 * abre]} />
+            <Ov a={a} x={380 + anda * 620} y={1075 - Math.abs(Math.sin(anda * 14)) * 12 * (1 - anda)} s={1.3} expr={anda > 0.7 ? "feliz" : "doce"} olho={[16, -10]} maoE={[-70, -140]} maoD={[80, -150]} />
+          </S_>
+        </>
+      );
+    },
+  },
+  // 8 · "E a quarta… termina com ele chorando." — o selo 4 vem pra frente; uma lágrima cai nele
+  {
+    de: T.H4 - 0.1, cam: (a) => camEntre(a, M.quarta - 0.1, M.chorando + 0.6, [1.0, 960, 540], [1.55, 1440, 580], Easing.inOut(Easing.cubic)),
+    cena: (a) => {
+      const [gx, gy] = arco(a, M.chorando - 0.25, M.chorando + 0.2, [1440, 120], [1440, 520], 0, Easing.in(Easing.quad));
+      return (
+        <>
+          <F n="ep8/escrivaninha" />
+          <S_>
+            <Pergaminho4 a={a} ts={[-9, -9, -9, -9]} foco={3} brilha={a > M.quarta ? [3] : []} />
+            {a > M.chorando - 0.25 && a < M.chorando + 0.2 && <Em x={gx} y={gy} s={1.3}><Gota cor="#6fa3c8" /></Em>}
+            {a > M.chorando + 0.2 && <Em x={1440} y={560} s={1.2}><path d="M-60 0 Q-30 -20 0 0 Q30 -20 60 0" fill="none" stroke="#6fa3c8" strokeWidth={6} opacity={1 - k01(a, M.chorando + 0.2, M.chorando + 0.9)} /></Em>}
+            <Impacto a={a} de={M.chorando + 0.2} x={1440} y={560} r={70} n={6} />
+          </S_>
+        </>
+      );
+    },
+  },
+
+  // ================================================================ ITEM 1 · QUANDO VIRA COMÉRCIO
+  // 9 · "Um: quando transformam a casa de Deus em comércio." — selo 1 sobre o templo; moedas caem em volta
+  {
+    de: T.I1a - 0.12, virada: true, cam: push(1.0, 1.06, 960, 540),
     cena: (a) => (
       <>
-        <F n="ep9/patio" />
+        <F n="ep5/templo" />
         <S_>
-          <Feira a={a} />
-          <Balao x={1500} y={480} texto={"2 POMBAS,\n1 MOEDA!"} k={mola(a, M.tinha + 0.1)} tam={50} cauda={[120, 150]} />
-          <CarimboGrande texto="FEIRA" a={a} de={M.feira} x={760} y={330} rot={-7} s={0.9} />
-          <QuadroImpacto a={a} t={M.feira} x={760} y={330} r={280} />
+          <SeloItem a={a} t={T.I1a + 0.2} n={1} />
+          {a > M.comercio - 0.1 && <Em x={960} y={420}><MoedasVoando k={a - M.comercio + 0.1} n={16} seed={5} /></Em>}
         </S_>
       </>
     ),
-    tremor: (a) => tremor(a, [M.feira], 14, 0.3),
+    tremor: (a) => tremor(a, [T.I1a + 0.2], 14, 0.3),
   },
-  // 11 · "Jesus trançou um chicote de cordas" — close nas mãos: as cordas aparecem uma a uma
+  // 10 · "Era Páscoa. O pátio do templo, onde o povo vinha orar, tava lotado de bois, ovelhas, pombas e mesas de dinheiro."
+  //      — começa no homem orando; a feira pipoca em volta dele
   {
-    de: T.I1c - 0.12, cam: (a) => camEntre(a, T.I1c, M.cordas + 0.3, [1.15, 960, 560], [1.3, 960, 520]),
+    de: T.I1b - 0.12, cam: (a) => camEntre(a, M.orar, M.dinheiro + 0.6, [1.35, 960, 560], [1.0, 960, 540], Easing.inOut(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="ep9/patio" />
         <S_>
-          <Ps id="j11" a={a} x={960} y={1250} s={2.4} {...JESUS} expr="calmo" olho={[0, 14]} maoE={[-40, -150]} maoD={[40, -150]}
+          <Feira a={a} ts={[M.bois - 0.05, M.ovelhas - 0.05, M.pombas - 0.05, M.dinheiro - 0.15]} />
+          <Orante a={a} x={960} y={1060} s={1.3} expr={a > M.dinheiro ? "triste" : "olhos-fechados"} />
+          {a > M.dinheiro && <Balao x={1540} y={520} texto={"2 POMBAS,\n1 MOEDA!"} k={mola(a, M.dinheiro + 0.1)} tam={46} cauda={[90, 150]} />}
+        </S_>
+      </>
+    ),
+  },
+  // 11 · "Jesus trançou um chicote de cordas," — close nas mãos: as cordas aparecem uma a uma
+  {
+    de: T.I1c - 0.12, cam: (a) => camEntre(a, T.I1c, M.cordas + 0.3, [1.12, 960, 520], [1.25, 960, 480]),
+    cena: (a) => (
+      <>
+        <F n="ep9/patio" />
+        <S_>
+          <Ps id="j11" a={a} x={960} y={1300} s={2.4} {...JESUS} expr="calmo" olho={[0, 14]} maoE={[-40, -150]} maoD={[40, -150]}
             frente={<Bravo k={0.6} />} objD={<g transform="translate(-20 -10)"><Chicote a={a} trancando={k01(a, M.trancou, M.cordas + 0.2)} /></g>} />
         </S_>
       </>
     ),
-    hud: () => <H>{ET("UM CHICOTE DE CORDAS", M.chicoteC, 1450, 420, 66, -2)}</H>,
   },
   // 12 · "virou as mesas, espalhou as moedas no chão" — antecipação, tombo, moedas voando
   {
@@ -301,11 +346,10 @@ export const PLANOS1: Plano[] = [
       );
     },
     tremor: (a) => tremor(a, [M.mesasC, M.espalhou + 0.1], 20, 0.4),
-    hud: () => <H>{ET("VIROU AS MESAS", M.mesasC, 760, 300, 70, -3, COR.verm)}</H>,
   },
-  // 13 · "e disse: Tirem isso daqui. Não façam da casa do meu Pai um mercado."
+  // 13 · "e disse: Tirem isso daqui. Não façam da casa do meu Pai um mercado." — os vendedores fogem
   {
-    de: M.disse - 0.12, cam: (a) => camEntre(a, M.disse, M.mercado + 0.5, [1.0, 960, 560], [1.2, 820, 480]),
+    de: M.disse - 0.12, cam: (a) => camEntre(a, M.disse, M.mercado + 0.5, [1.0, 960, 560], [1.16, 820, 500]),
     cena: (a) => {
       const aponta = mola(a, M.tirem);
       const sai = ir(a, M.daqui, M.mercado, 0, 1, Easing.in(Easing.quad));
@@ -321,13 +365,32 @@ export const PLANOS1: Plano[] = [
         </>
       );
     },
-    hud: () => <H>{ET("A CASA DO MEU PAI", M.casa - 0.1, 1340, 300, 70, -2)}{ET("NÃO É MERCADO", M.mercado - 0.1, 1340, 420, 70, 2, COR.verm)}</H>,
   },
-  // 14 · "E os discípulos lembraram do que estava escrito: o zelo pela tua casa vai me consumir. João 2:17."
+  // 14 · "Quem chegava pra encontrar Deus dava de cara com uma feira." — a ovelha chega na porta do templo; um balcão na frente
   {
-    de: T.I1d - 0.12, cam: push(1.0, 1.06, 960, 560),
-    cena: (a) => cenaZelo(a),
-    hud: () => <H><Carimbo texto="JO 2:17" de={q(M.joaoD)} /></H>,
+    de: T.I1d - 0.12, cam: (a) => camEntre(a, T.I1d, M.feira + 0.5, [1.0, 960, 540], [1.1, 900, 560]),
+    cena: (a) => {
+      const anda = ir(a, T.I1d, M.encontrar + 0.4, 0, 1, Easing.out(Easing.cubic));
+      const balcao = M.cara1 - 0.1;
+      const [sx, sy] = amassa(a, [balcao + 0.25], 0.25);
+      return (
+        <>
+          <F n="ep5/templo" />
+          <S_>
+            <Ov a={a} x={240 + anda * 360} y={1075} s={1.35} ss={[sx, sy]} expr={a > balcao + 0.2 ? "boquiaberta" : "feliz"} reacao={a > balcao + 0.2} olho={[16, -10]} maoE={[-70, -140]} maoD={[80, -150]} />
+            <PopIn a={a} t={balcao} x={1100} y={1030} s={1.1}><MesaCambista /></PopIn>
+            <PopIn a={a} t={balcao + 0.08} x={1320} y={1060} s={1.1}><Ps id="cb14" a={a} x={0} y={0} {...CAMBISTA(1)} expr="sorriso" olho={[-14, 0]} maoE={[-150, -240]} maoD={[60, -120]} /></PopIn>
+            {a > M.feira - 0.1 && <Balao x={1450} y={460} texto={"OFERTA\nDO DIA!"} k={mola(a, M.feira - 0.1)} tam={52} cauda={[-80, 160]} />}
+          </S_>
+        </>
+      );
+    },
+  },
+  // 15 · "Se alguém já te fez sentir que precisa pagar pra chegar perto de Deus… não precisa." — a cancela sobe; DE GRAÇA
+  {
+    de: T.I1e - 0.12, cam: (a) => camEntre(a, T.I1e, M.precisa + 0.6, [1.0, 960, 560], [1.06, 980, 540]),
+    cena: (a) => cenaGraca(a),
+    tremor: (a) => tremor(a, [M.nao], 14, 0.3),
   },
 ];
-void balanco; void FONTE; void Brilhos;
+void M.pagar; void M.joao;

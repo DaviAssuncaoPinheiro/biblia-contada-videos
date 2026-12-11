@@ -4,7 +4,7 @@
  "slug": "12-jesus-ficou-bravo",
  "formato": "horizontal 1920x1080, 30 fps",
  "estilo": "Tinta e Papel",
- "titulo": "As 4 vezes que Jesus ficou BRAVO (nenhuma foi por causa dele)",
+ "titulo": "4 coisas que deixam Jesus BRAVO (a 4ª termina com ele chorando)",
  "decupagem": "claude/roteiro-12-jesus-ficou-bravo.md",
  "voz": {
   "nome": "Victor Power",
@@ -29,31 +29,31 @@
  "blocos": [
   {
    "id": "H1",
-   "texto": "Jesus fez um chicote com as próprias mãos. E expulsou todo mundo do templo. João dois, quinze."
+   "texto": "Jesus fica bravo? Fica. Ele fez um chicote e virou as mesas do templo. Tá escrito: João dois, quinze."
   },
   {
    "id": "H2",
-   "texto": "Você aprendeu que Jesus era só calmo, que nunca levantou a voz. Esquece.",
+   "texto": "Você imagina Jesus de cara fechada pra você, toda vez que você erra. Esquece.",
    "silencio_antes": 0.25
   },
   {
    "id": "H3",
-   "texto": "A Bíblia mostra quatro vezes que Jesus ficou bravo. E nenhuma delas foi por causa dele mesmo.",
+   "texto": "Separei quatro vezes que Jesus ficou bravo. E em nenhuma delas ele tava bravo com quem queria chegar perto dele.",
    "silencio_antes": 0.2
   },
   {
    "id": "H4",
-   "texto": "E a quarta… termina do jeito que ninguém espera.",
+   "texto": "E a quarta… termina com ele chorando.",
    "silencio_antes": 0.2
   },
   {
    "id": "I1a",
-   "texto": "Um: no templo.",
+   "texto": "Um: quando transformam a casa de Deus em comércio.",
    "silencio_antes": 0.45
   },
   {
    "id": "I1b",
-   "texto": "Era Páscoa. E o pátio do templo tava lotado de bois, ovelhas, pombas e mesas de dinheiro. Tinha virado feira.",
+   "texto": "Era Páscoa. O pátio do templo, onde o povo vinha orar, tava lotado de bois, ovelhas, pombas e mesas de dinheiro.",
    "silencio_antes": 0.2
   },
   {
@@ -69,8 +69,13 @@
   },
   {
    "id": "I1d",
-   "texto": "E os discípulos lembraram do que estava escrito: o zelo pela tua casa vai me consumir. João dois, dezessete.",
+   "texto": "Quem chegava pra encontrar Deus dava de cara com uma feira.",
    "silencio_antes": 0.3
+  },
+  {
+   "id": "I1e",
+   "texto": "Se alguém já te fez sentir que precisa pagar pra chegar perto de Deus… não precisa.",
+   "silencio_antes": 0.25
   },
   {
    "id": "P1",
@@ -94,37 +99,42 @@
   },
   {
    "id": "I2a",
-   "texto": "Dois: na sinagoga.",
+   "texto": "Dois: quando a regra vale mais do que você.",
    "silencio_antes": 0.35
   },
   {
    "id": "I2b",
-   "texto": "Era sábado. Tinha ali um homem com a mão seca. E os religiosos ficaram olhando, esperando Jesus curar pra poder acusar ele.",
+   "texto": "Era sábado, na sinagoga. Tinha um homem com a mão seca. E os religiosos ficaram olhando, esperando Jesus curar pra poder acusar ele.",
    "silencio_antes": 0.2
   },
   {
    "id": "I2c",
-   "texto": "Marcos três, cinco: Jesus olhou pra eles com raiva… e triste, pela dureza do coração deles.",
+   "texto": "Jesus perguntou: no sábado, é permitido fazer o bem ou fazer o mal? Ninguém respondeu.",
    "silencio_antes": 0.25
   },
   {
    "id": "I2d",
-   "texto": "Aí disse pro homem: estende a mão. E a mão ficou boa.",
+   "texto": "Marcos três, cinco: Jesus olhou pra eles com raiva… e triste, pela dureza do coração deles.",
    "silencio_antes": 0.25
   },
   {
    "id": "I2e",
-   "texto": "Eles ligavam mais pra regra do que pro homem.",
+   "texto": "Aí disse pro homem: estende a mão. E a mão ficou boa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2f",
+   "texto": "Pra eles, aquele homem era um caso. Pra Jesus, era uma pessoa.",
    "silencio_antes": 0.3
   },
   {
    "id": "I3a",
-   "texto": "Três: com os próprios discípulos.",
+   "texto": "Três: quando dizem que você é pequeno demais pra ele.",
    "silencio_antes": 0.45
   },
   {
    "id": "I3b",
-   "texto": "Trouxeram umas crianças pra Jesus tocar nelas. E os discípulos começaram a mandar embora.",
+   "texto": "Traziam crianças pra Jesus tocar nelas. E os discípulos brigavam com quem trazia.",
    "silencio_antes": 0.2
   },
   {
@@ -144,73 +154,74 @@
    "silencio_antes": 0.25
   },
   {
+   "id": "I3e",
+   "texto": "Os discípulos acharam que ele tava ocupado demais. Pra você, ele nunca tá.",
+   "silencio_antes": 0.25
+  },
+  {
    "id": "M1",
-   "texto": "Você sabia disso? Se nunca tinha ouvido, comenta aqui embaixo: eu não sabia. E fica, que a quarta é a mais pesada.",
+   "texto": "Se alguém já te fez sentir longe demais de Deus, escreve aqui: eu tenho lugar. E fica, que a quarta é a mais pesada.",
    "silencio_antes": 0.4
   },
   {
    "id": "I4a",
-   "texto": "Quatro: com os religiosos.",
+   "texto": "Quatro: quando fecham a porta pros outros.",
    "silencio_antes": 0.45
   },
   {
    "id": "I4b",
-   "texto": "Mateus vinte e três. Jesus olhou pros líderes mais respeitados da cidade e disse sete vezes: ai de vocês, hipócritas.",
+   "texto": "Mateus vinte e três. Jesus olhou pros líderes religiosos mais respeitados e disse, sete vezes: ai de vocês, hipócritas.",
    "silencio_antes": 0.2
   },
   {
    "id": "I4c",
-   "texto": "Chamou de guias cegos. De sepulcros pintados de branco: bonitos por fora, cheios de ossos por dentro. De raça de víboras.",
+   "texto": "Guias cegos. Sepulcros pintados de branco. Raça de víboras. E disse por quê:",
    "silencio_antes": 0.25
-  },
-  {
-   "id": "I4d",
-   "texto": "E disse por quê: vocês fecham a porta do reino. Não entram… e não deixam ninguém entrar.",
-   "silencio_antes": 0.25
-  },
-  {
-   "id": "I4e",
-   "texto": "Mas olha como ele termina esse mesmo capítulo:",
-   "silencio_antes": 0.35
   },
   {
    "id": "J3",
+   "texto": "Vocês fecham a porta do reino na cara das pessoas. Vocês não entram, e não deixam entrar quem quer entrar.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "Mas olha como ele termina esse mesmo discurso:",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "J4",
    "texto": "Jerusalém, Jerusalém… quantas vezes eu quis juntar os teus filhos, como a galinha junta os pintinhos debaixo das asas. E vocês não quiseram.",
    "voz": "jesus",
    "silencio_antes": 0.15
   },
   {
-   "id": "I4f",
-   "texto": "A raiva dele terminou em dor.",
+   "id": "I4e",
+   "texto": "E Lucas conta: quando Jesus viu essa cidade, chorou sobre ela.",
    "silencio_antes": 0.35
   },
   {
    "id": "F1",
-   "texto": "Agora junta as quatro. O templo, a sinagoga, as crianças, os religiosos.",
+   "texto": "Lembra da lista? Em todas, ele tava defendendo alguém. Quem vinha orar. O homem da mão seca. As crianças. Quem ficou do lado de fora.",
    "silencio_antes": 0.5
   },
   {
    "id": "F2",
-   "texto": "Em todas, alguém tava atrapalhando o caminho de outras pessoas até Deus.",
-   "silencio_antes": 0.25
+   "texto": "Ele nunca ficou bravo com quem queria chegar perto. Ficou bravo com quem fechava o caminho.",
+   "silencio_antes": 0.3
   },
   {
    "id": "F3",
-   "texto": "E quando bateram nele, cuspiram nele, pregaram ele na cruz… ele não revidou. Primeira Pedro dois, vinte e três.",
+   "texto": "E ele mesmo disse: quem vem a mim, eu de jeito nenhum mando embora. João seis, trinta e sete.",
    "silencio_antes": 0.3
   },
   {
    "id": "F4",
-   "texto": "Ele nunca ficou bravo por ele. Ficou bravo por quem tava do lado de fora. Gente como eu e você.",
-   "silencio_antes": 0.3
-  },
-  {
-   "id": "F5",
-   "texto": "Manda esse vídeo pra alguém que acha que a porta de Deus tá fechada pra ele. Não tá.",
+   "texto": "Conhece alguém que acha que Jesus tá bravo com ele? Manda esse vídeo agora pra essa pessoa.",
    "silencio_antes": 0.4
   },
   {
-   "id": "F6",
+   "id": "F5",
    "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
    "silencio_antes": 0.3
   }

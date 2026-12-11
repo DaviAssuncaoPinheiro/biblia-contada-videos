@@ -30,10 +30,19 @@
      "tense dramatic hook",
      "low strings ostinato and a deep taiko pulse",
      "tight and urgent",
-     "then hushed and intimate",
      "not horror"
     ],
-    "ms": 23798
+    "ms": 8107
+   },
+   {
+    "nome": "Hook - hushed reveal",
+    "estilo": [
+     "hushed and intimate",
+     "solo felt piano and soft high strings",
+     "a single low pulse",
+     "curious"
+    ],
+    "ms": 17511
    },
    {
     "nome": "Item 1 - temple market",
@@ -42,7 +51,7 @@
      "oud and frame drum",
      "lively crowded"
     ],
-    "ms": 10640
+    "ms": 12468
    },
    {
     "nome": "Tables overturned",
@@ -52,16 +61,16 @@
      "intense righteous energy",
      "not horror"
     ],
-    "ms": 10050
+    "ms": 10205
    },
    {
-    "nome": "Zeal for your house",
+    "nome": "Free access - grace",
     "estilo": [
-     "solemn resolve",
-     "warm low brass and strings",
-     "noble"
+     "warm tender resolution",
+     "soft strings and harp",
+     "grace"
     ],
-    "ms": 8505
+    "ms": 10007
    },
    {
     "nome": "Pause - light invitation",
@@ -69,7 +78,7 @@
      "light playful pizzicato and celesta",
      "friendly invitation"
     ],
-    "ms": 26614
+    "ms": 26613
    },
    {
     "nome": "Item 2 - watched on the sabbath",
@@ -79,16 +88,24 @@
      "being watched",
      "sneaky"
     ],
-    "ms": 11434
+    "ms": 20419
    },
    {
-    "nome": "Anger and grief then healing",
+    "nome": "Anger and grief",
     "estilo": [
      "grave and sad low cello",
-     "then a warm healing swell with harp",
-     "compassion"
+     "compassion",
+     "slow"
     ],
-    "ms": 16353
+    "ms": 8472
+   },
+   {
+    "nome": "Healing",
+    "estilo": [
+     "warm healing swell with harp and strings",
+     "hopeful"
+    ],
+    "ms": 10653
    },
    {
     "nome": "Item 3 - children sent away",
@@ -97,17 +114,16 @@
      "light comic tension",
      "children"
     ],
-    "ms": 9474
+    "ms": 10132
    },
    {
-    "nome": "Let the children come",
+    "nome": "Jesus indignant then blessing",
     "estilo": [
-     "tender warm strings and celesta",
-     "embrace",
-     "blessing",
-     "gentle joy"
+     "firm noble strings",
+     "then warm tender lullaby-like harp and flute",
+     "blessing"
     ],
-    "ms": 16051
+    "ms": 21406
    },
    {
     "nome": "Comment - light",
@@ -116,46 +132,37 @@
      "friendly",
      "a small suspense sting at the end"
     ],
-    "ms": 9474
+    "ms": 9476
    },
    {
-    "nome": "Item 4 - woes to the hypocrites",
+    "nome": "Item 4 - woes",
     "estilo": [
-     "heavy confrontation",
-     "low brass and timpani hits",
-     "serious rhetorical intensity",
-     "dramatic",
+     "heavy solemn drama",
+     "low brass and timpani",
+     "stern judgement",
+     "building tension",
      "not horror"
     ],
-    "ms": 29655
+    "ms": 28472
    },
    {
     "nome": "Lament over Jerusalem",
     "estilo": [
-     "sorrowful lament",
+     "heartbreaking lament",
      "solo cello and soft strings",
-     "heartbroken love",
-     "tender"
+     "tender sorrow",
+     "tears"
     ],
-    "ms": 17816
+    "ms": 20057
    },
    {
-    "nome": "Putting it together",
-    "estilo": [
-     "building revelation",
-     "piano ostinato and rising strings",
-     "emotional"
-    ],
-    "ms": 21154
-   },
-   {
-    "nome": "Hope - the door is open",
+    "nome": "He was defending you",
     "estilo": [
      "warm hopeful swell",
-     "strings and soft choir pad",
-     "grace"
+     "strings and soft wordless choir pad",
+     "love"
     ],
-    "ms": 7388
+    "ms": 24068
    },
    {
     "nome": "Outro - warm and light",
@@ -164,7 +171,7 @@
      "gentle uplifting strings and pizzicato",
      "friendly ending"
     ],
-    "ms": 13360
+    "ms": 14240
    }
   ]
  },
@@ -193,485 +200,835 @@
   "camas": [
    {
     "sfx": "multidao",
-    "de": 26.966,
-    "ate": 34.438,
+    "de": 30.387,
+    "ate": 38.086,
     "pico": -30
    },
    {
     "sfx": "vento_noite",
-    "de": 201.478,
-    "ate": 211.018,
-    "pico": -32
+    "de": 196.933,
+    "ate": 213.998,
+    "pico": -33
    }
   ],
   "batidas": [
    {
-    "sfx": "chicote",
-    "t": 0.92,
+    "sfx": "carimbo_forte",
+    "t": 1.6,
     "pico": -12,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "slam",
-    "t": 3.168,
+    "sfx": "chicote",
+    "t": 2.996,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 4.195,
     "pico": -13,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "moedas",
-    "t": 3.218,
+    "t": 4.245,
     "pico": -18,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "asas",
-    "t": 3.318,
-    "pico": -20,
+    "t": 4.295,
+    "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 5.382,
+    "t": 6.691,
     "pico": -17,
     "alinha": true,
     "duck": -8
    },
    {
+    "sfx": "pop",
+    "t": 10.944,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 11.344,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 11.962,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "baque",
-    "t": 11.801,
+    "t": 12.689,
     "pico": -12,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "pop",
-    "t": 13.954,
-    "pico": -19,
+    "sfx": "coral_brilho",
+    "t": 13.139,
+    "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
-    "sfx": "pop",
-    "t": 14.134,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 14.314,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 14.494,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "sting",
-    "t": 18.194,
+    "sfx": "carimbo",
+    "t": 14.665,
     "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 14.965,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 15.265,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 15.565,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 19.711,
+    "pico": -24,
     "alinha": false,
     "duck": -8
    },
    {
-    "sfx": "tum",
-    "t": 20.8,
-    "pico": -17,
+    "sfx": "gota",
+    "t": 24.167,
+    "pico": -15,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 23.678,
+    "t": 25.498,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "carimbo_forte",
+    "t": 25.818,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "moedas",
+    "t": 28.382,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "mugido",
-    "t": 29.275,
+    "t": 34.297,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "balido",
-    "t": 29.748,
+    "t": 34.769,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "asas",
-    "t": 30.548,
+    "t": 35.642,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "moedas",
-    "t": 31.784,
+    "t": 36.878,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
-    "sfx": "carimbo_forte",
-    "t": 33.312,
-    "pico": -14,
-    "alinha": true,
+    "sfx": "pop",
+    "t": 36.978,
+    "pico": -20,
+    "alinha": false,
     "duck": -8
    },
    {
     "sfx": "esticar",
-    "t": 34.875,
+    "t": 38.522,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "slam_grande",
-    "t": 37.202,
+    "t": 40.922,
     "pico": -12,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "moedas",
-    "t": 38.066,
+    "t": 40.972,
     "pico": -15,
     "alinha": false,
     "duck": -8
    },
    {
-    "sfx": "tum",
-    "t": 43.59,
-    "pico": -18,
+    "sfx": "slam",
+    "t": 41.786,
+    "pico": -14,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "carimbo",
-    "t": 50.379,
-    "pico": -18,
+    "sfx": "moedas",
+    "t": 41.836,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 44.553,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 50.555,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 51.318,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 56.556,
+    "pico": -13,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "pagina",
-    "t": 79.487,
+    "sfx": "coral_brilho",
+    "t": 56.606,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "carimbo_forte",
+    "t": 85.111,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 86.293,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 87.466,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 92.062,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
     "sfx": "sussurros",
-    "t": 85.987,
+    "t": 93.553,
     "pico": -24,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "esticar",
+    "t": 96.953,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 98.897,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 103.742,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "carimbo",
-    "t": 92.386,
+    "t": 106.639,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "vapor_raiva",
-    "t": 94.896,
+    "t": 109.33,
     "pico": -19,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "coracao",
-    "t": 96.132,
+    "t": 110.639,
     "pico": -18,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "coral_brilho",
-    "t": 102.35,
+    "t": 117.366,
     "pico": -19,
     "alinha": false,
     "duck": -8
    },
    {
-    "sfx": "carimbo",
-    "t": 105.228,
-    "pico": -18,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "pagina",
-    "t": 107.274,
-    "pico": -20,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "criancas",
-    "t": 111.557,
+    "sfx": "whoosh",
+    "t": 121.781,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "tum",
+    "t": 122.481,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 122.69,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 124.335,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 124.655,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 126.523,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "criancas",
+    "t": 129.278,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 132.523,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "repreende",
-    "t": 115.412,
+    "t": 132.623,
     "pico": -19,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 117.849,
+    "t": 135.496,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "tambor_hit",
-    "t": 119.849,
+    "t": 137.496,
     "pico": -15,
     "alinha": true,
     "duck": -8
    },
    {
+    "sfx": "criancas",
+    "t": 140.996,
+    "pico": -25,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "coral_brilho",
-    "t": 126.179,
+    "t": 143.836,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "sinos_alegria",
-    "t": 131.276,
+    "t": 148.968,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "pop",
+    "t": 151.64,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 153.158,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 153.458,
+    "pico": -23,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 153.758,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 155.843,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "notificacao",
-    "t": 137.283,
+    "t": 160.211,
     "pico": -15,
     "alinha": true,
     "duck": -8
    },
    {
+    "sfx": "whoosh",
+    "t": 162.902,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "slam",
-    "t": 140.947,
+    "t": 164.165,
     "pico": -12,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 142.273,
+    "t": 165.349,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
+    "sfx": "carimbo_forte",
+    "t": 165.669,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "porta",
+    "t": 166.555,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 166.855,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
     "sfx": "carimbo",
-    "t": 146.016,
+    "t": 169.878,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
+    "sfx": "pop",
+    "t": 173.66,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 173.76,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 173.86,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "carimbo",
-    "t": 151.144,
+    "t": 175.505,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.274,
+    "t": 175.705,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.404,
+    "t": 175.905,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.534,
+    "t": 176.105,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.664,
+    "t": 176.305,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.794,
+    "t": 176.505,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 151.924,
+    "t": 176.705,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo_forte",
-    "t": 153.653,
+    "t": 177.732,
     "pico": -13,
     "alinha": true,
     "duck": -8
    },
    {
+    "sfx": "sting",
+    "t": 181.92,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "sibilo",
-    "t": 163.547,
+    "t": 183.42,
     "pico": -17,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "cadeado",
-    "t": 166.529,
-    "pico": -17,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "porta",
-    "t": 168.711,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "galinha",
-    "t": 181.306,
-    "pico": -21,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "coracao",
-    "t": 188.446,
-    "pico": -16,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pagina",
-    "t": 189.744,
-    "pico": -20,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 191.8,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 192.564,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 193.727,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 194.636,
-    "pico": -19,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "tum",
-    "t": 197.901,
-    "pico": -18,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "prego",
-    "t": 204.484,
+    "t": 186.455,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 207.95,
-    "pico": -18,
+    "t": 186.555,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 193.791,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 197.233,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "galinha",
+    "t": 202.973,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 206.993,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 208.546,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coracao",
+    "t": 211.892,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "gota",
+    "t": 213.192,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 213.878,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 214.234,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 214.384,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 214.534,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 214.684,
+    "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "coral_brilho",
-    "t": 215.891,
+    "t": 216.652,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 218.107,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 219.498,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 220.984,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 222.152,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 228.834,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 229.034,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 233.032,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 235.332,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 239.657,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 218.406,
+    "t": 241.539,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "notificacao",
+    "t": 243.025,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 243.075,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo_forte",
-    "t": 222.515,
-    "pico": -13,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "carimbo_forte",
-    "t": 224.81,
+    "t": 245.284,
     "pico": -14,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "notificacao",
-    "t": 225.828,
+    "t": 246.702,
     "pico": -16,
     "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 247.248,
+    "pico": -19,
+    "alinha": false,
     "duck": -8
    }
   ]
