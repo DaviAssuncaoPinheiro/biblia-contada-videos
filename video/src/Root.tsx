@@ -24,6 +24,8 @@ import { Capa9 } from "./episodios/09-nao-tenha-medo/capa";
 import { Ep9, QUADROS_EP9 } from "./episodios/09-nao-tenha-medo";
 import { Ep10, QUADROS_EP10 } from "./episodios/10-oracao-que-deus-nao-ouve";
 import { Capa10 } from "./episodios/10-oracao-que-deus-nao-ouve/capa";
+import { Ep11, QUADROS_EP11 } from "./episodios/11-coisas-que-deus-odeia";
+import { Capa11 } from "./episodios/11-coisas-que-deus-odeia/capa";
 import { Capa8 } from "./episodios/08-o-que-deus-nao-pode/capa";
 import { Ep8, QUADROS_EP8 } from "./episodios/08-o-que-deus-nao-pode";
 import { Elenco6 } from "./episodios/06-miguel-vs-diabo/teste";
@@ -79,6 +81,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OracaoNaoOuveMudo" component={Ep10} durationInFrames={QUADROS_EP10} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaOracaoNaoOuve" component={Capa10} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaOracaoNaoOuveVertical" component={Capa10} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="DeusOdeia" component={Ep11} durationInFrames={QUADROS_EP11} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="DeusOdeiaMudo" component={Ep11} durationInFrames={QUADROS_EP11} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaDeusOdeia" component={Capa11} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaDeusOdeiaVertical" component={Capa11} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="Fundos9" component={Fundos9} durationInFrames={NOMES9.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES9 }} />
     <Composition id="Fundos8" component={Fundos8} durationInFrames={NOMES8.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES8 }} />
     <Composition id="Fundos7" component={Fundos7} durationInFrames={NOMES7.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES7 }} />
