@@ -1,0 +1,322 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 13,
+ "slug": "13-quando-deus-nao-responde",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "4 vezes que Deus NÃO respondeu (a 4ª foi com o próprio Jesus)",
+ "decupagem": "claude/roteiro-13-quando-deus-nao-responde.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  },
+  "mulher": {
+   "nome": "Livia - Warm, Expressive and Calm (Marta e Ana)",
+   "voice_id": "UZ8QqWVrz7tMdxiglcLh",
+   "tempo": 1.04
+  },
+  "habacuque": {
+   "nome": "Bruno (Habacuque)",
+   "voice_id": "ycSgxMCYIe7MYLOqkZrH",
+   "tempo": 1.02
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Avisaram Jesus: o seu amigo tá morrendo. E ele ficou parado. Mais dois dias. De propósito. Tá escrito: João onze, seis."
+  },
+  {
+   "id": "H2",
+   "texto": "Você acha que, quando Deus não responde, é porque não ouviu. Ou porque a resposta é não. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia mostra quatro silêncios de Deus. E em nenhum deles Deus tava ausente.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "E o quarto… quem gritou pedindo resposta foi o próprio Jesus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: o silêncio que parece atraso.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "Marta e Maria mandaram avisar Jesus: Senhor, aquele que tu amas está doente.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "Jesus amava os três. E, quando soube, ficou mais dois dias onde estava.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Quando ele chegou, Lázaro tava no túmulo fazia quatro dias. E Marta disse:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "MA1",
+   "texto": "Senhor, se o senhor estivesse aqui, o meu irmão não teria morrido.",
+   "voz": "mulher",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Quantas vezes você já disse isso pra Deus?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1f",
+   "texto": "E Jesus não deu sermão. Aí vem o versículo mais curto da Bíblia: Jesus chorou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1g",
+   "texto": "Ele sabia o que ia fazer. E chorou mesmo assim.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1h",
+   "texto": "Aí mandou tirar a pedra. E gritou:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J1",
+   "texto": "Lázaro, vem pra fora!",
+   "voz": "jesus",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I1i",
+   "texto": "E o morto saiu. Na hora, Jesus ia curar um doente. Atrasado, ressuscitou um morto.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I1j",
+   "texto": "A demora não era descaso. Era espaço pra um milagre maior.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: o silêncio de anos.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Ana queria um filho. Ano após ano… nada.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "E a outra mulher do marido dela, cheia de filhos, humilhava Ana até ela chorar e não comer.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "No templo, Ana orou de um jeito estranho: os lábios se mexiam, mas a voz não saía.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2e",
+   "texto": "O sacerdote achou que ela tava bêbada. E ela disse:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "AN1",
+   "texto": "Não, meu senhor. Eu tava derramando a minha alma diante do Senhor.",
+   "voz": "mulher",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Ela foi embora, comeu… e o rosto dela não tava mais triste. Antes de ver qualquer resposta.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2g",
+   "texto": "E a resposta veio: Samuel. Porque do Senhor eu o pedi.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2h",
+   "texto": "Ana pediu um filho. Deus tava preparando um profeta, o que ia ungir o rei Davi.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2i",
+   "texto": "Às vezes, o silêncio é Deus preparando algo maior do que o seu pedido.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "M1",
+   "texto": "Se você ora por alguma coisa há anos, escreve aqui: eu ainda espero. E fica, que a quarta é a mais forte.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: o silêncio que dá vontade de gritar.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "Tem um livro da Bíblia que começa com uma reclamação. O profeta Habacuque gritou:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "HB1",
+   "texto": "Até quando, Senhor, eu vou clamar… e tu não vais ouvir?",
+   "voz": "habacuque",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3c",
+   "texto": "Deus não apagou essa pergunta da Bíblia. Pra você saber que pode perguntar.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3d",
+   "texto": "Habacuque subiu na torre de vigia pra esperar. E Deus respondeu:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D1",
+   "texto": "Se demorar, espera. Porque certamente vai chegar. Não vai atrasar.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "Pra você, parece demora. Pra Deus, tá no horário.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3f",
+   "texto": "E o livro que começou com até quando termina assim: ainda que a figueira não floresça… eu vou me alegrar no Senhor.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3g",
+   "texto": "Nada tinha mudado ainda. Quem mudou foi ele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4a",
+   "texto": "E o quarto. O mais pesado.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4b",
+   "texto": "Sexta-feira, meio-dia. O céu escureceu. Três horas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4c",
+   "texto": "E Jesus, pregado na cruz, gritou:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "J2",
+   "texto": "Deus meu, Deus meu… por que me desamparaste?",
+   "voz": "jesus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "O Filho de Deus pediu resposta. E o céu ficou calado.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4e",
+   "texto": "Se você já se sentiu abandonado por Deus… Jesus sentiu primeiro.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4f",
+   "texto": "Mas esse grito é o começo do Salmo vinte e dois. E o mesmo salmo diz:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4g",
+   "texto": "Ele não escondeu o rosto. Quando gritou, Deus ouviu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4h",
+   "texto": "Sexta, ele morreu. Sábado, silêncio. E no domingo…",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4i",
+   "texto": "a pedra rolou. Ele não está aqui. Ressuscitou.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "F1",
+   "texto": "Lázaro. Ana. Habacuque. Deus tava calado. Mas nunca tava ausente.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Talvez você esteja no sábado agora. O silêncio de Deus não é ausência. É domingo chegando.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F3",
+   "texto": "Manda esse vídeo pra quem tá orando há anos sem resposta. Você sabe quem é.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F4",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.2
+  }
+ ]
+}
