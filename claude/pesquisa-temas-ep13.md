@@ -1,3 +1,21 @@
+# DECISÃO FINAL (v3): QUANDO DEUS NÃO RESPONDE
+
+"O que Deus não perdoa" foi descartado porque repete o tema de pecado de "Deus odeia" (156 mil).
+
+- **Capa:** "DEUS **NÃO RESPONDEU**". Subtítulo: "4 silêncios na Bíblia". Ovelha olhando para o céu, com um bilhete de oração sem resposta. Selo "JO 11:6".
+- **Emoção:** a pergunta "Deus me ignorou?", a dor da oração sem resposta. É a continuação de "Deus não ouve" (2,9 mi), mas sem pecado nem culpa.
+- **Gancho:** "Avisaram Jesus: o seu amigo tá morrendo. E ele ficou parado mais dois dias. De propósito. João onze, seis." → "Você acha que silêncio de Deus é não. Esquece." → "A 4ª, o próprio Jesus gritou."
+- **Itens:**
+  1. Lázaro, a demora proposital: Jo 11:6, 11:40.
+  2. Ana, anos de choro: 1Sm 1:10-20.
+  3. Habacuque, "até quando?": Hc 1:2; 2:3; 3:17-18.
+  4. Jesus na cruz, "por que me desamparaste?": Mt 27:46, e a resposta no terceiro dia.
+- **Pausa EU QUERO** depois do item 1.
+- **Final:** "O silêncio de Deus não é ausência. É domingo chegando." Manda pra quem tá orando há anos e não viu resposta.
+- **Fora:** Daniel (já usado nos ep. 6 e 9) e José (ep. 8).
+
+---
+
 # Tema do ep. 13 (11/12/2026), versão 2: emocional
 
 Base: views do perfil (print de 11/12/2026) e a narração completa de cada episódio (`roteiro.json`).
