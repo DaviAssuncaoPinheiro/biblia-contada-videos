@@ -1,0 +1,218 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 12,
+ "slug": "12-jesus-ficou-bravo",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "As 4 vezes que Jesus ficou BRAVO (nenhuma foi por causa dele)",
+ "decupagem": "claude/roteiro-12-jesus-ficou-bravo.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Jesus fez um chicote com as próprias mãos. E expulsou todo mundo do templo. João dois, quinze."
+  },
+  {
+   "id": "H2",
+   "texto": "Você aprendeu que Jesus era só calmo, que nunca levantou a voz. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia mostra quatro vezes que Jesus ficou bravo. E nenhuma delas foi por causa dele mesmo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta… termina do jeito que ninguém espera.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: no templo.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "Era Páscoa. E o pátio do templo tava lotado de bois, ovelhas, pombas e mesas de dinheiro. Tinha virado feira.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "Jesus trançou um chicote de cordas, virou as mesas, espalhou as moedas no chão e disse:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J1",
+   "texto": "Tirem isso daqui. Não façam da casa do meu Pai um mercado.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "E os discípulos lembraram do que estava escrito: o zelo pela tua casa vai me consumir. João dois, dezessete.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: na sinagoga.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Era sábado. Tinha ali um homem com a mão seca. E os religiosos ficaram olhando, esperando Jesus curar pra poder acusar ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "Marcos três, cinco: Jesus olhou pra eles com raiva… e triste, pela dureza do coração deles.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2d",
+   "texto": "Aí disse pro homem: estende a mão. E a mão ficou boa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2e",
+   "texto": "Eles ligavam mais pra regra do que pro homem.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: com os próprios discípulos.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "Trouxeram umas crianças pra Jesus tocar nelas. E os discípulos começaram a mandar embora.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "Marcos dez, catorze: Jesus ficou indignado. E disse:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J2",
+   "texto": "Deixem as crianças virem a mim. Não impeçam. Porque o reino de Deus é dos que são como elas.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "E pegou as crianças no colo e abençoou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "M1",
+   "texto": "Você sabia disso? Se nunca tinha ouvido, comenta aqui embaixo: eu não sabia. E fica, que a quarta é a mais pesada.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I4a",
+   "texto": "Quatro: com os religiosos.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I4b",
+   "texto": "Mateus vinte e três. Jesus olhou pros líderes mais respeitados da cidade e disse sete vezes: ai de vocês, hipócritas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4c",
+   "texto": "Chamou de guias cegos. De sepulcros pintados de branco: bonitos por fora, cheios de ossos por dentro. De raça de víboras.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4d",
+   "texto": "E disse por quê: vocês fecham a porta do reino. Não entram… e não deixam ninguém entrar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4e",
+   "texto": "Mas olha como ele termina esse mesmo capítulo:",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "J3",
+   "texto": "Jerusalém, Jerusalém… quantas vezes eu quis juntar os teus filhos, como a galinha junta os pintinhos debaixo das asas. E vocês não quiseram.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4f",
+   "texto": "A raiva dele terminou em dor.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "F1",
+   "texto": "Agora junta as quatro. O templo, a sinagoga, as crianças, os religiosos.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Em todas, alguém tava atrapalhando o caminho de outras pessoas até Deus.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F3",
+   "texto": "E quando bateram nele, cuspiram nele, pregaram ele na cruz… ele não revidou. Primeira Pedro dois, vinte e três.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F4",
+   "texto": "Ele nunca ficou bravo por ele. Ficou bravo por quem tava do lado de fora. Gente como eu e você.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F5",
+   "texto": "Manda esse vídeo pra alguém que acha que a porta de Deus tá fechada pra ele. Não tá.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F6",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
