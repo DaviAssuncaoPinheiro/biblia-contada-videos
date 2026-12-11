@@ -40,19 +40,19 @@ export const Capa11: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
       )}
       {vertical ? (
         <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-          <g transform="translate(500 1000) scale(0.95)" filter="url(#tintaFixa)"><Selos7 /></g>
-          <Titulo x={540} y={330} s={0.92} />
-          <Etiqueta texto="7 coisas, segundo a Bíblia" x={540} y={690} tam={56} rot={2} de={-30} />
-          <g transform="translate(540 1850) scale(2.4)" filter="url(#tintaFixa)"><Ovelha expr="boquiaberta" maoE={[-130, -240]} maoD={[130, -240]} reacao /></g>
-          <g transform="translate(180 1340) rotate(-10)" filter="url(#tintaFixa)"><Selo n="6:16" r={110} /><text x={0} y={-130} textAnchor="middle" fontFamily="Lon" fontSize={40} fill={T_}>PROVÉRBIOS</text></g>
+          <g transform="translate(510 960) scale(0.7)" filter="url(#tintaFixa)"><Selos7 /></g>
+          <Titulo x={540} y={360} s={0.7} />
+          <Etiqueta texto="7 coisas, segundo a Bíblia" x={540} y={640} tam={44} rot={2} de={-30} />
+          <g transform="translate(540 1830) scale(1.85)" filter="url(#tintaFixa)"><Ovelha expr="boquiaberta" maoE={[-130, -240]} maoD={[130, -240]} reacao /></g>
+          <g transform="translate(200 1300) rotate(-10) scale(0.75)" filter="url(#tintaFixa)"><Selo n="6:16" r={110} /><text x={0} y={-130} textAnchor="middle" fontFamily="Lon" fontSize={40} fill={T_}>PROVÉRBIOS</text></g>
         </svg>
       ) : (
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0 }}>
-          <g transform="translate(1380 360) scale(0.95)" filter="url(#tintaFixa)"><Selos7 /></g>
-          <Titulo x={560} y={330} s={0.95} />
-          <Etiqueta texto="7 coisas, segundo a Bíblia" x={560} y={690} tam={58} rot={2} de={-30} />
-          <g transform="translate(1260 1110) scale(1.75)" filter="url(#tintaFixa)"><Ovelha expr="boquiaberta" maoE={[-130, -240]} maoD={[130, -240]} reacao /></g>
-          <g transform="translate(1780 880) rotate(10)" filter="url(#tintaFixa)"><Selo n="6:16" r={110} /><text x={0} y={-130} textAnchor="middle" fontFamily="Lon" fontSize={40} fill={T_}>PROVÉRBIOS</text></g>
+          <g transform="translate(1400 360) scale(0.72)" filter="url(#tintaFixa)"><Selos7 /></g>
+          <Titulo x={540} y={360} s={0.72} />
+          <Etiqueta texto="7 coisas, segundo a Bíblia" x={540} y={640} tam={44} rot={2} de={-30} />
+          <g transform="translate(1280 1090) scale(1.35)" filter="url(#tintaFixa)"><Ovelha expr="boquiaberta" maoE={[-130, -240]} maoD={[130, -240]} reacao /></g>
+          <g transform="translate(1720 860) rotate(10) scale(0.75)" filter="url(#tintaFixa)"><Selo n="6:16" r={110} /><text x={0} y={-130} textAnchor="middle" fontFamily="Lon" fontSize={40} fill={T_}>PROVÉRBIOS</text></g>
         </svg>
       )}
       <F n="papelTopo" style={{ mixBlendMode: "multiply", ...(vertical ? { width: 1080, height: 1920 } : {}) }} />
