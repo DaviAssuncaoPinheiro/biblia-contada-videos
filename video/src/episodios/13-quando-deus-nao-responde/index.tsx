@@ -28,16 +28,15 @@ const A = M1_, B = M2_, C = M3_, D = M4_;
 
 export const APOIO13 = montaApoio([
   // gancho
-  { t: T.H1, txt: "“O SEU AMIGO TÁ *MORRENDO*”" },
-  { t: A.ficou - 0.1, txt: "E JESUS *FICOU PARADO*" },
-  { t: A.mais - 0.1, txt: "MAIS *DOIS DIAS*" },
+  { t: A.nao - 0.05, txt: "*NÃO.*" },
+  { t: A.tem - 0.1, txt: "TEM VEZ QUE ELE FICA EM *SILÊNCIO*" },
   { t: A.de - 0.1, txt: "*DE PROPÓSITO*" },
   { t: A.escrito - 0.2, txt: "TÁ ESCRITO: *JOÃO 11:6*" },
-  { t: T.H2, txt: "NÃO RESPONDE PORQUE *NÃO OUVIU*…" },
-  { t: A.resposta - 0.5, txt: "…OU PORQUE A RESPOSTA É *NÃO*?" },
+  { t: T.H2, txt: "SE DEUS FICOU *CALADO*…" },
+  { t: A.porque - 0.1, txt: "…É PORQUE *NÃO OUVIU*?" },
   { t: A.esquece - 0.05, txt: "*ESQUECE.*" },
   { t: T.H3, txt: "*4 SILÊNCIOS* DE DEUS NA BÍBLIA" },
-  { t: A.nenhum - 0.1, txt: "EM NENHUM ELE TAVA *AUSENTE*" },
+  { t: A.pelo - 0.1, txt: "UM DELES VOCÊ TÁ *VIVENDO AGORA*" },
   { t: T.H4, txt: "E O 4º FOI COM O *PRÓPRIO JESUS*" },
   // item 1
   { t: T.I1a, txt: "O SILÊNCIO QUE PARECE *ATRASO*" },

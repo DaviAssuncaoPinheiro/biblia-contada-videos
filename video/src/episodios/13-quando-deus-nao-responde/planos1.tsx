@@ -1,4 +1,4 @@
-// Planos do ep. 13 — gancho (0–28 s) e item 1 "o silêncio que parece atraso" (Lázaro, Jo 11:1-44).
+// Planos do ep. 13 — gancho (0–25 s) e item 1 "o silêncio que parece atraso" (Lázaro, Jo 11:1-44).
 // Regras: uma ideia por tela, objeto principal grande e central, nada de etiqueta repetindo a faixa de apoio.
 import React from "react";
 import { Easing } from "remotion";
@@ -15,16 +15,17 @@ import { Bilhete, BolhaPensa } from "../10-oracao-que-deus-nao-ouve/elenco";
 import { LagrimaP } from "../12-jesus-ficou-bravo/elenco";
 import { Pergaminho4, SeloItem } from "../12-jesus-ficou-bravo/planos1";
 import { ET, Escuro, F, H, Ov, OndaVoz, ORA_O, Plano, Ps, push, S_ } from "./comum";
-import { Cruz, Faixas, LAZARO, LAZARO_LINHO, MARIA_B, MARTA, MENSAGEIRO, Moldura, OPERARIO, PedraRedonda, SeloRef } from "./elenco";
+import { BalaoMudo, Faixas, LAZARO, LAZARO_LINHO, MARIA_B, MARTA, MENSAGEIRO, Moldura, OPERARIO, PedraRedonda, SeloRef } from "./elenco";
 import { BOCA_R, CHAO_Y, PEDRA_X, PEDRA_Y } from "./cenas";
 import { fala, T, palavra as w } from "./tempos";
+import { Crucificado } from "./planos3";
 
 export const M1_ = {
-  avisaram: 0, jesusH: w("H1", "Jesus"), amigo: w("H1", "amigo"), morrendo: w("H1", "morrendo"), ficou: w("H1", "ficou"), parado: w("H1", "parado"),
-  mais: w("H1", "Mais"), dois: w("H1", "dois"), dias: w("H1", "dias"), de: w("H1", "De"), proposito: w("H1", "propósito"), escrito: w("H1", "escrito"), joao: w("H1", "João"), seis: w("H1", "seis"),
-  acha: w("H2", "acha"), responde: w("H2", "responde"), naoOuviu: w("H2", "não", 2), ouviu: w("H2", "ouviu"), resposta: w("H2", "resposta"), naoF: w("H2", "não", 3), esquece: w("H2", "Esquece"),
-  quatro: w("H3", "quatro"), silencios: w("H3", "silêncios"), nenhum: w("H3", "nenhum"), ausente: w("H3", "ausente"),
-  quarto: w("H4", "quarto"), quem: w("H4", "quem"), gritou: w("H4", "gritou"), proprio: w("H4", "próprio"), jesus4: w("H4", "Jesus"),
+  sempre: w("H1", "sempre"), responde: w("H1", "responde"), ora: w("H1", "ora"), nao: w("H1", "Não"), tem: w("H1", "Tem"), fica: w("H1", "fica"), silencio: w("H1", "silêncio"),
+  de: w("H1", "De"), proposito: w("H1", "propósito"), escrito: w("H1", "escrito"), joao: w("H1", "João"), seis: w("H1", "seis"),
+  voce2: w("H2", "Você"), imagina: w("H2", "imagina"), deus2: w("H2", "Deus"), calado: w("H2", "calado"), porque: w("H2", "porque"), naoOuviu: w("H2", "não"), ouviu: w("H2", "ouviu"), esquece: w("H2", "Esquece"),
+  quatro: w("H3", "quatro"), silencios: w("H3", "silêncios"), biblia: w("H3", "Bíblia"), pelo: w("H3", "pelo"), um: w("H3", "um"), voce3: w("H3", "você"), vivendo: w("H3", "vivendo"), agora: w("H3", "agora"),
+  quarto: w("H4", "quarto"), foi: w("H4", "foi"), proprio: w("H4", "próprio"), jesus4: w("H4", "Jesus"),
   atraso: w("I1a", "atraso"),
   marta: w("I1b", "Marta"), mandaram: w("I1b", "mandaram"), senhorB: w("I1b", "Senhor"), amas: w("I1b", "amas"), doente: w("I1b", "doente"),
   amava: w("I1c", "amava"), tres: w("I1c", "três"), soube: w("I1c", "soube"), ficouC: w("I1c", "ficou"), doisC: w("I1c", "dois"), estava: w("I1c", "estava"),
@@ -92,61 +93,59 @@ const CamaLazaro: React.FC<{ a: number; x: number; y: number; s?: number; cura?:
 );
 
 export const PLANOS1: Plano[] = [
-  // ================================================================ GANCHO
-  // 1 · quadro 0: Jesus de frente, grande, calmo. "DEUS NÃO RESPONDEU?" já no topo. O mensageiro chega correndo: "o seu amigo tá morrendo"
+  // ================================================================ GANCHO (fórmula dos vencedores: pergunta → NÃO → fato → "tá escrito")
+  // 1 · quadro 0: ovelha enorme, de frente, orando; "DEUS SEMPRE RESPONDE?" já na tela; o bilhete sobe; "NÃO" carimbado
   {
-    de: 0, cam: (a) => camEntre(a, 0.5, 1.6, [1.28, 960, 430], [1.0, 960, 540], Easing.inOut(Easing.cubic)),
+    de: 0, cam: (a) => camEntre(a, M.nao - 0.12, M.nao + 0.1, [1.28, 960, 470], [1.0, 960, 540], Easing.out(Easing.cubic)),
     cena: (a) => {
-      const chega = 1.55;
-      const corre = ir(a, 0.3, chega, 0, 1, Easing.out(Easing.quad));
-      const [sx, sy] = amassa(a, [chega], 0.22);
-      const mx = -300 + corre * 940;
+      const hit = M.nao;
+      const [sx, sy] = amassa(a, [hit], 0.3);
+      const [bx, by, br] = arco(a, 0.35, hit, [960, 760], [1420, 140], 160);
       return (
         <>
-          <F n="ep6/rio" />
+          <F n="ep8/ceuAberto" />
           <S_>
-            <JesusParado a={a} x={1120} y={1090} s={1.75} />
-            {a > 0.3 && a < chega + 0.1 && <Rastro a={a} pos={(t) => [-300 + ir(t, 0.3, chega, 0, 1, Easing.out(Easing.quad)) * 940, 880]} larg={40} />}
-            <Ps id="ms1" a={a} x={mx} y={1080 - passo(a, 4) * 18 * (1 - k01(a, chega - 0.2, chega))} s={1.5} ss={[sx, sy]} rot={(1 - k01(a, chega - 0.2, chega + 0.2)) * 8}
-              {...MENSAGEIRO} expr={a > chega ? "medo" : "espanto"} olho={[16, -10]} boca={a > chega ? 0.25 + 0.5 * fala("H1", a) : undefined}
-              maoE={a > chega ? [-60, -150] : [-120, -60]} maoD={a > chega ? [150, -250] : [130, -180]} objD={a > chega ? <g transform="translate(20 -30)"><Bilhete s={0.6} rot={10} /></g> : undefined} />
+            {a > 0.35 && <Em x={bx} y={by} rot={br * 0.2 + Math.sin(a * 6) * 8}><Bilhete s={0.9} /></Em>}
+            <Ov a={a} x={960} y={1130} s={2.2} ss={[sx, sy]} expr={a > hit ? "boquiaberta" : "doce"} olho={a > hit ? [0, 0] : [0, -14]}
+              {...(a > hit ? { maoE: [-130, -240] as [number, number], maoD: [130, -240] as [number, number] } : ORA_O)} reacao={a > hit} />
+            <CarimboGrande texto="NÃO" a={a} de={hit} x={960} y={330} rot={-7} s={1.1} />
+            <QuadroImpacto a={a} t={hit} x={960} y={330} r={300} />
           </S_>
         </>
       );
     },
-    hud: () => <H>{ET("DEUS NÃO RESPONDEU?", -0.4, 960, 110, 92, -3)}</H>,
+    tremor: (a) => tremor(a, [M.nao], 22, 0.45),
+    hud: () => <H>{ET("DEUS SEMPRE RESPONDE?", -0.4, 960, 120, 92, -3)}</H>,
   },
-  // 2 · "E ele ficou parado. Mais dois dias." — Jesus não se mexe; o dia vira noite duas vezes; a folhinha vira "2 DIAS"
+  // 2 · "Tem vez que ele fica em silêncio." — o bilhete fica parado lá no alto; o balão de Deus vem vazio; o céu escurece
   {
-    de: M.ficou - 0.25, cam: push(1.0, 1.08, 960, 560),
+    de: M.tem - 0.12, cam: (a) => camEntre(a, M.tem, M.silencio + 0.6, [1.0, 960, 540], [1.1, 1080, 470]),
     cena: (a) => {
-      const k = diaNoite(a, M.parado, M.dias + 0.7, 2);
-      const senta = k01(a, M.parado, M.parado + 0.5);
+      const k = 0.35 * k01(a, M.fica, M.silencio + 0.4);
       return (
         <>
-          <F n="ep6/rio" />
+          <F n="ep8/ceuAberto" />
           <S_>
-            <Escuro k={k} cor="#1d2240" />
-            <Estrelinhas k={Math.min(1, k * 1.8)} />
-            <JesusParado a={a} x={1120} y={1090} s={1.75} />
-            <Ps id="ms2" a={a} x={640} y={1080 + 40 * senta} s={1.5} {...MENSAGEIRO} expr="triste" olho={[16, 6]} maoE={[-70, -150]} maoD={[70, -150]}
-              objD={<g transform="translate(-50 10)"><Bilhete s={0.6} rot={-10} /></g>} />
-            <PopIn a={a} t={M.mais - 0.05} x={1620} y={400} s={0.9} rot={6}><Folhinha n={a > M.dois - 0.05 ? "2" : "1"} sub={a > M.dois - 0.05 ? "DIAS" : "DIA"} vira={ir(a, M.dois - 0.25, M.dois - 0.05, 0, 1)} /></PopIn>
+            <Escuro k={k} cor="#2a2c48" />
+            <Em x={1420} y={150 + Math.sin(a * 2) * 10} rot={Math.sin(a * 1.5) * 10}><Bilhete s={0.9} /></Em>
+            <PopIn a={a} t={M.silencio - 0.1} x={1080} y={330} s={1.5}><BalaoMudo a={a} /></PopIn>
+            <Ov a={a} x={620} y={1100} s={1.7} expr={a > M.silencio ? "triste" : "nervosa"} olho={[16, -20]} {...ORA_O} />
           </S_>
         </>
       );
     },
   },
-  // 3 · "De propósito." — close no rosto calmo; carimbo
+  // 3 · "De propósito." — Jesus de frente, grande, parado à beira do Jordão; a folhinha marca 2 DIAS; carimbo ao lado do rosto
   {
-    de: M.de - 0.12, cam: (a) => camEntre(a, M.de, M.proposito + 0.5, [1.25, 1100, 420], [1.35, 1100, 400], Easing.out(Easing.cubic)),
+    de: M.de - 0.12, cam: (a) => camEntre(a, M.de, M.proposito + 0.5, [1.0, 960, 540], [1.06, 960, 520], Easing.out(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="ep6/rio" />
         <S_>
-          <JesusParado a={a} x={1120} y={1090} s={1.75} />
-          <CarimboGrande texto="DE PROPÓSITO" a={a} de={M.proposito} x={980} y={560} rot={-7} s={0.5} />
-          <QuadroImpacto a={a} t={M.proposito} x={980} y={560} r={260} />
+          <JesusParado a={a} x={1000} y={1300} s={2.4} />
+          <PopIn a={a} t={M.de} x={1580} y={330} s={0.85} rot={6}><Folhinha n="2" sub="DIAS" /></PopIn>
+          <CarimboGrande texto="DE PROPÓSITO" a={a} de={M.proposito} x={470} y={330} rot={-8} s={0.55} />
+          <QuadroImpacto a={a} t={M.proposito} x={470} y={330} r={260} />
         </S_>
       </>
     ),
@@ -172,46 +171,45 @@ export const PLANOS1: Plano[] = [
     },
     tremor: (a) => tremor(a, [M.seis], 12, 0.3),
   },
-  // 5 · "Você acha que, quando Deus não responde, é porque não ouviu. Ou porque a resposta é não." — a ovelha ora; os bilhetes sobem e somem; um volta caindo; NÃO no céu
+  // 5 · "Você imagina que, se Deus ficou calado, é porque não ouviu." — a ovelha ora; os bilhetes sobem; um volta caindo; carimbo NÃO OUVIU
   {
-    de: T.H2 - 0.1, cam: (a) => camEntre(a, T.H2, M.naoF + 0.5, [1.0, 960, 560], [1.08, 960, 500]),
+    de: T.H2 - 0.1, cam: (a) => camEntre(a, T.H2, M.ouviu + 0.5, [1.0, 960, 560], [1.08, 960, 500]),
     cena: (a) => {
-      const sobe = [T.H2 + 0.2, M.responde - 0.2, M.responde + 0.4];
-      const volta = M.naoOuviu - 0.1;
+      const sobe = [T.H2 + 0.1, M.imagina + 0.3, M.deus2 - 0.3];
+      const volta = M.calado;
       return (
         <>
           <F n="ep9/campoNoite" />
           <S_>
             {sobe.map((t, i) => {
-              const [x, y, r] = arco(a, t, t + 1.3, [700 + i * 40, 760], [760 + i * 260, -120], 120);
+              const [x, y, r] = arco(a, t, t + 1.1, [700 + i * 40, 760], [760 + i * 260, -120], 120);
               if (i === 2 && a > volta) {
-                const [x2, y2] = arco(a, volta, volta + 1.1, [1220, 180], [1040, 900], -80, Easing.in(Easing.quad));
+                const [x2, y2] = arco(a, volta, volta + 0.9, [1220, 180], [1040, 900], -80, Easing.in(Easing.quad));
                 return <Em key={i} x={x2} y={y2} rot={Math.sin(a * 9) * 30}><Bilhete s={0.75} /></Em>;
               }
-              return a > t && a < t + 1.3 ? <Em key={i} x={x} y={y} rot={r * 0.2}><Bilhete s={0.75} /></Em> : null;
+              return a > t && a < t + 1.1 ? <Em key={i} x={x} y={y} rot={r * 0.2}><Bilhete s={0.75} /></Em> : null;
             })}
-            <Ov a={a} x={620} y={1060} s={1.5} expr={a > M.naoF ? "triste" : a > volta + 0.6 ? "nervosa" : "doce"} olho={[16, -18]} {...ORA_O} />
-            <PopIn a={a} t={M.acha + 0.1} x={1000} y={560} s={0.9}><BolhaPensa><Interroga s={0.9} /></BolhaPensa></PopIn>
-            <CarimboGrande texto="NÃO" a={a} de={M.naoF} x={1300} y={300} rot={-8} s={0.75} />
-            <QuadroImpacto a={a} t={M.naoF} x={1300} y={300} r={240} />
+            <Ov a={a} x={620} y={1060} s={1.5} expr={a > M.naoOuviu ? "triste" : a > volta + 0.4 ? "nervosa" : "doce"} olho={[16, -18]} {...ORA_O} />
+            <CarimboGrande texto="NÃO OUVIU" a={a} de={M.naoOuviu} x={1300} y={300} rot={-8} s={0.6} />
+            <QuadroImpacto a={a} t={M.naoOuviu} x={1300} y={300} r={240} />
           </S_>
         </>
       );
     },
-    tremor: (a) => tremor(a, [M.naoF], 14, 0.3),
+    tremor: (a) => tremor(a, [M.naoOuviu], 14, 0.3),
   },
-  // 6 · "Esquece." — X vermelho no NÃO; o carimbo racha e cai; a ovelha levanta a cabeça
+  // 6 · "Esquece." — X vermelho no carimbo; ele racha e cai; a luz acende; a ovelha levanta a cabeça
   {
     de: M.esquece - 0.06, cam: push(1.08, 1.0, 960, 500, 960, 540),
     cena: (a) => {
       const lt = congela(a, [M.esquece], 5);
-      const cai = ir(lt, M.esquece + 0.35, M.esquece + 1.0, 0, 1, Easing.in(Easing.quad));
+      const cai = ir(lt, M.esquece + 0.3, M.esquece + 0.9, 0, 1, Easing.in(Easing.quad));
       return (
         <>
           <F n="ep9/campoNoite" />
           <S_>
             {cai > 0.3 && <Brilho cx={960} cy={300} rx={500 * cai} ry={300 * cai} cor="#fff1c4" op={0.5} />}
-            <g transform={`translate(0 ${cai * 900}) rotate(${cai * 18} 1300 300)`} opacity={1 - cai * 0.5}><CarimboGrande texto="NÃO" a={a} de={-9} x={1300} y={300} rot={-8} s={0.75} /></g>
+            <g transform={`translate(0 ${cai * 900}) rotate(${cai * 18} 1300 300)`} opacity={1 - cai * 0.5}><CarimboGrande texto="NÃO OUVIU" a={a} de={-9} x={1300} y={300} rot={-8} s={0.6} /></g>
             {cai < 0.4 && <XErrado cx={1300} cy={300} tam={420} de={q(M.esquece)} />}
             <Ov a={a} x={620} y={1060} s={1.5} expr={cai > 0.4 ? "surpresa" : "boquiaberta"} olho={[16, -18]} {...ORA_O} />
             <QuadroImpacto a={a} t={M.esquece} x={1300} y={300} r={300} />
@@ -221,25 +219,40 @@ export const PLANOS1: Plano[] = [
     },
     tremor: (a) => tremor(a, [M.esquece], 18, 0.4),
   },
-  // 7 · "A Bíblia mostra quatro silêncios de Deus. E em nenhum deles Deus tava ausente." — pergaminho; 4 selos; a luz acende atrás de todos
+  // 7 · "São quatro silêncios de Deus na Bíblia." — pergaminho; os 4 selos batem um atrás do outro
   {
-    de: T.H3 - 0.05, cam: push(1.0, 1.05, 960, 540),
+    de: T.H3 - 0.05, cam: push(1.0, 1.06, 960, 540),
+    cena: (a) => (
+      <>
+        <F n="ep8/escrivaninha" />
+        <S_><Pergaminho4 a={a} ts={[0, 1, 2, 3].map((i) => M.quatro + 0.05 + i * 0.25)} titulo="OS 4 SILÊNCIOS DE DEUS" brilha={a > M.biblia ? [0, 1, 2, 3] : []} /></S_>
+      </>
+    ),
+  },
+  // 8 · "E pelo menos um deles você tá vivendo agora." — a ovelha sozinha à noite, de frente, com o bilhete na mão; a câmera fecha no "você"
+  {
+    de: M.pelo - 0.12, cam: (a) => camEntre(a, M.voce3 - 0.1, M.voce3 + 0.15, [1.0, 960, 560], [1.3, 960, 500], Easing.out(Easing.cubic)),
     cena: (a) => {
-      const luz = k01(a, M.nenhum, M.ausente + 0.3);
+      const vira = a > M.voce3;
       return (
         <>
-          <F n="ep8/escrivaninha" />
+          <F n="ep9/campoNoite" />
           <S_>
-            {luz > 0 && <Brilho cx={960} cy={530} rx={900 * luz} ry={420} cor="#fff1c4" op={0.7 * luz} />}
-            <Pergaminho4 a={a} ts={[0, 1, 2, 3].map((i) => M.quatro + 0.1 + i * 0.3)} titulo="OS 4 SILÊNCIOS DE DEUS" brilha={luz > 0.5 ? [0, 1, 2, 3] : []} />
+            <Escuro k={0.25} cor="#10121f" />
+            <Brilho cx={960} cy={640} rx={520} ry={460} cor="#f2d6a0" op={0.22} />
+            <Ov a={a} x={960} y={1130} s={2.1} expr={vira ? "triste" : "nervosa"} olho={vira ? [0, 0] : [-18, -10]} reacao={vira}
+              maoE={[-70, -150]} maoD={[90, -170]} objD={<g transform="translate(10 -20)"><Bilhete s={0.7} rot={-8} /></g>} />
+            <PopIn a={a} t={M.agora - 0.05} x={1340} y={360} s={1.2}><BalaoMudo a={a} /></PopIn>
+            <Impacto a={a} de={M.voce3} x={960} y={560} r={140} />
           </S_>
         </>
       );
     },
+    tremor: (a) => tremor(a, [M.voce3], 10, 0.25),
   },
-  // 8 · "E o quarto…" — o selo 4 vem pra frente
+  // 9 · "E o quarto…" — o selo 4 vem pra frente
   {
-    de: T.H4 - 0.1, cam: (a) => camEntre(a, M.quarto - 0.1, M.quem, [1.0, 960, 540], [1.5, 1440, 580], Easing.inOut(Easing.cubic)),
+    de: T.H4 - 0.1, cam: (a) => camEntre(a, M.quarto - 0.1, M.foi, [1.0, 960, 540], [1.5, 1440, 580], Easing.inOut(Easing.cubic)),
     cena: (a) => (
       <>
         <F n="ep8/escrivaninha" />
@@ -247,21 +260,23 @@ export const PLANOS1: Plano[] = [
       </>
     ),
   },
-  // 9 · "quem gritou pedindo resposta foi o próprio Jesus." — a cruz contra o céu escuro; o grito sobe; a ovelha arregala os olhos
+  // 10 · "foi com o próprio Jesus." — a cruz contra o céu escuro; o grito sobe; a ovelha arregala os olhos
   {
-    de: M.quem - 0.12, cam: (a) => camEntre(a, M.quem, M.jesus4 + 0.8, [1.0, 960, 540], [1.12, 960, 500]),
+    de: M.foi - 0.12, cam: (a) => camEntre(a, M.foi, M.jesus4 + 0.8, [1.0, 960, 540], [1.12, 960, 500]),
     cena: (a) => (
       <>
         <F n="ep7/golgota" />
         <S_>
           <Brilho cx={960} cy={250} rx={400} ry={260} cor="#f2d6a0" op={0.25 + 0.15 * Math.sin(a * 3)} />
-          <Em x={960} y={747} s={0.9}><Cruz /></Em>
-          <OndaVoz a={a} x={960} y={200} ts={[M.gritou, M.gritou + 0.35, M.resposta]} r={180} />
+          <Escuro k={0.3} cor="#16142a" />
+          <Crucificado a={a} id="j10" expr="triste" />
+          <OndaVoz a={a} x={960} y={200} ts={[M.foi, M.foi + 0.3, M.proprio]} r={180} />
           <Ov a={a} x={1560} y={1100} s={1.4} expr={a > M.proprio ? "boquiaberta" : "nervosa"} reacao={a > M.jesus4} olho={[-16, -20]} maoE={[-70, -140]} maoD={[60, -150]} />
           <Impacto a={a} de={M.jesus4} x={1560} y={760} r={90} />
         </S_>
       </>
     ),
+    tremor: (a) => tremor(a, [M.jesus4], 12, 0.3),
   },
 
   // ================================================================ ITEM 1 · O SILÊNCIO QUE PARECE ATRASO (Lázaro)
@@ -550,5 +565,5 @@ export const PLANOS1: Plano[] = [
     cena: (a) => cenaMilagre(a),
   },
 ];
-void M.avisaram; void M.jesusH; void M.amigo; void M.morrendo; void M.ouviu; void M.resposta; void M.silencios; void M.marta; void M.amas;
+void M.sempre; void M.responde; void M.ora; void M.voce2; void M.um; void M.vivendo; void M.ouviu; void M.silencios; void BolhaPensa; void M.marta; void M.amas;
 void M.amava; void M.tumulo; void M.versiculo; void M.fazer; void M.vem; void M.demora; void M.milagre; void M.joao; void BOCA_R; void Interroga;

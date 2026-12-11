@@ -42,7 +42,7 @@ export const M3_ = {
 const M = M3_;
 
 /** Jesus pregado na cruz; pé da cruz em (x, y) */
-const Crucificado: React.FC<{ a: number; x?: number; y?: number; s?: number; expr?: "triste" | "fala" | "olhos-fechados"; boca?: number; id: string; luz?: number }> = ({ a, x = 960, y = 747, s = 0.9, expr = "triste", boca, id, luz = 0 }) => (
+export const Crucificado: React.FC<{ a: number; x?: number; y?: number; s?: number; expr?: "triste" | "fala" | "olhos-fechados"; boca?: number; id: string; luz?: number }> = ({ a, x = 960, y = 747, s = 0.9, expr = "triste", boca, id, luz = 0 }) => (
   <Em x={x} y={y} s={s}>
     <g>
       {luz > 0 && <Brilho cx={0} cy={-560} rx={520 * luz} ry={560 * luz} cor="#fff1c4" op={0.7 * luz} />}
