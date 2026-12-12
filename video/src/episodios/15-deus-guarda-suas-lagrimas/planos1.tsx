@@ -6,25 +6,21 @@ import { COR } from "../../estilo/tintaPapel";
 import { amassa, arco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
 import { Fogueira2 } from "../../estilo/v2/cenario2";
 import { Pergaminho2 } from "../../estilo/v2/ovelha2";
-import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola, passo } from "../04-como-vai-ser-o-ceu/kit";
-import { Interroga } from "../07-juizo-final/fx";
-import { Aviao } from "../08-o-que-deus-nao-pode/elenco";
+import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola } from "../04-como-vai-ser-o-ceu/kit";
 import { Coroa, Halo, Tit, XV } from "../14-trombetas-nao-sao-o-fim/elenco";
 import { boca, ET, Escuro, F, H, k01, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
-import { AGUA, AQUIS, bocaOdre, Cama, Coberta, Contador, CREME, DAVI_F, Espiral, EZEQUIAS, GUARDA, Jarra, Lagrima, Lixo, LivroD, MOCA, Odre, OURO, Pena, Placa, Rabisco, RIGIDO, Rocha, Sentenca, Uva, VERDE, VERM } from "./elenco";
+import { AGUA, bocaOdre, Cama, Coberta, Contador, CREME, DAVI_F, EZEQUIAS, Jarra, Lagrima, LivroD, Odre, OURO, Pena, Placa, RIGIDO, Rocha, Sentenca, Uva, VERDE, VERM } from "./elenco";
 import { T, palavra as w } from "./tempos";
 
 type P2 = [number, number];
 export const M1_ = {
   chorar: w("H1", "Chorar"), fe: w("H1", "fé"), nao: w("H1", "Não"), deus: w("H1", "Deus"), guarda: w("H1", "guarda"), lagrima: w("H1", "lágrima"), sua: w("H1", "sua"), escrito: w("H1", "escrito"), salmo: w("H1", "Salmo"), oito: w("H1", "oito"),
   aprendeu: w("H2", "aprendeu"), crente: w("H2", "crente"), forte: w("H2", "forte"), chora: w("H2", "chora"), biblia: w("H2", "Bíblia"), mostra: w("H2", "mostra"), contrario: w("H2", "contrário"),
-  manda: w("H2b", "Manda"), chorou: w("H2b", "chorou"), escondido: w("H2b", "escondido"), semana: w("H2b", "semana"),
   final: w("H3", "final"), homem: w("H3", "homem"), morrer: w("H3", "morrer"), deus3: w("H3", "Deus"), mudou: w("H3", "mudou"), sentenca: w("H3", "sentença"), lagrimas3: w("H3", "lágrimas"), dele: w("H3", "dele"),
   davi: w("I1a", "Davi"), futuro: w("I1a", "futuro"), rei: w("I1a", "rei"), israel: w("I1a", "Israel"),
-  fugindo: w("I1b", "Fugindo"), cidade: w("I1b", "cidade"), inimigo: w("I1b", "inimigo"), pra: w("I1b", "pra"), morrerB: w("I1b", "morrer"), fingiu: w("I1b", "fingiu"), louco: w("I1b", "louco"), babando: w("I1b", "Babando"), barba: w("I1b", "barba"),
   sozinho: w("I1c", "Sozinho"), humilhado: w("I1c", "humilhado"), escreveu: w("I1c", "escreveu"), salmoC: w("I1c", "salmo"), pediu: w("I1c", "pediu"), coisa: w("I1c", "coisa"),
   poe: w("I1d", "Põe"), lagrimasD: w("I1d", "lágrimas"), odreD: w("I1d", "odre"), naoD: w("I1d", "Não"), escritas: w("I1d", "escritas"), livro: w("I1d", "livro"),
-  odreE: w("I1e", "Odre"), bolsa: w("I1e", "bolsa"), couro: w("I1e", "couro"), onde: w("I1e", "onde"), guardava: w("I1e", "guardava"), valor: w("I1e", "valor"), ninguem: w("I1e", "Ninguém"), lixo: w("I1e", "lixo"), odreE2: w("I1e", "odre", 2),
+  odreE: w("I1e", "Odre"), bolsa: w("I1e", "bolsa"), couro: w("I1e", "couro"), onde: w("I1e", "onde"), guardava: w("I1e", "guardava"), valor: w("I1e", "valor"),
   nenhuma: w("I1f", "Nenhuma"), lagrimaF: w("I1f", "lágrima"), caiu: w("I1f", "caiu"), chao: w("I1f", "chão"), toa: w("I1f", "toa"), contou: w("I1f", "contou"), guardou: w("I1f", "Guardou"), anotou: w("I1f", "Anotou"), suas: w("I1f", "suas"), tambem: w("I1f", "também"),
 };
 const M = M1_;
@@ -153,31 +149,6 @@ export const PLANOS1: Plano[] = [
       );
     },
   },
-  // 4 · "Manda pra quem chorou escondido essa semana." — pedido de envio com destinatário
-  {
-    de: T.H2b - 0.1, cam: push(1.0, 1.06, 1000, 560),
-    cena: (a) => {
-      const chega = M.semana + 0.35;
-      const pos = (t: number) => arco(t, M.manda + 0.12, chega, [640, 640], [1330, 640], 300, Easing.inOut(Easing.cubic));
-      const [ax, ay] = pos(a);
-      const ok = a > chega;
-      return (
-        <>
-          <F n="quarto" />
-          <S_>
-            {/* cortina: ela chora escondida atrás */}
-            <Ps id="mc" a={a} x={1500} y={1110} s={1.8} {...MOCA} expr={ok ? "sorri" : "chora"} lagrima={ok ? 0 : 1} olho={ok ? [-16, -4] : [-10, 10]} incl={ok ? 0 : 6} maoE={ok ? [-96, -210] : [-40, -260]} maoD={ok ? [96, -210] : [40, -260]} />
-            <path d={`M1630 -40 C1560 300 1600 700 1640 1100 L1960 1100 L1960 -40 Z`} fill="#9d82b5" stroke="#3b2416" strokeWidth={4} transform={`translate(${ok ? 90 : 0} 0)`} />
-            {a > M.manda + 0.12 && !ok && <Rastro a={a} pos={(t) => { const [x, y] = pos(t); return [x, y]; }} larg={30} />}
-            {a > M.manda + 0.12 && !ok && <Em x={ax} y={ay} rot={-14} s={1.1}><Aviao /></Em>}
-            <Impacto a={a} de={chega} x={1330} y={640} r={130} />
-            <Ov a={a} x={420} y={1150} s={2.15} expr="fala" boca={boca(a, "H2b")} olho={[16, -6]} maoE={[-70, -80]} maoD={[124, -180]} />
-            <Brilhos a={a} pts={ok ? [[1200, 420, 18], [1460, 300, 16]] : []} />
-          </S_>
-        </>
-      );
-    },
-  },
   // 5 · "E no final, um homem que ia morrer… e Deus mudou a sentença por causa das lágrimas dele."
   {
     de: T.H3 - 0.1, cam: (a) => camEntre(a, T.H3, M.morrer + 0.6, [1.0, 960, 540], [1.08, 1060, 520]),
@@ -223,69 +194,6 @@ export const PLANOS1: Plano[] = [
             </Em>}
             <Ps id="dv6" a={a} x={960} y={1110} s={2.1} {...DAVI_F} expr={a > M.rei ? "sorri" : "calmo"} olho={[0, a > M.futuro ? -14 : 0]} maoE={[-66, -128]} maoD={[66, -128]} />
             <Brilhos a={a} pts={a > M.rei ? [[760, 200, 16], [1160, 220, 16]] : []} />
-          </S_>
-        </>
-      );
-    },
-  },
-  // 7 · "Fugindo, foi parar na cidade do inimigo."
-  {
-    de: T.I1b - 0.1, cam: (a) => camEntre(a, T.I1b, M.inimigo + 0.4, [1.0, 760, 540], [1.08, 960, 560]),
-    tremor: (a) => tremor(a, [M.inimigo], 12, 0.3),
-    cena: (a) => {
-      const x = ir(a, T.I1b - 0.1, M.cidade + 0.2, -150, 760, Easing.out(Easing.quad));
-      const corre = a < M.cidade + 0.2;
-      const viu = a > M.inimigo - 0.05;
-      return (
-        <>
-          <F n="portao" />
-          <S_>
-            {[860, 1070].map((gx, i) => <PopIn key={i} a={a} t={M.inimigo - 0.1 + i * 0.12} x={gx} y={1000}><Ps id={`gd${i}`} a={a} k={i + 3} x={0} y={0} s={1.35} {...GUARDA} expr={viu ? "espanto" : "calmo"} olho={[-16, 0]} dedoD={i === 1} maoD={i === 1 ? [-90, -230] : [66, -128]} esp={i === 0} /></PopIn>)}
-            <Ps id="dv7" a={a} x={x} y={1080 - (corre ? passo(a, 3) * 22 : 0)} s={1.7} {...DAVI_F} expr={viu ? "espanto" : "triste"} olho={corre ? [-18, 0] : [16, -4]} rot={corre ? 6 : 0} maoE={corre ? [-90, -150 + Math.sin(a * 18) * 30] : [-40, -262]} maoD={corre ? [90, -150 - Math.sin(a * 18) * 30] : [40, -262]} />
-            {viu && [960, 1160].map((gx, i) => <PopIn key={i} a={a} t={M.inimigo + 0.05 + i * 0.1} x={gx - 60} y={560}><Tit x={0} y={0} t="!" tam={150} cor={VERM} /></PopIn>)}
-          </S_>
-        </>
-      );
-    },
-  },
-  // 8 · "E, pra não morrer, fingiu que era louco." — riscava as portas (1Sm 21:13)
-  {
-    de: M.pra - 0.5, cam: (a) => camEntre(a, M.pra - 0.5, M.louco + 0.4, [1.12, 960, 620], [1.2, 900, 620]),
-    tremor: (a) => tremor(a, [M.louco], 14, 0.35),
-    cena: (a) => {
-      const doido = a > M.fingiu - 0.1;
-      const tr = doido ? Math.sin(a * 22) * 8 : 0;
-      return (
-        <>
-          <F n="portao" />
-          <S_>
-            <g transform="translate(880 640)"><Rabisco k={k01(a, M.fingiu, M.louco + 0.3)} seed={2} w={150} /></g>
-            <g transform="translate(1040 720)"><Rabisco k={k01(a, M.fingiu + 0.4, M.louco + 0.8)} seed={5} w={130} /></g>
-            <Ps id="aq" a={a} x={1500} y={1110} s={1.85} {...AQUIS} expr={doido ? "espanto" : "firme"} olho={[-16, 0]} maoE={[-66, -128]} maoD={doido ? [80, -220] : [66, -128]} />
-            <Ps id="dv8" a={a} x={820 + tr} y={1110} s={1.85} {...DAVI_F} expr={doido ? "espanto" : "triste"} vira={doido ? Math.sin(a * 9) : 0} incl={doido ? Math.sin(a * 7) * 10 : 0} olho={doido ? [Math.sin(a * 11) * 20, -10] : [16, 0]}
-              maoE={doido ? [-104, -196 + Math.sin(a * 15) * 30] : [-66, -128]} maoD={doido ? [60, -250 + Math.cos(a * 13) * 40] : [66, -128]} dedoD={doido} />
-            {a > M.louco - 0.05 && <Em x={820} y={420}><Espiral a={a} r={46} /></Em>}
-            {a > M.louco && <PopIn a={a} t={M.louco} x={1420} y={330}><Interroga s={1.4} /></PopIn>}
-          </S_>
-        </>
-      );
-    },
-  },
-  // 9 · "Babando na barba." — close no rosto
-  {
-    de: M.babando - 0.15, cam: (a) => camEntre(a, M.babando - 0.15, M.barba + 0.5, [2.1, 840, 560], [2.3, 840, 590], Easing.out(Easing.cubic)),
-    cena: (a) => {
-      const b = k01(a, M.babando, M.barba + 0.4);
-      return (
-        <>
-          <F n="portao" />
-          <S_>
-            <Ps id="dv9" a={a} x={820} y={1110} s={1.85} {...DAVI_F} expr="espanto" vira={Math.sin(a * 6) * 0.6} incl={Math.sin(a * 5) * 8} olho={[Math.sin(a * 9) * 18, -12]} maoE={[-104, -196]} maoD={[104, -196]} />
-            <g transform={`translate(${820 + Math.sin(a * 6) * 6} ${1110 - 248 * 1.85})`}>
-              <path d={`M0 0 L0 ${40 + 70 * b}`} stroke={AGUA} strokeWidth={7} strokeLinecap="round" opacity={0.9} />
-              <g transform={`translate(0 ${46 + 70 * b}) scale(0.3)`}><Lagrima /></g>
-            </g>
-            <Em x={1080} y={600} s={0.7}><Espiral a={a} r={46} /></Em>
           </S_>
         </>
       );
@@ -362,31 +270,6 @@ export const PLANOS1: Plano[] = [
         </S_>
       </>
     ),
-  },
-  // 14 · "Ninguém guarda lixo num odre."
-  {
-    de: M.ninguem - 0.12, cam: push(1.0, 1.04, 1060, 540),
-    tremor: (a) => tremor(a, [M.lixo + 0.4], 12, 0.3),
-    cena: (a) => {
-      const bate = M.lixo + 0.4;
-      return (
-        <>
-          <F n="ep14/ceuClaro" />
-          <S_>
-            <rect x={-100} y={-100} width={2200} height={1300} fill={CREME} opacity={0.4} />
-            <Em x={1100} y={560} rot={Math.sin(a * 1.2) * 3} s={1}><Odre s={2.2} /></Em>
-            {[0, 1, 2].map((i) => {
-              const t0 = M.lixo - 0.3 + i * 0.12, t1 = bate + i * 0.12;
-              const [x, y] = a < t1 ? arco(a, t0, t1, [2050, 300 + i * 200], [1260, 400 + i * 120], 120) : arco(a, t1, t1 + 0.8, [1260, 400 + i * 120], [1900 + i * 80, 1250], 220);
-              return a > t0 ? <Em key={i} x={x} y={y} rot={a * 300 + i * 90} s={1.3}><Lixo tipo={i as 0 | 1 | 2} /></Em> : null;
-            })}
-            <Impacto a={a} de={bate} x={1260} y={480} r={120} />
-            {a > bate && <Em x={1100} y={520}><XV k={k01(a, bate, bate + 0.3)} r={260} sw={30} /></Em>}
-            <Ov a={a} x={300} y={1150} s={1.75} expr={a > bate ? "ri" : "fala"} boca={boca(a, "I1e")} olho={[18, -12]} maoE={[-70, -80]} maoD={a > bate ? [110, -150] : [126, -170]} />
-          </S_>
-        </>
-      );
-    },
   },
   // 15 · "Nenhuma lágrima do Davi caiu no chão à toa." — a gota cai em câmera lenta e é pega antes do chão
   {

@@ -16,7 +16,6 @@ import { T, palavra as w, WORDS } from "./tempos";
 
 const ts = (b: string) => WORDS.words.filter((x) => x.block === b).map((x) => x.start);
 export const M4_ = {
-  acha: w("I4a", "acha"), chorar: w("I4a", "chorar"), fe: w("I4a", "fé"), olha: w("I4a", "olha"), jesus: w("I4a", "Jesus"),
   amigo: w("I4b", "amigo"), lazaro: w("I4b", "Lázaro"), morrido: w("I4b", "morrido"), jesusB: w("I4b", "Jesus"), sabia: w("I4b", "sabia"), ressuscitar: w("I4b", "ressuscitar"), poucos: w("I4b", "poucos"), minutos: w("I4b", "minutos"),
   mesmo: w("I4c", "Mesmo"), viu: w("I4c", "viu"), maria: w("I4c", "Maria"), chorando: w("I4c", "chorando"), chorouC: w("I4c", "chorou"), junto: w("I4c", "junto"),
   versiculo: w("I4d", "versículo"), curto: w("I4d", "curto"), biblia: w("I4d", "Bíblia"), jesusD: w("I4d", "Jesus"), chorouD: w("I4d", "chorou"),
@@ -44,29 +43,9 @@ const LazaroVivo: React.FC<{ a: number; s?: number }> = ({ a, s = 0.55 }) => (
 
 export const PLANOS4: Plano[] = [
   // ============ ITEM 4 · JESUS CHOROU ============
-  // 40 · "E se ainda acha que chorar é falta de fé… olha Jesus."
-  {
-    de: T.I4a - 0.12, virada: true, cam: (a) => camEntre(a, M.olha - 0.1, M.jesus + 0.5, [1.0, 960, 540], [1.05, 1100, 520]),
-    tremor: (a) => tremor(a, [M.jesus], 12, 0.3),
-    cena: (a) => {
-      const je = a > M.olha - 0.05;
-      return (
-        <>
-          <F n="ep14/ceuTarde" />
-          <S_>
-            <g opacity={1 - k01(a, M.olha - 0.1, M.olha + 0.2)}><PopIn a={a} t={M.chorar - 0.15} x={1150} y={380} rot={-3}><Placa linhas={["CHORAR É", "FALTA DE FÉ?"]} w={560} tam={72} cabo={false} /></PopIn></g>
-            {je && <Halo x={1300} y={560} r={380 * k01(a, M.olha - 0.05, M.jesus + 0.2)} op={0.9} />}
-            <PopIn a={a} t={M.olha - 0.05} x={1300} y={1110}><Ps id="je40" a={a} x={0} y={0} s={2.0} {...JESUS2} expr="calmo" olho={[-16, 4]} maoE={[-66, -128]} maoD={[66, -128]} /></PopIn>
-            <Ov a={a} x={420} y={1150} s={2.15} expr={je ? "fala" : "firme"} boca={boca(a, "I4a")} olho={[18, -10]} maoE={[-70, -80]} maoD={je ? [126, -150] : [100, -120]} />
-            <QuadroImpacto a={a} t={M.jesus} x={1300} y={640} r={320} />
-          </S_>
-        </>
-      );
-    },
-  },
   // 41 · "O amigo dele, Lázaro, tinha morrido."
   {
-    de: T.I4b - 0.1, cam: push(1.0, 1.06, 1200, 600),
+    de: T.I4b - 0.12, virada: true, cam: push(1.0, 1.06, 1200, 600),
     tremor: (a) => tremor(a, [M.morrido + 0.2], 10, 0.3),
     cena: (a) => {
       const rola = k01(a, M.lazaro, M.morrido + 0.3);

@@ -38,16 +38,11 @@ export const APOIO15 = montaApoio([
   { t: A.escrito - 0.2, txt: "TÁ ESCRITO: *SALMO 56:8*" },
   { t: T.H2, txt: "“CRENTE FORTE *NÃO CHORA*”" },
   { t: A.biblia - 0.1, txt: "A BÍBLIA MOSTRA *O CONTRÁRIO*" },
-  { t: T.H2b, txt: "*MANDA* PRA QUEM CHOROU…" },
-  { t: A.escondido - 0.1, txt: "…*ESCONDIDO* ESSA SEMANA" },
   { t: T.H3, txt: "UM HOMEM QUE *IA MORRER*…" },
   { t: A.deus3 - 0.1, txt: "…E DEUS *MUDOU A SENTENÇA*" },
   { t: A.lagrimas3 - 0.4, txt: "POR CAUSA DAS *LÁGRIMAS* DELE" },
   // item 1
   { t: T.I1a, txt: "*DAVI*, O FUTURO REI" },
-  { t: T.I1b, txt: "FUGIU PRA *CIDADE DO INIMIGO*" },
-  { t: A.pra - 0.1, txt: "E *FINGIU QUE ERA LOUCO*" },
-  { t: A.babando - 0.1, txt: "*BABANDO* NA BARBA" },
   { t: T.I1c, txt: "SOZINHO E *HUMILHADO*" },
   { t: A.escreveu - 0.1, txt: "ESCREVEU UM *SALMO*" },
   { t: T.I1d, txt: "“PÕE AS MINHAS *LÁGRIMAS*…”" },
@@ -55,7 +50,6 @@ export const APOIO15 = montaApoio([
   { t: A.naoD - 0.1, txt: "“NÃO ESTÃO *NO TEU LIVRO*?”" },
   { t: T.I1e, txt: "ODRE: *BOLSA DE COURO*" },
   { t: A.onde - 0.1, txt: "ONDE SE GUARDAVA *O QUE VALIA*" },
-  { t: A.ninguem - 0.1, txt: "NINGUÉM GUARDA *LIXO* NUM ODRE" },
   { t: T.I1f, txt: "NENHUMA LÁGRIMA CAIU *À TOA*" },
   { t: A.contou - 0.1, txt: "DEUS *CONTOU*" },
   { t: A.guardou - 0.1, txt: "*GUARDOU*" },
@@ -83,7 +77,6 @@ export const APOIO15 = montaApoio([
   { t: B.tava - 0.1, txt: "TAVA LÁ *O TEMPO TODO*" },
   { t: T.M1, txt: "JÁ CHOROU *ESCONDIDO*?" },
   { t: B.escreve - 0.1, txt: "ESCREVE AQUI: *EU JÁ*" },
-  { t: B.fica - 0.15, txt: "FICA: A PRÓXIMA *MUDOU A MORTE*" },
   // item 3
   { t: T.I3a, txt: "*EZEQUIAS*, REI DE JUDÁ" },
   { t: C.ficou - 0.1, txt: "FICOU *DOENTE*" },
@@ -100,12 +93,9 @@ export const APOIO15 = montaApoio([
   { t: C.vi - 0.1, txt: "“VI AS TUAS *LÁGRIMAS*”" },
   { t: C.eu - 0.1, txt: "“EU VOU *TE CURAR*”" },
   { t: C.acrescentar - 0.3, txt: "“+*15 ANOS* À TUA VIDA” (2RS 20:5)" },
-  { t: T.I3e, txt: "*VI AS TUAS LÁGRIMAS*" },
-  { t: C.chegaram - 0.1, txt: "CHEGARAM EM DEUS…" },
+  { t: T.I3e, txt: "ELAS *CHEGARAM EM DEUS*…" },
   { t: C.antesE - 0.1, txt: "…ANTES DO PROFETA *SAIR DA CASA*" },
   // item 4
-  { t: T.I4a, txt: "AINDA ACHA QUE É *FALTA DE FÉ*?" },
-  { t: D.olha - 0.1, txt: "*OLHA JESUS*" },
   { t: T.I4b, txt: "*LÁZARO*, O AMIGO, MORREU" },
   { t: D.jesusB - 0.1, txt: "JESUS SABIA: IA *RESSUSCITAR*…" },
   { t: D.poucos - 0.15, txt: "…EM *POUCOS MINUTOS*" },
@@ -142,8 +132,8 @@ APOIO15[APOIO15.length - 1].ate = DURACAO + 1;
 const ITENS = [
   { n: "1", txt: "DAVI: NO ODRE DE DEUS", de: T.I1a, ate: T.P1 - 0.15 },
   { n: "2", txt: "AGAR: O ODRE VAZIO", de: T.I2a, ate: T.M1 - 0.15 },
-  { n: "3", txt: "EZEQUIAS: +15 ANOS", de: T.I3a, ate: T.I4a - 0.15 },
-  { n: "4", txt: "JESUS CHOROU", de: T.I4a, ate: T.F1 - 0.15 },
+  { n: "3", txt: "EZEQUIAS: +15 ANOS", de: T.I3a, ate: T.I4b - 0.15 },
+  { n: "4", txt: "JESUS CHOROU", de: T.I4b, ate: T.F1 - 0.15 },
 ];
 // cada lágrima guardada acende uma gota no rastreador
 const ACENDE = [A.guardou, B.nao, C.lagrimas, D.chorouD];

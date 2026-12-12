@@ -7,6 +7,7 @@ import { TesteV2, FOLHAS_V2 } from "./teste/v2";
 import { Ep14, QUADROS_EP14 } from "./episodios/14-trombetas-nao-sao-o-fim";
 import { Fundos14, NOMES14 } from "./episodios/14-trombetas-nao-sao-o-fim/cenas";
 import { Capa14 } from "./episodios/14-trombetas-nao-sao-o-fim/capa";
+import { Capa15 } from "./episodios/15-deus-guarda-suas-lagrimas/capa";
 import { Fundos15, NOMES15 } from "./episodios/15-deus-guarda-suas-lagrimas/cenas";
 import { Ep15, QUADROS_EP15 } from "./episodios/15-deus-guarda-suas-lagrimas";
 import { Story1, Story2, Story3, Story4, Story5, quadros as quadrosStory } from "./stories/01-site";
@@ -118,6 +119,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LagrimasMudo" component={Ep15} durationInFrames={QUADROS_EP15} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="Fundos15" component={Fundos15} durationInFrames={NOMES15.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES15 }} />
     <Composition id="CapaTrombetasVertical" component={Capa14} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="CapaLagrimas" component={Capa15} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaLagrimasVertical" component={Capa15} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="StorySite1" component={Story1} durationInFrames={quadrosStory("S1")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite2" component={Story2} durationInFrames={quadrosStory("S2")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite3" component={Story3} durationInFrames={quadrosStory("S3")} fps={30} width={1080} height={1920} />

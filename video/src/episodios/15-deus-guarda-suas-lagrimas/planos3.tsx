@@ -20,7 +20,7 @@ export const M3_ = {
   virou: w("I3c", "virou"), parede: w("I3c", "parede"), orou: w("I3c", "Orou"), chorou: w("I3c", "chorou"), muito: w("I3c", "muito"),
   saiu: w("I3d", "saiu"), antes: w("I3d", "antes"), atravessar: w("I3d", "atravessar"), patio: w("I3d", "pátio"), deus: w("I3d", "Deus"), mandou: w("I3d", "mandou"), voltar: w("I3d", "voltar"),
   ouvi: w("D2", "Ouvi"), oracao: w("D2", "oração"), vi: w("D2", "Vi"), lagrimas: w("D2", "lágrimas"), curar: w("D2", "curar"), eu: w("D2", "Eu"), acrescentar: w("D2", "acrescentar"), quinze: w("D2", "quinze"), anos: w("D2", "anos"), vida: w("D2", "vida"),
-  vi2: w("I3e", "Vi"), lagrimas2: w("I3e", "lágrimas"), chegaram: w("I3e", "chegaram"), deusE: w("I3e", "Deus"), antesE: w("I3e", "antes"), profetaE: w("I3e", "profeta"), sair: w("I3e", "sair"), casaE: w("I3e", "casa"),
+  chegaram: w("I3e", "chegaram"), deusE: w("I3e", "Deus"), antesE: w("I3e", "antes"), profetaE: w("I3e", "profeta"), sair: w("I3e", "sair"), casaE: w("I3e", "casa"),
 };
 const M = M3_;
 const PALIDO = "#d9cfa6";
@@ -197,23 +197,9 @@ export const PLANOS3: Plano[] = [
       );
     },
   },
-  // 38 · "Vi as tuas lágrimas."
-  {
-    de: T.I3e - 0.1, cam: (a) => camEntre(a, T.I3e, M.lagrimas2 + 0.8, [1.0, 960, 540], [1.12, 960, 520]),
-    cena: (a) => (
-      <>
-        <F n="ep14/gloria" />
-        <S_>
-          <Halo x={960} y={520} r={380} op={0.9} />
-          <Em x={960} y={540 + Math.sin(a * 1.5) * 10} s={4 * (0.85 + 0.15 * mola(a, T.I3e, { damping: 10, stiffness: 180 }))} rot={Math.sin(a) * 4}><Lagrima luz={0.6} /></Em>
-          <Brilhos a={a} pts={[[700, 340, 16], [1220, 360, 16], [1200, 760, 12]]} />
-        </S_>
-      </>
-    ),
-  },
   // 39 · "Elas chegaram em Deus antes do profeta sair da casa." — a corrida: a lágrima sobe, o profeta ainda tá lá dentro
   {
-    de: M.chegaram - 0.25, cam: push(1.0, 1.04, 960, 540),
+    de: T.I3e - 0.1, cam: push(1.0, 1.04, 960, 540),
     tremor: (a) => tremor(a, [M.deusE + 0.1], 12, 0.3),
     cena: (a) => {
       const t0 = M.chegaram - 0.15, t1 = M.deusE + 0.1;
