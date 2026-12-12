@@ -2,15 +2,15 @@
 import React from "react";
 import { Easing } from "remotion";
 import { COR } from "../../estilo/tintaPapel";
-import { amassa, arco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
+import { amassa, QuadroImpacto, tremor } from "../../estilo/dinamica";
 import { Raios } from "../../estilo/pecas";
 import { ANJO2, JESUS2 } from "../../estilo/v2/pessoa2";
 import { Brilhos, camEntre, Em, Impacto, ir, mola } from "../04-como-vai-ser-o-ceu/kit";
 import { Interroga } from "../07-juizo-final/fx";
 import { Aviao, BalaoComentario, Navegador } from "../08-o-que-deus-nao-pode/elenco";
 import { Halo, Lapide, Pensa, Relogio, Tit, XV } from "../14-trombetas-nao-sao-o-fim/elenco";
-import { boca, ET, Escuro, F, H, k01, OndaVoz, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
-import { AGAR, Coracao, CREME, DAVI_F, EZEQUIAS, LAZARO, Lagrima, LivroD, Luto, MaoDeus, MARIA_B, MOCA, Odre, Placa, Prateleira, VERM } from "./elenco";
+import { ET, Escuro, F, H, k01, OndaVoz, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
+import { AGAR, Coracao, CREME, DAVI_F, EZEQUIAS, LAZARO, Lagrima, LivroD, Luto, MaoDeus, MARIA_B, Odre, Placa, Prateleira, VERM } from "./elenco";
 import { olhoOv } from "./planos1";
 import { T, palavra as w, WORDS } from "./tempos";
 
@@ -23,7 +23,6 @@ export const M4_ = {
   sabe: w("F1", "sabe"), fazer: w("F1", "fazer"), deus: w("F1", "Deus"), todas: w("F1", "todas"), lagrimasF: w("F1", "lágrimas"), guardadas: w("F1", "guardadas"), escrito: w("F1", "escrito"), apocalipse: w("F1", "Apocalipse"), quatro: w("F1", "quatro"),
   enxugar: w("D3", "enxugar"), olhos: w("D3", "olhos"), toda: w("D3", "toda"), lagrimaD: w("D3", "lágrima"), naoD: w("D3", "não"), morte: w("D3", "morte"), luto: w("D3", "luto"), choro: w("D3", "choro"), dorD: w("D3", "dor"),
   naoF: w("F2", "Não"), anjo: w("F2", "anjo"), enxugarF: w("F2", "enxugar"), ele: w("F2", "ele"), uma: w("F2", "Uma"), uma2: w("F2", "uma", 2), mesmas: w("F2", "mesmas"), guardou: w("F2", "guardou"),
-  manda: w("F3", "Manda"), chorou3: w("F3", "chorou"), semana: w("F3", "semana"), voce: w("F3b", "Você"), sabe3: w("F3b", "sabe"),
   comentou: w("F4", "comentou"), quero: w("F4", "quero"), olha4: w("F4", "olha"), direct: w("F4", "direct"), segue: w("F4", "Segue"),
 };
 const M = M4_;
@@ -339,30 +338,6 @@ export const PLANOS4: Plano[] = [
         </S_>
       </>
     ),
-  },
-  // 56 · "Manda pra quem chorou escondido essa semana. Você sabe quem é."
-  {
-    de: T.F3 - 0.1, cam: push(1.0, 1.05, 960, 540),
-    cena: (a) => {
-      const chega = M.semana + 0.35;
-      const pos = (t: number) => arco(t, M.manda + 0.15, chega, [620, 620], [1330, 640], 300, Easing.inOut(Easing.cubic));
-      const [ax, ay] = pos(a);
-      const ok = a > chega;
-      return (
-        <>
-          <F n="quarto" />
-          <S_>
-            <Ps id="mc56" a={a} x={1500} y={1110} s={1.8} {...MOCA} expr={ok ? "sorri" : "chora"} lagrima={ok ? 0 : 1} olho={ok ? [-16, -4] : [-10, 10]} incl={ok ? 0 : 6} maoE={ok ? [-96, -210] : [-40, -260]} maoD={ok ? [96, -210] : [40, -260]} />
-            <path d="M1630 -40 C1560 300 1600 700 1640 1100 L1960 1100 L1960 -40 Z" fill="#9d82b5" stroke="#3b2416" strokeWidth={4} transform={`translate(${ok ? 90 : 0} 0)`} />
-            {a > M.manda + 0.15 && !ok && <Rastro a={a} pos={(t) => { const [x, y] = pos(t); return [x, y]; }} larg={30} />}
-            {a > M.manda + 0.15 && !ok && <Em x={ax} y={ay} rot={-14} s={1.1}><Aviao /></Em>}
-            <Impacto a={a} de={chega} x={1330} y={640} r={130} />
-            <Ov a={a} x={420} y={1150} s={2.15} expr={a > M.voce ? "doce" : "fala"} boca={boca(a, "F3", "F3b")} olho={a > M.voce ? [0, 0] : [16, -6]} maoE={[-70, -80]} maoD={a > M.voce ? [100, -120] : [124, -180]} incl={a > M.voce ? 6 : 0} />
-            <Brilhos a={a} pts={a > M.sabe3 ? [[1200, 420, 18], [1460, 300, 16], [1300, 700, 14]] : []} />
-          </S_>
-        </>
-      );
-    },
   },
   // 57 · "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada." — igual ao final do ep. 14; fica até o fim
   {

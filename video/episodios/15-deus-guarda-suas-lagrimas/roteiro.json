@@ -38,6 +38,11 @@
    "silencio_antes": 0.25
   },
   {
+   "id": "H2b",
+   "texto": "Manda pra quem chorou escondido essa semana.",
+   "silencio_antes": 0.2
+  },
+  {
    "id": "H3",
    "texto": "E no final, um homem que ia morrer… e Deus mudou a sentença por causa das lágrimas dele.",
    "silencio_antes": 0.2
@@ -124,11 +129,6 @@
    "silencio_antes": 0.2
   },
   {
-   "id": "M1",
-   "texto": "Você já chorou escondido de todo mundo? Escreve aqui: eu já.",
-   "silencio_antes": 0.3
-  },
-  {
    "id": "I3a",
    "texto": "Ezequias. Rei de Judá. Ficou doente.",
    "silencio_antes": 0.35
@@ -196,20 +196,10 @@
    "silencio_antes": 0.3
   },
   {
-   "id": "F3",
-   "texto": "Manda pra quem chorou escondido essa semana.",
-   "silencio_antes": 0.2
-  },
-  {
-   "id": "F3b",
-   "texto": "Você sabe quem é.",
-   "silencio_antes": 0.15
-  },
-  {
    "id": "F4",
    "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
-   "silencio_antes": 0.2
+   "silencio_antes": 0.5
   }
  ],
- "cortes_3min30": "Para caber em 3:30: sem H2b, I1b, I4a; I1e sem 'Ninguém guarda lixo num odre.'; M1 sem 'E fica, que a próxima…'; I3e sem 'Vi as tuas lágrimas.'; silêncios ≥0,3 s −0,1 s (fora da pausa). Originais em audio/voz/orig/."
+ "cortes_3min30": "Para caber em 3:30: sem I1b, I4a, M1 (comentário 'eu já'), F3/F3b (envio no final; o envio fica só no gancho, H2b); I1e sem 'Ninguém guarda lixo num odre.'; I3e sem 'Vi as tuas lágrimas.'; silêncios ≥0,3 s −0,1 s (fora da pausa). Originais em audio/voz/orig/."
 }

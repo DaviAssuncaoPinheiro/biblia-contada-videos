@@ -7,15 +7,17 @@ import { amassa, arco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinami
 import { Fogueira2 } from "../../estilo/v2/cenario2";
 import { Pergaminho2 } from "../../estilo/v2/ovelha2";
 import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola } from "../04-como-vai-ser-o-ceu/kit";
+import { Aviao } from "../08-o-que-deus-nao-pode/elenco";
 import { Coroa, Halo, Tit, XV } from "../14-trombetas-nao-sao-o-fim/elenco";
 import { boca, ET, Escuro, F, H, k01, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
-import { AGUA, bocaOdre, Cama, Coberta, Contador, CREME, DAVI_F, EZEQUIAS, Jarra, Lagrima, LivroD, Odre, OURO, Pena, Placa, RIGIDO, Rocha, Sentenca, Uva, VERDE, VERM } from "./elenco";
+import { AGUA, bocaOdre, Cama, Coberta, Contador, CREME, DAVI_F, EZEQUIAS, Jarra, Lagrima, LivroD, MOCA, Odre, OURO, Pena, Placa, RIGIDO, Rocha, Sentenca, Uva, VERDE, VERM } from "./elenco";
 import { T, palavra as w } from "./tempos";
 
 type P2 = [number, number];
 export const M1_ = {
   chorar: w("H1", "Chorar"), fe: w("H1", "fé"), nao: w("H1", "Não"), deus: w("H1", "Deus"), guarda: w("H1", "guarda"), lagrima: w("H1", "lágrima"), sua: w("H1", "sua"), escrito: w("H1", "escrito"), salmo: w("H1", "Salmo"), oito: w("H1", "oito"),
   aprendeu: w("H2", "aprendeu"), crente: w("H2", "crente"), forte: w("H2", "forte"), chora: w("H2", "chora"), biblia: w("H2", "Bíblia"), mostra: w("H2", "mostra"), contrario: w("H2", "contrário"),
+  manda: w("H2b", "Manda"), chorou: w("H2b", "chorou"), escondido: w("H2b", "escondido"), semana: w("H2b", "semana"),
   final: w("H3", "final"), homem: w("H3", "homem"), morrer: w("H3", "morrer"), deus3: w("H3", "Deus"), mudou: w("H3", "mudou"), sentenca: w("H3", "sentença"), lagrimas3: w("H3", "lágrimas"), dele: w("H3", "dele"),
   davi: w("I1a", "Davi"), futuro: w("I1a", "futuro"), rei: w("I1a", "rei"), israel: w("I1a", "Israel"),
   sozinho: w("I1c", "Sozinho"), humilhado: w("I1c", "humilhado"), escreveu: w("I1c", "escreveu"), salmoC: w("I1c", "salmo"), pediu: w("I1c", "pediu"), coisa: w("I1c", "coisa"),
@@ -144,6 +146,31 @@ export const PLANOS1: Plano[] = [
             <Ov a={a} x={420} y={1150} s={2.1} expr={vira ? "surpresa" : "triste"} lagrima={vira ? 0 : 1 - engole * 0.8} orelha={vira ? 0 : 0.8} olho={vira ? [18, -10] : [16, 0]} incl={vira ? 0 : 6}
               maoE={vira ? [-70, -80] : [-44, -150]} maoD={vira ? [70, -80] : [44, -150]} reacao={a > M.contrario && a < M.contrario + 0.5} />
             <Brilhos a={a} pts={a > M.contrario ? [[700, 300, 16], [1200, 260, 16], [960, 800, 14]] : []} />
+          </S_>
+        </>
+      );
+    },
+  },
+  // 4 · "Manda pra quem chorou escondido essa semana." — pedido de envio com destinatário
+  {
+    de: T.H2b - 0.1, cam: push(1.0, 1.06, 1000, 560),
+    cena: (a) => {
+      const chega = M.semana + 0.35;
+      const pos = (t: number) => arco(t, M.manda + 0.12, chega, [640, 640], [1330, 640], 300, Easing.inOut(Easing.cubic));
+      const [ax, ay] = pos(a);
+      const ok = a > chega;
+      return (
+        <>
+          <F n="quarto" />
+          <S_>
+            {/* cortina: ela chora escondida atrás */}
+            <Ps id="mc" a={a} x={1500} y={1110} s={1.8} {...MOCA} expr={ok ? "sorri" : "chora"} lagrima={ok ? 0 : 1} olho={ok ? [-16, -4] : [-10, 10]} incl={ok ? 0 : 6} maoE={ok ? [-96, -210] : [-40, -260]} maoD={ok ? [96, -210] : [40, -260]} />
+            <path d={`M1630 -40 C1560 300 1600 700 1640 1100 L1960 1100 L1960 -40 Z`} fill="#9d82b5" stroke="#3b2416" strokeWidth={4} transform={`translate(${ok ? 90 : 0} 0)`} />
+            {a > M.manda + 0.12 && !ok && <Rastro a={a} pos={(t) => { const [x, y] = pos(t); return [x, y]; }} larg={30} />}
+            {a > M.manda + 0.12 && !ok && <Em x={ax} y={ay} rot={-14} s={1.1}><Aviao /></Em>}
+            <Impacto a={a} de={chega} x={1330} y={640} r={130} />
+            <Ov a={a} x={420} y={1150} s={2.15} expr="fala" boca={boca(a, "H2b")} olho={[16, -6]} maoE={[-70, -80]} maoD={[124, -180]} />
+            <Brilhos a={a} pts={ok ? [[1200, 420, 18], [1460, 300, 16]] : []} />
           </S_>
         </>
       );

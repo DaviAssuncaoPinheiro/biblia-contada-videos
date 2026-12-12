@@ -38,6 +38,8 @@ export const APOIO15 = montaApoio([
   { t: A.escrito - 0.2, txt: "TÁ ESCRITO: *SALMO 56:8*" },
   { t: T.H2, txt: "“CRENTE FORTE *NÃO CHORA*”" },
   { t: A.biblia - 0.1, txt: "A BÍBLIA MOSTRA *O CONTRÁRIO*" },
+  { t: T.H2b, txt: "*MANDA* PRA QUEM CHOROU…" },
+  { t: A.escondido - 0.1, txt: "…*ESCONDIDO* ESSA SEMANA" },
   { t: T.H3, txt: "UM HOMEM QUE *IA MORRER*…" },
   { t: A.deus3 - 0.1, txt: "…E DEUS *MUDOU A SENTENÇA*" },
   { t: A.lagrimas3 - 0.4, txt: "POR CAUSA DAS *LÁGRIMAS* DELE" },
@@ -75,8 +77,6 @@ export const APOIO15 = montaApoio([
   { t: T.I2f, txt: "DEUS *ABRIU OS OLHOS* DELA" },
   { t: B.tinha - 0.1, txt: "TINHA UM *POÇO* ALI" },
   { t: B.tava - 0.1, txt: "TAVA LÁ *O TEMPO TODO*" },
-  { t: T.M1, txt: "JÁ CHOROU *ESCONDIDO*?" },
-  { t: B.escreve - 0.1, txt: "ESCREVE AQUI: *EU JÁ*" },
   // item 3
   { t: T.I3a, txt: "*EZEQUIAS*, REI DE JUDÁ" },
   { t: C.ficou - 0.1, txt: "FICOU *DOENTE*" },
@@ -122,8 +122,6 @@ export const APOIO15 = montaApoio([
   { t: D.ele - 0.15, txt: "*É ELE.*" },
   { t: D.uma - 0.1, txt: "*UMA POR UMA*" },
   { t: D.mesmas - 0.15, txt: "AS MESMAS QUE *ELE GUARDOU*" },
-  { t: T.F3, txt: "*MANDA* PRA QUEM CHOROU ESCONDIDO" },
-  { t: T.F3b, txt: "VOCÊ *SABE QUEM É*" },
   { t: T.F4, txt: "COMENTOU *EU QUERO*? OLHA O *DIRECT*" },
   { t: D.segue - 0.1, txt: "*SEGUE* O BÍBLIA CONTADA", ate: DURACAO + 1 },
 ], PLANOS.filter((p) => p.virada).map((p) => p.de));
@@ -131,7 +129,7 @@ APOIO15[APOIO15.length - 1].ate = DURACAO + 1;
 
 const ITENS = [
   { n: "1", txt: "DAVI: NO ODRE DE DEUS", de: T.I1a, ate: T.P1 - 0.15 },
-  { n: "2", txt: "AGAR: O ODRE VAZIO", de: T.I2a, ate: T.M1 - 0.15 },
+  { n: "2", txt: "AGAR: O ODRE VAZIO", de: T.I2a, ate: T.I3a - 0.15 },
   { n: "3", txt: "EZEQUIAS: +15 ANOS", de: T.I3a, ate: T.I4b - 0.15 },
   { n: "4", txt: "JESUS CHOROU", de: T.I4b, ate: T.F1 - 0.15 },
 ];
@@ -142,7 +140,7 @@ const Hud: React.FC<{ a: number }> = ({ a }) => {
   const feitos = ACENDE.filter((t) => a >= t).length;
   const ult = ACENDE[Math.max(0, feitos - 1)] ?? 0;
   const it = ITENS.find((x) => a >= x.de && a < x.ate);
-  const mostraR = a >= T.I1a && a < T.F1 - 0.15 && !(a >= T.P1 - 0.15 && a < T.I2a) && !(a >= T.M1 - 0.15 && a < T.I3a);
+  const mostraR = a >= T.I1a && a < T.F1 - 0.15 && !(a >= T.P1 - 0.15 && a < T.I2a);
   return (
     <H>
       <FaixaApoio a={a} lista={APOIO15} />

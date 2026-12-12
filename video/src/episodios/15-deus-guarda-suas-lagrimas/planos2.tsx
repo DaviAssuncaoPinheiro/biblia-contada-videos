@@ -6,10 +6,9 @@ import { amassa, arco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinami
 import { Raios } from "../../estilo/pecas";
 import { ABRAAO2, ANJO2, Pao2 } from "../../estilo/v2/pessoa2";
 import { Brilhos, camEntre, Em, Impacto, ir, passo } from "../04-como-vai-ser-o-ceu/kit";
-import { BalaoComentario } from "../08-o-que-deus-nao-pode/elenco";
 import { Halo, Tit, Toque } from "../14-trombetas-nao-sao-o-fim/elenco";
-import { boca, ET, Escuro, F, k01, H, OndaVoz, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
-import { AGAR, AGUA, bocaOdre, Calor, CREME, Flecha, ISMAEL, Lagrima, Odre, Poco, VERM } from "./elenco";
+import { boca, ET, Escuro, F, k01, H, OndaVoz, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
+import { AGAR, AGUA, bocaOdre, Calor, Flecha, ISMAEL, Lagrima, Odre, Poco, VERM } from "./elenco";
 import { Moita } from "./cenas";
 import { olhoPs, Voa } from "./planos1";
 import { T, palavra as w, WORDS } from "./tempos";
@@ -24,7 +23,6 @@ export const M2_ = {
   anjo: w("I2e", "anjo"), chamou: w("I2e", "chamou"), ceu: w("I2e", "céu"),
   medo: w("D1", "medo"), nao1: w("D1", "Não"), deusD: w("D1", "Deus"), ouviu: w("D1", "ouviu"), meninoD: w("D1", "menino"),
   abriu: w("I2f", "abriu"), olhos: w("I2f", "olhos"), tinha: w("I2f", "Tinha"), poco: w("I2f", "poço"), ali: w("I2f", "ali"), tava: w("I2f", "Tava"), tempo: w("I2f", "tempo"), todo: w("I2f", "todo"),
-  voce: w("M1", "Você"), chorouM: w("M1", "chorou"), escreve: w("M1", "Escreve"), eu: w("M1", "eu"), ja: w("M1", "já"),
 };
 const M = M2_;
 
@@ -248,24 +246,6 @@ export const PLANOS2: Plano[] = [
               objD={<g transform="translate(14 30) scale(0.42)"><Odre cheio={enche} /></g>} />
             {feliz && [0, 1, 2].map((i) => { const k = ((a - M.tava) * 1.2 + i / 3) % 1; return <Em key={i} x={1150 - k * 60} y={820 - k * 40} s={0.22} op={1 - k}><Lagrima cor={AGUA} /></Em>; })}
             <Brilhos a={a} pts={feliz ? [[1200, 680, 16], [1460, 720, 14], [900, 620, 14]] : []} />
-          </S_>
-        </>
-      );
-    },
-  },
-  // 29 · "Você já chorou escondido de todo mundo? Escreve aqui: eu já."
-  {
-    de: T.M1 - 0.12, cam: push(1.0, 1.05, 1000, 540),
-    tremor: (a) => tremor(a, [M.ja], 12, 0.25),
-    cena: (a) => {
-      return (
-        <>
-          <F n="ep14/ceuClaro" />
-          <S_>
-            <rect x={-100} y={-100} width={2200} height={1300} fill={CREME} opacity={0.45} />
-            <Ov a={a} x={380} y={1150} s={2.15} expr={a < M.escreve ? "triste" : "fala"} lagrima={a < M.escreve ? 1 : 0} boca={boca(a, "M1")} olho={a > M.escreve ? [16, 4] : [0, 0]} maoE={[-70, -80]} maoD={a > M.escreve ? [126, -120] : [100, -180]} />
-            <PopIn a={a} t={M.eu - 0.05} x={1100} y={480} rot={-5}><BalaoComentario txt="EU JÁ" tam={170} /></PopIn>
-            {a > M.escreve && <g transform={`translate(1100 ${790 + Math.sin(a * 8) * 14})`} stroke="#3b2416" strokeWidth={5} strokeLinejoin="round"><path d="M-26 -90 L26 -90 L26 0 L64 0 L0 76 L-64 0 L-26 0 Z" fill={VERM} /></g>}
           </S_>
         </>
       );

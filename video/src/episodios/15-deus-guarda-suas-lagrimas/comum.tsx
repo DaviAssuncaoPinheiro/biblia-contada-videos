@@ -34,7 +34,7 @@ export const Ps: React.FC<Pessoa2Props & Omit<Pos, "pulo"> & { atras?: React.Rea
 );
 
 /** trechos com letreiro + rastreador na tela */
-export const noItem = (t: number) => t >= T.I1a - 0.2 && t < T.F1 && !(t >= T.P1 - 0.2 && t < T.I2a - 0.2) && !(t >= T.M1 - 0.2 && t < T.I3a - 0.2);
+export const noItem = (t: number) => t >= T.I1a - 0.2 && t < T.F1 && !(t >= T.P1 - 0.2 && t < T.I2a - 0.2);
 /** etiqueta; no topo durante os itens, desvia do letreiro/rastreador */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {
   if (y < 330 && noItem(t)) {
