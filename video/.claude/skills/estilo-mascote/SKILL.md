@@ -61,6 +61,15 @@ Código das folhas: `src/teste/v2/index.tsx` (serve de exemplo de uso de cada pe
 5. Personagens (cada um já traz a própria sombra de chão).
 6. Noite: um `rect` em `mixBlendMode: multiply` (#7f8cc4, op 0,5) sobre o chão, e `Fogueira2`/brilho por cima.
 
+## Em episódio (primeiro uso: ep. 14)
+- Molde: `video/src/episodios/14-trombetas-nao-sao-o-fim/`. `comum.tsx` traz `Ov` e `Ps` (Ovelha2/Pessoa2 já posicionadas, com piscada e olhar em px), `F` (fundos) e `boca(a, ...blocos)` pra boca que fala.
+- `<Defs2 />` no svg raiz, ao lado do `<TintaDefs />` (ele já traz o próprio `<defs>`).
+- Fundos v2 em `cenas.tsx`, pré-renderizados: `node tools/fundos.mjs Fundos14 ep14`.
+- Peças do ep. 14 em `elenco.tsx`, reaproveitáveis: `Anjo`, `Trombeta`, `Toque` (ondas do som), `Shofar`, `Incensario`, `Fumaca`, `Terco` (pizza 1/3), `Chama`, `MontanhaFogo`, `EstrelaCadente`, `Gafanhoto`, `Selo`, `Cupula`, `Coroa`, `Globo`, `Relogio`, `Lobo`, `Dorminhoco`, `Lapide`, `Halo`, `Estouro`, `Pensa`.
+- Pausa "EU QUERO" com o visual v2: `pausaEuQuero(t, { ..., visual: { Ov, fundo } })`.
+- O letreiro + rastreador ocupam x < 790, y < 260 durante os itens: nada de personagem ali atrás.
+- Ovelha: a mão alcança no máximo 132 do ombro; brilho ou selo no rosto não pode cobrir os olhos (y local ≈ −183).
+
 ## Regras que continuam valendo (raio X dos vencedores)
 - Quadro 0: ovelha GRANDE (escala ≥ 2), de frente, céu claro, pergunta do título em cima.
 - Faixa de apoio em y 950–1030: nada importante ali atrás.

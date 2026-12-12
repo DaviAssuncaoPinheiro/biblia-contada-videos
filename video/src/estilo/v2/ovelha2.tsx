@@ -9,7 +9,7 @@ export type Expr2 = "feliz" | "ri" | "triste" | "chora" | "surpresa" | "reza" | 
 
 export type Ovelha2Props = {
   id?: string; expr?: Expr2; maoE?: Pt; maoD?: Pt; vira?: number; incl?: number; olhar?: Pt; passo?: number; sentada?: boolean;
-  cajado?: boolean; objD?: React.ReactNode; objE?: React.ReactNode; objFrente?: React.ReactNode; objPeito?: React.ReactNode; lagrima?: number; reacao?: boolean; orelha?: number;
+  cajado?: boolean; objD?: React.ReactNode; objE?: React.ReactNode; objFrente?: React.ReactNode; objPeito?: React.ReactNode; lagrima?: number; reacao?: boolean; orelha?: number; piscar?: boolean; boca?: number;
 };
 
 /** cores do mascote */
@@ -24,10 +24,17 @@ const SW = 4;
 const PUNHO = laPath(0, 0, 16, 13, 7, 2);
 
 /** Braço de lã: três tufos em fila do ombro até o punho, com o casco na ponta (gira junto com o braço). */
+const ALCANCE = 132;
+/** limita a mão ao alcance do braço (mantém a direção) */
+const alcanca = (de: Pt, ate: Pt): Pt => {
+  const dx = ate[0] - de[0], dy = ate[1] - de[1], d = Math.hypot(dx, dy);
+  return d <= ALCANCE ? ate : [de[0] + (dx / d) * ALCANCE, de[1] + (dy / d) * ALCANCE];
+};
 const BracoLa: React.FC<{ de: Pt; ate: Pt; lado: number }> = ({ de, ate, lado }) => {
   const { c, ang } = curvaMembro(de, ate, 0.16, lado);
   const pt = (t: number): Pt => { const u = 1 - t; return [u * u * de[0] + 2 * u * t * c[0] + t * t * ate[0], u * u * de[1] + 2 * u * t * c[1] + t * t * ate[1]]; };
-  const cs = ([[0.05, 15], [0.42, 14.5], [0.78, 14]] as [number, number][]).map(([t, r]) => [...pt(t), r] as [number, number, number]);
+  const n = Math.max(3, Math.ceil(Math.hypot(ate[0] - de[0], ate[1] - de[1]) / 21) + 1);
+  const cs = Array.from({ length: n }, (_, i) => [...pt(0.05 + (0.73 * i) / (n - 1)), 15 - i * (1 / (n - 1))] as [number, number, number]);
   return (
     <g>
       <g fill={L} stroke={L} strokeWidth={SW * 2}>{cs.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}</g>
@@ -137,14 +144,16 @@ export const Lamparina2: React.FC = () => (
 );
 
 export const Ovelha2: React.FC<Ovelha2Props> = ({
-  id = "o2", expr = "feliz", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], passo = 0, sentada, cajado, objD, objE, objFrente, objPeito, lagrima = 0, reacao, orelha = 0,
+  id = "o2", expr = "feliz", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], passo = 0, sentada, cajado, objD, objE, objFrente, objPeito, lagrima = 0, reacao, orelha = 0, piscar, boca,
 }) => {
-  const mE: Pt = maoE ?? (sentada ? [-60, -84] : [-70, -62]), mD: Pt = maoD ?? (sentada ? [60, -84] : [70, -62]);
+  // boca (0..1) = sincronia labial: abaixo de 0,35 a boca de "fala" fecha num sorriso
+  const exprB: Expr2 = expr === "fala" && boca !== undefined && boca < 0.35 ? "feliz" : expr;
+  const oy = sentada ? 18 : 0; // sentada: cabeça e ombros descem
+  const omb = (l: number): Pt => [l * 50, -112 + oy];
+  const mE: Pt = alcanca(omb(-1), maoE ?? (sentada ? [-60, -84] : [-70, -62])), mD: Pt = alcanca(omb(1), maoD ?? (sentada ? [60, -84] : [70, -62]));
   const dx = vira * 16, dxF = vira * 4;
   const sxE = 1 - 0.26 * Math.max(0, -vira), sxD = 1 - 0.26 * Math.max(0, vira);
   const exE = -25 * (1 - 0.16 * Math.max(0, -vira)), exD = 25 * (1 - 0.16 * Math.max(0, vira));
-  const oy = sentada ? 18 : 0; // sentada: cabeça e ombros descem
-  const omb = (l: number): Pt => [l * 50, -112 + oy];
   const bracos = (
     <g>
       {([[mE, -1], [mD, 1]] as [Pt, number][]).map(([m, l]) => (
@@ -215,10 +224,10 @@ export const Ovelha2: React.FC<Ovelha2Props> = ({
         </g>
         <g transform={`translate(${dx} 0)`}>
           <g opacity={0.5}><ellipse cx={-43} cy={-174} rx={10} ry={6} fill={M.rosa} /><ellipse cx={43} cy={-174} rx={10} ry={6} fill={M.rosa} /></g>
-          <Olho x={exE} y={-189} sx={sxE} expr={expr} olhar={olhar} />
-          <Olho x={exD} y={-189} sx={sxD} expr={expr} olhar={olhar} />
+          <Olho x={exE} y={-189} sx={sxE} expr={piscar && expr !== "ri" && expr !== "doce" ? "reza" : expr} olhar={olhar} />
+          <Olho x={exD} y={-189} sx={sxD} expr={piscar && expr !== "ri" && expr !== "doce" ? "reza" : expr} olhar={olhar} />
           <Sobrancelha x={exE} lado={-1} expr={expr} /><Sobrancelha x={exD} lado={1} expr={expr} />
-          <g transform={`translate(${vira * 6} 0)`}><Focinho expr={expr} /></g>
+          <g transform={`translate(${vira * 6} 0)`}><Focinho expr={exprB} /></g>
           {lagrima > 0 && [exE, exD].map((x, i) => (
             <g key={i} transform={`translate(${x + (i ? 5 : -5)} ${-174 + lagrima * 20})`}>
               <path d="M0 -9 q8 12 0 17 q-8 -5 0 -17 z" fill="#bfdcea" stroke={L} strokeWidth={2.2} strokeLinejoin="round" />

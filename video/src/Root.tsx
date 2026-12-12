@@ -4,6 +4,9 @@ import { Elenco } from "./teste/Elenco";
 import { ElencoDG } from "./teste/ElencoDG";
 import { DGSet } from "./teste/DGSet";
 import { TesteV2, FOLHAS_V2 } from "./teste/v2";
+import { Ep14, QUADROS_EP14 } from "./episodios/14-trombetas-nao-sao-o-fim";
+import { Fundos14, NOMES14 } from "./episodios/14-trombetas-nao-sao-o-fim/cenas";
+import { Capa14 } from "./episodios/14-trombetas-nao-sao-o-fim/capa";
 import { Ep1, Capa, CapaVertical, DURACAO_QUADROS, FPS } from "./episodios/01-elias-carmelo";
 import { Ep2, Capa2, DURACAO_QUADROS2 } from "./episodios/02-vulto-da-noite";
 import { Ep3, Capa3, DURACAO_QUADROS3 } from "./episodios/03-davi-golias";
@@ -104,6 +107,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Fundos8" component={Fundos8} durationInFrames={NOMES8.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES8 }} />
     <Composition id="Fundos7" component={Fundos7} durationInFrames={NOMES7.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES7 }} />
     <Composition id="Fundos6" component={Fundos6} durationInFrames={NOMES6.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES6 }} />
+    <Composition id="Trombetas" component={Ep14} durationInFrames={QUADROS_EP14} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="TrombetasMudo" component={Ep14} durationInFrames={QUADROS_EP14} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Fundos14" component={Fundos14} durationInFrames={NOMES14.length} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES14 }} />
+    <Composition id="CapaTrombetas" component={Capa14} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaTrombetasVertical" component={Capa14} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="Elenco" component={Elenco} durationInFrames={1} fps={FPS} width={1920} height={1080} />

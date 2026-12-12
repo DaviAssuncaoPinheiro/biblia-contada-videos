@@ -28,7 +28,11 @@ const IcLivro: React.FC = () => (
   </g>
 );
 
-export const pausaEuQuero = (t0: number, o: { congelado: (a: number) => React.ReactNode; volta: (a: number) => React.ReactNode; textoVolta?: string }) => {
+/** `visual` (opcional) troca a ovelha e os fundos da pausa — o ep. 14 em diante passa a ovelha e os cenários do estilo mascote. */
+export type VisualPausa = { Ov: React.FC<any>; fundo: (n: "biblioteca" | "ceuAberto") => React.ReactNode }; // eslint-disable-line @typescript-eslint/no-explicit-any
+export const pausaEuQuero = (t0: number, o: { congelado: (a: number) => React.ReactNode; volta: (a: number) => React.ReactNode; textoVolta?: string; visual?: VisualPausa }) => {
+  const OvP = o.visual?.Ov ?? Ov;
+  const Fd = (n: "biblioteca" | "ceuAberto") => (o.visual ? o.visual.fundo(n) : <F n={n} />);
   const W = P.words as Palavra[];
   const w = (b: string, txt: string, n = 1) => {
     const l = W.filter((x) => x.block === b && norm(x.text) === norm(txt));
@@ -71,14 +75,14 @@ export const pausaEuQuero = (t0: number, o: { congelado: (a: number) => React.Re
         const [sx, sy] = amassa(a, [T.P2 + 0.5, M.fiz], 0.25);
         return (
           <>
-            <F n="biblioteca" />
+            {Fd("biblioteca")}
             <S_ tinta={false}>
               {a > M.fiz - 0.05 && <Em x={780} y={500}><g transform={`scale(${(2 - mola(a, M.fiz - 0.05, { damping: 11, stiffness: 220 })) * 1})`}>
                 <Navegador w={1180} h={760} src="ep8/site/home_longa.png" vista={[300, ir(a, M.biblia, M.explicada + 0.6, 0, 560, Easing.inOut(Easing.cubic)), 2280]} />
               </g></Em>}
             </S_>
             <S_>
-              <Ov a={a} x={x} y={y} s={1.6} ss={[sx, sy]} expr={a > M.fiz ? "ri" : "fala"} olho={[-16, -6]} maoE={a > M.fiz ? [-150, -230] : [-80, -150]} maoD={[80, -150]} />
+              <OvP a={a} x={x} y={y} s={1.6} ss={[sx, sy]} expr={a > M.fiz ? "ri" : "fala"} olho={[-16, -6]} maoE={a > M.fiz ? [-150, -230] : [-80, -150]} maoD={[80, -150]} />
               <Impacto a={a} de={M.fiz} x={780} y={500} r={200} />
             </S_>
           </>
@@ -92,7 +96,7 @@ export const pausaEuQuero = (t0: number, o: { congelado: (a: number) => React.Re
         const c1: [string, number, React.ReactNode][] = [["LIVRO POR LIVRO", M.livro, <IcLivro key="l" />], ["MAPAS", M.mapa, <IcMapa key="m" />], ["ÁRVORE DA FAMÍLIA", M.arvore, <IcArvore key="a" />]];
         return (
           <>
-            <F n="biblioteca" />
+            {Fd("biblioteca")}
             <S_>
               <rect x={-40} y={-40} width={2000} height={1160} fill={COR.papel} opacity={0.55} />
               {c1.map(([t, at, ic], i) => <PopIn key={t} a={a} t={at - 0.05} x={420 + i * 540} y={ir(a, M.leituras - 0.15, M.leituras + 0.3, 400, -300, Easing.in(Easing.cubic))} rot={[-4, 3, -2][i]}><Cartao txt={t} w={470} icone={ic} /></PopIn>)}
@@ -121,12 +125,12 @@ export const pausaEuQuero = (t0: number, o: { congelado: (a: number) => React.Re
         const [px, py] = arco(a, M.link - 0.1, M.direct + 0.2, [960, 470], [1760, 180], 220, Easing.inOut(Easing.cubic));
         return (
           <>
-            <F n="ceuAberto" />
+            {Fd("ceuAberto")}
             <S_>
               <g transform={`rotate(${a * 4} 960 470)`}><Raios cx={960} cy={470} de={0} ate={360} n={60} r0={300} r1={1100} op={0.45} achata={1} seed={5} /></g>
               {a > hit - 0.02 && <Em x={960} y={430}><g transform={`scale(${2.4 - 1.4 * kb}) rotate(-4)`}><BalaoComentario txt="EU QUERO" tam={170} /></g></Em>}
               <QuadroImpacto a={a} t={hit} x={960} y={430} r={420} />
-              <Ov a={a} x={420} y={1060} s={1.5} ss={[sx, sy]} pulo={a > hit ? Math.abs(Math.sin((a - hit) * 7)) * 50 : 0} expr={a > hit ? "ri" : "fala"} olho={[16, -14]}
+              <OvP a={a} x={420} y={1060} s={1.5} ss={[sx, sy]} pulo={a > hit ? Math.abs(Math.sin((a - hit) * 7)) * 50 : 0} expr={a > hit ? "ri" : "fala"} olho={[16, -14]}
                 maoE={[-80, -150]} maoD={a > hit ? [150, -300] : [90, -160]} />
               {a > M.link - 0.1 && a < M.direct + 0.25 && <Rastro a={a} pos={(t) => { const [x, y] = arco(t, M.link - 0.1, M.direct + 0.2, [960, 470], [1760, 180], 220, Easing.inOut(Easing.cubic)); return [x, y]; }} larg={30} />}
               {a > M.link - 0.1 && <Em x={px} y={py} rot={-20} s={0.9}><Aviao /></Em>}

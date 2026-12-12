@@ -27,6 +27,7 @@ python3 tools/confere_voz.py episodios/NN-slug  # STT palavra a palavra; regener
 
 ### 3. Trilha e efeitos (`som.json`)
 - `musica.secoes`: uma seção por momento do roteiro, com `ms` somando a duração. `python3 tools/som_gerar.py episodios/NN-slug tudo`.
+- Sem crédito de música na ElevenLabs (erro `quota_exceeded`): gerar só os efeitos (`som_gerar.py episodios/NN-slug sfx`) e montar a trilha por colagem das trilhas anteriores com `python3 tools/musica_colar.py episodios/NN-slug` (receita em `som.json` → `musica.colagem`: lista de `{t, de, ini, g?}` + `xfade`). Avisar o dono do canal na entrega.
 - Reaproveitar efeitos de episódios anteriores (`audio/sfx/*.mp3`) antes de gerar novos.
 
 ### 4. Planos (código)

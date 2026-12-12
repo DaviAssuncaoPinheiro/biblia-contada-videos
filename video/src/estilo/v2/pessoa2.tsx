@@ -16,7 +16,7 @@ export type Pessoa2Props = {
   cabelo?: string; cabeloTipo?: "longo" | "curto" | "cacheado" | "nenhum";
   cabeca?: "touca" | "turbante" | "veu" | "coroa" | "nenhum"; cabecaCor?: string; cabecaCor2?: string;
   barba?: "cheia" | "curta" | "longa" | "nenhuma"; barbaCor?: string;
-  mulher?: boolean; aureola?: boolean; asas?: boolean; lagrima?: number; dedoD?: boolean; cajado?: boolean;
+  mulher?: boolean; aureola?: boolean; asas?: boolean; lagrima?: number; dedoD?: boolean; cajado?: boolean; piscar?: boolean; boca?: number;
   objD?: React.ReactNode; objE?: React.ReactNode;
 };
 
@@ -75,8 +75,10 @@ const BocaP: React.FC<{ expr: ExprP2; y: number; cor: string }> = ({ expr, y, co
 export const Pessoa2: React.FC<Pessoa2Props> = ({
   id, expr = "calmo", maoE = [-66, -128], maoD = [66, -128], vira = 0, incl = 0, larg = 1, tunica = "#fffaf0", faixa = M.faixa, pele = PELE.media, manto,
   cabelo = "#6b4329", cabeloTipo = "longo", cabeca = "nenhum", cabecaCor = M.pano, cabecaCor2 = M.faixa, barba = "nenhuma", barbaCor, mulher, aureola, asas,
-  lagrima = 0, dedoD, cajado, objD, objE,
+  lagrima = 0, dedoD, cajado, objD, objE, piscar, boca,
 }) => {
+  const exprB: ExprP2 = (expr === "fala" || expr === "clama") && boca !== undefined && boca < 0.35 ? "calmo" : expr;
+  const exprO: ExprP2 = piscar && expr !== "sorri" ? "olhos-fechados" : expr;
   const bc = barbaCor ?? cabelo;
   const temBarba = !mulher && barba !== "nenhuma";
   const dx = vira * 10, dxF = vira * 3;
@@ -189,11 +191,11 @@ export const Pessoa2: React.FC<Pessoa2Props> = ({
         <g transform={`translate(${dx} 0)`}>
           {!temBarba && <g opacity={0.6}><ellipse cx={-34} cy={-281} rx={9} ry={5.5} fill={M.rosa} /><ellipse cx={34} cy={-281} rx={9} ry={5.5} fill={M.rosa} /></g>}
           {temBarba && <g opacity={0.5}><ellipse cx={-36} cy={-288} rx={7} ry={4} fill={M.rosa} /><ellipse cx={36} cy={-288} rx={7} ry={4} fill={M.rosa} /></g>}
-          <OlhoP x={exE} sx={sxE} expr={expr} mulher={mulher} /><OlhoP x={exD} sx={sxD} expr={expr} mulher={mulher} />
+          <OlhoP x={exE} sx={sxE} expr={exprO} mulher={mulher} /><OlhoP x={exD} sx={sxD} expr={exprO} mulher={mulher} />
           <SobrP x={exE} l={-1} expr={expr} cor={L} /><SobrP x={exD} l={1} expr={expr} cor={L} />
           <g transform={`translate(${vira * 4} 0)`}>
             <Fio d="M-4 -289 q4 5 8 0" sw={3} op={0.9} cor={L} />
-            <BocaP expr={expr} y={temBarba ? -264 : -270} cor={bocaCor} />
+            <BocaP expr={exprB} y={temBarba ? -264 : -270} cor={bocaCor} />
           </g>
           {lagrima > 0 && [exE - 4, exD + 4].map((x, i) => (
             <path key={i} transform={`translate(${x} ${-284 + lagrima * 18})`} d="M0 -8 q7 11 0 16 q-7 -5 0 -16 z" fill="#bfdcea" stroke={L} strokeWidth={2.2} strokeLinejoin="round" />

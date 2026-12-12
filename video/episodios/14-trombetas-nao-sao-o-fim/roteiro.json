@@ -1,0 +1,243 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 14,
+ "slug": "14-trombetas-nao-sao-o-fim",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "As 7 trombetas NÃO são o fim do mundo (a 7ª não destrói nada)",
+ "decupagem": "claude/roteiro-14-trombetas-nao-sao-o-fim.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "As sete trombetas são o fim do mundo? Não. Elas destroem só um terço. De propósito. Tá escrito: Apocalipse oito, sete."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina Deus perdendo a paciência e acabando com tudo de uma vez. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "São sete trombetas. E antes da primeira tocar, o céu inteiro fica em silêncio… por causa de uma coisa que você fez.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "Guarda esse número: um terço. Ele volta no final. E a sétima trombeta… não destrói nada.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: a trombeta só toca depois da sua oração.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "João viu o céu, que nunca para de cantar, ficar em silêncio. Meia hora.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "Aí um anjo chegou no altar com um incensário de ouro. Sabe o que tinha dentro?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1d",
+   "texto": "As orações de todos os santos. A sua também.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1e",
+   "texto": "A fumaça subiu até Deus. E só então os sete anjos pegaram as trombetas.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1f",
+   "texto": "A oração que você achou que ninguém ouviu… fez o céu inteiro parar.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: a trombeta é aviso. Não é sentença.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Primeira trombeta: granizo e fogo. Queimou um terço das árvores.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "Segunda: uma montanha em chamas caiu no mar. Um terço virou sangue.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "Terceira: uma estrela chamada Absinto. Um terço das águas ficou amargo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2e",
+   "texto": "Quarta: um terço do sol, da lua e das estrelas se apagou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2f",
+   "texto": "Um terço. Um terço. Um terço. Reparou?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2g",
+   "texto": "Na Bíblia, trombeta era o alarme da cidade. O vigia tocava pra dar tempo de você escapar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2h",
+   "texto": "Quem quer te destruir não avisa. Quem avisa… quer te salvar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "M1",
+   "texto": "Você tem medo do Apocalipse? Escreve aqui: sim ou não. E fica, que a sétima vai mudar a sua resposta.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: a trombeta não toca em quem tem o selo de Deus.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "Quinta trombeta. Do abismo saiu uma nuvem de gafanhotos com ferrão de escorpião.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "Mas eles receberam uma ordem:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D1",
+   "texto": "Não toquem na erva, nem em árvore nenhuma. Só em quem não tem o selo de Deus na testa.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "E Paulo diz quem tem esse selo: quem creu em Jesus.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3e",
+   "texto": "Se você é dele, você já tá marcado.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4a",
+   "texto": "E a sétima. A que todo mundo tem medo.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4b",
+   "texto": "Seis trombetas tocaram. E tá escrito que os que sobraram… não se arrependeram.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4c",
+   "texto": "O alarme tocou seis vezes. E teve gente que continuou dormindo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4d",
+   "texto": "Aí o sétimo anjo tocou. E não caiu fogo. Não caiu estrela. Não morreu ninguém.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I4e",
+   "texto": "Vozes fortes encheram o céu:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D2",
+   "texto": "O reino do mundo agora é do nosso Senhor e do seu Cristo. E ele vai reinar pra sempre.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4f",
+   "texto": "A última trombeta não é uma praga. É uma coroação.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I4g",
+   "texto": "E Paulo também fala de uma última trombeta: num piscar de olhos, os mortos vão ressuscitar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4h",
+   "texto": "Quem você enterrou em Cristo… vai levantar ao som dela.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "Lembra do um terço? Deus podia ter levado tudo. Levou um terço. Porque o resto… ainda é tempo pra você voltar.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "A trombeta não é Deus te assustando. É Deus te chamando. E pra quem é dele, a última não é o fim. É a chegada.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F3",
+   "texto": "Manda esse vídeo pra quem tem medo do Apocalipse. Você sabe quem é.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F4",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.2
+  }
+ ]
+}
