@@ -39,11 +39,11 @@ export const Capa13: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
       )}
       {vertical ? (
         <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-          <g transform="translate(800 920) scale(1.5)" filter="url(#tintaFixa)"><BalaoMudo a={0.4} /></g>
-          <g transform="translate(480 1880) scale(1.15)" filter="url(#tintaFixa)"><Cena /></g>
-          <Titulo x={540} y={330} s={0.92} />
-          <Etiqueta texto="4 silêncios, segundo a Bíblia" x={540} y={690} tam={56} rot={2} de={-30} />
-          <g transform="translate(900 1560) rotate(8)" filter="url(#tintaFixa)"><SeloRef txt="JO 11:6" r={105} /></g>
+          <g transform="translate(830 950) scale(1.05)" filter="url(#tintaFixa)"><BalaoMudo a={0.4} /></g>
+          <g transform="translate(520 1600) scale(0.85)" filter="url(#tintaFixa)"><Cena /></g>
+          <Titulo x={540} y={500} s={0.7} />
+          <Etiqueta texto="4 silêncios, segundo a Bíblia" x={540} y={790} tam={42} rot={2} de={-30} />
+          <g transform="translate(800 1470) rotate(8)" filter="url(#tintaFixa)"><SeloRef txt="JO 11:6" r={75} /></g>
         </svg>
       ) : (
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0 }}>
