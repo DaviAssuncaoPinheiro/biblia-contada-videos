@@ -1,0 +1,45 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "stories-01",
+ "slug": "stories-01-site",
+ "formato": "stories 1080x1920, 5 vídeos curtos",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Stories de venda do site Bíblia Contada (5 stories)",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.6,
+ "silencio_inicial": 0,
+ "silencio_final": 0,
+ "blocos": [
+  {
+   "id": "S1",
+   "texto": "Já tentou ler a Bíblia sozinho… e travou? Nome estranho. Lugar que você nem sabe onde fica. Capítulo que parece não fazer sentido."
+  },
+  {
+   "id": "S2",
+   "texto": "Então eu fiz isso aqui. A Bíblia inteira explicada, livro por livro, em partes curtas. Com a mesma linguagem simples dos vídeos."
+  },
+  {
+   "id": "S3",
+   "texto": "Tem mapa. Árvore da família. E leitura pra quando você tá ansioso, triste ou com medo."
+  },
+  {
+   "id": "S4",
+   "texto": "Gênesis é grátis, sem cadastro. Os outros sessenta e cinco livros: vinte e sete reais, uma vez só, no Pix. Sem mensalidade. E não precisa baixar nada."
+  },
+  {
+   "id": "S5",
+   "texto": "Toca no link e começa por Gênesis. Ou responde esse story com: eu quero. Que eu te mando no direct."
+  }
+ ]
+}

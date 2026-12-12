@@ -73,3 +73,12 @@ ffmpeg -f concat -safe 0 -i lista.txt -i episodios/NN-slug/audio/mix.wav -map 0:
 - Só fazer corte vertical se pedirem.
 - Commit + push no branch de trabalho **e também na `main` do remoto** (`git push origin HEAD:main`, avanço rápido) a cada vídeo entregue, por pedido do dono do canal.
 - Enviar ao usuário: `_envio.mp4` (crf 19), as 2 capas e o `titulo_*.txt`.
+
+## Stories (venda do site)
+
+Primeiro conjunto: `src/stories/01-site` (composições `StorySite1..5`, 1080x1920, um arquivo por story).
+- Narração: `episodios/stories-01-site/roteiro.json` → `tools/voz.py` (um bloco por story) → `tools/confere_voz.py episodios/stories-01-site`.
+- Gravação do site: site local com `BC_ACESSO_LIVRE=1` (nunca na Vercel), `node tools/grava_site.cjs <pasta> <passos-json>` (Playwright quadro a quadro em 390x844 @2x, site em localhost:3111), MP4 em `public/stories/<conjunto>/`. O componente `Celular` (`comum.tsx`) toca os clipes dentro do celular desenhado.
+- Áudio: `episodios/<conjunto>/som.json` + `python3 tools/story_mix.py <conjunto>` → `audio/story_N.wav` (voz + cama de música + efeitos, cues por palavra).
+- Render: `node tools/render.mjs StorySiteN <saida> 0 <ultimo>` e juntar com o wav no ffmpeg → `entrega/stories/story_N.mp4`.
+- Zona segura do Instagram: nada importante acima de y=260 nem abaixo de y=1660; deixar área vazia apontada por seta para a figurinha de link.

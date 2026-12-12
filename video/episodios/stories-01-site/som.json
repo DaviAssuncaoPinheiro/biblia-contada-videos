@@ -1,0 +1,17 @@
+{
+  "_": "Áudio dos 5 stories de venda do site. Cada story = respiro + voz do bloco + cama de música (trecho leve da pausa do ep. 14) + efeitos. Cues: segundos ou [palavra, ocorrência, desvio].",
+  "respiro": 0.3,
+  "cauda": 0.7,
+  "vol_voz": 1.0,
+  "vol_musica": 0.2,
+  "ganho_final": 1.75,
+  "musica": "14-trombetas-nao-sao-o-fim/audio/musica.mp3",
+  "sfx_pasta": "14-trombetas-nao-sao-o-fim/audio/sfx",
+  "stories": {
+    "S1": { "musica_de": 69.6, "sfx": [[0.05, "pop", 0.5], [["travou", 1, 0], "susto", 0.3], [["Nome", 1, 0], "pop", 0.5], [["Lugar", 1, 0], "pop", 0.5], [["Capítulo", 1, 0], "pop", 0.5]] },
+    "S2": { "musica_de": 79.2, "sfx": [[0.1, "whoosh", 0.3], [["A", 1, 0], "pop", 0.5], [["livro", 1, 0], "pop", 0.45], [["em", 1, 0], "pop", 0.45], [["Com", 1, 0], "pop", 0.45]] },
+    "S3": { "musica_de": 85.0, "sfx": [[0.02, "pop", 0.5], [["Árvore", 1, -0.12], "pagina", 0.4], [["E", 1, -0.1], "pagina", 0.4], [["ansioso", 1, 0], "pop", 0.45], [["triste", 1, 0], "pop", 0.45], [["medo", 1, 0], "pop", 0.45]] },
+    "S4": { "musica_de": 70.4, "sfx": [[0.02, "whoosh", 0.25], [["grátis", 1, 0], "carimbo", 0.5], [["Os", 1, 0], "pop", 0.45], [["vinte", 1, 0], "carimbo_forte", 0.45], [["uma", 1, 0], "pop", 0.45], [["no", 1, 0], "pop", 0.45], [["Sem", 2, 0], "pop", 0.4], [["não", 1, 0], "pop", 0.4]] },
+    "S5": { "musica_de": 83.2, "sfx": [[0.05, "pop", 0.5], [["responde", 1, 0], "pop", 0.45], [["eu", 1, 0], "notificacao", 0.4], [["mando", 1, 0], "whoosh", 0.3]] }
+  }
+}

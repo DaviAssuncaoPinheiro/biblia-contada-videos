@@ -6,3 +6,6 @@ video/entrega/*.mp4
 
 # Capturas de referência de terceiros (só estudo, não versionar)
 .playwright-mcp/
+
+# Stories prontos (arquivos de entrega; refazer com tools/render.mjs + tools/story_mix.py)
+video/entrega/stories/*.mp4
