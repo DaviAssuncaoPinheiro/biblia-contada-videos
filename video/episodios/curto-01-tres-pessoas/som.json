@@ -1,0 +1,523 @@
+{
+ "musica": {
+  "global": [
+   "dark emotional cinematic score",
+   "instrumental",
+   "storybook",
+   "piano and low strings",
+   "modern short-form pulse"
+  ],
+  "negativo": [
+   "lyrics",
+   "vocals",
+   "choir words"
+  ],
+  "secoes": [
+   {
+    "nome": "Gancho: tres pessoas",
+    "estilo": [
+     "tense dark intro",
+     "deep hit on downbeat",
+     "suspense"
+    ],
+    "ms": 9714
+   },
+   {
+    "nome": "Item 1: puxa de volta pro pecado",
+    "estilo": [
+     "dark tension",
+     "ticking pulse",
+     "low strings ostinato"
+    ],
+    "ms": 21405
+   },
+   {
+    "nome": "Item 2: so aparece pra pedir",
+    "estilo": [
+     "melancholic piano",
+     "sparse",
+     "lonely"
+    ],
+    "ms": 23257
+   },
+   {
+    "nome": "Item 3: zombador na sua mesa",
+    "estilo": [
+     "suspense rising",
+     "heartbeat drum",
+     "reveal"
+    ],
+    "ms": 15507
+   },
+   {
+    "nome": "Final: amar sem sentar na roda",
+    "estilo": [
+     "warm hopeful resolution",
+     "strings swell",
+     "gentle piano"
+    ],
+    "ms": 17617
+   }
+  ]
+ },
+ "sfx": {
+  "tesoura": {
+   "prompt": "single sharp scissors snip cutting paper, close, clean",
+   "s": 0.8,
+   "influencia": 0.7
+  },
+  "vibra": {
+   "prompt": "smartphone vibrating buzz on a wooden table, two short buzzes",
+   "s": 1.6,
+   "influencia": 0.7
+  }
+ },
+ "mix": {
+  "dur": 88.721,
+  "vol_musica": 0.32,
+  "ganho": 1.6,
+  "sfx": [
+   [
+    0.0,
+    "ep14/sub_drop",
+    0.6
+   ],
+   [
+    0.05,
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "H1",
+     "cortar",
+     1,
+     0.25
+    ],
+    "tesoura",
+    0.7
+   ],
+   [
+    [
+     "H1",
+     "terceira",
+     1,
+     -0.1
+    ],
+    "ep14/whoosh",
+    0.3
+   ],
+   [
+    [
+     "H1",
+     "perto",
+     1,
+     0
+    ],
+    "ep14/sting",
+    0.45
+   ],
+   [
+    [
+     "H2",
+     "Manda",
+     1,
+     0.1
+    ],
+    "ep14/whoosh",
+    0.35
+   ],
+   [
+    [
+     "P1a",
+     "Primeira",
+     1,
+     -0.2
+    ],
+    "ep14/carimbo",
+    0.5
+   ],
+   [
+    [
+     "P1a",
+     "puxa",
+     1,
+     0
+    ],
+    "ep14/tum",
+    0.5
+   ],
+   [
+    [
+     "P1a",
+     "pecado",
+     1,
+     0
+    ],
+    "ep14/sub_drop",
+    0.4
+   ],
+   [
+    [
+     "P1b",
+     "liga",
+     1,
+     0
+    ],
+    "vibra",
+    0.7
+   ],
+   [
+    [
+     "P1b",
+     "chama",
+     1,
+     0
+    ],
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "P1b",
+     "ri",
+     1,
+     0
+    ],
+    "ep14/risadinha",
+    0.5
+   ],
+   [
+    [
+     "P1b",
+     "não",
+     1,
+     0
+    ],
+    "ep14/carimbo_forte",
+    0.55
+   ],
+   [
+    [
+     "P1c",
+     "corrompem",
+     1,
+     -0.1
+    ],
+    "ep14/carimbo",
+    0.4
+   ],
+   [
+    [
+     "P1c",
+     "Primeira",
+     1,
+     0
+    ],
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "P1c",
+     "três",
+     1,
+     0.15
+    ],
+    "tesoura",
+    0.8
+   ],
+   [
+    [
+     "P2a",
+     "Segunda",
+     1,
+     -0.2
+    ],
+    "ep14/carimbo",
+    0.5
+   ],
+   [
+    [
+     "P2a",
+     "aparece",
+     1,
+     -0.1
+    ],
+    "ep14/pop",
+    0.45
+   ],
+   [
+    [
+     "P2a",
+     "some",
+     1,
+     0.15
+    ],
+    "ep14/whoosh_rev",
+    0.45
+   ],
+   [
+    [
+     "P2b",
+     "dinheiro",
+     1,
+     -0.05
+    ],
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "P2b",
+     "favor",
+     1,
+     -0.05
+    ],
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "P2b",
+     "tempo",
+     1,
+     -0.05
+    ],
+    "ep14/tic_tac",
+    0.35
+   ],
+   [
+    [
+     "P2b",
+     "dor",
+     1,
+     -0.2
+    ],
+    "ep14/trovao_suave",
+    0.35
+   ],
+   [
+    [
+     "P2b",
+     "mudo",
+     1,
+     0
+    ],
+    "ep14/apagar",
+    0.45
+   ],
+   [
+    [
+     "P2c",
+     "Provérbios",
+     1,
+     0
+    ],
+    "ep15/pagina",
+    0.4
+   ],
+   [
+    [
+     "P2c",
+     "dívida",
+     1,
+     -0.1
+    ],
+    "ep14/carimbo",
+    0.4
+   ],
+   [
+    [
+     "P2c",
+     "cama",
+     1,
+     0.1
+    ],
+    "ep14/whoosh",
+    0.4
+   ],
+   [
+    [
+     "P2c",
+     "cama",
+     1,
+     0.5
+    ],
+    "ep14/queda",
+    0.5
+   ],
+   [
+    [
+     "P2c",
+     "você",
+     1,
+     0.35
+    ],
+    "tesoura",
+    0.8
+   ],
+   [
+    [
+     "P3a",
+     "terceira",
+     1,
+     -0.2
+    ],
+    "ep14/carimbo",
+    0.5
+   ],
+   [
+    [
+     "P3a",
+     "ri",
+     1,
+     0.1
+    ],
+    "ep14/risadinha",
+    0.55
+   ],
+   [
+    [
+     "P3b",
+     "Salmo",
+     1,
+     0
+    ],
+    "ep15/pagina",
+    0.4
+   ],
+   [
+    [
+     "P3b",
+     "zombadores",
+     1,
+     -0.1
+    ],
+    "ep14/carimbo",
+    0.4
+   ],
+   [
+    [
+     "P3c",
+     "rua",
+     1,
+     -0.1
+    ],
+    "ep14/pop",
+    0.45
+   ],
+   [
+    [
+     "P3c",
+     "Tá",
+     2,
+     0
+    ],
+    "ep14/sub_drop",
+    0.55
+   ],
+   [
+    [
+     "P3c",
+     "mesa",
+     1,
+     0
+    ],
+    "ep14/sting",
+    0.4
+   ],
+   [
+    [
+     "P3d",
+     "amando",
+     1,
+     0
+    ],
+    "ep15/coracao",
+    0.35
+   ],
+   [
+    [
+     "P3d",
+     "roda",
+     1,
+     0.15
+    ],
+    "tesoura",
+    0.8
+   ],
+   [
+    [
+     "P3d",
+     "Não",
+     3,
+     -0.1
+    ],
+    "ep14/luz",
+    0.4
+   ],
+   [
+    [
+     "P3d",
+     "fé",
+     1,
+     0
+    ],
+    "ep14/coral_brilho",
+    0.35
+   ],
+   [
+    [
+     "F1",
+     "site",
+     1,
+     -0.2
+    ],
+    "ep14/whoosh",
+    0.35
+   ],
+   [
+    [
+     "F1",
+     "livro",
+     1,
+     -0.1
+    ],
+    "ep15/pagina",
+    0.35
+   ],
+   [
+    [
+     "F1",
+     "Comenta",
+     1,
+     0
+    ],
+    "ep14/pop",
+    0.4
+   ],
+   [
+    [
+     "F1",
+     "EU",
+     1,
+     -0.05
+    ],
+    "ep14/carimbo_forte",
+    0.5
+   ],
+   [
+    [
+     "F1",
+     "mando",
+     1,
+     0
+    ],
+    "ep14/notificacao",
+    0.45
+   ]
+  ],
+  "fim_musica": 87.5
+ }
+}
