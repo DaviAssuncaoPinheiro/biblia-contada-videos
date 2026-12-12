@@ -6,7 +6,7 @@ description: Produz um episódio (ou teste) do canal Bíblia Contada no estilo T
 # Bíblia Contada — como fazer um episódio
 
 Formato padrão: **horizontal 1920x1080, 30 fps**, 3–5 min (teste: 30–60 s). Estilo "Tinta e Papel" (tinta + aquarela em papel), tudo desenhado em código. A ovelha = "você"; Jesus = guia.
-Referências: `claude/estilo-tinta-papel.md` (visual), `claude/dinamica.md` (movimento), `claude/playbook-viral-biblia.md` (gancho/retenção), episódio modelo `video/src/episodios/04-como-vai-ser-o-ceu/` e teste modelo `video/src/episodios/05-teste-dinamica/`.
+**Visual dos personagens e cenários: skill `estilo-mascote` (v2, a partir do ep. 14).** Referências: `claude/estilo-tinta-papel.md` (papel, letreiros), `claude/dinamica.md` (movimento), `claude/playbook-viral-biblia.md` (gancho/retenção), episódio modelo `video/src/episodios/04-como-vai-ser-o-ceu/` e teste modelo `video/src/episodios/05-teste-dinamica/`.
 
 Chave da ElevenLabs: vem pelo proxy (variável `ELEVENLABS_API_KEY`). **Nunca imprimir a chave.**
 

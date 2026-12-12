@@ -83,3 +83,9 @@ direito; notas ao lado do objeto medido. Nada fica no centro de baixo, onde o Ti
 - [ ] No máximo 1 cor forte além do ouro
 - [ ] Letreiro, rastreador e carimbo nas posições fixas
 - [ ] Ovelha e Jesus com o design da seção 5
+
+---
+
+## Visual v2 (dez/2026)
+
+Personagens, objetos e cenários passaram a seguir a ovelha do perfil (traço marrom uniforme, cor chapada). Regras e peças: `video/.claude/skills/estilo-mascote/SKILL.md`; folhas de referência em `video/entrega/v2/`. Papel, letreiros, faixa de apoio e carimbo continuam os deste documento.
