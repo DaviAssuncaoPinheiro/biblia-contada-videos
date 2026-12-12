@@ -41,6 +41,8 @@ export const APOIO14 = montaApoio([
   { t: T.H2, txt: "DEUS *PERDENDO A PACIÊNCIA*…" },
   { t: A.acabando - 0.1, txt: "…E ACABANDO COM *TUDO DE UMA VEZ*?" },
   { t: A.esquece - 0.05, txt: "*ESQUECE.*" },
+  { t: T.H2b, txt: "*MANDA* PRA QUEM ACHA QUE…" },
+  { t: A.apoc2 - 0.1, txt: "…É SÓ *FILME DE TERROR*" },
   { t: T.H3, txt: "SÃO *7 TROMBETAS*" },
   { t: A.antes - 0.1, txt: "ANTES DA PRIMEIRA TOCAR…" },
   { t: A.ceu3 - 0.2, txt: "O CÉU INTEIRO FICA EM *SILÊNCIO*" },

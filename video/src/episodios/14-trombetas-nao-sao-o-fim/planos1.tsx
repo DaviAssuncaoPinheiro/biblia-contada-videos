@@ -8,14 +8,16 @@ import { Nuvem2 } from "../../estilo/v2/cenario2";
 import { JESUS2 } from "../../estilo/v2/pessoa2";
 import { Brilhos, camEntre, CarimboGrande, Em, Impacto, ir, mola, q } from "../04-como-vai-ser-o-ceu/kit";
 import { Interroga } from "../07-juizo-final/fx";
+import { Aviao } from "../08-o-que-deus-nao-pode/elenco";
 import { boca, ET, Escuro, F, H, k01, ORA_O, ORA_P, Ov, pk, Plano, PopIn, Ps, push, S_ } from "./comum";
-import { Anjo, Cora, Estouro, Estrela5, Fumaca, Globo, Halo, Incensario, JOAO, NotaMus, NotaOracao, Pensa, Raio, Relogio, Terco, Tit, Toque, Trombeta, VERM, XV } from "./elenco";
+import { Anjo, Cora, Estouro, Estrela5, Fumaca, Globo, Halo, HOMEM, Incensario, JOAO, NotaMus, NotaOracao, Pensa, Raio, Relogio, Terco, Tit, Toque, Trombeta, VERM, XV } from "./elenco";
 import { T, palavra as w } from "./tempos";
 
 void JESUS2;
 export const M1_ = {
   nao: w("H1", "Não"), elas: w("H1", "As"), sete1: w("H1", "sete"), so: w("H1", "só"), terco: w("H1", "terço"), de: w("H1", "De"), escrito: w("H1", "escrito"), apoc: w("H1", "Apocalipse", 2),
   imagina: w("H2", "imagina"), perdendo: w("H2", "perdendo"), acabando: w("H2", "acabando"), tudo: w("H2", "tudo"), uma2: w("H2", "uma"), esquece: w("H2", "Esquece"),
+  manda2: w("H2b", "Manda"), acha: w("H2b", "acha"), apoc2: w("H2b", "Apocalipse"), filme: w("H2b", "filme"), terror: w("H2b", "terror"),
   sete3: w("H3", "sete"), antes: w("H3", "antes"), primeira: w("H3", "primeira"), tocar: w("H3", "tocar"), ceu3: w("H3", "céu"), silencio: w("H3", "silêncio"), por: w("H3", "por"), voce3: w("H3", "você"), fez: w("H3", "fez"),
   guarda: w("H4", "Guarda"), um4: w("H4", "um"), ele: w("H4", "Ele"), volta: w("H4", "volta"), setima: w("H4", "sétima"), trombeta4: w("H4", "trombeta"), nao4: w("H4", "não"), nada: w("H4", "nada"),
   trombetaA: w("I1a", "trombeta"), so1: w("I1a", "só"), depois: w("I1a", "depois"), sua: w("I1a", "sua"), oracao: w("I1a", "oração"),
@@ -137,6 +139,41 @@ export const PLANOS1: Plano[] = [
             </PopIn>
             <Ov a={a} x={300} y={1090} s={1.75} expr={esq ? "firme" : a > M.perdendo ? "medo" : "fala"} boca={boca(a, "H2")} orelha={esq ? 0 : k01(a, M.perdendo, M.acabando)} olho={[18, -16]}
               maoE={esq ? [-80, -70] : [-44, -150]} maoD={esq ? [110, -150] : [44, -150]} reacao={bum && !esq} />
+          </S_>
+        </>
+      );
+    },
+  },
+  // 3b · "Manda pra quem acha que o Apocalipse é só filme de terror." — pedido de envio com destinatário, ainda no gancho
+  {
+    de: T.H2b - 0.1, cam: push(1.0, 1.06, 1000, 560),
+    hud: () => <H>{ET("FILME DE TERROR", M.filme - 0.05, 1560, 640, 62, -3, COR.verm)}</H>,
+    cena: (a) => {
+      const chega = M.terror + 0.3;
+      const pos = (t: number) => arco(t, M.manda2 + 0.12, chega, [640, 640], [1120, 720], 300, Easing.inOut(Easing.cubic));
+      const [ax, ay] = pos(a);
+      const ok = a > chega;
+      return (
+        <>
+          <F n="ceuTarde" />
+          <S_>
+            <PopIn a={a} t={M.acha - 0.1} x={1560} y={420} dur={0.35}>
+              <g>
+                <rect x={-240} y={-150} width={480} height={290} rx={16} fill="#33304a" stroke="#3b2416" strokeWidth={5} />
+                <g opacity={ok ? 0.4 : 1}>
+                  <g transform={`translate(${-70 + Math.sin(a * 40) * 4} -6) scale(${0.9 + 0.08 * Math.sin(a * 9)})`}><Estouro r={92} /></g>
+                  <g transform="translate(130 -50) scale(0.75)"><Raio /></g>
+                  <g transform="translate(-180 -80) scale(0.55)"><Raio /></g>
+                </g>
+                {ok && <XV k={k01(a, chega, chega + 0.3)} r={120} sw={22} />}
+              </g>
+            </PopIn>
+            <Ps id="am3b" a={a} x={1150} y={1110} s={1.75} {...HOMEM} expr={ok ? "sorri" : "espanto"} olho={ok ? [-16, 0] : [16, -8]} maoE={ok ? [-96, -210] : [-30, -262]} maoD={ok ? [96, -210] : [30, -262]} />
+            {a > M.manda2 + 0.12 && !ok && <Rastro a={a} pos={(t) => { const [x, y] = pos(t); return [x, y]; }} larg={30} />}
+            {a > M.manda2 + 0.12 && !ok && <Em x={ax} y={ay} rot={-14} s={1.1}><Aviao /></Em>}
+            <Impacto a={a} de={chega} x={1120} y={720} r={130} />
+            <Ov a={a} x={400} y={1150} s={2.15} expr="fala" boca={boca(a, "H2b")} olho={[16, -6]} maoE={[-70, -80]} maoD={[124, -180]} />
+            <Brilhos a={a} pts={ok ? [[980, 520, 18], [1320, 560, 16]] : []} />
           </S_>
         </>
       );
