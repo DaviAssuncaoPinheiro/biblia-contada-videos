@@ -34,7 +34,7 @@
     },
     {
       "id": "H2",
-      "texto": "Muita gente aprendeu que crente forte não chora. Que lágrima é fraqueza. A Bíblia mostra o contrário.",
+      "texto": "Muita gente aprendeu que crente forte não chora. A Bíblia mostra o contrário.",
       "silencio_antes": 0.25
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "id": "H3",
-      "texto": "E no final tem um homem que ia morrer… e Deus mudou a sentença por causa de uma coisa só: as lágrimas dele.",
+      "texto": "E no final, um homem que ia morrer… e Deus mudou a sentença por causa das lágrimas dele.",
       "silencio_antes": 0.2
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "id": "I1b",
-      "texto": "Fugindo de Saul, foi parar na cidade do inimigo. Foi reconhecido. E, pra não morrer, fingiu que era louco. Babando na própria barba.",
+      "texto": "Fugindo, foi parar na cidade do inimigo. E, pra não morrer, fingiu que era louco. Babando na barba.",
       "silencio_antes": 0.2
     },
     {
@@ -94,13 +94,13 @@
     },
     {
       "id": "P4",
-      "texto": "Agora volta, que a próxima é de uma mãe sozinha no deserto.",
+      "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
       "silencio_antes": 0.6
     },
     {
       "id": "I2a",
       "texto": "Agar. Mandada embora de casa com o filho pequeno. Só com um pão e um odre de água.",
-      "silencio_antes": 0.45
+      "silencio_antes": 0.35
     },
     {
       "id": "I2b",
@@ -109,7 +109,7 @@
     },
     {
       "id": "I2c",
-      "texto": "Ela deixou o menino debaixo de um arbusto e sentou longe. Disse: não quero ver meu filho morrer. E chorou alto.",
+      "texto": "Ela deixou o menino debaixo de um arbusto, sentou longe pra não ver ele morrer… e chorou alto.",
       "silencio_antes": 0.2
     },
     {
@@ -212,8 +212,13 @@
     },
     {
       "id": "F3",
-      "texto": "Manda esse vídeo pra quem chorou escondido essa semana. Você sabe quem é.",
+      "texto": "Manda pra quem chorou escondido essa semana.",
       "silencio_antes": 0.3
+    },
+    {
+      "id": "F3b",
+      "texto": "Você sabe quem é.",
+      "silencio_antes": 0.15
     },
     {
       "id": "F4",
