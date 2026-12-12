@@ -1,0 +1,28 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-01",
+ "slug": "curto-01-tres-pessoas",
+ "formato": "vertical 1080x1920, 30 fps, 60-90 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "3 tipos de pessoa que Deus manda você cortar da sua vida",
+ "voz": {"nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "model": "eleven_v4"},
+ "vozes": {"narr": {"nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "tempo": 1.1}},
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 1.5,
+ "blocos": [
+  {"id": "H1", "texto": "Três tipos de pessoa que Deus manda você cortar da sua vida. E a terceira tá mais perto do que você imagina."},
+  {"id": "H2", "texto": "Manda pra quem precisa ouvir isso hoje.", "silencio_antes": 0.2},
+  {"id": "P1a", "texto": "Primeira: quem te puxa de volta pro pecado que Deus já te tirou.", "silencio_antes": 0.35},
+  {"id": "P1b", "texto": "Você saiu daquela vida. Mas tem gente que liga justo na sua hora fraca, chama pro mesmo lugar e ri quando você diz não."},
+  {"id": "P1c", "texto": "A Bíblia é direta: as más companhias corrompem os bons costumes. Primeira Coríntios quinze, trinta e três.", "silencio_antes": 0.2},
+  {"id": "P2a", "texto": "Segunda: quem só aparece pra pedir, e some quando você precisa.", "silencio_antes": 0.35},
+  {"id": "P2b", "texto": "Pede dinheiro, pede favor, pede o seu tempo. Mas no dia da sua dor, o celular dessa pessoa fica mudo."},
+  {"id": "P2c", "texto": "Provérbios vinte e dois avisa: não fique de fiador da dívida dos outros. Se não tiver com que pagar, levam até a cama debaixo de você.", "silencio_antes": 0.2},
+  {"id": "P3a", "texto": "E a terceira: quem ri da sua fé dentro da sua própria casa.", "silencio_antes": 0.4},
+  {"id": "P3b", "texto": "Salmo um, versículo um: feliz o homem que não se assenta na roda dos zombadores.", "silencio_antes": 0.2},
+  {"id": "P3c", "texto": "Às vezes o zombador não tá na rua. Tá na sua mesa.", "silencio_antes": 0.3},
+  {"id": "P3d", "texto": "Cortar, aqui, não é odiar. Você continua amando e orando por essa pessoa. Só não senta mais na roda. Não deixa a zombaria decidir a sua fé.", "silencio_antes": 0.3},
+  {"id": "F1", "texto": "Qual dos três tá na sua vida hoje? Comenta o número.", "silencio_antes": 0.35}
+ ]
+}
