@@ -1,4 +1,4 @@
-// Ep. 14 — "As 7 trombetas NÃO são o fim do mundo (a 7ª não destrói nada)" (horizontal 1920x1080, 30 fps).
+// Ep. 14 — "O Apocalipse NÃO é o fim do mundo (a 7ª trombeta não destrói nada)" (horizontal 1920x1080, 30 fps).
 // Primeiro episódio no ESTILO MASCOTE (src/estilo/v2). Planos: planos1 (gancho, item 1), pausa "EU QUERO",
 // planos2 (item 2 + comentário), planos3 (itens 3 e 4), planos4 (final).
 import React from "react";
@@ -34,7 +34,8 @@ const A = M1_, B = M2_, C = M3_, D = M4_;
 export const APOIO14 = montaApoio([
   // gancho
   { t: A.nao - 0.05, txt: "*NÃO.*" },
-  { t: A.elas - 0.1, txt: "ELAS DESTROEM SÓ *UM TERÇO*" },
+  { t: A.elas - 0.1, txt: "AS *7 TROMBETAS* DESTROEM…" },
+  { t: A.so - 0.1, txt: "…SÓ *UM TERÇO*" },
   { t: A.de - 0.1, txt: "*DE PROPÓSITO*" },
   { t: A.escrito - 0.2, txt: "TÁ ESCRITO: *APOCALIPSE 8:7*" },
   { t: T.H2, txt: "DEUS *PERDENDO A PACIÊNCIA*…" },

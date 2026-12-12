@@ -1,4 +1,4 @@
-// Capas do ep. 14: "AS 7 TROMBETAS NÃO SÃO O FIM" — 16:9 (1920x1080) e 9:16 (1080x1920).
+// Capas do ep. 14: "O APOCALIPSE NÃO É O FIM" — 16:9 (1920x1080) e 9:16 (1080x1920).
 // Fórmula das capas que passaram de 1 mi: céu claro com sol, título curto com a chave em vermelho, ovelha grande de frente.
 // Visual v2 (mascote): a ovelha ergue a trombeta; a pizza "1/3" é o objeto plantado no gancho; selo AP 11:15.
 import React from "react";
@@ -13,8 +13,8 @@ const T_ = COR.tinta;
 const Titulo: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(-3) scale(${s}) translate(-380 -40)`} filter="url(#tintaFixa)">
     <path d="M-80 -170 L840 -186 L860 330 L-90 346 Z" fill={COR.papelClaro} stroke={T_} strokeWidth={8} strokeLinejoin="round" />
-    <text x={380} y={-22} fontFamily="Lon" fontSize={124} fill={T_} textAnchor="middle" letterSpacing={3} textLength={800} lengthAdjust="spacingAndGlyphs">AS 7 TROMBETAS</text>
-    <text x={380} y={228} fontFamily="Lon" fontSize={236} fill={COR.verm} textAnchor="middle" letterSpacing={2} textLength={840} lengthAdjust="spacingAndGlyphs">NÃO SÃO O FIM</text>
+    <text x={380} y={-22} fontFamily="Lon" fontSize={124} fill={T_} textAnchor="middle" letterSpacing={3} textLength={740} lengthAdjust="spacingAndGlyphs">O APOCALIPSE</text>
+    <text x={380} y={228} fontFamily="Lon" fontSize={236} fill={COR.verm} textAnchor="middle" letterSpacing={2} textLength={840} lengthAdjust="spacingAndGlyphs">NÃO É O FIM</text>
     <path d="M10 286 Q380 310 750 280" stroke={COR.verm} strokeWidth={10} fill="none" strokeLinecap="round" />
   </g>
 );
@@ -42,7 +42,7 @@ export const Capa14: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
         <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
           <g transform="translate(470 1640)"><Cena s={2.5} /></g>
           <Titulo x={540} y={470} s={0.66} />
-          <Etiqueta texto="a 7ª não destrói nada" x={540} y={750} tam={44} rot={2} de={-30} />
+          <Etiqueta texto="as 7 trombetas explicadas" x={540} y={750} tam={44} rot={2} de={-30} />
           <g transform="translate(150 930) rotate(-8)"><Terco r={92} /></g>
           <g transform="translate(880 1500) rotate(8)" filter="url(#tintaFixa)"><SeloRef txt="AP 11:15" r={80} /></g>
         </svg>
@@ -50,7 +50,7 @@ export const Capa14: React.FC<{ vertical?: boolean }> = ({ vertical }) => {
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0 }}>
           <g transform="translate(1270 1150)"><Cena s={2.7} /></g>
           <Titulo x={560} y={330} s={0.95} />
-          <Etiqueta texto="a 7ª não destrói nada" x={560} y={690} tam={58} rot={2} de={-30} />
+          <Etiqueta texto="as 7 trombetas explicadas" x={560} y={690} tam={58} rot={2} de={-30} />
           <g transform="translate(330 880) rotate(-8)" filter="url(#tintaFixa)"><SeloRef txt="AP 11:15" r={110} /></g>
           <g transform="translate(700 890) rotate(6)"><Terco r={120} /></g>
         </svg>

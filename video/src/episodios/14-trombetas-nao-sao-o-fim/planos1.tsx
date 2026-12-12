@@ -14,7 +14,7 @@ import { T, palavra as w } from "./tempos";
 
 void JESUS2;
 export const M1_ = {
-  nao: w("H1", "Não"), elas: w("H1", "Elas"), so: w("H1", "só"), terco: w("H1", "terço"), de: w("H1", "De"), escrito: w("H1", "escrito"), apoc: w("H1", "Apocalipse"),
+  nao: w("H1", "Não"), elas: w("H1", "As"), sete1: w("H1", "sete"), so: w("H1", "só"), terco: w("H1", "terço"), de: w("H1", "De"), escrito: w("H1", "escrito"), apoc: w("H1", "Apocalipse", 2),
   imagina: w("H2", "imagina"), perdendo: w("H2", "perdendo"), acabando: w("H2", "acabando"), tudo: w("H2", "tudo"), uma2: w("H2", "uma"), esquece: w("H2", "Esquece"),
   sete3: w("H3", "sete"), antes: w("H3", "antes"), primeira: w("H3", "primeira"), tocar: w("H3", "tocar"), ceu3: w("H3", "céu"), silencio: w("H3", "silêncio"), por: w("H3", "por"), voce3: w("H3", "você"), fez: w("H3", "fez"),
   guarda: w("H4", "Guarda"), um4: w("H4", "um"), ele: w("H4", "Ele"), volta: w("H4", "volta"), setima: w("H4", "sétima"), trombeta4: w("H4", "trombeta"), nao4: w("H4", "não"), nada: w("H4", "nada"),
@@ -63,7 +63,7 @@ export const cenaOracao = (a: number) => {
 };
 
 export const PLANOS1: Plano[] = [
-  // 1 · "As sete trombetas são o fim do mundo? Não. Elas destroem só um terço." — quadro 0: ovelha GRANDE de frente, céu claro, pergunta em cima
+  // 1 · "O Apocalipse é o fim do mundo? Não. As sete trombetas destroem só um terço." — quadro 0: ovelha GRANDE de frente, céu claro, pergunta em cima
   {
     de: 0, cam: (a) => camEntre(a, M.nao - 0.08, M.nao + 0.12, [1.0, 960, 540], [1.07, 960, 500], Easing.out(Easing.cubic)),
     tremor: (a) => tremor(a, [M.nao], 22, 0.45),
@@ -71,8 +71,8 @@ export const PLANOS1: Plano[] = [
       <H>
         <g opacity={1 - k01(a, M.elas - 0.15, M.elas + 0.1)}>
           <g opacity={1 - 0.72 * k01(a, M.nao - 0.02, M.nao + 0.1)}>
-            <Tit x={960} y={150} t="AS 7 TROMBETAS" tam={128} />
-            <Tit x={960} y={282} t="SÃO O FIM DO MUNDO?" tam={128} cor={VERM} />
+            <Tit x={960} y={150} t="O APOCALIPSE" tam={128} />
+            <Tit x={960} y={282} t="É O FIM DO MUNDO?" tam={128} cor={VERM} />
           </g>
           <CarimboGrande texto="NÃO" a={a} de={M.nao - 0.02} x={960} y={212} rot={-7} s={1.05} />
         </g>
@@ -88,6 +88,7 @@ export const PLANOS1: Plano[] = [
             <Ov a={a} x={ir(a, M.so - 0.3, M.so + 0.1, 960, 700, Easing.inOut(Easing.cubic))} y={1290} s={2.9} ss={[sx, sy]} expr={a > M.nao && a < M.elas ? "firme" : "fala"} boca={boca(a, "H1")} vira={sac * 0.9}
               olho={a > M.so ? [14, -4] : [0, 0]} maoE={[-96, -150]} maoD={a > M.so ? [126, -176] : [78, -110]}
               objE={<g transform="scale(-1 1) rotate(-62)"><Trombeta c={150} /></g>} />
+            <g transform="translate(479 472) rotate(-118)"><Toque a={a} de={M.sete1 - 0.05} ate={M.sete1 + 0.6} s={1.25} /></g>
             <PopIn a={a} t={M.so - 0.05} x={1440} y={590}><Terco r={220} /></PopIn>
             <QuadroImpacto a={a} t={M.terco} x={1440} y={590} r={310} />
           </S_>
