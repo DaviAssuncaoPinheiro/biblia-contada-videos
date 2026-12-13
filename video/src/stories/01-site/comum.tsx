@@ -96,7 +96,7 @@ export const Seta: React.FC<{ x0: number; y0: number; x1: number; y1: number; cu
   );
 };
 
-export type Clipe = { arq: string; de: number; ate?: number; ini?: number; vel?: number };
+export type Clipe = { arq: string; de: number; ate?: number; ini?: number; vel?: number; pasta?: string };
 const PROP = 1688 / 780;
 /**
  * Celular desenhado com a gravação do site dentro. (x,y) = canto de cima da TELA; `larg` = largura da tela.
@@ -113,7 +113,7 @@ export const Celular: React.FC<{ a: number; x: number; y: number; larg: number; 
       <div style={{ position: "absolute", inset: 0, borderRadius: 60, background: COR.tinta }} />
       <div style={{ position: "absolute", left: b, top: b, width: larg, height: alt, borderRadius: 44, overflow: "hidden", background: "#fff" }}>
         {clipes.map((c, i) => {
-          const src = staticFile(`stories/01-site/${c.arq}.mp4`);
+          const src = staticFile(`${c.pasta ?? "stories/01-site"}/${c.arq}.mp4`);
           const fim = c.ate ?? clipes[i + 1]?.de ?? 1e9;
           if (i === 0 && a < c.de) return <Freeze key={i} frame={0}><OffthreadVideo src={src} muted trimBefore={q(c.ini ?? 0)} style={st} /></Freeze>;
           if (a < c.de || a >= fim + 0.25) return null;

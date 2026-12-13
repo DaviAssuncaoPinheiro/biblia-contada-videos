@@ -2,7 +2,7 @@
 // O casal (ELE e ELA) dentro de casa; a ovelha só aparece no pedido de envio. "EU QUERO" falado cedo (depois da 1ª frase) e no fim.
 // Zona segura do Instagram/TikTok: nada importante acima de y=260 nem abaixo de y=1660.
 import React from "react";
-import { AbsoluteFill, Audio, Easing, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Easing, Img, staticFile, useCurrentFrame } from "remotion";
 import words from "../../../episodios/curto-02-tres-frases/audio/words.json";
 import { COR, FONTE, TintaDefs, Etiqueta } from "../../estilo/tintaPapel";
 import { Defs2 } from "../../estilo/v2/base";
@@ -47,7 +47,7 @@ const M = {
   correcao: w("P1b", "correção"), eDesp: w("P1b", "É", 2), desprezo: w("P1b", "desprezo"),
   doze: w("P1c", "doze"), ha: w("P1c", "há"), ferem: w("P1c", "ferem"), como: w("P1c", "como"), espada: w("P1c", "espada"), mas: w("P1c", "mas"), lingua: w("P1c", "língua"), traz: w("P1c", "traz"), cura: w("P1c", "cura"),
   todo: w("P1d", "todo"), dia: w("P1d", "dia"), uma: w("P1d", "uma"), para: w("P1d", "pára"), tentar: w("P1d", "tentar"),
-  eu1: w("C1", "EU"), mando1: w("C1", "mando"), genesis1: w("C1", "Gênesis"), graca1: w("C1", "graça"), olha: w("C1", "olha"),
+  eu1: w("C1", "EU"), mando1: w("C1", "mando"), biblia1: w("C1", "Bíblia"), como1: w("C1", "como"), hist1: w("C1", "história"), facil1: w("C1", "fácil"), olha: w("C1", "olha"),
   tanto: w("P2a", "tanto"), faz: w("P2a", "faz"),
   resposta: w("P2b", "resposta"), pessoa: w("P2b", "pessoa"), dorme: w("P2b", "dorme"), masP: w("P2b", "mas"), embora: w("P2b", "embora"),
   quinze: w("P2c", "quinze"), aResp: w("P2c", "a"), branda: w("P2c", "branda"), desvia: w("P2c", "desvia"), furor: w("P2c", "furor"),
@@ -57,7 +57,7 @@ const M = {
   quatro: w("P3b", "quatro"), naoS: w("P3b", "não"), nenhuma: w("P3b", "nenhuma"), destrua: w("P3b", "destrua"), soE: w("P3b", "só"), edifica: w("P3b", "edifica"),
   desouvir: w("P3c", "desouvir"), ela: w("P3c", "Ela"), morando: w("P3c", "morando"), casaF: w("P3c", "casa"),
   soF: w("F1", "só"), oracao: w("F1", "oração"), bonita: w("F1", "bonita"), domingo: w("F1", "domingo"), restaura: w("F1", "Restaura", 2), muda: w("F1", "muda"), conversa: w("F1", "conversa"), na: w("F1", "na"), segunda: w("F1", "segunda"),
-  eu2: w("F2", "EU"), mando2: w("F2", "mando"), genesis2: w("F2", "Gênesis"), graca2: w("F2", "graça"),
+  eu2: w("F2", "EU"), mando2: w("F2", "mando"), biblia2: w("F2", "Bíblia"), como2: w("F2", "como"), comeca2: w("F2", "Começa"), prim2: w("F2", "primeiro"), casal2: w("F2", "casal"),
 };
 
 // ------------------------------------------------------------------ elenco
@@ -278,19 +278,32 @@ const Cabec: React.FC<{ a: number; t: number; n: string; l1: string; l2: string;
   );
 };
 
-/** "COMENTA EU QUERO" + celular com o site (usado cedo e no fim) */
-const cta = (t0: number, tEu: number, tMando: number, tGen: number, tGraca: number, clipe2: string) => ({
+/** balão de fala capturado do site (imagem real da página), ampliado para fora do celular */
+const SITE = "curtos/02-tres-frases";
+const FalaSite: React.FC<{ a: number; t: number; arq: string; x: number; y: number; larg: number; rot: number; ate?: number }> = ({ a, t, arq, x, y, larg, rot, ate }) => {
+  const k = pk(a, t, 0.34) * (ate === undefined ? 1 : ir(a, ate - 0.14, ate, 1, 0));
+  if (k <= 0.001) return null;
+  return (
+    <div style={{ position: "absolute", left: x, top: y, width: larg, transform: `rotate(${rot}deg) scale(${k})`, transformOrigin: "50% 50%", background: "#fff", border: `6px solid ${TINTA}`, borderRadius: 36, boxShadow: "10px 14px 0 rgba(43,29,23,0.28)", padding: "16px 10px 10px 16px", boxSizing: "border-box" }}>
+      <Img src={staticFile(`${SITE}/${arq}.png`)} style={{ width: "100%", display: "block" }} />
+    </div>
+  );
+};
+
+/** "COMENTA EU QUERO" + celular com a gravação do site (usado cedo e no fim) */
+type Fala = { t: number; arq: string; x: number; y: number; larg: number; rot: number; ate?: number };
+const cta = (t0: number, tEu: number, tMando: number, tBib: number, tComo: number, clipes: { arq: string; de: number; ini?: number; vel?: number }[], falas: Fala[]) => ({
   html: (a: number) => (
-    <Celular a={a} x={350} y={570} larg={380} k={ir(a, t0 - 0.1, t0 + 0.35, 0, 1, Easing.out(Easing.back(1.2)))} rot={ir(a, t0, t0 + 0.6, 5, 1.5)} clipes={[
-      { arq: "A", de: tGen - 0.1, ini: 0, vel: 1.1 },
-      { arq: clipe2, de: tGraca + 0.5, ini: 0.2, vel: 1.3 },
-    ]} />
+    <>
+      <Celular a={a} x={350} y={570} larg={380} k={ir(a, t0 - 0.1, t0 + 0.35, 0, 1, Easing.out(Easing.back(1.2)))} rot={ir(a, t0, t0 + 0.6, 5, 1.5)} clipes={clipes.map((c) => ({ ...c, pasta: SITE }))} />
+      {falas.map((f, i) => <FalaSite key={i} a={a} {...f} />)}
+    </>
   ),
   hud: (a: number) => (
     <>
-      <Quadro x={540} y={400} rot={-2} k={pk(a, tGen - 0.1, 0.3)} fundo={AMARELO} larg={760} linhas={[
-        { t: "GÊNESIS EXPLICADO", tam: 82 },
-        { t: "DE GRAÇA", tam: 116, cor: VERM, k: pk(a, tGraca - 0.12, 0.3) },
+      <Quadro x={540} y={400} rot={-2} k={pk(a, tBib - 0.1, 0.3)} fundo={AMARELO} larg={760} linhas={[
+        { t: "A BÍBLIA CONTADA", tam: 82 },
+        { t: "COMO HISTÓRIA", tam: 106, cor: VERM, k: pk(a, tComo - 0.12, 0.3) },
       ]} />
       <g transform={`translate(540 1390) rotate(-3) scale(${1 + 0.04 * Math.sin(Math.max(0, a - tEu) * 7)})`}>
         <Quadro x={0} y={0} rot={0} k={pk(a, t0 - 0.05, 0.32)} fundo={VERM} pad={30} linhas={[
@@ -303,8 +316,15 @@ const cta = (t0: number, tEu: number, tMando: number, tGen: number, tGraca: numb
     </>
   ),
 });
-const CTA1 = cta(T.C1, M.eu1, M.mando1, M.genesis1, M.graca1, "B1");
-const CTA2 = cta(T.F2, M.eu2, M.mando2, M.genesis2, M.graca2, "B2");
+// cedo: o primeiro casal jogando a culpa um no outro (Gn 3:12-13); fim: "finalmente alguém igual a mim" (Gn 2:23)
+const CTA1 = cta(T.C1, M.eu1, M.mando1, M.biblia1, M.como1, [{ arq: "K1", de: M.eu1 + 0.2, ini: 0.07, vel: 1.25 }], [
+  { t: M.hist1 - 0.05, arq: "fala_adao_culpa", x: 50, y: 560, larg: 620, rot: -2, ate: M.olha - 0.1 },
+  { t: M.facil1 + 0.25, arq: "fala_eva", x: 410, y: 975, larg: 620, rot: 2, ate: M.olha - 0.1 },
+]);
+const CTA2 = cta(T.F2, M.eu2, M.mando2, M.biblia2, M.como2, [
+  { arq: "K2A", de: M.eu2 + 0.2, ini: 0, vel: 1.2 },
+  { arq: "K2B", de: M.comeca2 - 0.1, ini: 0.07, vel: 1.2 },
+], [{ t: M.prim2 - 0.05, arq: "fala_adao_feliz", x: 230, y: 640, larg: 620, rot: -2 }]);
 
 // ------------------------------------------------------------------ planos
 type Cam = [number, number, number];
@@ -492,7 +512,7 @@ const PLANOS: Plano[] = [
       );
     },
   },
-  // 8 · "Comenta EU QUERO que eu te mando Gênesis explicado, de graça. E olha a segunda."
+  // 8 · "Comenta EU QUERO que eu te mando a Bíblia contada como história, fácil de entender. E olha a segunda."
   {
     de: T.C1 - 0.12, fundo: "ceuClaro", cx: 700, cam: () => [1, 540, 960],
     html: CTA1.html,
@@ -779,8 +799,18 @@ const PLANOS: Plano[] = [
       );
     },
   },
-  // 21 · "Comenta EU QUERO que eu te mando Gênesis explicado, de graça."
-  { de: T.F2 - 0.15, fundo: "ceuClaro", cx: 700, cam: () => [1, 540, 960], html: CTA2.html, hud: CTA2.hud, cena: () => null },
+  // 21 · "Comenta EU QUERO que eu te mando a Bíblia contada como história. Começa pelo primeiro casal."
+  {
+    de: T.F2 - 0.15, fundo: "ceuClaro", cx: 700, cam: () => [1, 540, 960], html: CTA2.html,
+    hud: (a) => (
+      <>
+        {CTA2.hud(a)}
+        <PopIn a={a} t={M.casal2} x={850} y={640 + quica(a, 8)} s={1}><Coracao s={1.5} /></PopIn>
+        <Brilhos a={a} pts={a > M.casal2 ? [[190, 700, 16], [900, 1020, 18], [170, 1080, 14]] : []} />
+      </>
+    ),
+    cena: () => null,
+  },
 ];
 
 /** câmera vertical: zoom z em torno de (x,y) */
