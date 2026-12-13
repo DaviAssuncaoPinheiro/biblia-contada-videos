@@ -46,6 +46,7 @@ import { Ep6, QUADROS_EP6 } from "./episodios/06-miguel-vs-diabo";
 import { Capa6 } from "./episodios/06-miguel-vs-diabo/capa";
 import { Capa7 } from "./episodios/07-juizo-final/capa";
 import { Curto1, CapaCurto1, QUADROS_CURTO1 } from "./curtos/01-tres-pessoas";
+import { Curto2, CapaCurto2, QUADROS_CURTO2 } from "./curtos/02-tres-frases";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -125,6 +126,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CortarPessoas" component={Curto1} durationInFrames={QUADROS_CURTO1} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
     <Composition id="CortarPessoasMudo" component={Curto1} durationInFrames={QUADROS_CURTO1} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
     <Composition id="CapaCortarPessoas" component={CapaCurto1} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="FrasesCasamento" component={Curto2} durationInFrames={QUADROS_CURTO2} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="FrasesCasamentoMudo" component={Curto2} durationInFrames={QUADROS_CURTO2} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaFrasesCasamento" component={CapaCurto2} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySite1" component={Story1} durationInFrames={quadrosStory("S1")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite2" component={Story2} durationInFrames={quadrosStory("S2")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite3" component={Story3} durationInFrames={quadrosStory("S3")} fps={30} width={1080} height={1920} />

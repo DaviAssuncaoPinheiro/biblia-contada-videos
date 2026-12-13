@@ -1,0 +1,104 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-02",
+ "slug": "curto-02-tres-frases",
+ "formato": "vertical 1080x1920, 30 fps, 85-90 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "3 frases que a Bíblia manda você nunca falar no casamento",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "A Bíblia manda você nunca falar três frases no casamento. E a primeira você ouve dentro da sua casa."
+  },
+  {
+   "id": "P1a",
+   "texto": "Primeira: “você nunca faz nada direito.”",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "P1b",
+   "texto": "Isso não é correção. É desprezo.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "P1c",
+   "texto": "Provérbios doze diz: há palavras que ferem como espada, mas a língua dos sábios traz cura.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "P1d",
+   "texto": "Quem ouve isso todo dia, uma hora pára de tentar.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "C1",
+   "texto": "Comenta EU QUERO que eu te mando Gênesis explicado, de graça. E olha a segunda.",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "P2a",
+   "texto": "Segunda: “tanto faz.”",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "P2b",
+   "texto": "Silêncio também é resposta. A pessoa dorme do seu lado, mas por dentro já foi embora.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "P2c",
+   "texto": "Provérbios quinze: a resposta branda desvia o furor.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "P2d",
+   "texto": "Casamento não morre só de grito. Morre de indiferença.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "S1",
+   "texto": "Manda pra quem divide a casa com você. Sem explicar nada. Só manda.",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "P3a",
+   "texto": "Terceira, a mais perigosa: “eu me arrependo de ter casado com você.”",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "P3b",
+   "texto": "Efésios quatro manda não sair da boca nenhuma palavra que destrua, só a que edifica.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "P3c",
+   "texto": "Tem frase que não dá pra desouvir. Ela fica morando na casa.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "F1",
+   "texto": "Deus não restaura casamento só com oração bonita no domingo. Restaura quando muda a conversa na segunda.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Comenta EU QUERO que eu te mando Gênesis explicado, de graça.",
+   "silencio_antes": 0.42
+  }
+ ]
+}
