@@ -1,12 +1,12 @@
-# Repositório Bíblia Contada
+# Bíblia Contada — Produção dos vídeos
 
-Dois projetos independentes:
+Repositório só dos vídeos (Remotion + ElevenLabs). O produto web ("Bíblia Contada — De Gênesis a Apocalipse") fica no repositório `dark-gospel`.
 
 | Pasta | O quê | Regras |
 |---|---|---|
-| `video/` | Produção dos vídeos (Remotion, ElevenLabs) | `video/README.md`, `video/STYLE.md`, `claude/estilo-tinta-papel.md` |
-| `web/` | Produto digital "Bíblia Contada — De Gênesis a Apocalipse" | **`web/CLAUDE.md`** (ler antes de qualquer trabalho no produto) |
+| `video/` | Código Remotion, ferramentas de áudio/render, episódios | `video/README.md`, `video/STYLE.md` |
+| `claude/` | Pesquisas, roteiros, testes de estilo | `claude/estilo-tinta-papel.md` (base da identidade visual) |
 
-`claude/` guarda pesquisas, roteiros e testes de estilo dos vídeos. O estilo "Tinta e Papel" (`claude/estilo-tinta-papel.md`) é a base da identidade visual dos dois projetos.
+Skills dos vídeos ficam em `video/.claude/skills/` e `video/.agents/skills/` (versões em `video/skills-lock.json`).
 
-Skills do projeto ficam em `.claude/skills/` (versões travadas em `skills-lock.json`), agentes em `.claude/agents/`, servidores MCP em `.mcp.json`. Avaliação e motivos em `web/docs/SKILLS.md`.
+Na separação (dez/2026) só os arquivos de vídeo (`.mp4`) de `video/public/stories/` e `video/public/curtos/` saíram do git; o dono guarda os vídeos fora do repositório. Para renderizar de novo esses stories/curtos, recoloque os `.mp4` nas mesmas pastas.
