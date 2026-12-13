@@ -3,12 +3,12 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const [, , dir, passosJson] = process.argv;
 const passos = JSON.parse(passosJson);
-const BASE = "http://localhost:3111";
+const BASE = process.env.BASE || "http://localhost:3111"; // BASE=https://biblia-contada.vercel.app grava o site público
 (async () => {
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: "reduce",
     userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1" });
-  await ctx.addCookies([{ name: "bc_comprou", value: "1", url: BASE }]);
+  if (!process.env.BASE) await ctx.addCookies([{ name: "bc_comprou", value: "1", url: BASE }]);
   // a sincronização de progresso fica pendurada no site local (sem banco) e impede o "networkidle"
   await ctx.route("**/api/progresso", (r) => r.abort());
   const p = await ctx.newPage();

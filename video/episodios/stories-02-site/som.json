@@ -1,0 +1,46 @@
+{
+  "_": "Story único do site. Trilha própria (ElevenLabs Music) + efeitos reaproveitados do ep. 14. Cues: segundos do story ou [bloco, palavra, ocorrência, desvio]. Mix: tools/story_unico_mix.py.",
+  "musica": {
+    "global": ["light warm cheerful acoustic underscore", "instrumental", "storybook", "pizzicato strings, celesta, soft ukulele and light claps", "gentle and friendly", "100 bpm"],
+    "negativo": ["lead vocals", "lyrics", "sung words", "choir singing words", "edm", "dubstep", "rock guitar", "horror", "dark", "sad"],
+    "secoes": [
+      {"nome": "Intro - let me show you inside", "estilo": ["bright playful pluck intro", "curious, inviting"], "ms": 3200},
+      {"nome": "Tour - the stories and characters", "estilo": ["playful light groove", "warm, cute, smiling"], "ms": 13200},
+      {"nome": "Offer - lifetime and the club", "estilo": ["confident warm groove", "a little fuller, light percussion"], "ms": 14200},
+      {"nome": "Final - start today", "estilo": ["uplifting happy resolution", "gentle ending on a sweet chord"], "ms": 6400}
+    ]
+  },
+  "sfx": {},
+  "respiro": 0.3,
+  "cauda": 0.9,
+  "vol_voz": 1.0,
+  "vol_musica": 0.22,
+  "ganho_final": 1.75,
+  "sfx_pasta": "14-trombetas-nao-sao-o-fim/audio/sfx",
+  "batidas": [
+    [0.05, "pop", 0.45],
+    [["B", "É", 1, -0.25], "whoosh", 0.3],
+    [["B", "livro", 1, -0.05], "pop", 0.4],
+    [["B", "partes", 1, -0.05], "pop", 0.4],
+    [["B", "Com", 1, -0.15], "whoosh", 0.28],
+    [["B", "fofo", 1, 0], "coral_brilho", 0.35],
+    [["C", "Tem", 1, -0.1], "pagina", 0.4],
+    [["C", "linha", 1, -0.1], "pagina", 0.4],
+    [["C", "leitura", 1, -0.1], "pagina", 0.4],
+    [["C", "ansioso", 1, 0], "pop", 0.4],
+    [["C", "triste", 1, 0], "pop", 0.4],
+    [["D", "Na", 1, -0.25], "whoosh", 0.3],
+    [["D", "vinte", 1, 0], "carimbo_forte", 0.45],
+    [["D", "uma", 1, 0], "pop", 0.4],
+    [["D", "sempre", 1, 0], "pop", 0.4],
+    [["E", "E", 1, -0.25], "whoosh", 0.3],
+    [["E", "aula", 1, 0], "pop", 0.4],
+    [["E", "sozinho", 1, 0], "pop", 0.4],
+    [["E", "grupo", 1, 0], "pop", 0.4],
+    [["E", "trilha", 1, -0.1], "pagina", 0.4],
+    [["E", "mês", 1, 0.3], "pop", 0.4],
+    [["F", "Gênesis", 1, -0.2], "whoosh", 0.3],
+    [["F", "graça", 1, 0], "carimbo", 0.45],
+    [["F", "link", 1, 0], "notificacao", 0.4]
+  ]
+}

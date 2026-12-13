@@ -1,0 +1,21 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "stories-02",
+ "slug": "stories-02-site",
+ "formato": "story único 1080x1920, ~35 s, espaço do link o vídeo todo",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Story: a Bíblia Contada por dentro (vitalícia e Clube)",
+ "voz": { "nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "model": "eleven_v4" },
+ "vozes": { "narr": { "nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "tempo": 1.1 } },
+ "silencio_padrao": 0.35,
+ "silencio_inicial": 0,
+ "silencio_final": 0,
+ "blocos": [
+  { "id": "A", "texto": "Deixa eu te mostrar a Bíblia Contada por dentro." },
+  { "id": "B", "texto": "É a Bíblia inteira explicada, livro por livro, em partes curtas. Com os personagens conversando, olha que fofo." },
+  { "id": "C", "texto": "Tem mapa, linha do tempo, e leitura pra quando você tá ansioso ou triste." },
+  { "id": "D", "texto": "Na vitalícia, você paga vinte e sete reais uma vez só. E é seu pra sempre." },
+  { "id": "E", "texto": "E no Clube, chega uma aula nova toda semana, pra estudar sozinho ou com o seu grupo. E uma trilha nova por mês." },
+  { "id": "F", "texto": "Gênesis é de graça. Toca no link aqui embaixo e começa hoje." }
+ ]
+}
