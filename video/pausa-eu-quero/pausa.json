@@ -1,0 +1,430 @@
+{
+ "origem": "ep. 8 (08-o-que-deus-nao-pode)",
+ "tempos": "segundos relativos ao início do bloco P1",
+ "audio_inicio": -0.05,
+ "audio_fim": 26.494,
+ "proximo_bloco_em": 26.614,
+ "blocos": {
+  "P1": {
+   "start": 0.0,
+   "end": 1.171
+  },
+  "P2": {
+   "start": 1.471,
+   "end": 16.532
+  },
+  "P3": {
+   "start": 16.782,
+   "end": 21.295
+  },
+  "P4": {
+   "start": 21.895,
+   "end": 26.264
+  }
+ },
+ "roteiro": {
+  "P1": {
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  "P2": {
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  "P3": {
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  "P4": {
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  "I2a_silencio_antes_do_bloco_seguinte": 0.35
+ },
+ "words": [
+  {
+   "text": "Pausa",
+   "start": 0.0,
+   "end": 0.291,
+   "block": "P1"
+  },
+  {
+   "text": "rápida.",
+   "start": 0.364,
+   "end": 1.164,
+   "block": "P1"
+  },
+  {
+   "text": "Muita",
+   "start": 1.471,
+   "end": 1.762,
+   "block": "P2"
+  },
+  {
+   "text": "gente",
+   "start": 1.834,
+   "end": 1.98,
+   "block": "P2"
+  },
+  {
+   "text": "me",
+   "start": 2.053,
+   "end": 2.125,
+   "block": "P2"
+  },
+  {
+   "text": "pediu,",
+   "start": 2.198,
+   "end": 2.816,
+   "block": "P2"
+  },
+  {
+   "text": "então",
+   "start": 2.853,
+   "end": 3.143,
+   "block": "P2"
+  },
+  {
+   "text": "eu",
+   "start": 3.216,
+   "end": 3.289,
+   "block": "P2"
+  },
+  {
+   "text": "fiz:",
+   "start": 3.325,
+   "end": 4.125,
+   "block": "P2"
+  },
+  {
+   "text": "a",
+   "start": 4.162,
+   "end": 4.307,
+   "block": "P2"
+  },
+  {
+   "text": "Bíblia",
+   "start": 4.343,
+   "end": 4.743,
+   "block": "P2"
+  },
+  {
+   "text": "inteira,",
+   "start": 4.962,
+   "end": 5.58,
+   "block": "P2"
+  },
+  {
+   "text": "de",
+   "start": 5.616,
+   "end": 5.762,
+   "block": "P2"
+  },
+  {
+   "text": "Gênesis",
+   "start": 5.834,
+   "end": 6.343,
+   "block": "P2"
+  },
+  {
+   "text": "a",
+   "start": 6.416,
+   "end": 6.489,
+   "block": "P2"
+  },
+  {
+   "text": "Apocalipse,",
+   "start": 6.562,
+   "end": 7.398,
+   "block": "P2"
+  },
+  {
+   "text": "contada",
+   "start": 7.434,
+   "end": 8.089,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 8.125,
+   "end": 8.162,
+   "block": "P2"
+  },
+  {
+   "text": "explicada.",
+   "start": 8.234,
+   "end": 9.398,
+   "block": "P2"
+  },
+  {
+   "text": "Livro",
+   "start": 9.471,
+   "end": 9.762,
+   "block": "P2"
+  },
+  {
+   "text": "por",
+   "start": 9.834,
+   "end": 9.907,
+   "block": "P2"
+  },
+  {
+   "text": "livro,",
+   "start": 10.016,
+   "end": 10.537,
+   "block": "P2"
+  },
+  {
+   "text": "com",
+   "start": 10.586,
+   "end": 10.634,
+   "block": "P2"
+  },
+  {
+   "text": "mapa,",
+   "start": 10.707,
+   "end": 11.337,
+   "block": "P2"
+  },
+  {
+   "text": "árvore",
+   "start": 11.362,
+   "end": 11.653,
+   "block": "P2"
+  },
+  {
+   "text": "da",
+   "start": 11.725,
+   "end": 11.798,
+   "block": "P2"
+  },
+  {
+   "text": "família",
+   "start": 11.834,
+   "end": 12.453,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 12.525,
+   "end": 12.562,
+   "block": "P2"
+  },
+  {
+   "text": "leituras",
+   "start": 12.598,
+   "end": 13.107,
+   "block": "P2"
+  },
+  {
+   "text": "pra",
+   "start": 13.18,
+   "end": 13.253,
+   "block": "P2"
+  },
+  {
+   "text": "quando",
+   "start": 13.289,
+   "end": 13.471,
+   "block": "P2"
+  },
+  {
+   "text": "você",
+   "start": 13.507,
+   "end": 13.762,
+   "block": "P2"
+  },
+  {
+   "text": "tá",
+   "start": 13.798,
+   "end": 13.834,
+   "block": "P2"
+  },
+  {
+   "text": "ansioso,",
+   "start": 13.907,
+   "end": 14.755,
+   "block": "P2"
+  },
+  {
+   "text": "triste",
+   "start": 14.804,
+   "end": 15.289,
+   "block": "P2"
+  },
+  {
+   "text": "ou",
+   "start": 15.362,
+   "end": 15.434,
+   "block": "P2"
+  },
+  {
+   "text": "com",
+   "start": 15.507,
+   "end": 15.58,
+   "block": "P2"
+  },
+  {
+   "text": "medo.",
+   "start": 15.653,
+   "end": 16.598,
+   "block": "P2"
+  },
+  {
+   "text": "Se",
+   "start": 16.782,
+   "end": 16.855,
+   "block": "P3"
+  },
+  {
+   "text": "você",
+   "start": 16.928,
+   "end": 17.146,
+   "block": "P3"
+  },
+  {
+   "text": "quer,",
+   "start": 17.219,
+   "end": 17.655,
+   "block": "P3"
+  },
+  {
+   "text": "comenta:",
+   "start": 17.764,
+   "end": 18.455,
+   "block": "P3"
+  },
+  {
+   "text": "eu",
+   "start": 18.564,
+   "end": 18.673,
+   "block": "P3"
+  },
+  {
+   "text": "quero.",
+   "start": 18.71,
+   "end": 19.328,
+   "block": "P3"
+  },
+  {
+   "text": "Que",
+   "start": 19.364,
+   "end": 19.4,
+   "block": "P3"
+  },
+  {
+   "text": "eu",
+   "start": 19.437,
+   "end": 19.473,
+   "block": "P3"
+  },
+  {
+   "text": "te",
+   "start": 19.546,
+   "end": 19.619,
+   "block": "P3"
+  },
+  {
+   "text": "mando",
+   "start": 19.728,
+   "end": 19.837,
+   "block": "P3"
+  },
+  {
+   "text": "o",
+   "start": 19.873,
+   "end": 19.91,
+   "block": "P3"
+  },
+  {
+   "text": "link",
+   "start": 20.019,
+   "end": 20.128,
+   "block": "P3"
+  },
+  {
+   "text": "no",
+   "start": 20.2,
+   "end": 20.273,
+   "block": "P3"
+  },
+  {
+   "text": "direct.",
+   "start": 20.528,
+   "end": 21.291,
+   "block": "P3"
+  },
+  {
+   "text": "Agora",
+   "start": 21.895,
+   "end": 22.258,
+   "block": "P4"
+  },
+  {
+   "text": "volta,",
+   "start": 22.367,
+   "end": 22.876,
+   "block": "P4"
+  },
+  {
+   "text": "porque",
+   "start": 22.913,
+   "end": 23.095,
+   "block": "P4"
+  },
+  {
+   "text": "a",
+   "start": 23.131,
+   "end": 23.204,
+   "block": "P4"
+  },
+  {
+   "text": "segunda",
+   "start": 23.313,
+   "end": 23.785,
+   "block": "P4"
+  },
+  {
+   "text": "é",
+   "start": 23.858,
+   "end": 23.883,
+   "block": "P4"
+  },
+  {
+   "text": "a",
+   "start": 23.906,
+   "end": 23.931,
+   "block": "P4"
+  },
+  {
+   "text": "que",
+   "start": 24.004,
+   "end": 24.222,
+   "block": "P4"
+  },
+  {
+   "text": "mais",
+   "start": 24.295,
+   "end": 24.513,
+   "block": "P4"
+  },
+  {
+   "text": "gente",
+   "start": 24.585,
+   "end": 24.876,
+   "block": "P4"
+  },
+  {
+   "text": "precisa",
+   "start": 24.985,
+   "end": 25.24,
+   "block": "P4"
+  },
+  {
+   "text": "ouvir.",
+   "start": 25.313,
+   "end": 26.331,
+   "block": "P4"
+  }
+ ]
+}

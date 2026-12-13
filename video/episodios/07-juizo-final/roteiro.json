@@ -1,0 +1,243 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 7,
+ "slug": "07-juizo-final",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "Como vai ser o Juízo Final (segundo a Bíblia)",
+ "decupagem": "claude/prompt-07-juizo-final.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.06
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Um dia, tudo o que você falou em segredo vai ser anunciado de cima dos telhados."
+  },
+  {
+   "id": "H2",
+   "texto": "Não sou eu que tô dizendo. Foi Jesus.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "H3",
+   "texto": "E nesse dia, vai ter gente que fez milagre no nome dele ouvindo: eu nunca te conheci. E gente que achava que não tinha feito nada ouvindo: vem, bendito.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H4",
+   "texto": "Mas tem um grupo que, segundo Jesus, nem entra nesse julgamento. Fica até o final, que você vai saber se tá nele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H5",
+   "texto": "O nome desse dia é Juízo Final. Ninguém sabe a data. Mas a Bíblia mostra como ele vai ser, em cinco cenas. E a quarta é a que mais pega gente de surpresa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: ninguém vai faltar.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I1b",
+   "texto": "A Bíblia diz que o homem morre uma vez só. E depois disso, vem o juízo."
+  },
+  {
+   "id": "I1c",
+   "texto": "O apóstolo João viu um grande trono branco. E quem estava sentado nele era tão santo, que a terra e o céu fugiram da presença dele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1d",
+   "texto": "Aí, diante do trono, todos os mortos. Grandes e pequenos. Até o mar entregou os mortos que estavam nele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1e",
+   "texto": "Rei e mendigo, na mesma fila. Ninguém chega com dinheiro, cargo ou seguidor. Só com a própria vida.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: o juiz tem cicatriz nas mãos.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I2b",
+   "texto": "Quem vai julgar o mundo? Jesus disse: o Pai não julga ninguém. Ele entregou todo o julgamento ao Filho."
+  },
+  {
+   "id": "I2c",
+   "texto": "Pensa nisso. O homem que foi julgado injustamente, cuspido e pregado numa cruz… é ele que vai sentar no trono.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "Ninguém vai poder dizer que o juiz não sabe o que é sofrer. Ele sabe.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "S1",
+   "texto": "Se você conhece alguém que acha que ninguém entende a dor dele, manda esse vídeo pra essa pessoa agora.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: os livros vão ser abertos.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I3b",
+   "texto": "João viu: os livros foram abertos. E os mortos foram julgados pelo que estava escrito neles, de acordo com o que fizeram."
+  },
+  {
+   "id": "I3c",
+   "texto": "E não é só o que todo mundo viu. Deus vai trazer a juízo até o que estava escondido. Jesus disse que de toda palavra à toa, a gente vai ter que dar conta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3d",
+   "texto": "Aquela mensagem que você apagou. Aquele pensamento que ninguém viu. Tá tudo ali.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3e",
+   "texto": "Se acabasse aqui, ninguém escapava. Mas guarda isso: João viu outro livro também.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4a",
+   "texto": "Quatro: a separação.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4b",
+   "texto": "Jesus disse que vai separar as pessoas como um pastor separa as ovelhas dos bodes. Ovelhas à direita. Bodes à esquerda."
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "texto": "Venham, benditos do meu Pai. Eu tive fome, e vocês me deram de comer. Estava preso, e vocês foram me visitar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4c",
+   "texto": "E as ovelhas ficam confusas: Senhor, quando foi que a gente te viu com fome?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "J2",
+   "voz": "jesus",
+   "texto": "Toda vez que vocês fizeram isso a um desses meus irmãos mais pequenos, foi a mim que fizeram.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "E os bodes fazem a mesma pergunta: quando? Eles passaram a vida inteira ignorando Jesus, e nem perceberam.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "E aí chega aquele grupo do começo. Senhor, a gente profetizou no teu nome. Expulsou demônio. Fez milagre.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "J3",
+   "voz": "jesus",
+   "texto": "Nunca conheci vocês. Afastem-se de mim.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4f",
+   "texto": "Não basta usar o nome de Jesus. Ele precisa te conhecer.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "M1",
+   "texto": "E se você quer estar do lado direito nesse dia, escreve aqui embaixo: sou ovelha.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I5a",
+   "texto": "Cinco: o fim do mal.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I5b",
+   "texto": "O diabo, que hoje tá com pressa, nesse dia perde o tempo de vez. Ele é jogado no lago de fogo. Pra sempre."
+  },
+  {
+   "id": "I5c",
+   "texto": "Depois, a própria morte é jogada lá dentro. A morte vai morrer.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I5d",
+   "texto": "E Deus vai enxugar dos olhos toda lágrima. Não vai ter mais morte, nem choro, nem dor.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R1",
+   "texto": "Agora, aquele grupo do começo. O que nem entra no julgamento.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "R2",
+   "texto": "Jesus disse:"
+  },
+  {
+   "id": "J4",
+   "voz": "jesus",
+   "texto": "Quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna. Não entra em juízo. Já passou da morte para a vida.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R3",
+   "texto": "Como assim? Lembra dos livros? A sua dívida tava toda escrita ali. Mas na cruz, Jesus pegou essa conta e pregou junto com ele. E gritou: está consumado. Tá pago.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "R4",
+   "texto": "Por isso a Bíblia diz: agora já não há nenhuma condenação para quem está em Cristo Jesus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R5",
+   "texto": "E o outro livro que João viu? É o livro da vida. O livro do Cordeiro. Quem tá nele não entrou por mérito. Entrou pela graça.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "R6",
+   "texto": "Por isso, quem tá em Cristo não chega naquele dia como réu. Chega como filho. Porque o juiz é o mesmo que pagou a sua conta.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "Ninguém vai faltar. Os livros vão abrir. Mas quem tá em Cristo já sabe o veredito.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F2",
+   "texto": "Manda esse vídeo pra alguém que você quer ver do lado direito naquele dia. E comenta amém, se o seu nome tá no livro da vida.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

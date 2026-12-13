@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7f9fc9"/>
+    <stop offset="0.38" stop-color="#e9c6b4"/>
+    <stop offset="0.62" stop-color="#ffe4b3"/>
+  </linearGradient>
+  <radialGradient id="sol" cx="1290" cy="470" r="520" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fffdf2"/>
+    <stop offset="0.12" stop-color="#fff6d6" stop-opacity="0.95"/>
+    <stop offset="0.4" stop-color="#ffe2a6" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#ffd27f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mont1" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b6a6c8"/><stop offset="1" stop-color="#d8c3c6"/>
+  </linearGradient>
+  <linearGradient id="mont2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9f8fb6"/><stop offset="1" stop-color="#c7aab0"/>
+  </linearGradient>
+  <linearGradient id="morro" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e7b874"/><stop offset="1" stop-color="#d49a57"/>
+  </linearGradient>
+  <linearGradient id="morroE" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d9a66a"/><stop offset="1" stop-color="#c0854b"/>
+  </linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d9a560"/><stop offset="1" stop-color="#b9783f"/>
+  </linearGradient>
+  <linearGradient id="agua" x1="0" y1="0" x2="1" y2="0.4">
+    <stop offset="0" stop-color="#5f9fc4"/><stop offset="0.55" stop-color="#8cc3db"/><stop offset="1" stop-color="#d6ecf0"/>
+  </linearGradient>
+  <linearGradient id="tunica" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f6ead2"/><stop offset="1" stop-color="#dcc39a"/>
+  </linearGradient>
+  <linearGradient id="pele" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f7cfaa"/><stop offset="1" stop-color="#e5a985"/>
+  </linearGradient>
+  <linearGradient id="raio" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbe8" stop-opacity="0.55"/><stop offset="1" stop-color="#fffbe8" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="vinheta" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#2a160c" stop-opacity="0"/><stop offset="1" stop-color="#2a160c" stop-opacity="0.35"/></radialGradient>
+  <linearGradient id="nevoa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0d2" stop-opacity="0"/><stop offset="0.6" stop-color="#fff0d2" stop-opacity="0.35"/><stop offset="1" stop-color="#fff0d2" stop-opacity="0"/></linearGradient>
+  <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="grao" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0.07"/></feComponentTransfer>
+    <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+</defs>
+
+<!-- CÉU -->
+<rect width="1920" height="1080" fill="url(#ceu)"/>
+<rect width="1920" height="1080" fill="url(#sol)"/>
+<!-- nuvens -->
+<g fill="#fff6ea" opacity="0.75">
+  <path d="M120 230 q40 -50 100 -20 q30 -40 90 -10 q60 -10 70 40 z"/>
+  <path d="M560 150 q30 -36 80 -14 q26 -34 74 -6 q50 -6 56 32 z" opacity="0.7"/>
+  <path d="M1560 210 q40 -46 96 -18 q30 -40 86 -8 q56 -8 64 38 z"/>
+</g>
+<!-- raios de luz -->
+<g filter="url(#blur3)" opacity="0.8">
+  <polygon points="1290,470 980,1080 1110,1080" fill="url(#raio)"/>
+  <polygon points="1290,470 1230,1080 1330,1080" fill="url(#raio)"/>
+  <polygon points="1290,470 1480,1080 1640,1080" fill="url(#raio)"/>
+</g>
+
+<!-- MONTANHAS DISTANTES -->
+<path d="M0 560 L140 470 L250 520 L380 430 L520 515 L640 470 L760 540 L900 480 L1040 545 L1180 500 L1320 560 L1480 470 L1620 520 L1760 455 L1920 515 L1920 640 L0 640 Z" fill="url(#mont1)"/>
+<path d="M0 610 L180 540 L330 590 L470 545 L620 600 L800 560 L980 610 L1150 570 L1330 615 L1500 560 L1700 600 L1920 560 L1920 780 L0 780 Z" fill="url(#mont2)" opacity="0.85"/>
+<rect y="440" width="1920" height="320" fill="url(#nevoa)"/>
+
+<!-- MORRO DOS FILISTEUS (direita) -->
+<path d="M820 800 C1050 660 1250 590 1500 600 C1660 615 1800 590 1920 570 L1920 800 L820 800 Z" fill="url(#morro)"/>
+<!-- tendas filisteias -->
+<g opacity="0.9">
+  <path d="M1560 598 l34 -40 l34 40 z" fill="#a8573c"/><path d="M1594 558 l0 40" stroke="#7a3a28" stroke-width="3"/>
+  <path d="M1640 596 l28 -34 l28 34 z" fill="#c26b47"/>
+  <path d="M1720 590 l38 -44 l38 44 z" fill="#a8573c"/>
+  <path d="M1800 586 l26 -30 l26 30 z" fill="#c26b47"/>
+</g>
+<!-- exército filisteu (silhuetas) -->
+<g fill="#8b5a48">
+  <g id="sold"><circle cx="0" cy="-30" r="7"/><rect x="-6" y="-24" width="12" height="24" rx="4"/><rect x="5" y="-56" width="2" height="54"/></g>
+</g>
+<g fill="#8b5a48" opacity="0.85">
+  <use href="#sold" x="1500" y="612"/><use href="#sold" x="1520" y="610"/><use href="#sold" x="1540" y="611"/>
+  <use href="#sold" x="1680" y="606"/><use href="#sold" x="1700" y="604"/><use href="#sold" x="1765" y="602"/><use href="#sold" x="1785" y="601"/><use href="#sold" x="1850" y="598"/>
+</g>
+<!-- GOLIAS silhueta gigante -->
+<g transform="translate(1385 610)">
+  <ellipse cx="0" cy="4" rx="38" ry="7" fill="#7a4a36" opacity="0.35"/>
+  <path d="M-16 0 l4 -52 l24 0 l4 52 z" fill="#6b3f31"/>
+  <path d="M-26 -52 q26 -14 52 0 l-4 -58 q-22 -10 -44 0 z" fill="#7a4a36"/>
+  <circle cx="0" cy="-124" r="16" fill="#6b3f31"/>
+  <path d="M-16 -128 q16 -22 32 0 z" fill="#8a5a3a"/>
+  <path d="M-2 -146 q14 -14 26 -4 q-10 2 -22 10 z" fill="#b0402f"/>
+  <path d="M24 -100 l6 0 l6 102 l-6 0 z" fill="#5a3326"/>
+  <path d="M26 -100 l7 -26 l7 26 z" fill="#9aa0a8"/>
+  <ellipse cx="-30" cy="-70" rx="16" ry="30" fill="#8a5a3a"/>
+</g>
+
+<!-- MORRO ESQUERDO (Israel) -->
+<path d="M0 640 C180 610 360 640 520 690 C640 728 760 740 900 760 L0 760 Z" fill="url(#morroE)"/>
+<g fill="#7d5a3c" opacity="0.8">
+  <use href="#sold" x="120" y="640"/><use href="#sold" x="150" y="638"/><use href="#sold" x="230" y="642"/><use href="#sold" x="300" y="650"/>
+</g>
+<g opacity="0.85">
+  <path d="M40 640 l30 -34 l30 34 z" fill="#3f6e8f"/><path d="M350 662 l26 -30 l26 30 z" fill="#4c7fa0"/>
+</g>
+
+<!-- VALE -->
+<path d="M0 760 C400 735 900 735 1300 720 C1600 710 1800 715 1920 705 L1920 1080 L0 1080 Z" fill="url(#chao)"/>
+<!-- luz quente no chão -->
+<ellipse cx="1250" cy="760" rx="620" ry="70" fill="#ffe8b8" opacity="0.35" filter="url(#blur8)"/>
+
+<!-- RIACHO -->
+<path d="M-20 1080 C140 990 330 930 560 885 C820 835 1060 800 1280 760 C1360 746 1430 742 1500 744 C1440 760 1360 778 1290 795 C1080 846 860 905 680 965 C540 1012 440 1050 380 1080 Z" fill="url(#agua)"/>
+<g stroke="#f2fbff" stroke-linecap="round" opacity="0.85">
+  <path d="M260 1010 q60 -22 120 -30" stroke-width="5"/>
+  <path d="M560 930 q70 -20 140 -30" stroke-width="4"/>
+  <path d="M900 860 q60 -14 120 -22" stroke-width="3.5"/>
+  <path d="M1180 800 q50 -10 100 -16" stroke-width="3"/>
+  <path d="M420 990 q40 -12 80 -16" stroke-width="3" opacity="0.6"/>
+  <path d="M760 905 q46 -12 92 -18" stroke-width="3" opacity="0.6"/>
+</g>
+<!-- reflexo do sol na água -->
+<ellipse cx="1300" cy="772" rx="140" ry="10" fill="#fffbe8" opacity="0.8" filter="url(#blur3)"/>
+<!-- margem / pedras do riacho -->
+<g>
+  <ellipse cx="520" cy="1000" rx="46" ry="20" fill="#9a8a80"/><ellipse cx="512" cy="994" rx="30" ry="10" fill="#c2b5aa"/>
+  <ellipse cx="640" cy="975" rx="28" ry="13" fill="#a3948a"/><ellipse cx="634" cy="970" rx="17" ry="6" fill="#cfc3b8"/>
+  <ellipse cx="1010" cy="868" rx="34" ry="12" fill="#a3948a"/><ellipse cx="1004" cy="864" rx="20" ry="5" fill="#cfc3b8"/>
+  <ellipse cx="300" cy="1060" rx="70" ry="26" fill="#8d7c72"/><ellipse cx="290" cy="1050" rx="44" ry="12" fill="#b6a89d"/>
+</g>
+<!-- 5 pedras lisas brilhando na água -->
+<g>
+  <g transform="translate(860 905)"><ellipse rx="15" ry="9" fill="#d8d3cc"/><ellipse cx="-4" cy="-3" rx="7" ry="3" fill="#fff"/></g>
+  <g transform="translate(900 918)"><ellipse rx="13" ry="8" fill="#cfc9c1"/><ellipse cx="-4" cy="-3" rx="6" ry="2.5" fill="#fff"/></g>
+  <g transform="translate(830 930)"><ellipse rx="14" ry="8" fill="#d8d3cc"/><ellipse cx="-4" cy="-3" rx="6" ry="2.5" fill="#fff"/></g>
+  <g transform="translate(940 900)"><ellipse rx="12" ry="7" fill="#cfc9c1"/><ellipse cx="-3" cy="-2" rx="5" ry="2" fill="#fff"/></g>
+</g>
+
+<!-- DAVI (ajoelhado na margem, de perfil 3/4 olhando a pedra) -->
+<g transform="translate(610 845)">
+  <!-- sombra -->
+  <ellipse cx="40" cy="70" rx="170" ry="22" fill="#7a4e2a" opacity="0.35"/>
+  <!-- perna de trás (joelho no chão) -->
+  <path d="M-70 40 q-10 30 10 36 l120 -2 q14 -2 12 -18 l-10 -20 z" fill="#d9c09a"/>
+  <path d="M-95 62 q-6 -18 12 -22 l40 2 q6 16 -4 26 z" fill="#c8835c"/>
+  <path d="M-110 70 q4 -12 20 -12 l32 2 l0 12 z" fill="#7a4b2e"/>
+  <!-- túnica corpo -->
+  <path d="M-40 -150 C-80 -120 -96 -40 -86 40 L70 40 C78 -10 70 -90 40 -150 Z" fill="url(#tunica)"/>
+  <path d="M-40 -150 C-70 -110 -84 -40 -80 30 L-56 34 C-62 -30 -54 -100 -30 -148 Z" fill="#ffffff" opacity="0.35"/>
+  <!-- coxa da frente / joelho levantado -->
+  <path d="M10 10 C60 -6 120 -4 150 14 C160 30 150 44 130 44 L20 46 Z" fill="#e8d4b0"/>
+  <!-- canela da frente -->
+  <path d="M120 20 q22 4 24 22 l-6 56 l-26 0 l-2 -60 z" fill="url(#pele)"/>
+  <path d="M106 96 q4 -10 24 -10 l26 2 q10 4 8 12 z" fill="#7a4b2e"/>
+  <!-- cinto -->
+  <path d="M-84 -34 q76 14 152 0 l2 22 q-78 14 -156 0 z" fill="#8a5432"/>
+  <rect x="-10" y="-34" width="18" height="22" rx="4" fill="#d6a24a"/>
+  <!-- bolsa de pastor -->
+  <path d="M-96 -20 q-30 6 -30 46 q2 30 34 30 q30 0 32 -30 q2 -40 -36 -46 z" fill="#9b6a3f"/>
+  <path d="M-124 6 q30 10 62 0" stroke="#6e4527" stroke-width="5" fill="none"/>
+  <path d="M-60 -150 L-100 -20" stroke="#6e4527" stroke-width="7" stroke-linecap="round"/>
+  <!-- funda pendurada no cinto -->
+  <path d="M40 -14 q14 40 4 76 q-4 14 -14 14 q-8 -14 -2 -30 q8 -28 0 -58" stroke="#5c3b22" stroke-width="4" fill="none"/>
+  <ellipse cx="34" cy="74" rx="12" ry="8" fill="#6e4527"/>
+  <!-- braço de trás (apoiado no joelho) -->
+  <path d="M20 -120 q50 30 80 90 l-22 12 q-34 -46 -76 -78 z" fill="url(#tunica)"/>
+  <path d="M84 -24 q24 6 30 28 q-10 14 -30 6 q-14 -14 0 -34 z" fill="url(#pele)"/>
+  <!-- braço da frente estendido até a água, segurando pedra -->
+  <path d="M30 -130 C90 -110 140 -60 168 0 L144 14 C112 -44 70 -84 14 -106 Z" fill="#efe0c2"/>
+  <path d="M140 0 q16 -10 30 4 l26 36 l-20 14 l-30 -34 z" fill="url(#pele)"/>
+  <g transform="translate(196 52)"><ellipse rx="16" ry="10" fill="#e4dfd8"/><ellipse cx="-5" cy="-3" rx="7" ry="3" fill="#fff"/></g>
+  <path d="M178 40 q10 -6 22 0 q4 10 -6 16 q-12 2 -18 -6 z" fill="#efc09b"/>
+  <!-- pescoço -->
+  <path d="M-6 -164 l26 0 l2 22 l-30 0 z" fill="#e4a983"/>
+  <!-- gola -->
+  <path d="M-34 -152 q36 22 74 0 q-4 16 -36 22 q-32 -4 -38 -22 z" fill="#d9c09a"/>
+  <!-- CABEÇA -->
+  <g transform="translate(6 -214)">
+    <!-- cabelo atrás -->
+    <g fill="#b7461f">
+      <circle cx="-44" cy="-6" r="26"/><circle cx="-36" cy="22" r="22"/><circle cx="-40" cy="-34" r="24"/><circle cx="-14" cy="-52" r="26"/><circle cx="18" cy="-54" r="24"/>
+    </g>
+    <!-- rosto -->
+    <path d="M-34 -24 C-36 -64 46 -66 56 -20 C62 8 54 40 30 54 C10 64 -14 58 -26 40 C-36 26 -34 0 -34 -24 Z" fill="url(#pele)"/>
+    <!-- orelha -->
+    <ellipse cx="-30" cy="6" rx="10" ry="14" fill="#e5a985"/><ellipse cx="-30" cy="6" rx="5" ry="8" fill="#d38f6c"/>
+    <!-- cabelo frente (cachos ruivos) -->
+    <g fill="#c4552a">
+      <circle cx="-22" cy="-40" r="20"/><circle cx="4" cy="-52" r="22"/><circle cx="30" cy="-48" r="20"/><circle cx="50" cy="-32" r="15"/><circle cx="-34" cy="-18" r="14"/>
+    </g>
+    <g fill="#e07a45" opacity="0.9">
+      <circle cx="0" cy="-60" r="8"/><circle cx="28" cy="-58" r="7"/><circle cx="-22" cy="-50" r="6"/>
+    </g>
+    <path d="M40 -30 q12 6 14 18" stroke="#a63e1b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- sobrancelha -->
+    <path d="M22 -14 q12 -8 24 -2" stroke="#9c3a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- olho (olhando para baixo, à pedra) -->
+    <ellipse cx="34" cy="4" rx="7" ry="8" fill="#3a2a24"/>
+    <circle cx="36" cy="1" r="2.6" fill="#fff"/>
+    <path d="M26 -4 q8 -4 16 0" stroke="#3a2a24" stroke-width="2.5" fill="none"/>
+    <!-- nariz -->
+    <path d="M52 8 q8 10 0 16" stroke="#cf8b66" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- boca (sorriso determinado) -->
+    <path d="M30 34 q10 6 20 -2" stroke="#8a3f2c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- bochecha e sardas -->
+    <ellipse cx="22" cy="24" rx="11" ry="7" fill="#f08a78" opacity="0.45"/>
+    <g fill="#b9643f" opacity="0.7"><circle cx="16" cy="16" r="1.8"/><circle cx="24" cy="14" r="1.8"/><circle cx="20" cy="21" r="1.6"/><circle cx="44" cy="18" r="1.6"/><circle cx="50" cy="14" r="1.5"/></g>
+  </g>
+  <!-- luz de recorte (contra-luz do sol) -->
+  <path d="M40 -150 C70 -90 78 -10 70 40" stroke="#fff3d0" stroke-width="5" fill="none" opacity="0.8" stroke-linecap="round"/>
+</g>
+
+<!-- ovelhas descansando ao fundo (esquerda) -->
+<g transform="translate(250 800)">
+  <g><ellipse cx="0" cy="0" rx="34" ry="22" fill="#fbf7ef"/><circle cx="-14" cy="-10" r="14" fill="#fbf7ef"/><circle cx="10" cy="-12" r="14" fill="#fbf7ef"/><ellipse cx="34" cy="-6" rx="11" ry="9" fill="#5b4a42"/><circle cx="38" cy="-8" r="1.8" fill="#fff"/></g>
+  <g transform="translate(-90 20) scale(0.85)"><ellipse cx="0" cy="0" rx="34" ry="22" fill="#f3ede2"/><circle cx="-14" cy="-10" r="14" fill="#f3ede2"/><circle cx="10" cy="-12" r="14" fill="#f3ede2"/><ellipse cx="-34" cy="-6" rx="11" ry="9" fill="#5b4a42"/></g>
+</g>
+
+<!-- PRIMEIRO PLANO: capim, flores, pedras -->
+<g fill="#9a7a3a">
+  <path d="M1560 1080 q10 -70 30 -90 q-6 40 0 90 z"/><path d="M1590 1080 q20 -90 50 -110 q-16 50 -14 110 z"/><path d="M1630 1080 q4 -60 24 -80 q-4 40 2 80 z"/>
+  <path d="M60 1080 q10 -60 30 -84 q-6 40 0 84 z"/><path d="M90 1080 q16 -80 44 -100 q-14 50 -12 100 z" fill="#8a6a30"/>
+</g>
+<g fill="#b8973f"><path d="M1660 1080 q14 -50 34 -64 q-8 30 -4 64 z"/><path d="M1500 1080 q6 -40 22 -54 q-6 30 -2 54 z"/></g>
+<g>
+  <circle cx="1612" cy="996" r="7" fill="#f2c94c"/><circle cx="1644" cy="1012" r="6" fill="#f6d56a"/><circle cx="118" cy="1008" r="6" fill="#e9a8b6"/><circle cx="1700" cy="1030" r="5" fill="#e9a8b6"/>
+</g>
+<path d="M1700 1080 C1730 1010 1840 990 1920 1000 L1920 1080 Z" fill="#a3794a"/>
+<path d="M1740 1080 C1770 1036 1850 1024 1920 1030 L1920 1080 Z" fill="#8d6640"/>
+
+<!-- vinheta e grão -->
+<rect width="1920" height="1080" fill="url(#vinheta)"/>
+<rect width="1920" height="1080" filter="url(#grao)" fill="#fff"/>
+</svg>

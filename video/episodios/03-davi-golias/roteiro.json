@@ -1,0 +1,132 @@
+{
+  "serie": "Bíblia Contada",
+  "episodio": 3,
+  "slug": "03-davi-golias",
+  "formato": "vertical 1080x1920",
+  "titulo": "Te acharam pequeno demais? Davi ouviu isso 3 vezes no mesmo dia (1 Samuel 17)",
+  "voz": {
+    "nome": "Victor Power",
+    "voice_id": "YNOujSUmHtgN6anjqXPf",
+    "model": "eleven_v4"
+  },
+  "vozes": {
+    "narr": {
+      "nome": "Victor Power",
+      "voice_id": "YNOujSUmHtgN6anjqXPf",
+      "tempo": 1.1
+    },
+    "golias": {
+      "nome": "Rannox Elion",
+      "voice_id": "NvHN9pLXN2C3JhUv7ZCi",
+      "pitch": 0.82,
+      "eco": true
+    },
+    "davi": {
+      "nome": "Bruno",
+      "voice_id": "ycSgxMCYIe7MYLOqkZrH",
+      "tempo": 1.04
+    }
+  },
+  "silencio_padrao": 0.12,
+  "silencio_inicial": 0,
+  "blocos": [
+    {
+      "id": "H1",
+      "tag": "gancho",
+      "texto": "Teu próprio irmão te humilhou. O rei disse que você é pequeno demais. E o gigante riu da tua cara."
+    },
+    {
+      "id": "H2",
+      "tag": "loop",
+      "texto": "Davi ouviu as três no mesmo dia. E não foi autoconfiança que derrubou o gigante."
+    },
+    {
+      "id": "G1",
+      "voz": "golias",
+      "texto": "ME DÁ UM HOMEM PRA LUTAR COMIGO!"
+    },
+    {
+      "id": "N1",
+      "texto": "Quase três metros. Armadura de cinquenta e sete quilos. Quarenta dias humilhando o exército de Deus."
+    },
+    {
+      "id": "N3",
+      "texto": "Até que chegou um moleque, que só tava ali pra levar pão e queijo pros irmãos."
+    },
+    {
+      "id": "D1",
+      "voz": "davi",
+      "texto": "Quem é esse filisteu, pra afrontar os exércitos do Deus vivo?"
+    },
+    {
+      "id": "U1",
+      "texto": "Humilhação um: o irmão. Com quem você deixou as ovelhas?"
+    },
+    {
+      "id": "U2",
+      "texto": "Dois: o rei. Você é só um garoto."
+    },
+    {
+      "id": "D2",
+      "voz": "davi",
+      "texto": "Teu servo já matou leão e urso. E esse filisteu vai ser igual a um deles!"
+    },
+    {
+      "id": "N5",
+      "texto": "Sem armadura. Só a funda, e cinco pedras lisas do riacho."
+    },
+    {
+      "id": "U3",
+      "silencio_antes": 0.2,
+      "texto": "Três: o gigante."
+    },
+    {
+      "id": "G2",
+      "voz": "golias",
+      "silencio_antes": 0.15,
+      "texto": "Sou eu algum cão, pra vires a mim com paus? Vem! Que eu dou tua carne às aves do céu!"
+    },
+    {
+      "id": "D3",
+      "voz": "davi",
+      "silencio_antes": 0.25,
+      "texto": "Tu vens a mim com espada e lança. Mas eu vou a ti em nome do Senhor dos Exércitos!"
+    },
+    {
+      "id": "D4",
+      "voz": "davi",
+      "texto": "Hoje mesmo o Senhor te entrega na minha mão!"
+    },
+    {
+      "id": "N6",
+      "tag": "climax",
+      "texto": "O gigante avançou. E Davi... correu na direção dele."
+    },
+    {
+      "id": "N7",
+      "silencio_antes": 0.35,
+      "texto": "Uma pedra. Direto na testa."
+    },
+    {
+      "id": "N8",
+      "silencio_antes": 0.25,
+      "texto": "E o gigante caiu de cara no chão."
+    },
+    {
+      "id": "P1",
+      "tag": "payoff",
+      "silencio_antes": 0.4,
+      "texto": "Davi não venceu porque acreditava em si mesmo. Venceu porque sabia de quem era a batalha."
+    },
+    {
+      "id": "N11",
+      "texto": "O gigante que tá rindo de você hoje também vai cair. A batalha é do Senhor."
+    },
+    {
+      "id": "N12",
+      "tag": "cta",
+      "texto": "Se você crê, comenta AMÉM. E manda pra quem tá enfrentando um gigante."
+    }
+  ],
+  "silencio_final": 2.5
+}

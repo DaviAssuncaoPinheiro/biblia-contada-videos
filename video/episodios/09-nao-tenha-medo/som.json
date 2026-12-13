@@ -1,0 +1,1450 @@
+{
+ "musica": {
+  "global": [
+   "orchestral cinematic film score",
+   "instrumental",
+   "storybook",
+   "high quality recording",
+   "sacred and epic",
+   "80 bpm"
+  ],
+  "negativo": [
+   "lead vocals",
+   "lyrics",
+   "sung words",
+   "rap",
+   "spoken word",
+   "pop song",
+   "edm",
+   "dubstep",
+   "rock guitar",
+   "lo-fi beats",
+   "cheesy",
+   "horror",
+   "lyrics in any language",
+   "choir singing words"
+  ],
+  "secoes": [
+   {
+    "nome": "Hook - shock montage",
+    "estilo": [
+     "opens instantly with a massive orchestral hit on the very first beat",
+     "three huge brass and timpani hits, one for each creature reveal",
+     "eerie shimmering strings between the hits",
+     "awe and wonder",
+     "cinematic trailer energy",
+     "fast and intense"
+    ],
+    "ms": 10950
+   },
+   {
+    "nome": "Not a movie - fear not",
+    "estilo": [
+     "sudden hush then deep bass boom",
+     "sacred wordless choir stab",
+     "tension rising quickly",
+     "epic"
+    ],
+    "ms": 6750
+   },
+   {
+    "nome": "Five beings - mystery",
+    "estilo": [
+     "dark mystery",
+     "low drone",
+     "celesta",
+     "ticking pizzicato",
+     "suspense build"
+    ],
+    "ms": 5097
+   },
+   {
+    "nome": "Isaiah sees the throne - seraphim reveal",
+    "estilo": [
+     "majestic sacred",
+     "wordless choir pad",
+     "brass swell",
+     "awe",
+     "rising"
+    ],
+    "ms": 17281
+   },
+   {
+    "nome": "Holy holy holy - climax",
+    "estilo": [
+     "huge wordless choir climax",
+     "organ-like sustained chords",
+     "cathedral reverb",
+     "timpani rolls",
+     "overwhelming holiness"
+    ],
+    "ms": 7007
+   },
+   {
+    "nome": "Temple shakes and the live coal",
+    "estilo": [
+     "rumbling low brass",
+     "smoke",
+     "then warm tender strings",
+     "grace",
+     "gentle resolution"
+    ],
+    "ms": 18389
+   },
+   {
+    "nome": "Pause - light invitation",
+    "estilo": [
+     "sudden soft restart",
+     "light warm pizzicato",
+     "gentle glockenspiel",
+     "friendly",
+     "minimal",
+     "calm"
+    ],
+    "ms": 26513
+   },
+   {
+    "nome": "Eden cherubim and flaming sword",
+    "estilo": [
+     "epic ancient",
+     "flaming sword motif",
+     "low horns",
+     "mysterious grandeur",
+     "taiko pulse"
+    ],
+    "ms": 10642
+   },
+   {
+    "nome": "Ezekiel storm of fire - four faces",
+    "estilo": [
+     "epic wonder",
+     "rolling timpani",
+     "swirling strings",
+     "brass hits on each reveal",
+     "massive rushing wind"
+    ],
+    "ms": 21689
+   },
+   {
+    "nome": "Comment - light",
+    "estilo": [
+     "light playful pastoral",
+     "pizzicato",
+     "cute"
+    ],
+    "ms": 5164
+   },
+   {
+    "nome": "Wheels full of eyes - eerie wonder",
+    "estilo": [
+     "eerie wonder",
+     "shimmering glass harmonica",
+     "slow rotating ostinato",
+     "mysterious",
+     "otherworldly but not horror"
+    ],
+    "ms": 23470
+   },
+   {
+    "nome": "Ezekiel falls - rainbow glory",
+    "estilo": [
+     "radiant awe",
+     "choir swell",
+     "harp arpeggios",
+     "glory"
+    ],
+    "ms": 5474
+   },
+   {
+    "nome": "Daniel by the Tigris - the vision",
+    "estilo": [
+     "epic reveal",
+     "middle eastern flavored strings",
+     "duduk",
+     "building",
+     "brass and choir on the reveal",
+     "lightning stabs"
+    ],
+    "ms": 23553
+   },
+   {
+    "nome": "Men flee trembling",
+    "estilo": [
+     "tense",
+     "trembling low strings",
+     "heartbeat drum",
+     "fear"
+    ],
+    "ms": 14206
+   },
+   {
+    "nome": "Fear not Daniel - tender",
+    "estilo": [
+     "tender hopeful",
+     "warm strings",
+     "soft choir",
+     "comfort",
+     "light breaking through"
+    ],
+    "ms": 8245
+   },
+   {
+    "nome": "Twenty one days - battle and arrival",
+    "estilo": [
+     "heroic battle",
+     "driving percussion",
+     "brass fanfare when help arrives",
+     "triumph",
+     "then resolve"
+    ],
+    "ms": 12609
+   },
+   {
+    "nome": "The disguised one - beautiful but uneasy",
+    "estilo": [
+     "subtle sinister",
+     "beautiful music box slightly detuned",
+     "uneasy",
+     "quiet suspense",
+     "not horror"
+    ],
+    "ms": 22594
+   },
+   {
+    "nome": "The Word reveals - clarity",
+    "estilo": [
+     "clarity",
+     "warm strings",
+     "resolve",
+     "calm confidence"
+    ],
+    "ms": 6687
+   },
+   {
+    "nome": "Good news of great joy - glorious",
+    "estilo": [
+     "glorious celebration",
+     "full choir wordless",
+     "bells",
+     "christmas joy",
+     "triumphant brass"
+    ],
+    "ms": 14041
+   },
+   {
+    "nome": "Outro - warm and light",
+    "estilo": [
+     "warm light outro",
+     "pizzicato and glockenspiel",
+     "friendly",
+     "gentle ending"
+    ],
+    "ms": 15446
+   }
+  ]
+ },
+ "sfx": {
+  "aparicao": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "asas": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "balido": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "baque": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "batalha_ceu": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "boing": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "brilho_roupa": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "caneta": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "carimbo": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "carimbo_forte": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "contador": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "coral_brilho": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "espada_golpe": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "fogo": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "fogo_ruge": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "harpa_desafinada": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "impacto_luz": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "livro_abre": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "luz": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "luz_passa": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "noite_deserto": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "pagina": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "passos_corrida": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "pop": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "pouso_heroi": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "queda": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "raio": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "rasgo": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "rebanho": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "relogio": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "rio": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "risco": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "riser": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "selo_cera": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "sino": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "slam": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "slam_grande": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "sting": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "sub_drop": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "sussurros": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "susto": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tape_play": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tape_stop": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tic_tac": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tilintar": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tremor": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tremor_chao": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "trovao": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "trovao_suave": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "tum": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "vento_noite": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "voz_ceu": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "whoosh": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "whoosh_hit": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "whoosh_rev": {
+   "prompt": "(reaproveitado de episódio anterior)"
+  },
+  "olhos_abrem": {
+   "prompt": "many eyes opening one after another, soft wet blinks with a shimmering eerie glass tone, mysterious, not gory",
+   "s": 2.5
+  },
+  "asas_grandes": {
+   "prompt": "huge powerful wings beating slowly, deep whoosh of air, heavenly",
+   "s": 2.5
+  },
+  "asas_fogo": {
+   "prompt": "giant wings made of fire unfolding, roaring flame whoosh with a bright heavenly shimmer",
+   "s": 2.5
+  },
+  "coro_santo": {
+   "prompt": "massive wordless heavenly choir swell, cathedral reverb, overwhelming, no words",
+   "s": 4
+  },
+  "fumaca": {
+   "prompt": "thick smoke billowing and filling a stone temple, low soft rumble and hiss",
+   "s": 4
+  },
+  "brasa": {
+   "prompt": "live burning coal taken with tongs, crackling ember and short sizzle",
+   "s": 2
+  },
+  "espada_fogo": {
+   "prompt": "flaming sword spinning in the air, rhythmic fire whoosh, loopable",
+   "s": 4,
+   "loop": true
+  },
+  "roda_gira": {
+   "prompt": "giant mystical wheel rotating, deep humming metallic resonance, slow and loopable",
+   "s": 5,
+   "loop": true
+  },
+  "muitas_aguas": {
+   "prompt": "roar of rushing mighty waters like a huge waterfall, powerful",
+   "s": 4
+  },
+  "tempestade_fogo": {
+   "prompt": "great storm wind rushing with fire crackling inside a huge cloud, epic",
+   "s": 5
+  },
+  "quadro_cai": {
+   "prompt": "ornate wooden picture frame falls to the floor and the glass shatters",
+   "s": 1.6
+  },
+  "clarao": {
+   "prompt": "sudden blinding flash of divine light, bright shimmering impact with soft whoosh",
+   "s": 1.5
+  },
+  "sombra_sting": {
+   "prompt": "subtle dark musical sting, low whisper whoosh, unsettling but quiet",
+   "s": 2
+  },
+  "brilho_falso": {
+   "prompt": "pretty sparkling chimes, magical glitter, slightly too sweet",
+   "s": 2
+  },
+  "sinos_alegria": {
+   "prompt": "joyful church bells ringing in celebration, bright",
+   "s": 4
+  },
+  "coro_gloria": {
+   "prompt": "glorious burst of a wordless heavenly choir with bright brass, joyful, no words",
+   "s": 4
+  },
+  "tocha": {
+   "prompt": "torch flames igniting with a whoosh and steady burn",
+   "s": 1.5
+  },
+  "incensario": {
+   "prompt": "metal incense censer dropped on stone floor, clanging rolls",
+   "s": 1.6
+  }
+ },
+ "mix": {
+  "musica_fala_db": -18,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.4,
+  "batidas": [
+   {
+    "sfx": "slam_grande",
+    "t": 0.1,
+    "pico": -11,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 0.1,
+    "pico": -13,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "roda_gira",
+    "t": 0.15,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "olhos_abrem",
+    "t": 1.9,
+    "pico": -13,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 2.482,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 3.174,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_fogo",
+    "t": 4.024,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_grandes",
+    "t": 5.115,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 6.83,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 8.216,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 8.798,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 8.798,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 9.489,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 10.07,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "riser",
+    "t": 11.027,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 11.622,
+    "pico": -13,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "livro_abre",
+    "t": 12.132,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 12.212,
+    "pico": -11,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "clarao",
+    "t": 13.997,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "queda",
+    "t": 14.097,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "clarao",
+    "t": 14.506,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "queda",
+    "t": 14.606,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "clarao",
+    "t": 14.869,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "queda",
+    "t": 14.969,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 16.106,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 16.126,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 17.905,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 18.025,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 18.145,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 18.265,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 18.385,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "brilho_falso",
+    "t": 19.296,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sombra_sting",
+    "t": 20.387,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 21.623,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 22.827,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_fogo",
+    "t": 23.819,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 23.869,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 24.829,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 26.652,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_grandes",
+    "t": 28.979,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 30.87,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas",
+    "t": 33.408,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas",
+    "t": 35.408,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_grandes",
+    "t": 36.935,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "voz_ceu",
+    "t": 37.99,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coro_santo",
+    "t": 40.128,
+    "pico": -15,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 40.178,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 40.409,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 41.101,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 46.332,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tremor",
+    "t": 48.58,
+    "pico": -15,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "fumaca",
+    "t": 50.998,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "fogo_ruge",
+    "t": 56.288,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_fogo",
+    "t": 58.033,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "brasa",
+    "t": 59.561,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 61.088,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 64.07,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 92.017,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "trovao_suave",
+    "t": 93.373,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_grandes",
+    "t": 97.944,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada_fogo",
+    "t": 100.38,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 101.471,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 102.679,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tempestade_fogo",
+    "t": 107.215,
+    "pico": -14,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 111.566,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 112.366,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 113.238,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 114.038,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas_grandes",
+    "t": 115.275,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "brilho_roupa",
+    "t": 117.82,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "muitas_aguas",
+    "t": 122.694,
+    "pico": -14,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 124.518,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 126.7,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 129.512,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "roda_gira",
+    "t": 130.723,
+    "pico": -15,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 130.723,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 134.896,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 137.114,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 139.841,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "olhos_abrem",
+    "t": 142.532,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 146.082,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "riser",
+    "t": 147.936,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "queda",
+    "t": 156.083,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 157.61,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 158.456,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "clarao",
+    "t": 160.685,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 160.785,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "relogio",
+    "t": 163.619,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 168.055,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "brilho_roupa",
+    "t": 171.546,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "raio",
+    "t": 175.982,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tocha",
+    "t": 177.946,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "voz_ceu",
+    "t": 180.819,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "passos_corrida",
+    "t": 185.838,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tremor",
+    "t": 186.384,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "queda",
+    "t": 190.639,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 193.511,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 196.285,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sting",
+    "t": 206.47,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "contador",
+    "t": 208.507,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 209.943,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada_golpe",
+    "t": 210.493,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 210.513,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 212.687,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 214.65,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 217.069,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sombra_sting",
+    "t": 218.861,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 220.936,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 222.173,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 223.554,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "brilho_falso",
+    "t": 225.154,
+    "pico": -14,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sombra_sting",
+    "t": 231.01,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 232.246,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "livro_abre",
+    "t": 233.755,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 238.628,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "luz_passa",
+    "t": 242.983,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 244.874,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 246.37,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "clarao",
+    "t": 251.997,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coro_gloria",
+    "t": 252.782,
+    "pico": -14,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 256.459,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 258.959,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 261.059,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 261.179,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 261.299,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 261.419,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 261.539,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 263.168,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 264.296,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 268.953,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 270.746,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 272.25,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   }
+  ],
+  "camas": [
+   {
+    "sfx": "fogo",
+    "de": 94.962,
+    "ate": 102.779,
+    "pico": -28
+   },
+   {
+    "sfx": "tempestade_fogo",
+    "de": 108.715,
+    "ate": 110.093,
+    "pico": -28
+   },
+   {
+    "sfx": "rio",
+    "de": 166.337,
+    "ate": 196.135,
+    "pico": -31
+   },
+   {
+    "sfx": "batalha_ceu",
+    "de": 206.47,
+    "ate": 211.637,
+    "pico": -27
+   },
+   {
+    "sfx": "noite_deserto",
+    "de": 246.37,
+    "ate": 252.882,
+    "pico": -29
+   }
+  ]
+ }
+}

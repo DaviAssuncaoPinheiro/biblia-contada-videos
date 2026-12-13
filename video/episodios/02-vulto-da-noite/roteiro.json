@@ -1,0 +1,97 @@
+{
+  "serie": "Bíblia Contada",
+  "episodio": 2,
+  "slug": "02-vulto-da-noite",
+  "formato": "vertical 1080x1920",
+  "titulo": "Você já acordou sem conseguir se mexer? A Bíblia descreveu isso (Jó 4)",
+  "voz": {
+    "nome": "Victor Power",
+    "voice_id": "YNOujSUmHtgN6anjqXPf",
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "style": 0
+  },
+  "silencio_padrao": 0.3,
+  "silencio_inicial": 0.5,
+  "blocos": [
+    {
+      "id": "C1",
+      "tag": "gancho",
+      "texto": "Você já acordou de madrugada sem conseguir se mexer, sentindo que tinha alguém no quarto?"
+    },
+    {
+      "id": "C2",
+      "texto": "Você tenta gritar, e a voz não sai."
+    },
+    {
+      "id": "C3",
+      "tag": "virada",
+      "texto": "A ciência chama isso de paralisia do sono. Mas tem um homem na Bíblia que descreveu algo assustadoramente parecido. Milhares de anos atrás."
+    },
+    {
+      "id": "C4",
+      "texto": "Jó, capítulo quatro. Era noite, sono profundo. Veio o espanto, o tremor, e todos os ossos dele estremeceram."
+    },
+    {
+      "id": "C5",
+      "texto": "Um espírito passou diante dele. Os cabelos se arrepiaram. Um vulto parou bem na frente dos seus olhos, e ele não conseguiu ver o rosto."
+    },
+    {
+      "id": "C6",
+      "tag": "re-gancho",
+      "silencio_antes": 0.6,
+      "texto": "Mas o mais assustador não foi o vulto. Foi o que ele falou."
+    },
+    {
+      "id": "C7",
+      "texto": "Pode o homem ser mais justo do que Deus? Uma acusação. E Elifaz usou essas palavras pra condenar o amigo Jó, que estava sofrendo."
+    },
+    {
+      "id": "C8",
+      "tag": "climax-1",
+      "texto": "Só que no final, o próprio Deus aparece num redemoinho e diz a Elifaz: vocês não falaram de mim o que era certo."
+    },
+    {
+      "id": "C9",
+      "tag": "contraste",
+      "texto": "Agora compara. Quando Deus falou de noite com o menino Samuel, Ele chamou pelo nome. Samuel. Samuel. Sem vulto. Sem terror."
+    },
+    {
+      "id": "C10",
+      "tag": "climax-2",
+      "texto": "O que chega de madrugada pra te acusar e te paralisar não fala como Deus fala. Porque nenhuma condenação há para os que estão em Cristo Jesus."
+    },
+    {
+      "id": "C11",
+      "tag": "CTA",
+      "texto": "Se acontecer com você, chama o nome de Jesus. Em paz me deito e logo adormeço. Salmo quatro, oito. Já aconteceu com você? Conta aqui nos comentários. E manda pra alguém que tem medo de dormir."
+    }
+  ],
+  "destaques": [
+    {
+      "bloco": "C1",
+      "texto": "alguém no quarto"
+    },
+    {
+      "bloco": "C5",
+      "texto": "vulto"
+    },
+    {
+      "bloco": "C8",
+      "texto": "redemoinho"
+    },
+    {
+      "bloco": "C9",
+      "texto": "Samuel Samuel"
+    },
+    {
+      "bloco": "C10",
+      "texto": "nenhuma condenação"
+    },
+    {
+      "bloco": "C11",
+      "texto": "Jesus"
+    }
+  ]
+}

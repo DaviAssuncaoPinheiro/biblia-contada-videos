@@ -1,0 +1,231 @@
+{
+  "serie": "Bíblia Contada",
+  "episodio": 4,
+  "slug": "04-como-vai-ser-o-ceu",
+  "formato": "horizontal 1920x1080, 30 fps",
+  "estilo": "Tinta e Papel (claude/estilo-tinta-papel.md)",
+  "titulo": "Como vai ser o céu, segundo a Bíblia? 5 coisas (a 5ª Moisés pediu e ouviu NÃO)",
+  "decupagem": "claude/roteiro-04-como-vai-ser-o-ceu.md",
+  "voz": {
+    "nome": "Victor Power",
+    "voice_id": "YNOujSUmHtgN6anjqXPf",
+    "model": "eleven_v4"
+  },
+  "vozes": {
+    "narr": {
+      "nome": "Victor Power",
+      "voice_id": "YNOujSUmHtgN6anjqXPf",
+      "tempo": 1.06
+    },
+    "jesus": {
+      "nome": "Antônio - Deep, Warm, Calm Storyteller",
+      "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+      "tempo": 1.0
+    },
+    "moises": {
+      "nome": "Manoel Lopes (idoso)",
+      "voice_id": "zoe2cQFqDDW4DteHDEWI",
+      "tempo": 0.97
+    },
+    "deus": {
+      "nome": "Victor Power grave com eco",
+      "voice_id": "YNOujSUmHtgN6anjqXPf",
+      "pitch": 0.84,
+      "eco": true
+    }
+  },
+  "silencio_padrao": 0.12,
+  "silencio_inicial": 0,
+  "blocos": [
+    {
+      "id": "H1",
+      "tag": "gancho",
+      "texto": "O céu não é pra onde você vai. É o que vem até aqui. Tá em Apocalipse vinte e um."
+    },
+    {
+      "id": "H2",
+      "tag": "esquece",
+      "silencio_antes": 0.15,
+      "texto": "Você imagina o céu assim: todo mundo de branco, sentado numa nuvem, tocando harpa… pra sempre. Esquece. A Bíblia termina de um jeito muito diferente."
+    },
+    {
+      "id": "H3",
+      "tag": "loop1",
+      "texto": "São cinco coisas. E a quinta, Moisés pediu pra Deus… e ouviu um não."
+    },
+    {
+      "id": "H4",
+      "tag": "loop2",
+      "texto": "E presta atenção na lâmpada dessa cidade. Porque ela não é o sol."
+    },
+    {
+      "id": "I1a",
+      "tag": "item1",
+      "silencio_antes": 0.35,
+      "texto": "Um: não é nuvem. É terra."
+    },
+    {
+      "id": "I1b",
+      "texto": "João viu um novo céu e uma nova terra. E Paulo diz que a própria criação vai ser libertada. Não é fugir deste mundo. É este mundo, refeito."
+    },
+    {
+      "id": "I1c",
+      "texto": "Isaías diz que lá você vai construir casa e morar nela. Plantar uva e comer do fruto. E o lobo e o cordeiro vão comer juntos."
+    },
+    {
+      "id": "I1d",
+      "texto": "Eternidade não é ficar parado. É viver do jeito que Deus planejou lá no Éden."
+    },
+    {
+      "id": "I2a",
+      "tag": "item2",
+      "silencio_antes": 0.35,
+      "texto": "Dois: uma cidade que desce do céu."
+    },
+    {
+      "id": "I2b",
+      "texto": "A Nova Jerusalém. E João dá até a medida: doze mil estádios. Uns dois mil e duzentos quilômetros… de cada lado."
+    },
+    {
+      "id": "I2c",
+      "texto": "É mais ou menos a distância de São Paulo até Recife. E a altura é a mesma: mais de cinco vezes a altura da Estação Espacial."
+    },
+    {
+      "id": "I2d",
+      "texto": "Muro de jaspe. Doze portas, e cada porta é uma pérola só. E a rua é de ouro puro, tão limpo que parece vidro."
+    },
+    {
+      "id": "I2e",
+      "texto": "O ouro que aqui as pessoas matam pra ter… lá é chão."
+    },
+    {
+      "id": "I3a",
+      "tag": "item3",
+      "silencio_antes": 0.35,
+      "texto": "Três: você vai ter corpo. De verdade."
+    },
+    {
+      "id": "I3b",
+      "texto": "Depois que ressuscitou, Jesus apareceu pros discípulos. Eles acharam que era um fantasma. E ele disse:"
+    },
+    {
+      "id": "J1",
+      "voz": "jesus",
+      "silencio_antes": 0.2,
+      "texto": "Olhem as minhas mãos e os meus pés. Sou eu mesmo. Toquem em mim."
+    },
+    {
+      "id": "I3c",
+      "texto": "E pediu peixe assado… e comeu, na frente deles."
+    },
+    {
+      "id": "I3d",
+      "texto": "A Bíblia diz que o seu corpo vai ser igual ao dele. Sem doença. Sem cansaço. Sem envelhecer."
+    },
+    {
+      "id": "I3e",
+      "texto": "E repara: ele ainda tinha as marcas nas mãos. Os amigos reconheceram. Era ele. Você vai continuar sendo você."
+    },
+    {
+      "id": "M1",
+      "tag": "cta_meio",
+      "texto": "Então me fala aqui nos comentários: quem é a primeira pessoa que você quer abraçar lá?"
+    },
+    {
+      "id": "I4a",
+      "tag": "item4",
+      "silencio_antes": 0.35,
+      "texto": "Quatro: o que não vai ter lá."
+    },
+    {
+      "id": "I4b",
+      "texto": "Apocalipse vinte e um, versículo quatro: Deus vai enxugar dos olhos toda lágrima."
+    },
+    {
+      "id": "I4c",
+      "texto": "Não vai ter morte. Não vai ter luto. Não vai ter choro. Não vai ter dor. Nem hospital, nem enterro, nem despedida."
+    },
+    {
+      "id": "I4d",
+      "texto": "E não vai ter noite. As portas nunca fecham."
+    },
+    {
+      "id": "I4e",
+      "texto": "Lembra da lâmpada? A cidade não precisa de sol nem de lua. A glória de Deus ilumina tudo… e a lâmpada é o Cordeiro."
+    },
+    {
+      "id": "I4f",
+      "tag": "humor",
+      "silencio_antes": 0.3,
+      "texto": "Não essa ovelhinha aí. O Cordeiro de verdade: Jesus."
+    },
+    {
+      "id": "I5a",
+      "tag": "item5",
+      "silencio_antes": 0.45,
+      "texto": "E a quinta. A que parece impossível."
+    },
+    {
+      "id": "I5b",
+      "texto": "Moisés falava com Deus como quem fala com um amigo. Mesmo assim, um dia ele pediu mais:"
+    },
+    {
+      "id": "MO1",
+      "voz": "moises",
+      "silencio_antes": 0.2,
+      "texto": "Mostra-me a tua glória."
+    },
+    {
+      "id": "I5c",
+      "texto": "E Deus respondeu:"
+    },
+    {
+      "id": "D1",
+      "voz": "deus",
+      "silencio_antes": 0.25,
+      "texto": "Você não pode ver o meu rosto. Ninguém me vê e continua vivo."
+    },
+    {
+      "id": "I5d",
+      "silencio_antes": 0.25,
+      "texto": "Moisés viu só as costas de Deus, escondido numa fenda da pedra."
+    },
+    {
+      "id": "I5e",
+      "texto": "Agora vai pro último capítulo da Bíblia. Apocalipse vinte e dois, versículo quatro:"
+    },
+    {
+      "id": "I5f",
+      "texto": "Eles verão o rosto de Deus. E o nome dele vai estar na testa deles."
+    },
+    {
+      "id": "I5g",
+      "texto": "O que foi negado pro maior profeta de Israel… vai ser dado pra você."
+    },
+    {
+      "id": "I5h",
+      "texto": "E sabe o mais bonito? Mais de mil anos depois, Moisés aparece de novo na Bíblia. Num monte. Conversando com Jesus. Cara a cara."
+    },
+    {
+      "id": "I5i",
+      "silencio_antes": 0.3,
+      "texto": "O não virou sim."
+    },
+    {
+      "id": "F1",
+      "tag": "callback",
+      "silencio_antes": 0.4,
+      "texto": "Lembra da nuvem e da harpa? O céu não é Deus te levando pra longe de tudo. É Deus vindo morar aqui. Com você."
+    },
+    {
+      "id": "F2",
+      "tag": "cta",
+      "texto": "Se você conhece alguém que perdeu uma pessoa esse ano, manda esse vídeo pra ela. Ele vai enxugar toda lágrima."
+    },
+    {
+      "id": "F3",
+      "tag": "segue",
+      "texto": "Segue o Bíblia Contada. O próximo é: quatro coisas que o diabo não pode fazer com você."
+    }
+  ]
+}

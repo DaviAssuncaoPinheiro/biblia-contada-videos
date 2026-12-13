@@ -1,0 +1,205 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 15,
+ "slug": "15-deus-guarda-suas-lagrimas",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Chorar é falta de fé? NÃO (Deus guarda cada lágrima sua)",
+ "decupagem": "claude/roteiro-15-deus-guarda-suas-lagrimas.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.0,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Chorar é falta de fé? Não. Deus guarda cada lágrima sua. Tá escrito: Salmo cinquenta e seis, oito."
+  },
+  {
+   "id": "H2",
+   "texto": "Muita gente aprendeu que crente forte não chora. A Bíblia mostra o contrário.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H2b",
+   "texto": "Manda pra quem chorou escondido essa semana.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H3",
+   "texto": "E no final, um homem que ia morrer… e Deus mudou a sentença por causa das lágrimas dele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Davi. O futuro rei de Israel.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I1c",
+   "texto": "Sozinho e humilhado, ele escreveu um salmo. E pediu uma coisa:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1d",
+   "texto": "Põe as minhas lágrimas no teu odre. Não estão elas escritas no teu livro?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1e",
+   "texto": "Odre era a bolsa de couro onde se guardava o que tinha valor.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1f",
+   "texto": "Nenhuma lágrima do Davi caiu no chão à toa. Deus contou. Guardou. Anotou. As suas também.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Agar. Mandada embora de casa com o filho pequeno. Só com um pão e um odre de água.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "No deserto, a água do odre acabou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2c",
+   "texto": "Ela deixou o menino debaixo de um arbusto, sentou longe pra não ver ele morrer… e chorou alto.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2d",
+   "texto": "O odre dela tava vazio. O de Deus, não.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2e",
+   "texto": "Um anjo chamou do céu:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D1",
+   "texto": "Que você tem, Agar? Não tenha medo. Deus ouviu o menino.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "E Deus abriu os olhos dela. Tinha um poço de água ali. Tava lá o tempo todo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3a",
+   "texto": "Ezequias. Rei de Judá. Ficou doente.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I3b",
+   "texto": "O profeta Isaías entrou e disse: põe a sua casa em ordem. Você vai morrer.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "Ezequias virou o rosto pra parede. Orou. E chorou muito.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3d",
+   "texto": "Isaías saiu. E antes de atravessar o pátio, Deus mandou ele voltar:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D2",
+   "texto": "Ouvi a tua oração. Vi as tuas lágrimas. Eu vou te curar. E vou acrescentar quinze anos à tua vida.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3e",
+   "texto": "Elas chegaram em Deus antes do profeta sair da casa.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "O amigo dele, Lázaro, tinha morrido. Jesus sabia que ia ressuscitar ele em poucos minutos.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4c",
+   "texto": "Mesmo assim, viu Maria chorando… e chorou junto.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "É o versículo mais curto da Bíblia: Jesus chorou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4e",
+   "texto": "Se o Filho de Deus chorou sabendo do final feliz… a sua lágrima não é falta de fé. É amor. É dor. É gente.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "E sabe o que Deus vai fazer com todas essas lágrimas guardadas? Tá escrito: Apocalipse vinte e um, quatro.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "D3",
+   "texto": "Ele vai enxugar dos olhos deles toda lágrima. E não vai mais existir morte, nem luto, nem choro, nem dor.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F2",
+   "texto": "Não é um anjo que vai enxugar. É ele. Uma por uma. As mesmas que ele guardou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F4",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.5
+  }
+ ],
+ "cortes_3min30": "Para caber em 3:30: sem I1b, I4a, M1 (comentário 'eu já'), F3/F3b (envio no final; o envio fica só no gancho, H2b); I1e sem 'Ninguém guarda lixo num odre.'; I3e sem 'Vi as tuas lágrimas.'; silêncios ≥0,3 s −0,1 s (fora da pausa). Originais em audio/voz/orig/."
+}

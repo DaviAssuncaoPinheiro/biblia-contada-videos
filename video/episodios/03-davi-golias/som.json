@@ -1,0 +1,775 @@
+{
+ "musica": {
+  "global": [
+   "epic modern cinematic trailer score",
+   "hybrid orchestral",
+   "instrumental",
+   "taiko war drums",
+   "low brass",
+   "middle eastern duduk and oud colours",
+   "biblical epic",
+   "punchy modern trailer sound design",
+   "120 bpm",
+   "dramatic dynamics"
+  ],
+  "negativo": [
+   "lead vocals",
+   "lyrics",
+   "sung words",
+   "rap",
+   "spoken word",
+   "pop song",
+   "edm",
+   "dubstep",
+   "rock guitar",
+   "lo-fi",
+   "sleepy ambient church pad",
+   "cheesy"
+  ],
+  "secoes": [
+   {
+    "nome": "Hook - massive trailer hit on the first beat then tense pulse",
+    "estilo": [
+     "opens with a huge trailer boom hit on beat one",
+     "tense pulsing low strings ostinato",
+     "ticking hybrid percussion",
+     "sub bass pulses",
+     "dark suspense",
+     "driving 120 bpm"
+    ],
+    "ms": 12350
+   },
+   {
+    "nome": "Goliath theme",
+    "estilo": [
+     "menacing giant theme",
+     "huge taiko and war drums",
+     "growling low brass braams",
+     "heavy distorted orchestral percussion",
+     "dark and powerful",
+     "duduk wail"
+    ],
+    "ms": 10350
+   },
+   {
+    "nome": "The shepherd boy arrives",
+    "estilo": [
+     "lighter",
+     "curious and slightly playful",
+     "plucked oud and pizzicato strings",
+     "light frame drum",
+     "hopeful",
+     "drums drop out"
+    ],
+    "ms": 4750
+   },
+   {
+    "nome": "Indignation",
+    "estilo": [
+     "determined",
+     "building tension",
+     "low string ostinato",
+     "rising",
+     "frame drums return"
+    ],
+    "ms": 4150
+   },
+   {
+    "nome": "Humiliation one - stinger",
+    "estilo": [
+     "heavy brass stinger hit at the start",
+     "building determination",
+     "pulsing strings",
+     "toms",
+     "tension"
+    ],
+    "ms": 4900
+   },
+   {
+    "nome": "Humiliation two - stinger",
+    "estilo": [
+     "bigger brass stinger hit at the start",
+     "building determination",
+     "pulsing strings",
+     "toms",
+     "rising tension"
+    ],
+    "ms": 3650
+   },
+   {
+    "nome": "Lion and bear - courage",
+    "estilo": [
+     "heroic determination",
+     "driving taiko pulse",
+     "strings ostinato",
+     "duduk melody",
+     "growing power"
+    ],
+    "ms": 5200
+   },
+   {
+    "nome": "Sling and five stones",
+    "estilo": [
+     "focused",
+     "quiet resolve",
+     "oud motif",
+     "soft pulsing low strings",
+     "anticipation"
+    ],
+    "ms": 4700
+   },
+   {
+    "nome": "Humiliation three - the giant mocks",
+    "estilo": [
+     "biggest brass stinger hit at the start",
+     "then dark mocking menace",
+     "slow heavy war drums",
+     "low brass growls",
+     "sinister",
+     "ominous low choir hum"
+    ],
+    "ms": 9250
+   },
+   {
+    "nome": "The rise - build then stop",
+    "estilo": [
+     "drums drop out",
+     "huge rising string tremolo crescendo",
+     "reverse riser swell",
+     "brass swelling",
+     "tension building to the maximum",
+     "ends in one beat of total silence"
+    ],
+    "ms": 4450
+   },
+   {
+    "nome": "THE DROP - explodes on beat one",
+    "estilo": [
+     "massive explosive drop on the very first beat",
+     "full epic choir chanting wordless",
+     "giant taiko ensemble",
+     "huge low brass braams",
+     "sub bass impact",
+     "triumphant power",
+     "maximum intensity"
+    ],
+    "ms": 4800
+   },
+   {
+    "nome": "The run - war drums then hard stop",
+    "estilo": [
+     "frantic fast war drums",
+     "relentless driving taiko",
+     "fast string ostinato",
+     "urgent",
+     "intense chase",
+     "ends with an abrupt hard stop"
+    ],
+    "ms": 4750
+   },
+   {
+    "nome": "Slow motion - silence",
+    "estilo": [
+     "almost complete silence",
+     "no drums",
+     "only a very faint low sustained drone",
+     "slow heartbeat thump",
+     "suspended time",
+     "extremely quiet"
+    ],
+    "ms": 3000
+   },
+   {
+    "nome": "Impact aftermath",
+    "estilo": [
+     "starts with one gigantic sub boom impact",
+     "then deep low rumble",
+     "ringing aftermath",
+     "quiet awe",
+     "sparse"
+    ],
+    "ms": 3000
+   },
+   {
+    "nome": "Victory - emotional anthem begins",
+    "estilo": [
+     "triumphant but warm",
+     "emotional",
+     "soaring strings",
+     "noble horns",
+     "steady drums",
+     "duduk melody",
+     "heroic"
+    ],
+    "ms": 6150
+   },
+   {
+    "nome": "Anthem swell",
+    "estilo": [
+     "epic anthem swell",
+     "full choir",
+     "big drums",
+     "soaring brass and strings",
+     "victorious",
+     "climactic"
+    ],
+    "ms": 5750
+   },
+   {
+    "nome": "Outro - warm worship resolution",
+    "estilo": [
+     "warm worship pad",
+     "resolving",
+     "soft choir",
+     "gentle strings",
+     "peaceful major chord",
+     "fading ending"
+    ],
+    "ms": 7340
+   }
+  ],
+  "montagem": {
+   "nota": "musica.mp3 = take bruto do plano acima (T) remontado para cravar os pontos de sync: drop em 'Senhor' e boom em 'chão'",
+   "segmentos": [
+    {
+     "F": [
+      0,
+      62.0
+     ],
+     "T": [
+      0,
+      62.0
+     ]
+    },
+    {
+     "F": [
+      62.0,
+      71.75
+     ],
+     "T": [
+      64.25,
+      74.0
+     ],
+     "obs": "breakdown -> DROP T66.0 cai em F63.75"
+    },
+    {
+     "F": [
+      71.75,
+      73.3
+     ],
+     "T": [
+      70.0,
+      71.55
+     ],
+     "obs": "2 compassos a mais de corrida; corte seco em 73.30"
+    },
+    {
+     "F": [
+      73.3,
+      78.37
+     ],
+     "T": [
+      75.4,
+      77.2
+     ],
+     "obs": "cauda quieta esticada (atempo), -8 dB: câmera lenta"
+    },
+    {
+     "F": [
+      78.37,
+      94.07
+     ],
+     "T": [
+      77.3,
+      93.0
+     ],
+     "obs": "boom grave em 'chão' (78.4), hino entra em 'Venceu' (82.3)"
+    },
+    {
+     "F": [
+      94.07,
+      98.54
+     ],
+     "T": [
+      92.0,
+      96.47
+     ],
+     "obs": "1 s repetido para o acorde final segurar no CTA/fecho"
+    }
+   ]
+  }
+ },
+ "sfx": {
+  "boom_abre": {
+   "prompt": "massive cinematic trailer boom hit, huge sub bass impact, hard punchy attack, short metallic tail",
+   "s": 3,
+   "influencia": 0.6
+  },
+  "slam": {
+   "prompt": "heavy cinematic slam hit, giant iron stamp smashing onto stone, followed by a short dark low brass sting, trailer impact",
+   "s": 2.5,
+   "influencia": 0.6
+  },
+  "slam_grande": {
+   "prompt": "enormous cinematic slam hit, giant iron stamp smashing onto stone with a huge deep brass braam and sub boom, trailer impact, very powerful",
+   "s": 3,
+   "influencia": 0.6
+  },
+  "risada_multidao": {
+   "prompt": "crowd of ancient soldiers laughing and jeering mockingly, army camp",
+   "s": 3
+  },
+  "rugido": {
+   "prompt": "monstrous giant roar with a huge ground impact boom, deep, cinematic, terrifying",
+   "s": 3
+  },
+  "whoosh_hit": {
+   "prompt": "fast cinematic whoosh ending in a punchy hit, trailer title card swoosh impact",
+   "s": 1.5,
+   "influencia": 0.6
+  },
+  "whoosh_rev": {
+   "prompt": "reverse cinematic whoosh swell rising into a sharp hit",
+   "s": 1.5,
+   "influencia": 0.6
+  },
+  "pluck": {
+   "prompt": "light playful pizzicato pluck, short comedic cartoon accent",
+   "s": 1
+  },
+  "passos_leves": {
+   "prompt": "light quick footsteps of a boy walking on dry dirt and gravel, playful",
+   "s": 5,
+   "loop": true
+  },
+  "leao": {
+   "prompt": "fierce lion roar, close, cinematic with reverb",
+   "s": 2
+  },
+  "urso": {
+   "prompt": "big brown bear growl, aggressive, close, cinematic",
+   "s": 2
+  },
+  "armadura": {
+   "prompt": "heavy bronze armor dropped to the ground, metal plates clanking and rattling on stone",
+   "s": 2.5
+  },
+  "pedras_agua": {
+   "prompt": "smooth river stones clacking together, picked up from a shallow stream, water trickling",
+   "s": 3
+  },
+  "risada_gigante": {
+   "prompt": "deep booming evil laugh of a giant man, very low pitched, reverberant, mocking",
+   "s": 4
+  },
+  "sub_drop": {
+   "prompt": "huge cinematic trailer drop: massive taiko and sub bass boom impact with epic choir swell, earth shaking",
+   "s": 3,
+   "influencia": 0.6
+  },
+  "coral_brilho": {
+   "prompt": "epic angelic choir shimmer swell, wordless, bright, heavenly, cinematic",
+   "s": 4
+  },
+  "tambor_hit": {
+   "prompt": "single massive taiko war drum hit, deep, cinematic, big room",
+   "s": 2,
+   "influencia": 0.6,
+   "pad_s": 0.3
+  },
+  "pisada": {
+   "prompt": "giant heavy footstep stomp shaking the ground, deep thud with armor rattle",
+   "s": 2
+  },
+  "passos_corrida": {
+   "prompt": "fast running footsteps on dry dirt, sprinting, urgent breathing",
+   "s": 4,
+   "loop": true
+  },
+  "funda": {
+   "prompt": "leather sling whirling rapidly in circles overhead, continuous rhythmic whoosh whoosh whoosh, loud and close, building speed",
+   "s": 3,
+   "loop": true,
+   "influencia": 0.7
+  },
+  "pedra_lenta": {
+   "prompt": "slow motion whoosh of a stone flying through the air, deep stretched airy whoosh, cinematic",
+   "s": 2
+  },
+  "impacto_testa": {
+   "prompt": "brutal impact thwack of a stone hitting a skull, punchy cinematic hit with sub boom",
+   "s": 1.5,
+   "influencia": 0.6
+  },
+  "zumbido": {
+   "prompt": "high pitched tinnitus ear ringing after an explosion, fading",
+   "s": 3
+  },
+  "queda": {
+   "prompt": "massive heavy body in armor falling to the ground, enormous ground shake thud, dust and debris, cinematic",
+   "s": 3.5
+  },
+  "poeira": {
+   "prompt": "low rumble with dust settling and small debris falling, aftermath",
+   "s": 4
+  },
+  "exercito_vibra": {
+   "prompt": "huge ancient army cheering and shouting in victory, roaring crowd",
+   "s": 8,
+   "loop": true
+  },
+  "vento_vale": {
+   "prompt": "dry desert valley wind blowing, gusts, open landscape",
+   "s": 12,
+   "loop": true
+  },
+  "exercito_murmurio": {
+   "prompt": "distant large army camp murmur, soldiers, armor clinking, faint",
+   "s": 12,
+   "loop": true
+  },
+  "coracao": {
+   "prompt": "slow heavy heartbeat thumping, cinematic slow motion, close",
+   "s": 6,
+   "loop": true,
+   "pad_s": 0.3
+  },
+  "luz": {
+   "prompt": "warm heavenly shimmer, bright magical swell of light, airy angelic pad",
+   "s": 3.5
+  }
+ },
+ "mix": {
+  "musica_fala_db": -18,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.2,
+  "camas": [
+   {
+    "sfx": "vento_vale",
+    "de": 0,
+    "ate": 73.3,
+    "pico": -26
+   },
+   {
+    "sfx": "exercito_murmurio",
+    "de": 14.8,
+    "ate": 52.4,
+    "pico": -27
+   },
+   {
+    "sfx": "boom_abre",
+    "de": 0.0,
+    "ate": 0.36,
+    "pico": -12
+   },
+   {
+    "sfx": "boom_abre",
+    "de": 0.0,
+    "ate": 1.74,
+    "pico": -15
+   },
+   {
+    "sfx": "risada_multidao",
+    "de": 4.8,
+    "ate": 6.75,
+    "pico": -21
+   },
+   {
+    "sfx": "passos_leves",
+    "de": 22.78,
+    "ate": 26.9,
+    "pico": -26
+   },
+   {
+    "sfx": "leao",
+    "de": 41.2,
+    "ate": 42.3,
+    "pico": -18
+   },
+   {
+    "sfx": "urso",
+    "de": 41.4,
+    "ate": 42.85,
+    "pico": -18
+   },
+   {
+    "sfx": "pedras_agua",
+    "de": 47.85,
+    "ate": 49.65,
+    "pico": -19
+   },
+   {
+    "sfx": "risada_gigante",
+    "de": 52.45,
+    "ate": 55.55,
+    "pico": -21
+   },
+   {
+    "sfx": "sub_drop",
+    "de": 63.45,
+    "ate": 66.4,
+    "pico": -11
+   },
+   {
+    "sfx": "tambor_hit",
+    "de": 63.45,
+    "ate": 64.8,
+    "pico": -12
+   },
+   {
+    "sfx": "tambor_hit",
+    "de": 63.95,
+    "ate": 65.3,
+    "pico": -14
+   },
+   {
+    "sfx": "poeira",
+    "de": 63.8,
+    "ate": 68.4,
+    "pico": -14
+   },
+   {
+    "sfx": "coral_brilho",
+    "de": 63.45,
+    "ate": 67.6,
+    "pico": -19
+   },
+   {
+    "sfx": "passos_corrida",
+    "de": 70.8,
+    "ate": 73.3,
+    "pico": -15
+   },
+   {
+    "sfx": "funda",
+    "de": 71.9,
+    "ate": 73.32,
+    "pico": -15
+   },
+   {
+    "sfx": "coracao",
+    "de": 73.36,
+    "ate": 74.2,
+    "pico": -16
+   },
+   {
+    "sfx": "coracao",
+    "de": 74.45,
+    "ate": 75.74,
+    "pico": -16
+   },
+   {
+    "sfx": "pedra_lenta",
+    "de": 74.45,
+    "ate": 75.74,
+    "pico": -19
+   },
+   {
+    "sfx": "zumbido",
+    "de": 75.8,
+    "ate": 78.3,
+    "pico": -20
+   },
+   {
+    "sfx": "poeira",
+    "de": 78.35,
+    "ate": 81.9,
+    "pico": -15
+   },
+   {
+    "sfx": "exercito_vibra",
+    "de": 78.8,
+    "ate": 85.0,
+    "pico": -16
+   },
+   {
+    "sfx": "vento_vale",
+    "de": 76.3,
+    "ate": 95.9,
+    "pico": -28
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "slam",
+    "t": 1.79,
+    "pico": -13,
+    "alinha": false
+   },
+   {
+    "sfx": "slam",
+    "t": 4.49,
+    "pico": -12,
+    "alinha": false
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 9.4,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "rugido",
+    "t": 12.2,
+    "pico": -10,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 14.58,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 16.45,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 19.22,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "pluck",
+    "t": 22.55,
+    "pico": -15,
+    "alinha": true
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 27.2,
+    "pico": -14,
+    "alinha": true
+   },
+   {
+    "sfx": "slam",
+    "t": 32.71,
+    "pico": -12,
+    "alinha": false
+   },
+   {
+    "sfx": "slam",
+    "t": 35.86,
+    "pico": -10,
+    "alinha": false
+   },
+   {
+    "sfx": "boom_abre",
+    "t": 35.86,
+    "pico": -14,
+    "alinha": false
+   },
+   {
+    "sfx": "armadura",
+    "t": 46.42,
+    "pico": -10,
+    "alinha": true
+   },
+   {
+    "sfx": "pedras_agua",
+    "t": 49.75,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "slam",
+    "t": 51.76,
+    "pico": -8,
+    "alinha": false
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 51.76,
+    "pico": -8,
+    "alinha": false
+   },
+   {
+    "sfx": "boom_abre",
+    "t": 51.76,
+    "pico": -10,
+    "alinha": false
+   },
+   {
+    "sfx": "pisada",
+    "t": 55.73,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 59.2,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "pisada",
+    "t": 69.95,
+    "pico": -11,
+    "alinha": true
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 71.0,
+    "pico": -11,
+    "alinha": true
+   },
+   {
+    "sfx": "pedra_lenta",
+    "t": 73.22,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "impacto_testa",
+    "t": 75.84,
+    "pico": -6,
+    "alinha": true
+   },
+   {
+    "sfx": "boom_abre",
+    "t": 75.86,
+    "pico": -6,
+    "alinha": true
+   },
+   {
+    "sfx": "queda",
+    "t": 78.42,
+    "pico": -7,
+    "alinha": true
+   },
+   {
+    "sfx": "boom_abre",
+    "t": 78.45,
+    "pico": -10,
+    "alinha": true
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 85.22,
+    "pico": -13,
+    "alinha": true
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 90.95,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 93.6,
+    "pico": -12,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 96.1,
+    "pico": -14,
+    "alinha": true
+   }
+  ]
+ }
+}

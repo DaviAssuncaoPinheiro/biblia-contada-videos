@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1d1a3a"/>
+    <stop offset="0.35" stop-color="#7a2f4f"/>
+    <stop offset="0.6" stop-color="#e2683c"/>
+    <stop offset="0.78" stop-color="#ffb35c"/>
+  </linearGradient>
+  <radialGradient id="sol" cx="960" cy="690" r="700" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fff6d8"/>
+    <stop offset="0.08" stop-color="#ffe29a"/>
+    <stop offset="0.25" stop-color="#ffb35c" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#e2683c" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="raio" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#fff1c2" stop-opacity="0.35"/><stop offset="1" stop-color="#fff1c2" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="b4"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="b20"><feGaussianBlur stdDeviation="20"/></filter>
+  <radialGradient id="vin" cx="0.5" cy="0.55" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0a0614" stop-opacity="0.6"/></radialGradient>
+  <filter id="grao"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1920" height="1080" fill="url(#ceu)"/>
+<rect width="1920" height="1080" fill="url(#sol)"/>
+<circle cx="960" cy="690" r="150" fill="#fff3cf"/>
+<circle cx="960" cy="690" r="230" fill="#ffe7a8" opacity="0.25" filter="url(#b20)"/>
+<!-- raios -->
+<g filter="url(#b4)">
+  <polygon points="960,690 600,0 700,0" fill="url(#raio)"/>
+  <polygon points="960,690 880,0 960,0" fill="url(#raio)"/>
+  <polygon points="960,690 1180,0 1290,0" fill="url(#raio)"/>
+  <polygon points="960,690 1500,0 1640,0" fill="url(#raio)" opacity="0.7"/>
+  <polygon points="960,690 300,0 380,0" fill="url(#raio)" opacity="0.7"/>
+</g>
+<!-- nuvens finas -->
+<g fill="#ffcf8a" opacity="0.55">
+  <rect x="180" y="430" width="520" height="10" rx="5"/><rect x="260" y="455" width="360" height="7" rx="4"/>
+  <rect x="1250" y="400" width="560" height="12" rx="6"/><rect x="1380" y="428" width="340" height="7" rx="4"/>
+  <rect x="640" y="560" width="220" height="6" rx="3" opacity="0.7"/><rect x="1080" y="575" width="260" height="6" rx="3" opacity="0.7"/>
+</g>
+<!-- aves -->
+<g stroke="#3a1a2a" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7">
+  <path d="M1300 300 q12 -10 24 0 q12 -10 24 0"/><path d="M1370 270 q9 -8 18 0 q9 -8 18 0"/><path d="M1250 340 q8 -7 16 0 q8 -7 16 0"/>
+</g>
+<!-- camadas de montanhas -->
+<path d="M0 760 L120 700 L260 735 L420 660 L560 720 L700 690 L820 730 L960 700 L1100 735 L1240 680 L1400 725 L1560 670 L1720 720 L1920 690 L1920 1080 L0 1080 Z" fill="#b8506a" opacity="0.75"/>
+<path d="M0 820 C200 770 380 800 560 780 C760 760 900 800 1100 790 C1320 778 1500 800 1700 780 C1800 772 1880 780 1920 776 L1920 1080 L0 1080 Z" fill="#7d2f55"/>
+<!-- exércitos nas encostas -->
+<g fill="#4a1c3c">
+  <g id="s"><circle r="5" cy="-24"/><rect x="-5" y="-19" width="10" height="19" rx="3"/><rect x="5" y="-46" width="2" height="44"/></g>
+</g>
+<g fill="#4a1c3c">
+  <use href="#s" x="140" y="795"/><use href="#s" x="160" y="793"/><use href="#s" x="182" y="794"/><use href="#s" x="205" y="792"/><use href="#s" x="228" y="793"/><use href="#s" x="250" y="791"/><use href="#s" x="300" y="790"/><use href="#s" x="322" y="789"/>
+  <use href="#s" x="1600" y="785"/><use href="#s" x="1622" y="784"/><use href="#s" x="1645" y="785"/><use href="#s" x="1668" y="783"/><use href="#s" x="1700" y="782"/><use href="#s" x="1724" y="781"/><use href="#s" x="1760" y="781"/><use href="#s" x="1790" y="780"/>
+</g>
+<!-- chão do vale -->
+<path d="M0 900 C300 860 700 870 960 880 C1250 890 1600 860 1920 880 L1920 1080 L0 1080 Z" fill="#2a1024"/>
+<!-- reflexo/ brilho no chão -->
+<ellipse cx="960" cy="890" rx="520" ry="16" fill="#ffb35c" opacity="0.35" filter="url(#b4)"/>
+
+<!-- GOLIAS (silhueta, direita) -->
+<g transform="translate(1290 900)" fill="#1a0818">
+  <!-- pernas com caneleiras -->
+  <path d="M-38 0 l6 -150 l26 0 l2 150 z"/><path d="M8 0 l2 -150 l26 0 l10 150 z"/>
+  <path d="M-48 0 q10 -10 40 -6 l0 6 z"/><path d="M10 0 q30 -8 46 0 z"/>
+  <!-- saiote -->
+  <path d="M-58 -140 l116 0 l-8 -46 l-100 0 z"/>
+  <!-- tronco couraça -->
+  <path d="M-62 -186 q-6 -120 20 -160 l84 0 q26 40 20 160 z"/>
+  <!-- ombros -->
+  <ellipse cx="-58" cy="-332" rx="34" ry="24"/><ellipse cx="58" cy="-332" rx="34" ry="24"/>
+  <!-- cabeça + elmo + crista -->
+  <rect x="-14" y="-370" width="28" height="26"/>
+  <path d="M-34 -372 q0 -60 34 -64 q34 4 34 64 z"/>
+  <path d="M-30 -420 q30 -60 70 -40 q-34 6 -54 50 z"/>
+  <!-- braço esquerdo com escudo -->
+  <path d="M-84 -330 l-26 120 l22 6 l30 -118 z"/>
+  <ellipse cx="-120" cy="-210" rx="46" ry="70"/>
+  <!-- braço direito com lança -->
+  <path d="M84 -330 l30 110 l-22 8 l-30 -108 z"/>
+  <rect x="108" y="-520" width="10" height="520" transform="rotate(4 113 -260)"/>
+  <path d="M122 -560 l-14 50 l26 0 z" transform="rotate(4 113 -260)"/>
+</g>
+
+<!-- DAVI (silhueta, esquerda, girando a funda) -->
+<g transform="translate(640 900)" fill="#1a0818">
+  <!-- pernas em base de arremesso -->
+  <path d="M-10 0 l18 -88 l18 0 l-14 88 z"/>
+  <path d="M30 -88 l18 0 l40 84 l-18 6 z"/>
+  <path d="M-22 0 q14 -8 34 -4 l0 4 z"/><path d="M70 2 q16 -10 34 -2 z"/>
+  <!-- túnica -->
+  <path d="M-4 -86 l70 0 l-10 -96 q-24 -10 -46 0 z"/>
+  <!-- cabeça com cachos -->
+  <circle cx="34" cy="-206" r="22"/>
+  <circle cx="18" cy="-222" r="12"/><circle cx="34" cy="-232" r="12"/><circle cx="50" cy="-224" r="11"/><circle cx="14" cy="-208" r="10"/>
+  <!-- braço esquerdo apontando -->
+  <path d="M60 -170 l70 -14 l2 12 l-70 18 z"/>
+  <!-- braço direito erguido -->
+  <path d="M14 -176 l-30 -70 l12 -6 l32 70 z"/>
+  <!-- bolsa -->
+  <ellipse cx="0" cy="-100" rx="14" ry="18"/>
+</g>
+<!-- funda girando (trilha de luz) -->
+<g transform="translate(626 -150)">
+  <path d="M0 0 m-70 0 a70 26 -20 1 0 140 0 a70 26 -20 1 0 -140 0" fill="none" stroke="#fff1c2" stroke-width="3" opacity="0.65" transform="translate(-14 830)"/>
+  <path d="M-18 830 L -2 846" stroke="#1a0818" stroke-width="3"/>
+  <circle cx="-84" cy="836" r="7" fill="#1a0818"/>
+</g>
+<!-- poeira e partículas -->
+<g fill="#ffd590">
+  <circle cx="400" cy="700" r="2" opacity="0.7"/><circle cx="520" cy="640" r="1.6" opacity="0.6"/><circle cx="820" cy="610" r="2.2" opacity="0.6"/><circle cx="1120" cy="650" r="1.8" opacity="0.7"/><circle cx="1460" cy="620" r="2" opacity="0.6"/><circle cx="1700" cy="700" r="1.5" opacity="0.6"/><circle cx="240" cy="620" r="1.5" opacity="0.5"/>
+</g>
+<!-- capim no primeiro plano -->
+<g fill="#12040f">
+  <path d="M0 1080 L0 990 q30 -50 50 -10 q14 -80 40 -20 q20 -60 36 0 q24 -40 40 10 q30 -30 50 20 L260 1080 Z"/>
+  <path d="M1700 1080 q20 -70 40 -20 q16 -90 40 -10 q22 -60 40 0 q20 -40 40 10 q24 -30 60 0 L1920 1080 Z"/>
+</g>
+<rect width="1920" height="1080" fill="url(#vin)"/>
+<rect width="1920" height="1080" filter="url(#grao)" fill="#fff"/>
+</svg>

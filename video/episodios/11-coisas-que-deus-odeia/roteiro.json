@@ -1,0 +1,257 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 11,
+ "slug": "11-coisas-que-deus-odeia",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "7 coisas que Deus ODEIA (a 7ª acontece no grupo da sua família)",
+ "decupagem": "claude/roteiro-11-coisas-que-deus-odeia.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus odeia alguma coisa? Odeia. E tá escrito: Provérbios seis, dezesseis."
+  },
+  {
+   "id": "H2",
+   "texto": "Você aprendeu que Deus é só amor e aceita tudo. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia lista sete coisas que Deus odeia. E pelo menos uma delas você fez essa semana.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "Mas a sétima é diferente. O texto separa ela das outras. E ela acontece… no grupo da sua família.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: olhos altivos. O olhar de quem se acha acima dos outros.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "O rei Nabucodonosor subiu no terraço do palácio e disse: olha essa grande Babilônia que eu construí com o meu poder.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "A palavra ainda tava na boca dele. E ele foi tirado do meio dos homens e passou a comer capim como boi.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1d",
+   "texto": "Tiago quatro, seis: Deus resiste aos orgulhosos, mas dá graça aos humildes.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, contada e explicada. Livro por livro, com mapa, árvore da família e leituras pra quando você tá ansioso, triste ou com medo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda é a que mais gente precisa ouvir.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: língua mentirosa.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Não é só a mentira grande. É a do dia a dia. Tô chegando. Já paguei. Não fui eu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "Ananias vendeu um terreno, guardou parte do dinheiro e disse que tinha entregado tudo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2d",
+   "texto": "Pedro olhou pra ele e disse: você não mentiu pra homens. Mentiu pra Deus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: mãos que derramam sangue inocente.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "Caim matou o próprio irmão. E Deus disse: a voz do sangue do teu irmão clama a mim desde a terra.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "E João escreveu: quem odeia o seu irmão é assassino. Primeira João três, quinze.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4a",
+   "texto": "Quatro: o coração que planeja o mal.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I4b",
+   "texto": "Hamã odiava Mardoqueu. E mandou levantar uma forca altíssima pra pendurar ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4c",
+   "texto": "No fim, quem foi pendurado nela foi o próprio Hamã. Ester sete, dez.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4d",
+   "texto": "Quem cava a cova pros outros, cai nela. Provérbios vinte e seis.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "M1",
+   "texto": "Qual dessas você já viu de perto? Comenta o número aqui embaixo. E fica, que a sétima tá chegando.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I5a",
+   "texto": "Cinco: pés que correm para o mal.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I5b",
+   "texto": "Não é tropeçar sem querer. É saber onde tá o erro e ir correndo atrás dele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I5c",
+   "texto": "José fez o contrário. A mulher do patrão agarrou ele pela roupa. Ele largou a roupa na mão dela e fugiu.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I6a",
+   "texto": "Seis: a testemunha falsa que espalha mentira.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I6b",
+   "texto": "Foi assim que condenaram Jesus. Os líderes procuravam testemunhas falsas contra ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I6c",
+   "texto": "E a lei já mandava: não espalhe notícia falsa. Êxodo vinte e três, um.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I6d",
+   "texto": "Repassar o que você não confirmou também conta.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I7a",
+   "texto": "E a sétima. Olha como o texto fala: seis coisas o Senhor odeia… e a sétima, a alma dele abomina.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I7b",
+   "texto": "O que semeia briga entre irmãos.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I7c",
+   "texto": "É quem leva e traz. Conta pra um o que o outro falou. Joga um contra o outro… e depois fica só assistindo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I7d",
+   "texto": "Provérbios dezesseis: o difamador separa os maiores amigos.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I7e",
+   "texto": "E Provérbios vinte e seis: sem lenha, o fogo apaga. Sem fofoqueiro, a briga acaba.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I7f",
+   "texto": "E Jesus disse o contrário:",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "J1",
+   "texto": "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I7g",
+   "texto": "Seja você quem apaga o fogo. Não quem leva a lenha.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "Agora presta atenção. Deus odeia essas sete coisas. Mas ele não odeia você.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Romanos cinco, oito: Deus prova o seu amor por nós, porque Cristo morreu por nós quando a gente ainda era pecador.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F3",
+   "texto": "Ele odeia o pecado porque o pecado destrói quem ele ama.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F4",
+   "texto": "Manda esse vídeo pra quem precisa ouvir a sétima. Você sabe quem é.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F5",
+   "texto": "E se você comentou eu quero, olha o seu direct. Segue o Bíblia Contada.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
