@@ -1,0 +1,84 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-04",
+ "slug": "curto-04-salmo-91",
+ "formato": "vertical 1080x1920, 30 fps, ~90 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Satanás citou o Salmo 91",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.15
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Satanás sabe o Salmo noventa e um. E usou esse salmo contra Jesus. Só que ele cortou um pedaço. E esse pedaço muda tudo."
+  },
+  {
+   "id": "N1",
+   "texto": "Depois do deserto, ele leva Jesus pra Jerusalém, no ponto mais alto do templo.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "N2",
+   "texto": "E diz: se você é o Filho de Deus, pula. Porque está escrito: Deus vai mandar os anjos te segurarem, pra você não bater o pé numa pedra.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "N3",
+   "texto": "Parece o Salmo noventa e um. Mas abre o salmo. O versículo onze diz: os anjos vão te guardar em todos os teus caminhos.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "N4",
+   "texto": "E foi exatamente essa parte que ele tirou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "C1",
+   "texto": "Comenta EU QUERO que eu te mando o estudo de Gênesis: história, explicação e quiz. De graça.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "N5",
+   "texto": "Por que tirar logo isso? Porque o salmo tem condição. Ele começa assim: aquele que habita no esconderijo do Altíssimo descansa à sombra do Onipotente.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "N6",
+   "texto": "Habitar não é visitar Deus quando aperta. É morar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "N7",
+   "texto": "E Jesus nem discutiu. Respondeu com outro versículo: não ponha o Senhor, seu Deus, à prova.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "N8",
+   "texto": "Pular do templo pra obrigar Deus a te segurar não é fé. É teste.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Então guarda o pedaço que ele cortou: em todos os teus caminhos. A promessa vale no caminho. Não no salto que você escolheu dar.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F2",
+   "texto": "O diabo também sabe versículo. Ele só não lê inteiro.",
+   "silencio_antes": 0.45
+  }
+ ]
+}
