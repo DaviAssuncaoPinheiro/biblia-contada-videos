@@ -4,7 +4,7 @@
 // Coordenadas: quadro vertical 1080x1920. Na Bíblia (N3/N4) a página direita é a PaginaSalmo em escala SB, centro em pgG(0,0).
 import { React, Easing, FONTE, Etiqueta, Quadro, Brilhos, Ov, ir, pk, q, tremor, balanco, amassa, M, T, TF, w, VERM, TINTA, L, OURO } from "./comum";
 import type { Plano, Cam } from "./comum";
-import { PaginaSalmo, Tira, TIRA, PAG, grifoX, marcaNaFala, pontoCorte } from "./pagina";
+import { PaginaSalmo, Tira, TIRA, grifoX, marcaNaFala, pontoCorte } from "./pagina";
 import { Garra } from "./elenco";
 import { Nuvem2 } from "../../estilo/v2/cenario2";
 import { congela, arco } from "../../estilo/dinamica";
@@ -493,7 +493,7 @@ const N5a: Plano = {
     const td = M.dono - 0.08;
     const cai = ir(a, td, td + 0.32, 0, 1, Easing.out(Easing.back(1.7)));
     const ang = a < td ? 0 : 6 - 26 * Math.exp(-2.4 * (a - td)) * Math.cos((a - td) * 7.5);
-    const furoL: [number, number] = [190, TIRA.h / 2 - 4]; // ponto da tira onde amarra o barbante
+    const furoL: [number, number] = [120, TIRA.h / 2 - 4]; // ponto da tira onde amarra o barbante
     const fio = 120;
     return (
       <g>
@@ -725,4 +725,3 @@ const F1b: Plano = {
 };
 
 export const PLANOS_PAGINA: Plano[] = [N3, N4, N5a, N5b, N5c, F1b];
-void PAG;

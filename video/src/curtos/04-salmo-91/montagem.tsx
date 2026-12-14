@@ -29,10 +29,10 @@ const TRECHOS: Trecho[] = (() => {
   return out.map((x, i) => ({ ...x, ate: Math.min(out[i + 1]?.de ?? Infinity, x.ate + 0.5) }));
 })();
 /** sem legenda corrida no CTA (o cartão já fala) */
-const SEM_LEGENDA = (a: number) => a >= T.C1 - 0.1 && a < T.N5 - 0.2;
+const SEM_LEGENDA = (a: number) => a >= T.C1 - 0.16 && a < T.N5 - 0.2;
 const LegendaCorrida: React.FC<{ a: number }> = ({ a }) => {
   if (SEM_LEGENDA(a)) return null;
-  const x = TRECHOS.find((t) => a >= t.de - 0.05 && a < t.ate);
+  const x = TRECHOS.find((t) => t.bloco !== "C1" && a >= t.de - 0.05 && a < t.ate);
   if (!x) return null;
   const txt = x.txt.replace(/[.,:;]$/g, "").toUpperCase();
   const tam = Math.min(78, 1500 / Math.max(10, txt.length));
