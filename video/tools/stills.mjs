@@ -9,7 +9,7 @@ const browserExecutable = fs.readdirSync("/opt/pw-browsers").filter((d) => d.sta
   return `/opt/pw-browsers/${d}/${sub}/chrome-headless-shell`;
 })[0];
 const chromiumOptions = { gl: process.env.GL || "swangle" };
-const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), publicDir: path.resolve("public") });
+const serveUrl = await bundle({ entryPoint: path.resolve(process.env.ENTRY || "src/index.ts"), publicDir: path.resolve("public") });
 const composition = await selectComposition({ serveUrl, id: comp, browserExecutable, chromiumOptions });
 const onBrowserLog = (l) => { if (l.type === "error" || l.type === "warning") console.log(`[${l.type}]`, l.text.slice(0, 400)); };
 fs.mkdirSync(path.dirname(prefix), { recursive: true });
