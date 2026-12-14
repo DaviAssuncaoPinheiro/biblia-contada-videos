@@ -9,3 +9,5 @@ video/entrega/*.mp4
 
 # Stories prontos (arquivos de entrega; refazer com tools/render.mjs + tools/story_mix.py)
 video/entrega/stories/*.mp4
+video/public/stories/**/*.mp4
+video/public/curtos/**/*.mp4
