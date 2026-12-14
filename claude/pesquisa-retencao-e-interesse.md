@@ -75,12 +75,11 @@ Pelas regras acima, uma história bíblica funciona quando reúne **as 4 coisas*
 4. **Uma ponte comprovável no próprio texto que liga a história a quem assiste** (regra 9), sem forçar.
 
 **Exemplos que passam nos 4 critérios:**
-- **Oseias:** Deus manda casar com uma mulher infiel, os filhos recebem nomes de sentença, o profeta compra a esposa de volta, e Pedro aplica o nome do filho a quem não é judeu.
 - **Raabe:** prostituta de Jericó, o cordão vermelho na janela, e ela entra na genealogia de Jesus (Mt 1:5).
 - **Mefibosete:** neto do inimigo, aleijado, chamado à mesa do rei (2 Sm 9). A virada: "comerá sempre à minha mesa".
 - **Jonas:** o profeta que fugiu, o "grande peixe" (não "baleia", Jn 1:17), e o fim em que Deus pergunta "e não hei de ter compaixão?" (Jn 4:11), que fica sem resposta.
 
-O roteiro escolhido está em `roteiro-curto-04-o-nome-do-filho.md`.
+O roteiro escolhido está em `roteiro-curto-04-a-mesa-do-rei.md`.
 
 ---
 
