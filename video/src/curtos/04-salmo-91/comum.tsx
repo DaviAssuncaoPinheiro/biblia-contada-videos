@@ -61,19 +61,19 @@ export const M = {
   porque1: w("N5", "Por"), tirar: w("N5", "tirar"), isso: w("N5", "isso?"), promessa: w("N5", "promessa"), dono: w("N5", "dono."), comeca: w("N5", "começa"),
   quem: w("N5", "quem"), aquele: w("N5", "aquele"), habita: w("N5", "habita"), esconderijo: w("N5", "esconderijo"), altissimo: w("N5", "Altíssimo."),
   // N6 58.56–65.73
-  habitar: w("N6", "Habitar"), visitar: w("N6", "visitar"), aperta: w("N6", "aperta."), eMorar: w("N6", "É"), morar: w("N6", "morar."), entao: w("N6", "Então"), pensa: w("N6", "pensa:"),
+  habitar: w("N6", "Habitar"), visitar: w("N6", "visitar"), aperta: w("N6", "aperta."), eMorar: w("N6", "É", 2), morar: w("N6", "morar."), entao: w("N6", "Então"), pensa: w("N6", "pensa:"),
   voceN6: w("N6", "você"), mora: w("N6", "mora,"), ou: w("N6", "ou"), visita: w("N6", "visita?"),
   // N7 66.06–73.16
   jesusN7: w("N7", "Jesus"), discutiu: w("N7", "discutiu."), respondeu: w("N7", "Respondeu"), outro: w("N7", "outro"), naoPonha: w("N7", "não"), senhor: w("N7", "Senhor,"), prova: w("N7", "prova."),
   // N8 73.34–81.76
   sabe: w("N8", "Sabe"), escolhe: w("N8", "escolhe"), errado: w("N8", "errado"), cobra: w("N8", "cobra"), segurar: w("N8", "segurar?"), foiN8: w("N8", "Foi"), diaboN8: w("N8", "diabo"),
-  propos: w("N8", "propôs."), issoN8: w("N8", "Isso"), naoFe: w("N8", "não"), fe: w("N8", "fé."), eTeste: w("N8", "É"), teste: w("N8", "teste."),
+  propos: w("N8", "propôs."), issoN8: w("N8", "Isso", 2), naoFe: w("N8", "não"), fe: w("N8", "fé."), eTeste: w("N8", "É", 3), teste: w("N8", "teste."),
   // F1 82.14–89.30
   masF: w("F1", "Mas"), caminhoF: w("F1", "caminho"), deuF: w("F1", "deu,"), promessaF: w("F1", "promessa"), sua: w("F1", "sua"), inteiraF: w("F1", "inteira:"),
   emF: w("F1", "em"), todosF: w("F1", "todos"), caminhosF: w("F1", "caminhos,"), eleF: w("F1", "Ele"), guarda: w("F1", "guarda."),
   // F2 89.76–96.09
   diaboF: w("F2", "diabo"), tambem: w("F2", "também"), versiculoF: w("F2", "versículo."), eleSo: w("F2", "Ele"), naoLe: w("F2", "lê"), inteiroF: w("F2", "inteiro."),
-  agora: w("F2", "Agora"), voceF: w("F2", "você"), sabeF: w("F2", "sabe"), pedacoF: w("F2", "pedaço"), cortou: w("F2", "cortou."),
+  agora: w("F2", "Agora"), voceF: w("F2", "você"), sabeF: w("F2", "sabe", 2), pedacoF: w("F2", "pedaço"), cortou: w("F2", "cortou."),
 };
 
 // ------------------------------------------------------------------ planos (mesmo contrato do curto 03)
