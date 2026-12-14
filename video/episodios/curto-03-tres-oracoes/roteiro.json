@@ -1,0 +1,104 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-03",
+ "slug": "curto-03-tres-oracoes",
+ "formato": "vertical 1080x1920, 30 fps, 80-88 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "3 orações que Deus sempre ouve",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.15
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tem oração que Deus não ouve. Mas tem três que Ele sempre ouve. E a última é a que você fez hoje, sem perceber."
+  },
+  {
+   "id": "P1a",
+   "texto": "Primeira: a oração de mãe pelo filho.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1b",
+   "texto": "Ana orou chorando no templo, sem sair som da boca, e Deus ouviu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1c",
+   "texto": "Tem mãe que ora pelo filho há anos, no banho, no ônibus, de madrugada.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1d",
+   "texto": "Deus não tá surdo. Ele tá preparando. Mas a última é diferente de todas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C1",
+   "texto": "Comenta EU QUERO que eu te mando Gênesis explicado, de graça. E olha a segunda, que quase ninguém tem coragem de fazer.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P2a",
+   "texto": "Segunda: a oração por quem te machucou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P2b",
+   "texto": "Jó orou pelos amigos que acusaram ele, e foi depois dessa oração que Deus restaurou tudo na vida dele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P2c",
+   "texto": "Quando você ora por quem te feriu, você solta a corrente que prendia você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P2d",
+   "texto": "E agora a última, a que você fez hoje sem perceber.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "S1",
+   "texto": "Manda pra aquela pessoa da sua casa que ora por você em silêncio. Sem explicar nada. Só manda.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3a",
+   "texto": "Terceira: a oração de quem não tem mais palavras. Só chora.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3b",
+   "texto": "Romanos oito diz que quando você não sabe orar, o próprio Espírito intercede com gemidos que não dá pra explicar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P3c",
+   "texto": "Seu choro já é oração. E Deus ouve choro.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Deus não ouve oração bonita. Ouve coração sincero.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "F2",
+   "texto": "Comenta EU QUERO que eu te mando Gênesis explicado, de graça.",
+   "silencio_antes": 0.35
+  }
+ ]
+}
