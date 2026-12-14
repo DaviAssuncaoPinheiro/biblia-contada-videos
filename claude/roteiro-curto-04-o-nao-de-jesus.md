@@ -1,64 +1,84 @@
-# Curto 04 — "O único pedido que Jesus negou"
+# Curto 04 — "O não que Jesus deu" (Marcos 5)
 
-O formato é diferente dos dois anteriores. "Tem oração que Deus não ouve" era uma lista de acusações, e "3 orações que Deus sempre ouve" era uma lista de consolo. Este não é lista: é **uma história só (Marcos 5), contada como suspense**, com três pedidos feitos a Jesus no mesmo capítulo. Ele diz sim, sim e **não**, e o não é a virada.
+## 1. Vídeo assim viraliza? (pesquisa)
 
-Do viral fica só o que é mecânica, sem repetir o tema:
-- **Abertura com choque:** um paradoxo no lugar do "Não." seco.
-- **Item doméstico:** aqui ele é o clímax.
-- **Prova:** o versículo aparece na tela.
-- **Dois gatilhos de comentário.**
+**Resposta curta:** a versão anterior, do jeito que estava, provavelmente não viraliza. Com os ajustes da seção 2, ela vira um teste com chance real. Mesmo assim, a chance é menor que a de uma lista no molde do ep10, que é o formato já provado no perfil.
 
-**Formato:** vertical 9:16, ~2:00 (≈300 palavras na voz Victor Power, tempo 1,15).
+### O que pesa contra (dado do seu próprio perfil)
 
-## Narração
+| Tipo de vídeo no seu perfil | Média de views |
+|---|---|
+| Regra/ameaça que vale **pra você** (céu, Deus não pode, oração não ouvida…) | **~1,24 mi** |
+| **História de outra pessoa** / consolo (Daniel 21 dias, criminoso na cruz, 4 silêncios…) | **~70 mil** |
+
+Fonte: `analise-queda-views-2026-12-13.md` e `raiox-vencedores.md`, regra 6: "cada item é uma regra aplicada a VOCÊ, não uma história de outra pessoa".
+
+A versão anterior era 90% a história do homem de Gerasa. Ou seja, caía exatamente no grupo dos 70 mil.
+
+### O que pesa a favor
+
+- **Espanto puxa envio.** Berger & Milkman (2012), estudando ~7 mil artigos do NYT, acharam que conteúdo que gera **espanto/admiração** é o mais compartilhado. Um artigo 2 desvios acima da média em espanto quase dobra a chance de ir pra lista dos mais enviados. O efeito vale mesmo controlando surpresa e utilidade. "Jesus disse sim pros demônios e não pro fiel" é um paradoxo que gera espanto.
+- **Suspense segura tempo assistido.** O Instagram pesa watch time em segundos. Três pedidos com o "não" guardado pro fim prendem até a virada.
+- **Histórias bíblicas viralizam quando a moldura é nova.** O @gen.z.bible.stories fez ~4 mi de views num único vídeo e passou de 200 mil seguidores recontando passagens com linguagem nova. A série de Bíblia em IA teve vídeos de 1,3 mi e criadores com ~20 mi somados. O que viraliza é a moldura (o jeito de contar), não a história crua.
+
+### O que não existe
+
+Não achei estudo sério comparando "história" x "lista" em Reels ou TikTok. Os números que circulam ("storytelling tem 2,4x mais retenção") vêm de blogs de marketing que não citam a fonte original. **Não use isso como prova.**
+
+### Conclusão aplicada
+
+Para ter chance, o vídeo precisa:
+1. **Abrir no espectador, não no personagem:** "Já pediu uma coisa boa pra Deus e ouviu não?" Todo mundo já passou por isso, então não fica nichado.
+2. **Usar a história como prova**, com cada pedaço fechando numa frase "pra você".
+3. **Plantar um objeto no gancho que paga no fim** (regra 5 dos vencedores): "presta atenção em quem ouve SIM".
+4. **Clímax com alívio pessoal** (regra 8): frustração → "o seu não não foi rejeição".
+
+**Sinal de 24 h**, o mesmo da análise: se não seguidores < 90% ou aba Reels < 80%, não vai estourar. Nesse caso, volta pro molde de lista.
+
+## 2. Roteiro (vertical 9:16, ~1:50, ≈280 palavras)
 
 | Bloco | ~Início | Texto falado | Texto na tela |
 |---|---|---|---|
-| H1 | 0 s | Jesus disse sim pra uma legião de demônios. E disse não pro único homem que implorou pra seguir Ele. Tá no mesmo capítulo. Marcos 5. | SIM PROS DEMÔNIOS · **NÃO** PRO FIEL · MARCOS 5 |
-| N1 | 9 s | Jesus desce do barco e vem correndo um homem que morava no cemitério. Ninguém conseguia prender. Nem com corrente. De dia e de noite ele gritava e se cortava com pedra. | MORAVA NO CEMITÉRIO · MARCOS 5:2-5 |
-| N2 | 22 s | Dentro dele tinha uma legião. E os demônios pediram: manda a gente pros porcos. E Jesus deixou. Dois mil porcos se jogaram no mar. | PEDIDO 1 · **SIM** |
-| N3 | 33 s | A cidade inteira veio ver. Achou o homem sentado, vestido, em perfeito juízo. E sabe o que pediram? Que Jesus fosse embora. E Jesus foi. | PEDIDO 2 · **SIM** · MARCOS 5:15-17 |
-| C1 | 45 s | Comenta EU QUERO que eu te mando Gênesis explicado, de graça. Porque agora vem o pedido que Jesus negou. | COMENTA **EU QUERO** 👇 |
-| N4 | 52 s | Jesus tá entrando no barco e o homem curado implora: me deixa ir com você. O pedido mais bonito do capítulo. E Jesus disse não. | PEDIDO 3 · **NÃO** |
-| N5 | 62 s | Vai pra tua casa. Pros teus. E conta o que o Senhor fez por você. | "VAI PRA TUA CASA, PROS TEUS" · MARCOS 5:19 |
-| N6 | 70 s | Ele queria ir pro mundo. Jesus mandou ele pra sala de casa. Porque é fácil ser crente com quem não te conhece. Difícil é ser crente na frente de quem te viu gritando, te viu no fundo do poço, sabe quem você era. | FÁCIL COM ESTRANHO · DIFÍCIL **EM CASA** |
-| N7 | 85 s | Tem gente que canta pra igreja inteira e nunca orou junto com a própria família. | CANTA PRA IGREJA · NUNCA OROU **COM A FAMÍLIA** |
-| N8 | 92 s | E o homem obedeceu. Começou pelos de casa. E acabou anunciando em dez cidades. | DECÁPOLIS · MARCOS 5:20 |
-| F1 | 100 s | Talvez o não que Deus te deu seja esse: começa em casa. Se você é o único crente da sua casa, escreve SOU EU aqui embaixo. | O NÃO DE DEUS: **COMEÇA EM CASA** · ESCREVE **SOU EU** 👇 |
+| H1 | 0 s | Já pediu uma coisa boa pra Deus e ouviu não? Olha isso. No mesmo capítulo, Jesus disse sim pra uma legião de demônios. E disse não pro homem que implorou pra seguir Ele. Presta atenção em quem ouve sim. | JÁ OUVIU **NÃO** DE DEUS? |
+| N1 | 12 s | Marcos 5. Um homem morava no cemitério. Ninguém conseguia prender, nem com corrente. Dia e noite ele gritava e se cortava com pedra. Jesus liberta ele. | MARCOS 5:2-5 |
+| N2 | 24 s | Primeiro pedido: os demônios pedem pra ir pros porcos. Jesus deixa. Sim. | PEDIDO 1 · **SIM** |
+| N3 | 30 s | Segundo pedido: a cidade vê o homem curado, sentado, vestido, em perfeito juízo. E pede que Jesus vá embora. Jesus vai. Sim. | PEDIDO 2 · **SIM** · MARCOS 5:15-17 |
+| C1 | 40 s | Comenta EU QUERO que eu te mando o estudo de Gênesis: a história contada, explicada, com quiz. De graça. | *(cartão pequeno no canto, a cena continua)* |
+| N4 | 47 s | Terceiro pedido: o homem curado segura o barco e implora: me deixa ir com você. E Jesus diz não. | PEDIDO 3 · **NÃO** |
+| N5 | 56 s | Vai pra tua casa, pros teus, e conta o que o Senhor fez por você. | MARCOS 5:19 |
+| P1 | 63 s | Agora olha quem ouviu sim. Os demônios ganharam os porcos, e os porcos foram pro mar. A cidade ganhou o que pediu, e ficou sem Jesus. | QUEM OUVIU SIM… **FICOU SEM NADA** |
+| P2 | 75 s | E o único que ouviu não saiu de lá com uma missão. Foi pra casa e acabou anunciando em dez cidades. | DECÁPOLIS · MARCOS 5:20 |
+| F1 | 84 s | Às vezes o sim é Deus te deixando ir. E o não é Deus te mandando pra algum lugar. O não que você ouviu pode não ter sido rejeição. Pode ter sido direção. | NÃO É REJEIÇÃO. **É DIREÇÃO.** |
 
-Conferência bíblica (Marcos 5):
+O fim fica limpo: sem pedido de envio na fala e sem "escreve tal palavra". O comentário fica para o comentário fixado (seção 4).
+
+### Conferência bíblica (Marcos 5)
+
 - **v. 2-5:** morava nos sepulcros; ninguém o prendia, nem com cadeias; dia e noite clamava e se feria com pedras.
-- **v. 9, 12-13:** "Legião"; os demônios pedem para entrar nos porcos e Jesus permite; cerca de dois mil se precipitam no mar.
-- **v. 15:** acham o homem assentado, vestido e em perfeito juízo.
-- **v. 17-18:** pedem que Jesus se retire, e ele entra no barco.
-- **v. 18-19:** o curado pede para ficar com ele; "Jesus não lho permitiu", e diz: "Vai para tua casa, para os teus, e anuncia-lhes quão grandes coisas o Senhor te fez".
-- **v. 20:** ele vai e anuncia em Decápolis (região de dez cidades).
+- **v. 12-13:** os demônios pedem para entrar nos porcos; Jesus permite; cerca de dois mil se precipitam no mar.
+- **v. 15-17:** acham o homem assentado, vestido e em perfeito juízo; pedem que Jesus se retire.
+- **v. 18-19:** o curado pede para estar com ele; "Jesus não lho permitiu" e diz: "Vai para tua casa, para os teus, e anuncia-lhes quão grandes coisas o Senhor te fez".
+- **v. 20:** ele anuncia em Decápolis, região de dez cidades.
+- **"Ficou sem Jesus":** é leitura do v. 17-18. Pediram que ele saísse e ele entrou no barco. Os v. 21 em diante já se passam do outro lado do mar.
 
-## Visual (Estilo Mascote v2)
+## 3. CTA novo (pequeno e dizendo o que é)
 
-- **H1:** tela dividida. À esquerda, uma sombra-legião com um balão de "SIM" verde. À direita, o homem de joelhos com um balão de "NÃO" vermelho. Corte seco.
-- **N1:** noite no cemitério com névoa. Correntes arrebentadas no chão e o homem correndo de cabelo desgrenhado. Tom de suspense, nada de terror gráfico: as pedras aparecem só como gesto.
-- **N2:** a sombra sai do homem e vira dezenas de olhinhos que entram na manada. Os porcos descem o barranco em fila e entram no mar com espirro de água (cômico, não violento). O placar marca 2.000.
-- **N3:** o homem limpo, sentado de túnica nova e sorrindo. A multidão chega, se assusta e aponta para o barco: "vai embora". Jesus entra no barco. O placar marca PEDIDO 2 ✓.
-- **C1:** livro do Gênesis, o botão COMENTA EU QUERO e a ovelhinha apontando.
+- **Fala (≈6 s):** "Comenta EU QUERO que eu te mando o estudo de Gênesis: a história contada, explicada, com quiz. De graça."
+- **Tela:** a cena não para. Um cartão pequeno entra no canto inferior, acima da legenda, por ~5 s: **📖 ESTUDO DE GÊNESIS · HISTÓRIA + EXPLICAÇÃO + QUIZ · GRÁTIS** e, embaixo, **COMENTA "EU QUERO"**. Depois ele sai.
+- **Por quê:** "Gênesis explicado" soa como "a Bíblia normal, livro de Gênesis". Falar "estudo + quiz" mostra que é outra coisa: entender de verdade, de um jeito leve.
+
+## 4. Post
+
+- **Legenda:** Três pedidos no mesmo capítulo. Dois sins e um não. E o não foi o melhor. Marcos 5:1-20
+- **Comentário fixado:** "Comenta EU QUERO que eu te mando o estudo de Gênesis (história + explicação + quiz), de graça 📖"
+
+## 5. Visual (Estilo Mascote v2)
+
+- **H1:** a ovelhinha olha para um balão "NÃO" vermelho e murcha. Tela dividida: sombra-legião com um "SIM" verde e o homem de joelhos com um "NÃO" vermelho.
+- **N1:** noite no cemitério com névoa e correntes arrebentadas. O tom é de suspense, sem terror gráfico.
+- **N2-N3:** um placar no topo (PEDIDO 1 ✓, PEDIDO 2 ✓). Os porcos descem o barranco em fila (cômico). A multidão aponta para o barco.
+- **C1:** cartão pequeno no canto. O barco espera ao fundo.
 - **N4-N5:** o homem segura a borda do barco. Jesus põe a mão no ombro dele e aponta para a terra. O placar marca PEDIDO 3 ✗.
-- **N6-N7:** o homem chega numa casa simples. A família está na porta de braços cruzados, desconfiada, e a mãe chora. Corte para hoje: um palco de igreja com microfone, depois uma mesa de jantar em silêncio, cada um no celular.
-- **N8:** mapa com 10 pontos acendendo um a um (Decápolis), a partir da casa dele.
-- **F1:** a ovelhinha segura a placa SOU EU e aponta para os comentários.
-
-## Legenda do post
-
-Manda pra quem é o único crente da família. Ele precisa ouvir o pedido 3.
-
-Marcos 5:1-20
-
-## Comentário fixado
-
-Comenta EU QUERO que eu te mando Gênesis explicado, de graça. 📖
-
-## Como medir (primeiras 24 h)
-
-- **Shares por alcance:** a meta é ≥ 3%. O envio aqui nasce do "único crente da família", não de acusação.
-- **Tempo médio assistido:** a meta é ≥ 50 s. O suspense dos três pedidos segura até o "não", que vem aos 52 s.
-- **Comentários com SOU EU vs EU QUERO.**
-- **Skip na primeira hora:** comparar com o curto 03 (48,2%).
+- **P1:** o placar vira: os ✓ ficam cinza. O mar com os porcos e a praia vazia sem Jesus.
+- **P2:** um mapa com 10 pontos acendendo a partir da casa dele. O ✗ fica dourado.
+- **F1:** a ovelhinha de novo com o balão "NÃO", que se transforma numa seta apontando um caminho. Ela sorri.
