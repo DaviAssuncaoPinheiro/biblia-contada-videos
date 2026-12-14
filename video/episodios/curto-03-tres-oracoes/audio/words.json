@@ -1,5 +1,5 @@
 {
- "total": 86.439,
+ "total": 79.663,
  "blocks": [
   {
    "id": "H1",
@@ -72,46 +72,39 @@
    "speechEnd": 53.547
   },
   {
-   "id": "S1",
-   "start": 53.784,
-   "end": 60.26,
-   "speechStart": 53.784,
-   "speechEnd": 60.323
-  },
-  {
    "id": "P3a",
-   "start": 60.56,
-   "end": 65.221,
-   "speechStart": 60.56,
-   "speechEnd": 65.221
+   "start": 53.784,
+   "end": 58.445,
+   "speechStart": 53.784,
+   "speechEnd": 58.445
   },
   {
    "id": "P3b",
-   "start": 65.421,
-   "end": 72.507,
-   "speechStart": 65.421,
-   "speechEnd": 72.586
+   "start": 58.645,
+   "end": 65.731,
+   "speechStart": 58.645,
+   "speechEnd": 65.81
   },
   {
    "id": "P3c",
-   "start": 72.707,
-   "end": 76.676,
-   "speechStart": 72.707,
-   "speechEnd": 76.672
+   "start": 65.931,
+   "end": 69.9,
+   "speechStart": 65.931,
+   "speechEnd": 69.896
   },
   {
    "id": "F1",
-   "start": 77.126,
-   "end": 81.166,
-   "speechStart": 77.126,
-   "speechEnd": 81.23
+   "start": 70.35,
+   "end": 74.39,
+   "speechStart": 70.35,
+   "speechEnd": 74.455
   },
   {
    "id": "F2",
-   "start": 81.516,
-   "end": 85.839,
-   "speechStart": 81.516,
-   "speechEnd": 85.899
+   "start": 74.74,
+   "end": 79.063,
+   "speechStart": 74.74,
+   "speechEnd": 79.123
   }
  ],
  "words": [
@@ -986,465 +979,357 @@
    "block": "P2d"
   },
   {
-   "text": "Manda",
-   "start": 53.784,
-   "end": 54.062,
-   "block": "S1"
-  },
-  {
-   "text": "pra",
-   "start": 54.132,
-   "end": 54.201,
-   "block": "S1"
-  },
-  {
-   "text": "aquela",
-   "start": 54.236,
-   "end": 54.41,
-   "block": "S1"
-  },
-  {
-   "text": "pessoa",
-   "start": 54.48,
-   "end": 54.828,
-   "block": "S1"
-  },
-  {
-   "text": "da",
-   "start": 54.897,
-   "end": 54.967,
-   "block": "S1"
-  },
-  {
-   "text": "sua",
-   "start": 55.036,
-   "end": 55.175,
-   "block": "S1"
-  },
-  {
-   "text": "casa",
-   "start": 55.314,
-   "end": 55.593,
-   "block": "S1"
-  },
-  {
-   "text": "que",
-   "start": 55.662,
-   "end": 55.732,
-   "block": "S1"
-  },
-  {
-   "text": "ora",
-   "start": 55.801,
-   "end": 56.01,
-   "block": "S1"
-  },
-  {
-   "text": "por",
-   "start": 56.08,
-   "end": 56.149,
-   "block": "S1"
-  },
-  {
-   "text": "você",
-   "start": 56.184,
-   "end": 56.497,
-   "block": "S1"
-  },
-  {
-   "text": "em",
-   "start": 56.567,
-   "end": 56.636,
-   "block": "S1"
-  },
-  {
-   "text": "silêncio.",
-   "start": 56.706,
-   "end": 57.749,
-   "block": "S1"
-  },
-  {
-   "text": "Sem",
-   "start": 57.819,
-   "end": 57.888,
-   "block": "S1"
-  },
-  {
-   "text": "explicar",
-   "start": 57.993,
-   "end": 58.375,
-   "block": "S1"
-  },
-  {
-   "text": "nada.",
-   "start": 58.445,
-   "end": 59.106,
-   "block": "S1"
-  },
-  {
-   "text": "Só",
-   "start": 59.141,
-   "end": 59.28,
-   "block": "S1"
-  },
-  {
-   "text": "manda.",
-   "start": 59.767,
-   "end": 60.323,
-   "block": "S1"
-  },
-  {
    "text": "Terceira:",
-   "start": 60.56,
-   "end": 61.603,
+   "start": 53.784,
+   "end": 54.828,
    "block": "P3a"
   },
   {
    "text": "a",
-   "start": 61.638,
-   "end": 61.673,
+   "start": 54.862,
+   "end": 54.897,
    "block": "P3a"
   },
   {
    "text": "oração",
-   "start": 61.743,
-   "end": 62.23,
+   "start": 54.967,
+   "end": 55.454,
    "block": "P3a"
   },
   {
    "text": "de",
-   "start": 62.299,
-   "end": 62.369,
+   "start": 55.523,
+   "end": 55.593,
    "block": "P3a"
   },
   {
    "text": "quem",
-   "start": 62.438,
-   "end": 62.577,
+   "start": 55.662,
+   "end": 55.801,
    "block": "P3a"
   },
   {
    "text": "não",
-   "start": 62.647,
-   "end": 62.786,
+   "start": 55.871,
+   "end": 56.01,
    "block": "P3a"
   },
   {
    "text": "tem",
-   "start": 62.925,
-   "end": 63.064,
+   "start": 56.149,
+   "end": 56.288,
    "block": "P3a"
   },
   {
    "text": "mais",
-   "start": 63.099,
-   "end": 63.203,
+   "start": 56.323,
+   "end": 56.428,
    "block": "P3a"
   },
   {
    "text": "palavras.",
-   "start": 63.273,
-   "end": 64.317,
+   "start": 56.497,
+   "end": 57.541,
    "block": "P3a"
   },
   {
    "text": "Só",
-   "start": 64.456,
-   "end": 64.595,
+   "start": 57.68,
+   "end": 57.819,
    "block": "P3a"
   },
   {
    "text": "chora.",
-   "start": 64.664,
-   "end": 65.221,
+   "start": 57.888,
+   "end": 58.445,
    "block": "P3a"
   },
   {
    "text": "Romanos",
-   "start": 65.421,
-   "end": 65.838,
+   "start": 58.645,
+   "end": 59.063,
    "block": "P3b"
   },
   {
    "text": "oito",
-   "start": 65.908,
-   "end": 66.186,
+   "start": 59.132,
+   "end": 59.41,
    "block": "P3b"
   },
   {
    "text": "diz",
-   "start": 66.256,
-   "end": 66.465,
+   "start": 59.48,
+   "end": 59.689,
    "block": "P3b"
   },
   {
    "text": "que",
-   "start": 66.569,
-   "end": 66.673,
+   "start": 59.793,
+   "end": 59.897,
    "block": "P3b"
   },
   {
    "text": "quando",
-   "start": 66.708,
-   "end": 66.882,
+   "start": 59.932,
+   "end": 60.106,
    "block": "P3b"
   },
   {
    "text": "você",
-   "start": 66.917,
-   "end": 67.16,
+   "start": 60.141,
+   "end": 60.384,
    "block": "P3b"
   },
   {
    "text": "não",
-   "start": 67.195,
-   "end": 67.369,
+   "start": 60.419,
+   "end": 60.593,
    "block": "P3b"
   },
   {
    "text": "sabe",
-   "start": 67.438,
-   "end": 67.647,
+   "start": 60.663,
+   "end": 60.871,
    "block": "P3b"
   },
   {
    "text": "orar,",
-   "start": 67.717,
-   "end": 68.308,
+   "start": 60.941,
+   "end": 61.532,
    "block": "P3b"
   },
   {
    "text": "o",
-   "start": 68.343,
-   "end": 68.482,
+   "start": 61.567,
+   "end": 61.706,
    "block": "P3b"
   },
   {
    "text": "próprio",
-   "start": 68.551,
-   "end": 68.83,
+   "start": 61.776,
+   "end": 62.054,
    "block": "P3b"
   },
   {
    "text": "Espírito",
-   "start": 68.969,
-   "end": 69.386,
+   "start": 62.193,
+   "end": 62.61,
    "block": "P3b"
   },
   {
    "text": "intercede",
-   "start": 69.56,
-   "end": 70.012,
+   "start": 62.784,
+   "end": 63.236,
    "block": "P3b"
   },
   {
    "text": "com",
-   "start": 70.082,
-   "end": 70.151,
+   "start": 63.306,
+   "end": 63.376,
    "block": "P3b"
   },
   {
    "text": "gemidos",
-   "start": 70.221,
-   "end": 70.708,
+   "start": 63.445,
+   "end": 63.932,
    "block": "P3b"
   },
   {
    "text": "que",
-   "start": 70.812,
-   "end": 70.917,
+   "start": 64.036,
+   "end": 64.141,
    "block": "P3b"
   },
   {
    "text": "não",
-   "start": 70.951,
-   "end": 71.125,
+   "start": 64.176,
+   "end": 64.349,
    "block": "P3b"
   },
   {
    "text": "dá",
-   "start": 71.195,
-   "end": 71.334,
+   "start": 64.419,
+   "end": 64.558,
    "block": "P3b"
   },
   {
    "text": "pra",
-   "start": 71.369,
-   "end": 71.404,
+   "start": 64.593,
+   "end": 64.628,
    "block": "P3b"
   },
   {
    "text": "explicar.",
-   "start": 71.473,
-   "end": 72.586,
+   "start": 64.697,
+   "end": 65.81,
    "block": "P3b"
   },
   {
    "text": "Seu",
-   "start": 72.707,
-   "end": 72.985,
+   "start": 65.931,
+   "end": 66.209,
    "block": "P3c"
   },
   {
    "text": "choro",
-   "start": 73.054,
-   "end": 73.472,
+   "start": 66.278,
+   "end": 66.696,
    "block": "P3c"
   },
   {
    "text": "já",
-   "start": 73.541,
-   "end": 73.68,
+   "start": 66.765,
+   "end": 66.905,
    "block": "P3c"
   },
   {
    "text": "é",
-   "start": 73.75,
-   "end": 73.82,
+   "start": 66.974,
+   "end": 67.044,
    "block": "P3c"
   },
   {
    "text": "oração.",
-   "start": 73.889,
-   "end": 74.794,
+   "start": 67.113,
+   "end": 68.018,
    "block": "P3c"
   },
   {
    "text": "E",
-   "start": 74.828,
-   "end": 74.863,
+   "start": 68.052,
+   "end": 68.087,
    "block": "P3c"
   },
   {
    "text": "Deus",
-   "start": 75.002,
-   "end": 75.42,
+   "start": 68.226,
+   "end": 68.644,
    "block": "P3c"
   },
   {
    "text": "ouve",
-   "start": 75.489,
-   "end": 75.767,
+   "start": 68.713,
+   "end": 68.992,
    "block": "P3c"
   },
   {
    "text": "choro.",
-   "start": 75.837,
-   "end": 76.672,
+   "start": 69.061,
+   "end": 69.896,
    "block": "P3c"
   },
   {
    "text": "Deus",
-   "start": 77.126,
-   "end": 77.404,
+   "start": 70.35,
+   "end": 70.628,
    "block": "F1"
   },
   {
    "text": "não",
-   "start": 77.474,
-   "end": 77.613,
+   "start": 70.698,
+   "end": 70.837,
    "block": "F1"
   },
   {
    "text": "ouve",
-   "start": 77.683,
-   "end": 77.891,
+   "start": 70.907,
+   "end": 71.115,
    "block": "F1"
   },
   {
    "text": "oração",
-   "start": 77.961,
-   "end": 78.309,
+   "start": 71.185,
+   "end": 71.533,
    "block": "F1"
   },
   {
    "text": "bonita.",
-   "start": 78.413,
-   "end": 79.109,
+   "start": 71.637,
+   "end": 72.333,
    "block": "F1"
   },
   {
    "text": "Ouve",
-   "start": 79.144,
-   "end": 79.422,
+   "start": 72.368,
+   "end": 72.646,
    "block": "F1"
   },
   {
    "text": "coração",
-   "start": 79.526,
-   "end": 79.978,
+   "start": 72.75,
+   "end": 73.202,
    "block": "F1"
   },
   {
    "text": "sincero.",
-   "start": 80.013,
-   "end": 81.23,
+   "start": 73.237,
+   "end": 74.455,
    "block": "F1"
   },
   {
    "text": "Comenta",
-   "start": 81.516,
-   "end": 82.003,
+   "start": 74.74,
+   "end": 75.227,
    "block": "F2"
   },
   {
    "text": "EU",
-   "start": 82.421,
-   "end": 82.629,
+   "start": 75.645,
+   "end": 75.853,
    "block": "F2"
   },
   {
    "text": "QUERO",
-   "start": 82.699,
-   "end": 82.907,
+   "start": 75.923,
+   "end": 76.132,
    "block": "F2"
   },
   {
    "text": "que",
-   "start": 82.977,
-   "end": 83.047,
+   "start": 76.201,
+   "end": 76.271,
    "block": "F2"
   },
   {
    "text": "eu",
-   "start": 83.081,
-   "end": 83.116,
+   "start": 76.305,
+   "end": 76.34,
    "block": "F2"
   },
   {
    "text": "te",
-   "start": 83.186,
-   "end": 83.255,
+   "start": 76.41,
+   "end": 76.479,
    "block": "F2"
   },
   {
    "text": "mando",
-   "start": 83.325,
-   "end": 83.603,
+   "start": 76.549,
+   "end": 76.827,
    "block": "F2"
   },
   {
    "text": "Gênesis",
-   "start": 83.742,
-   "end": 84.16,
+   "start": 76.966,
+   "end": 77.384,
    "block": "F2"
   },
   {
    "text": "explicado,",
-   "start": 84.264,
-   "end": 85.064,
+   "start": 77.488,
+   "end": 78.288,
    "block": "F2"
   },
   {
    "text": "de",
-   "start": 85.099,
-   "end": 85.134,
+   "start": 78.323,
+   "end": 78.358,
    "block": "F2"
   },
   {
    "text": "graça.",
-   "start": 85.273,
-   "end": 85.899,
+   "start": 78.497,
+   "end": 79.123,
    "block": "F2"
   }
  ]
