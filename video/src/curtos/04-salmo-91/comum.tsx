@@ -19,8 +19,11 @@ type Palavra = { text: string; start: number; end: number; block: string };
 type Bloco = { id: string; start: number; end: number };
 export const W = words as { total: number; blocks: Bloco[]; words: Palavra[] };
 export type { Palavra };
+/** abertura antes da 1ª palavra (s): o vídeo começa em a = −INICIO; a voz e todos os tempos (M/T/TF) continuam em a = 0+ */
+export const INICIO = 0.4;
+/** fim do vídeo em segundos de fala (a) */
 export const DURACAO = W.total + 0.6;
-export const QUADROS_CURTO4 = Math.round(DURACAO * FPS);
+export const QUADROS_CURTO4 = Math.round((DURACAO + INICIO) * FPS);
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9-]/g, "");
 /** início (s, absoluto) da n-ésima ocorrência da palavra no bloco */
 export const w = (b: string, txt: string, n = 1) => {

@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import { TintaDefs } from "../../estilo/tintaPapel";
 import { Defs2 } from "../../estilo/v2/base";
-import { COR, FONTE, Fundo, ir, W, T, FPS, DURACAO, TINTA } from "./comum";
+import { COR, FONTE, Fundo, ir, W, T, FPS, DURACAO, TINTA, INICIO } from "./comum";
 import type { Plano, Cam, Palavra } from "./comum";
 import { Papel } from "../../stories/01-site/comum";
 
@@ -71,7 +71,7 @@ const Cena: React.FC<{ p: Plano; a: number; ate: number }> = ({ p, a, ate }) => 
 /** monta o vídeo a partir de uma lista de planos (o index passa todos; os testes de cada módulo passam só os seus) */
 export const Montagem: React.FC<{ planos: Plano[]; semAudio?: boolean }> = ({ planos, semAudio }) => {
   const PLANOS = [...planos].sort((x, y) => x.de - y.de);
-  const a = useCurrentFrame() / FPS;
+  const a = useCurrentFrame() / FPS - INICIO;
   let i = 0;
   while (i + 1 < PLANOS.length && PLANOS[i + 1].de <= a) i++;
   const p = PLANOS[i], ate = PLANOS[i + 1]?.de ?? DURACAO;

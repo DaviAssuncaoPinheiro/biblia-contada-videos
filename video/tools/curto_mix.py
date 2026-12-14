@@ -18,15 +18,15 @@ def arq(n):
         e, k = n.split("/"); d = next(p for p in raiz.iterdir() if p.name.startswith(e.replace("ep", "")))
         return d / "audio" / "sfx" / f"{k}.mp3"
     return ep / "audio" / "sfx" / f"{n}.mp3"
-dur = X["dur"]
+dur = X["dur"]; ini = X.get("inicio", 0.0)  # "inicio": abertura (s) antes da voz; voz e efeitos atrasam, a trilha começa em 0
 ent = ["-i", str(ep / "audio" / "voz.wav"), "-i", str(ep / "audio" / "musica.mp3")]
-f = ["[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[v][vk]",
+f = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(ini*1000)}:all=1,asplit=2[v][vk]",
      f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atempo={min(1.0, X.get('fim_musica', dur) / dur):.5f},volume={X['vol_musica']},afade=t=out:st={dur-1.6:.3f}:d=1.6[m0]",
      "[m0][vk]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=350[m]"]
 nomes = ["[v]", "[m]"]
 for k, (cue, nome, vol) in enumerate(X["sfx"]):
     ent += ["-i", str(arq(nome))]
-    t = max(0, tempo(cue))
+    t = max(0, tempo(cue) + ini)
     f.append(f"[{k+2}:a]aresample=48000,aformat=channel_layouts=stereo,volume={vol},adelay={int(t*1000)}:all=1[s{k}]"); nomes.append(f"[s{k}]")
 f.append(f"{''.join(nomes)}amix=inputs={len(nomes)}:normalize=0:duration=longest,volume={X.get('ganho', 1.0)},alimiter=limit=0.89:level=disabled,atrim=0:{dur:.3f},apad=whole_dur={dur:.3f}[o]")
 out = ep / "audio" / "mix.wav"
