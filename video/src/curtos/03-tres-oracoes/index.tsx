@@ -105,10 +105,10 @@ export const CapaCurto3: React.FC = () => {
     <AbsoluteFill style={{ background: COR.papel, overflow: "hidden" }}>
       <svg width={0} height={0} style={{ position: "absolute" }}><TintaDefs ferver={false} /><Defs2 /></svg>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-        <g transform="translate(540 1200) scale(0.8) translate(-470 -1250)">
+        <g transform="translate(540 1130) scale(0.8) translate(-470 -1250)">
           <CenaMaeCama a={a} luz={0.55} />
         </g>
-        <Quadro x={540} y={600} rot={-2} larg={700} linhas={[
+        <Quadro x={540} y={560} rot={-2} larg={700} linhas={[
           { t: "3 ORAÇÕES", tam: 120 },
           { t: "QUE DEUS", tam: 80 },
           { t: "SEMPRE OUVE", tam: 104, cor: VERDE },
