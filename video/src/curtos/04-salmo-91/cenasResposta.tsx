@@ -8,7 +8,9 @@ const VERS7 = w("N7", "versículo:");
 const ISSO2 = w("N8", "Isso", 2), SABE2 = w("F2", "sabe", 2);
 /** "É" de "É teste." = a palavra logo antes de "teste." (não depende da contagem de "e/é/É" no bloco) */
 const E_TESTE = (() => { const i = W.words.findIndex((x) => x.block === "N8" && x.text === "teste."); return W.words[i - 1].start; })();
-import { PaginaSalmo, Tira } from "./pagina";
+import { Tira } from "./pagina";
+import { GANCHO } from "./cenasTemplo";
+import { INICIO } from "./comum";
 import { Tentador2, CenaPinaculo, PIN, TT } from "./elenco";
 import type { ExprT } from "./elenco";
 import { acao, congela } from "../../estilo/dinamica";
@@ -535,17 +537,13 @@ export const PLANOS_RESPOSTA: Plano[] = [
       );
     },
   },
-  // 8 · (respiro) a página inteira do Salmo 91 centralizada, igual ao quadro 0 → loop
+  // 8 · (respiro → loop) o mesmo gancho do quadro 0 (cenasTemplo.GANCHO), tocado no tempo local t = a − DURACAO − INICIO
+  //     (de −1,3 a −0,4): o Tentador já cortando, Jesus ao lado, letreiro; o último quadro emenda no primeiro (a = −0,4)
   {
     de: T_PAG, fundo: "nenhum",
-    cena: (a) => (
-      <g>
-        <FundoLoop />
-        <g transform={`translate(${PAG0.x} ${PAG0.y}) rotate(${PAG0.rot}) scale(${PAG0.s * ir(a, T_PAG, T_PAG + 0.5, 1.04, 1, Easing.out(Easing.cubic))})`} filter="url(#t2)">
-          <PaginaSalmo brilho={0.6 * (1 - ir(a, T_PAG, T_PAG + 0.7, 0, 1))} />
-        </g>
-      </g>
-    ),
+    cam: (a, de, ate) => GANCHO.cam!(a - DURACAO - INICIO, de, ate),
+    cena: (a) => GANCHO.cena(a - DURACAO - INICIO),
+    hud: (a) => GANCHO.hud(a - DURACAO - INICIO),
   },
 ];
-void ([] as ExprT[]); void TT; void Etiqueta;
+void ([] as ExprT[]); void TT; void Etiqueta; void FundoLoop;

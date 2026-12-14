@@ -6,7 +6,7 @@ import { PaginaSalmo, Tira, TIRA, PAG, TIRA_TXT } from "./pagina";
 import { Tentador2, Garra, MaoT, CenaPinaculo, CeuAlto, Jerusalem, JER, PIN, TT } from "./elenco";
 import type { ExprT } from "./elenco";
 import { acao, congela, arco } from "../../estilo/dinamica";
-import { Nuvem2, Pedra2, Tufos } from "../../estilo/v2/cenario2";
+import { Nuvem2, Pedra2, Tufos, Morro2 } from "../../estilo/v2/cenario2";
 
 const lin = (x: number) => x;
 const DEUS2 = w("N2", "Deus", 2); // 17,86 — "Deus vai mandar os anjos"
@@ -75,7 +75,7 @@ const TiraVerso: React.FC<{ vira?: number }> = ({ vira = 0 }) => (
 );
 
 /** fundo de papel morno com vinheta roxa (gancho) */
-const FundoGancho: React.FC<{ a: number; raios?: number }> = ({ a, raios = 0 }) => (
+const FundoGancho: React.FC<{ a: number; raios?: number; soDefs?: boolean }> = ({ a, raios = 0, soDefs }) => (
   <g>
     <defs>
       <radialGradient id="tpVin" cx={540} cy={980} r={1150} gradientUnits="userSpaceOnUse">
@@ -84,6 +84,7 @@ const FundoGancho: React.FC<{ a: number; raios?: number }> = ({ a, raios = 0 }) 
       <filter id="tpBlur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation={8} /></filter>
       <filter id="tpBlur2" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation={7} /></filter>
     </defs>
+    {!soDefs && <g>
     <rect x={-400} y={-400} width={1880} height={2720} fill="#ecdcb8" />
     {raios > 0.01 && (
       <g transform={`translate(540 1000) rotate(${a * 6})`} opacity={raios}>
@@ -92,25 +93,34 @@ const FundoGancho: React.FC<{ a: number; raios?: number }> = ({ a, raios = 0 }) 
     )}
     <circle cx={540} cy={1000} r={620} fill="#fff6de" opacity={0.6} filter="url(#nev2)" />
     <rect x={-400} y={-400} width={1880} height={2720} fill="url(#tpVin)" />
+    </g>}
   </g>
 );
 
-// ================================================================== H1 — o gancho
+// ================================================================== H1 — o gancho (começa em a = −0,4: abertura antes da voz)
+// Quadro 0: no alto do templo. O Tentador em plano médio, sorriso torto, segura a página do Salmo 91 na mão direita e corta a
+// linha com a tesoura na esquerda; Jesus sereno ao fundo, à esquerda. "pulou" (2,37) = snip: a tira sai voando de costas.
 const SNIP = M.pulouH; // 2,37 — "pulou": a tira se solta
-const PG = { x: 540, y: 1035, s: 0.9 };
-const rotPg = (aa: number) => -3 + Math.sin(aa * 1.3) * 0.8;
+const A0 = -1.3; // início da "pré-roll" (o último plano do vídeo toca de −1,3 a −0,4 pra emendar o loop)
+const TG = { x: 560, y: 1985, s: 3.2 }; // Tentador: pés (fora do quadro) e escala
+const PG = { x: 872, y: 1185, s: 0.46 }; // página na mão dele
+const rotPg = (aa: number) => 7 + Math.sin(aa * 1.6) * 1.4;
+const yPg = (aa: number) => PG.y + Math.sin(aa * 1.6 + 0.8) * 8;
 /** posição na tela de um ponto local da página */
 const naTela = (p: Pt, aa: number): Pt => {
   const r = (rotPg(aa) * Math.PI) / 180;
-  return [PG.x + (p[0] * Math.cos(r) - p[1] * Math.sin(r)) * PG.s, PG.y + (p[0] * Math.sin(r) + p[1] * Math.cos(r)) * PG.s];
+  return [PG.x + (p[0] * Math.cos(r) - p[1] * Math.sin(r)) * PG.s, yPg(aa) + (p[0] * Math.sin(r) + p[1] * Math.cos(r)) * PG.s];
 };
-const corteH = (aa: number) => (aa >= SNIP ? 1 : ir(aa, 0, SNIP, 0.14, 0.985, lin));
+/** ponto da tela → coordenadas locais do Tentador */
+const noT = ([x, y]: Pt): Pt => [(x - TG.x) / TG.s, (y - TG.y) / TG.s];
+const corteH = (aa: number) => (aa >= SNIP ? 1 : ir(aa, A0, SNIP, 0.02, 0.985, lin));
 const abreH = (aa: number) => {
   const osc = (t: number) => 0.5 + 0.45 * Math.cos(t * Math.PI * 2 * 2.7);
   if (aa < SNIP - 0.26) return osc(aa);
   if (aa < SNIP - 0.06) return ir(aa, SNIP - 0.26, SNIP - 0.1, osc(SNIP - 0.26), 1);
   return ir(aa, SNIP - 0.06, SNIP, 1, 0, lin);
 };
+const G_ROT = -12, G_S = 2.9; // garra dentro da página
 
 /** a linha da tira ainda na página, com o texto escondido pela sombra da garra (ninguém lê no gancho) */
 const TiraNaPagina: React.FC<{ corte: number }> = ({ corte }) => {
@@ -119,9 +129,45 @@ const TiraNaPagina: React.FC<{ corte: number }> = ({ corte }) => {
     <g transform={`translate(${TIRA.x} ${TIRA.y})`}>
       <rect x={-TIRA.w / 2} y={-TIRA.h / 2} width={TIRA.w} height={TIRA.h} fill="#fbf3df" />
       <text x={-PAG.w / 2 + 92 - TIRA.x} y={15} fontFamily={FONTE.mao} fontSize={50} fill="#3a281d" opacity={0.4} filter="url(#tpBlur)">{TIRA_TXT}</text>
-      <ellipse cx={cx - 120} cy={6} rx={360} ry={70} fill="#2f2140" opacity={0.42} filter="url(#bri2)" />
-      <path d={`M${-TIRA.w / 2} ${-TIRA.h / 2} L${cx} ${-TIRA.h / 2} M${-TIRA.w / 2} ${TIRA.h / 2} L${cx} ${TIRA.h / 2}`} stroke={L} strokeWidth={4} />
-      <path d={`M${cx} ${-TIRA.h / 2} L${TIRA.w / 2} ${-TIRA.h / 2} M${cx} ${TIRA.h / 2} L${TIRA.w / 2} ${TIRA.h / 2}`} stroke={L} strokeWidth={3} strokeDasharray="10 10" opacity={0.6} />
+      <ellipse cx={cx - 120} cy={6} rx={380} ry={74} fill="#2f2140" opacity={0.5} filter="url(#bri2)" />
+      <path d={`M${-TIRA.w / 2} ${-TIRA.h / 2} L${cx} ${-TIRA.h / 2} M${-TIRA.w / 2} ${TIRA.h / 2} L${cx} ${TIRA.h / 2}`} stroke={L} strokeWidth={5} />
+      <path d={`M${cx} ${-TIRA.h / 2} L${TIRA.w / 2} ${-TIRA.h / 2} M${cx} ${TIRA.h / 2} L${TIRA.w / 2} ${TIRA.h / 2}`} stroke={L} strokeWidth={4} strokeDasharray="12 12" opacity={0.6} />
+    </g>
+  );
+};
+
+/** alto do templo visto de perto: céu, morros, Jerusalém lá embaixo à direita, piso de pedra vindo até a câmera, mureta e coluna atrás */
+const FundoAlto: React.FC<{ a: number }> = ({ a }) => {
+  const ex = (y: number) => 980 + ((y - 1290) / 660) * 420; // borda do piso (à direita é o abismo)
+  const piso = `M-300 1290 L${ex(1290)} 1290 L${ex(2000)} 2000 L-300 2000 Z`;
+  return (
+    <g>
+      <CeuAlto a={a + 20} sol={false} />
+      <circle cx={975} cy={640} r={160} fill="#fff3c8" opacity={0.55} filter="url(#nev2)" />
+      <circle cx={975} cy={640} r={52} fill="#fbe2a0" stroke={L} strokeWidth={5} />
+      <Morro2 d="M-300 1060 C-60 990 220 1010 460 975 C700 940 940 975 1400 1030 L1400 2400 L-300 2400 Z" cor="#cfd6b0" longe />
+      <Morro2 d="M-300 1150 C40 1110 380 1135 640 1110 C880 1090 1100 1115 1400 1140 L1400 2400 L-300 2400 Z" cor="#dcd5a8" longe />
+      <Jerusalem x={1010} y={1720} s={0.42} longe />
+      <rect x={-300} y={1090} width={1700} height={1400} fill="#eef3f2" opacity={0.36} />
+      {/* mureta com ameias + coluna do pórtico */}
+      <g stroke={L} strokeWidth={4} strokeLinejoin="round">
+        <path d={`M-300 1300 L-300 1196 ${Array.from({ length: 9 }, (_, i) => { const x = -300 + i * 92; return `L${x} 1196 L${x} 1160 L${x + 52} 1160 L${x + 52} 1196`; }).join(" ")} L520 1196 L520 1300 Z`} fill="#ecd9ae" />
+        <path d="M-300 1246 L520 1246" stroke="#b99a68" strokeWidth={2.6} />
+        <path d="M520 1196 L548 1182 L548 1290 L520 1300 Z" fill="#d2b884" />
+        <rect x={0} y={-300} width={70} height={1496} fill="#f8eed6" />
+        <path d="M18 -300 L18 1190 M50 -300 L50 1190" stroke="#b99a68" strokeWidth={2.6} opacity={0.6} />
+        <rect x={-14} y={1166} width={98} height={30} fill="#e3b150" />
+      </g>
+      {/* piso de pedra vindo até a câmera */}
+      <path d={piso} fill="#f6ead0" stroke={L} strokeWidth={5} strokeLinejoin="round" />
+      <clipPath id="tpPiso"><path d={piso} /></clipPath>
+      <g clipPath="url(#tpPiso)" stroke="#c9ad7c" strokeWidth={3} fill="none">
+        {[1330, 1390, 1480, 1610, 1790].map((y) => <path key={y} d={`M-300 ${y} L1400 ${y}`} />)}
+        {[-1.2, -0.7, -0.3, 0.1, 0.5, 0.9].map((k, i) => <path key={i} d={`M${540 + k * 500} 1290 L${540 + k * 1500} 2000`} />)}
+      </g>
+      <path d={`M${ex(1290)} 1290 L${ex(2000)} 2000`} stroke={L} strokeWidth={26} strokeLinecap="round" />
+      <path d={`M${ex(1290)} 1290 L${ex(2000)} 2000`} stroke="#e3b150" strokeWidth={15} strokeLinecap="round" />
+      <rect x={-400} y={-400} width={1880} height={2720} fill="url(#tpVin)" opacity={0.55} />
     </g>
   );
 };
@@ -130,60 +176,72 @@ const cenaGancho = (a: number) => {
   const aa = congela(a, [SNIP], 3);
   const [tx, ty] = tremor(a, [SNIP], 20, 0.4);
   const rot = rotPg(aa), corte = corteH(aa);
-  // Tentador espiando por trás da página
-  const tx0 = acao(a, M.diaboH - 0.05, 1300, 1010, { prep: 0.14, dur: 0.2, recuo: 0.08, sobra: 0.1 }), ty0 = 1330;
-  const ri = a > SNIP ? ir(a, SNIP + 0.08, SNIP + 0.3, 0, 1) : 0;
-  const vira = ir(a, M.diaboH, M.diaboH + 0.3, 0, -0.55);
-  // garra
+  // garra (coordenadas da página)
   const gx = -TIRA.w / 2 + TIRA.w * corte, gy = TIRA.y - TIRA.h / 2;
-  const sai = ir(a, SNIP + 0.12, SNIP + 0.42, 0, -950, Easing.in(Easing.cubic));
+  const sai = ir(a, SNIP + 0.12, SNIP + 0.45, 0, -520, Easing.in(Easing.cubic));
+  const gr = (G_ROT * Math.PI) / 180;
+  const palmaPg: Pt = [gx + sai + (-160 * Math.cos(gr) - 6 * Math.sin(gr)) * G_S, gy + (-160 * Math.sin(gr) + 6 * Math.cos(gr)) * G_S];
+  const maoE = noT(naTela(palmaPg, aa));
+  const maoD = noT(naTela([PAG.w / 2 + 30, -90], aa));
+  // Tentador: olha a página cortando, encara a câmera no "diabo", ri no snip
+  const encara = ir(a, M.diaboH - 0.2, M.diaboH + 0.1, 0, 1);
+  const ri = a > SNIP ? Math.exp(-3 * (a - SNIP)) : 0;
+  const vira = 0.25 * (1 - encara) + 0.12 * Math.sin(a * 2.1) - 0.15 * encara;
+  const olhar = 0.8 * (1 - encara);
   // tira voando (de costas)
   const ini = naTela([0, TIRA.y], SNIP);
-  const [fx, fy, fang] = arco(a, SNIP + 0.1, SNIP + 0.5, ini, [1280, 230], 260, Easing.in(Easing.quad));
+  const [fx, fy] = arco(a, SNIP + 0.1, SNIP + 0.5, ini, [1380, 560], 260, Easing.in(Easing.quad));
   const pv = c01((a - SNIP - 0.1) / 0.4);
+  const olhoT: Pt = [TG.x + (-19 - 0.15 * 11) * TG.s + 4, TG.y - 330 * TG.s];
   return (
     <g transform={`translate(${f1(tx)} ${f1(ty)})`}>
-      <FundoGancho a={a} />
-      {/* Tentador atrás da página */}
-      {a > M.diaboH - 0.3 && <Tt x={tx0} y={ty0} s={1.6} rot={-10} id="tg" expr="sorri" vira={vira} piscar={a > SNIP + 0.05 && a < SNIP + 0.35 ? 0.7 : piscaT(a, 1)} incl={-6 + 4 * ri} olhar={-0.6} />}
-      <g transform={`translate(${PG.x} ${PG.y}) rotate(${f1(rot)}) scale(${PG.s})`}>
+      <FundoGancho a={a} soDefs />
+      <FundoAlto a={a} />
+      {/* Jesus sereno, ao fundo */}
+      <Ps a={a} k={2} x={178} y={1346} s={1.6} id="jg" {...JESUS2} expr="calmo" olho={[20 + 6 * encara, -4]} />
+      {a > SNIP && <Brilhos a={a} pts={[[120, 760, 18 * pk(a, SNIP + 0.15, 0.3)], [265, 740, 14 * pk(a, SNIP + 0.25, 0.3)]]} />}
+      {/* o Tentador em plano médio */}
+      <Tt x={TG.x} y={TG.y + 14 * ri} s={TG.s} id="tg" expr="sorri" vira={vira} olhar={olhar} incl={4 * Math.sin(a * 2.3) - 6 * ri + 3 * encara}
+        piscar={a > SNIP + 0.03 && a < SNIP + 0.4 ? 0.75 : piscaT(a + 1.4, 1)} maoE={maoE} maoD={maoD} fechaE={1} rabo={Math.sin(a * 2)} />
+      {/* a página na mão dele */}
+      <g transform={`translate(${PG.x} ${f1(yPg(aa))}) rotate(${f1(rot)}) scale(${PG.s})`}>
         <g filter="url(#t2)"><PaginaSalmo corte={corte >= 1 ? 1 : corte} semTira /></g>
         {corte < 1 && <TiraNaPagina corte={corte} />}
-        {a < SNIP + 0.12 && a >= SNIP && <g transform={`translate(0 ${TIRA.y - 8}) rotate(2)`}><Tira verso vira={0.25} /></g>}
-        {/* garra cortando */}
-        <g transform={`translate(${f1(gx + sai)} ${gy}) rotate(-9) scale(1.2)`} filter="url(#t2)"><Garra abre={abreH(aa)} /></g>
+        {a < SNIP + 0.12 && a >= SNIP && <g transform={`translate(0 ${TIRA.y - 10}) rotate(-2)`}><Tira verso vira={0.25} /></g>}
+        {/* mão direita segurando a borda */}
+        <g transform={`translate(${PAG.w / 2 + 30} -90) rotate(184) scale(${TG.s / PG.s})`} filter="url(#t2)"><MaoT l={-1} fecha={0.5} /></g>
+        {/* garra com a tesoura cortando */}
+        <g transform={`translate(${f1(gx + sai)} ${gy}) rotate(${G_ROT}) scale(${G_S})`} filter="url(#t2)"><Garra abre={abreH(aa)} braco={60} /></g>
       </g>
-      {/* mão do Tentador agarrando o canto da página */}
-      {a > M.diaboH && (
-        <g transform={`translate(${f1(naTela([PAG.w / 2 - 40, -PAG.h / 2 + 6], aa)[0])} ${f1(naTela([PAG.w / 2 - 40, -PAG.h / 2 + 6], aa)[1])}) rotate(${f1(96 + rot)}) scale(${f1(1.7 * pk(a, M.diaboH + 0.08, 0.3))})`} filter="url(#t2)">
-          <path d="M-60 -14 L4 -12 L4 12 L-60 16 Z" fill={TT.roxo} stroke={L} strokeWidth={4} strokeLinejoin="round" />
-          <MaoT l={-1} fecha={0.35} />
-        </g>
-      )}
-      {/* brilho no olho */}
-      {a > M.diaboH + 0.12 && a < SNIP + 0.4 && <Brilhos a={a * 2} pts={[[tx0 - 80, ty0 - 528, 26 * pk(a, M.diaboH + 0.12, 0.25)]]} cor="#fff3a6" />}
+      {/* brilho no olho amarelo */}
+      <Brilhos a={a * 2} pts={[[olhoT[0], olhoT[1], (a < M.diaboH ? 14 : 30 * pk(a, M.diaboH + 0.05, 0.3)) * (a > SNIP + 0.4 ? 0 : 1)]]} cor="#fff3a6" />
       {/* estalo do corte */}
-      <Impacto a={a} de={SNIP} x={naTela([TIRA.w / 2, TIRA.y], SNIP)[0]} y={naTela([TIRA.w / 2, TIRA.y], SNIP)[1]} r={90} n={10} />
+      <Impacto a={a} de={SNIP} x={naTela([TIRA.w / 2, TIRA.y], SNIP)[0]} y={naTela([TIRA.w / 2, TIRA.y], SNIP)[1]} r={80} n={10} />
       {a > SNIP + 0.1 && pv < 1 && (
-        <g transform={`translate(${f1(fx)} ${f1(fy)}) rotate(${f1(rot + pv * 300)}) scale(${f1(PG.s * (1 + pv * 0.4))})`} filter="url(#t2)">
+        <g transform={`translate(${f1(fx)} ${f1(fy)}) rotate(${f1(rot + pv * 320)}) scale(${f1(PG.s * (1 + pv * 1.1))})`} filter="url(#t2)">
           <TiraVerso vira={Math.sin(pv * Math.PI * 3) * 0.8} />
         </g>
       )}
-      {void fang}
     </g>
   );
 };
+const camGancho: Plano["cam"] = (a) => [ir(a, -0.4, 2.7, 1, 1.05), 560, 1020];
 const hudGancho = (a: number) => {
   const bump = Math.exp(-6 * Math.max(0, a - SNIP)) * (a >= SNIP ? 1 : 0);
-  const flash = a >= SNIP && a < SNIP + 0.12 ? 0.55 * (1 - (a - SNIP) / 0.12) : 0;
+  const flash = a >= SNIP && a < SNIP + 0.1 ? 0.32 * (1 - (a - SNIP) / 0.1) : 0;
   return (
     <g>
       <Quadro x={540} y={392} rot={-2} k={1 + 0.015 * Math.sin(a * 5)} linhas={[{ t: "O PEDAÇO QUE O DIABO", tam: 66 }, { t: "CORTOU", tam: 118, cor: VERM, k: 1 + 0.28 * bump }]} />
-      <Etiqueta texto="SALMO 91" de={q(0.3)} x={292} y={1446} tam={44} rot={-5} />
+      <Etiqueta texto="SALMO 91" de={-999} x={920} y={905} tam={44} rot={6} />
       {flash > 0 && <rect width={1080} height={1920} fill="#fffaf0" opacity={flash} />}
     </g>
   );
 };
+/**
+ * O gancho reaproveitável pro LOOP do fim (cenasResposta, último plano): toque `cena`/`hud` com o tempo local
+ * t = a − DURACAO − 0,4 (de −1,3 a −0,4): o último quadro do vídeo fica igual ao primeiro (a = −0,4). `cam` = câmera do plano.
+ */
+export const GANCHO = { cena: cenaGancho, hud: hudGancho, cam: camGancho, A0 } as const;
 
 // ---- "quando citou pra Jesus": no alto do templo
 const cenaCitou = (a: number) => {
@@ -502,7 +560,7 @@ const hudSonho = (a: number) => (
 // ================================================================== planos
 export const PLANOS_TEMPLO: Plano[] = [
   // H1 — gancho: a garra corta a linha; o Tentador espia; "pulou" = snip
-  { de: 0, fundo: "nenhum", cam: (a) => [ir(a, 0, 2.7, 1, 1.05), 540, 1000], cena: cenaGancho, hud: hudGancho },
+  { de: 0, fundo: "nenhum", cam: camGancho, cena: cenaGancho, hud: hudGancho },
   // "quando citou pra Jesus": no alto do templo
   { de: M.pulouH + 0.38, fundo: "nenhum", cam: (a, de, ate) => [ir(a, de, ate, 1.2, 1.3), 470, 1060], cena: cenaCitou },
   // "E é exatamente o pedaço que fala de você": a tira de costas vem pra câmera
