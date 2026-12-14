@@ -131,3 +131,42 @@ Já está pesquisado e com gancho rascunhado em `pesquisa-temas-ep13.md` (seçã
 | Motivo de envio com destinatário | médio | zero |
 | Trial Reels para testar gancho | médio | baixo |
 | Super produção visual | **baixo** (retenção não é o gargalo) | alto |
+
+---
+
+## 7. Formato e forma de passar o conteúdo
+
+### 7.1 Longo horizontal x curto vertical (dados do CSV)
+
+| Métrica | Longo horizontal (3–5 min) | Curto vertical (~90 s) |
+|---|---|---|
+| Melhor resultado | **3,78 mi** (4 vídeos acima de 1 mi) | 147 mil |
+| Tempo assistido por view | **49 a 93 s** | 23 a 31 s |
+| Seguidores por mil views (hits) | **7 a 32** | 4 a 8 |
+| Envios por view | 0,6% a 5,1% | **3,4% a 4,0%** |
+| Salvamentos por view | 1,0% a 1,7% | **1,6% a 2,0%** (os maiores do perfil) |
+| Carrega a pausa EU QUERO (venda) | sim, aos ~60 s | só no fim |
+
+Leitura: o **longo** é o que estoura, segura e converte seguidor. O **curto** é melhor em envio e salvamento, mas o teto até agora foi 147 mil.
+
+### 7.2 Decisão
+
+1. **Longo de 3 a 4 min continua sendo o carro-chefe.** Todos os vídeos acima de 1 mi são longos.
+2. **Curto vertical vira laboratório de tema.** É barato (13 a 16 blocos). Curto que passar de 3% de envios e 90% de não seguidores em 24 h vira episódio longo. Primeiro candidato: "3 tipos de pessoa que Deus manda você cortar" (4,0% de envios).
+3. **Horizontal x vertical no longo: testar, não trocar.** O horizontal ocupa só ~1/3 da tela no Reels e mesmo assim fez 3,78 mi, então não é ele que derrubou as views. Mas ninguém sabe o teto do vertical.
+   - Versão B = **moldura vertical 1080x1920**: o episódio 16:9 no centro, **título fixo grande em cima** (a pergunta do gancho) e legenda grande embaixo. É uma composição do Remotion por cima do episódio pronto, sem refazer cena.
+   - Teste: o mesmo episódio em A (horizontal) e B (moldura vertical) como **Reels de teste** (só não seguidores). Ganha quem tiver mais views e mais tempo assistido em 24 h. A versão vencedora vira o padrão.
+4. **Agenda (1 post por dia, entre 9h e 12h):** longo seg/qua/sex/dom; curto ter/qui/sáb.
+
+### 7.3 Dinâmica: o que muda e o que não muda
+
+**Não mexer (os números já mostraram que não separam hit de flop):** velocidade da fala, ritmo de corte, vozes de personagem (`raiox-vencedores.md`, seção 1) e retenção (seção 2 deste documento). Mais cortes e mais efeitos não trazem views.
+
+**Mexer (onde os dados apontam):**
+
+| # | Mudança | Evidência |
+|---|---|---|
+| 1 | **Pedido de envio volta para o FIM, logo depois do clímax**, com destinatário e "Você sabe quem é". | Os 4 hits pedem o envio no fim (F2/F3), quando a emoção está no pico. O ep15 tirou o pedido do fim e deixou só no gancho: **0,74% de envios**, o pior dos longos. No longo, o pedido no gancho pode ficar, mas o do fim é obrigatório. No curto, o gancho já é perto do fim, por isso ele funciona lá. |
+| 2 | **A primeira resposta completa antes de 60 s.** | Nos hits, a média assistida é de 49 a 93 s: 3 de cada 4 pessoas saem no primeiro minuto. O que elas levam para mandar a alguém tem que estar no item 1. |
+| 3 | **Arco ameaça → alívio, sem exceção.** | Seção 3, causa 1. |
+| 4 | **Título fixo na tela o vídeo inteiro** (na moldura vertical, em cima). | Quem chega no meio pelo feed precisa entender o tema em 1 s (`playbook-viral-biblia.md`, seção 5). |
