@@ -2,7 +2,7 @@
  "serie": "Bíblia Contada",
  "episodio": "curto-04",
  "slug": "curto-04-salmo-91",
- "formato": "vertical 1080x1920, 30 fps, ~90 s",
+ "formato": "vertical 1080x1920, 30 fps, ~100 s",
  "estilo": "Tinta e Papel + Estilo Mascote (v2)",
  "titulo": "Satanás citou o Salmo 91",
  "voz": {
@@ -23,7 +23,7 @@
  "blocos": [
   {
    "id": "H1",
-   "texto": "Satanás sabe o Salmo noventa e um. E usou esse salmo contra Jesus. Só que ele cortou um pedaço. E esse pedaço muda tudo."
+   "texto": "Tem um pedaço do Salmo noventa e um que o diabo pulou quando citou pra Jesus. E é exatamente o pedaço que fala de você."
   },
   {
    "id": "N1",
@@ -36,48 +36,53 @@
    "silencio_antes": 0.2
   },
   {
+   "id": "N2b",
+   "texto": "Se você já se agarrou no Salmo noventa e um num momento difícil, conhece essa frase.",
+   "silencio_antes": 0.3
+  },
+  {
    "id": "N3",
-   "texto": "Parece o Salmo noventa e um. Mas abre o salmo. O versículo onze diz: os anjos vão te guardar em todos os teus caminhos.",
+   "texto": "Mas abre o salmo no versículo onze. Ele diz: os anjos vão te guardar em todos os teus caminhos.",
    "silencio_antes": 0.3
   },
   {
    "id": "N4",
-   "texto": "E foi exatamente essa parte que ele tirou.",
+   "texto": "Foi exatamente essa parte que ele tirou.",
    "silencio_antes": 0.25
   },
   {
    "id": "C1",
-   "texto": "Comenta EU QUERO que eu te mando o estudo de Gênesis: história, explicação e quiz. De graça.",
+   "texto": "Comenta EU QUERO que eu te mando o site: a Bíblia inteira contada em histórias, com quiz, devocional e trilhas toda semana. A primeira parte é de graça.",
    "silencio_antes": 0.35
   },
   {
    "id": "N5",
-   "texto": "Por que tirar logo isso? Porque o salmo tem condição. Ele começa assim: aquele que habita no esconderijo do Altíssimo descansa à sombra do Onipotente.",
+   "texto": "Por que tirar logo isso? Porque essa promessa tem dono. O salmo começa dizendo pra quem ela é: aquele que habita no esconderijo do Altíssimo.",
    "silencio_antes": 0.35
   },
   {
    "id": "N6",
-   "texto": "Habitar não é visitar Deus quando aperta. É morar.",
+   "texto": "Habitar não é visitar Deus quando aperta. É morar. Então pensa: você mora, ou só visita?",
    "silencio_antes": 0.25
   },
   {
    "id": "N7",
    "texto": "E Jesus nem discutiu. Respondeu com outro versículo: não ponha o Senhor, seu Deus, à prova.",
-   "silencio_antes": 0.35
-  },
-  {
-   "id": "N8",
-   "texto": "Pular do templo pra obrigar Deus a te segurar não é fé. É teste.",
-   "silencio_antes": 0.2
-  },
-  {
-   "id": "F1",
-   "texto": "Então guarda o pedaço que ele cortou: em todos os teus caminhos. A promessa vale no caminho. Não no salto que você escolheu dar.",
    "silencio_antes": 0.4
   },
   {
+   "id": "N8",
+   "texto": "Sabe quando a gente escolhe errado e depois cobra Deus pra segurar? Foi isso que o diabo propôs. Isso não é fé. É teste.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F1",
+   "texto": "Mas se você está no caminho que Deus te deu, a promessa é sua inteira: em todos os teus caminhos, Ele te guarda.",
+   "silencio_antes": 0.45
+  },
+  {
    "id": "F2",
-   "texto": "O diabo também sabe versículo. Ele só não lê inteiro.",
+   "texto": "O diabo também sabe versículo. Ele só não lê inteiro. Agora você sabe o pedaço que ele cortou.",
    "silencio_antes": 0.45
   }
  ]
