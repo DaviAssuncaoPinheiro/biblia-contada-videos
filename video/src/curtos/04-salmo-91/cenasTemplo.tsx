@@ -102,7 +102,7 @@ const FundoGancho: React.FC<{ a: number; raios?: number; soDefs?: boolean }> = (
 // linha com a tesoura na esquerda; Jesus sereno ao fundo, à esquerda. "pulou" (2,37) = snip: a tira sai voando de costas.
 const SNIP = M.pulouH; // 2,37 — "pulou": a tira se solta
 const A0 = -1.3; // início da "pré-roll" (o último plano do vídeo toca de −1,3 a −0,4 pra emendar o loop)
-const TG = { x: 560, y: 1985, s: 3.2 }; // Tentador: pés (fora do quadro) e escala
+const TG = { x: 625, y: 1985, s: 2.85 }; // Tentador: pés (fora do quadro) e escala
 const PG = { x: 872, y: 1185, s: 0.46 }; // página na mão dele
 const rotPg = (aa: number) => 7 + Math.sin(aa * 1.6) * 1.4;
 const yPg = (aa: number) => PG.y + Math.sin(aa * 1.6 + 0.8) * 8;
@@ -192,13 +192,13 @@ const cenaGancho = (a: number) => {
   const ini = naTela([0, TIRA.y], SNIP);
   const [fx, fy] = arco(a, SNIP + 0.1, SNIP + 0.5, ini, [1380, 560], 260, Easing.in(Easing.quad));
   const pv = c01((a - SNIP - 0.1) / 0.4);
-  const olhoT: Pt = [TG.x + (-19 - 0.15 * 11) * TG.s + 4, TG.y - 330 * TG.s];
+  const olhoT: Pt = [TG.x + (-27 - 0.15 * 14) * 1.12 * TG.s + 6, TG.y - 334 * TG.s];
   return (
     <g transform={`translate(${f1(tx)} ${f1(ty)})`}>
       <FundoGancho a={a} soDefs />
       <FundoAlto a={a} />
       {/* Jesus sereno, ao fundo */}
-      <Ps a={a} k={2} x={178} y={1346} s={1.6} id="jg" {...JESUS2} expr="calmo" olho={[20 + 6 * encara, -4]} />
+      <Ps a={a} k={2} x={148} y={1346} s={1.55} id="jg" {...JESUS2} expr="calmo" olho={[20 + 6 * encara, -4]} />
       {a > SNIP && <Brilhos a={a} pts={[[120, 760, 18 * pk(a, SNIP + 0.15, 0.3)], [265, 740, 14 * pk(a, SNIP + 0.25, 0.3)]]} />}
       {/* o Tentador em plano médio */}
       <Tt x={TG.x} y={TG.y + 14 * ri} s={TG.s} id="tg" expr="sorri" vira={vira} olhar={olhar} incl={4 * Math.sin(a * 2.3) - 6 * ri + 3 * encara}

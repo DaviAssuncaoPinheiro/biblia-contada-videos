@@ -454,9 +454,9 @@ export const PLANOS_RESPOSTA: Plano[] = [
       return (
         <CenaPinaculo a={a}>
           <Tent id="rspT5" x={500} y={CHAO} a={a} expr="fala" boca={a > M.diaboF - 0.1 ? falaB(a) : 0} piscar={0.55} vira={-0.2} olhar={0.6}
-            incl={-7 + 3 * Math.sin(a * 2.4)} maoE={[-52, -176]} fechaE={0.5}
+            incl={-7 + 3 * Math.sin(a * 2.4)} maoE={[-92, -160]} fechaE={0.55}
             maoD={[mix(70, 92, dedo), mix(-200, -306, dedo)]} dedoD={dedo > 0.3} rabo={Math.sin(a * 2.2) * 0.7}
-            objE={<g transform="translate(52 6) rotate(-4) scale(0.86)"><BibliaT giro={0} id="rspB1" /></g>} />
+            objE={<g transform="translate(92 -10) rotate(-4) scale(0.86)"><BibliaT giro={0} id="rspB1" /></g>} />
           {a > M.versiculoF && <Brilhos a={a} pts={[[500 + 92 * S + 30, CHAO - 306 * S - 50, 16 * pk(a, M.versiculoF + 0.05, 0.3)]]} />}
         </CenaPinaculo>
       );
@@ -476,7 +476,7 @@ export const PLANOS_RESPOSTA: Plano[] = [
       const BY = -184 + 10 * desc;
       // emenda com o plano anterior: a mão esquerda segurava o livro e a direita estava erguida
       const ab = ir(a, M.eleSo - 0.08, M.eleSo + 0.14, 0, 1, Easing.out(Easing.cubic));
-      const mE: Pt = [mix(-52, -118, ab), mix(-176, BY + 4, ab)], mD: Pt = [mix(92, 118, ab), mix(-306, BY + 4, ab)];
+      const mE: Pt = [mix(-92, -114, ab), mix(-160, BY + 10, ab)], mD: Pt = [mix(92, 114, ab), mix(-306, BY + 10, ab)];
       const bc: Pt = [0, mix(-170, BY, ab)], bs = mix(0.86, 1, ab), br = mix(-4, 0, ab) + (murcha ? 4 * desc : 0);
       // pedaço que cai de um buraco
       const tq = a - (M.naoLe + 0.1);
@@ -522,7 +522,7 @@ export const PLANOS_RESPOSTA: Plano[] = [
           {!some && (
             <Tent id="rspT7" x={tx} y={CHAO - 10 * Math.abs(Math.sin(a * 9)) * sai} s={S * mix(1, 0.86, sai)} a={a} expr={a > M.voceF ? "bravo" : "recua"} vira={0.5} olhar={0.8}
               maoE={[-100, -170]} maoD={[60, -150]} fechaE={0.6} fechaD={0.3} incl={-4 + 3 * Math.sin(a * 14) * sai}
-              objE={<g transform="translate(0 10) rotate(-70)"><BibliaT giro={0} id="rspB3" /></g>} rabo={-0.8} />
+              objE={<g transform="translate(66 22) rotate(-70) scale(0.82)"><BibliaT giro={0} id="rspB3" /></g>} rabo={-0.8} />
           )}
           <Fumaca a={a} t={M.cortou + 0.02} x={tx} y={CHAO - 250} s={1.4} />
           {/* ovelha com a tira na frente do peito, virada pra câmera */}

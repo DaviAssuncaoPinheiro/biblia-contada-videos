@@ -10,130 +10,123 @@ const SW = 4;
 const f1 = (n: number) => n.toFixed(1);
 /** paleta do Tentador */
 export const TT = {
-  roxo: "#4a3466", roxo2: "#2f2140", roxo3: "#6a5191", pele: "#b9abca", pele2: "#9d8db4", mao: "#a596ba", unha: "#2a1d36",
-  olho: "#f6d03e", brilho: "#fff3a6", chifre: "#efe2c6", boca: "#5a2338", ouro: "#e3b150",
+  roxo: "#4e3b80", roxo2: "#372a5f", roxo3: "#6c57a6", pele: "#e2604d", pele2: "#c0463a", mao: "#e2604d", unha: "#c0463a",
+  olho: "#fffaf0", brilho: "#fff3a6", chifre: "#f4e8cc", boca: "#6e1f2c", ouro: "#e3b150",
 } as const;
 
 export type ExprT = "sorri" | "fala" | "bravo" | "recua";
 
-// ------------------------------------------------------------------ mão de dedos longos (origem = punho; dedos para +x)
+// ------------------------------------------------------------------ mão (origem = punho; dedos para +x)
 /**
- * Mão do Tentador: palma + 3 dedos longos com unha escura + polegar. Origem no punho, dedos apontando pra +x.
+ * Mão do Tentador: luvinha redonda + 3 dedos gordinhos + polegar (sem garras). Origem no punho, dedos apontando pra +x.
  * `l` = lado (+1 polegar pra cima / -1 pra baixo). `dedo` = indicador esticado (aponta). `fecha` 0..1 = dedos dobrados (segura).
  */
 export const MaoT: React.FC<{ l?: number; dedo?: boolean; fecha?: number; cor?: string }> = ({ l = 1, dedo, fecha = 0, cor = TT.mao }) => {
-  const dobra = (i: number) => (dedo && i !== 0 ? 1 : fecha);
-  // dedos: [base, ponta]
   const ds: [Pt, Pt][] = [-1, 0, 1].map((k, i) => {
-    const b: Pt = [16, k * 6.5];
-    const comp = dedo && i === 0 ? 40 : 30 - Math.abs(k) * 3;
-    const fd = dobra(i);
-    const p: Pt = [16 + comp * (1 - 0.55 * fd), k * 9 + fd * 14 * l * 0 + fd * 10];
-    return [b, p];
+    const fd = dedo && i !== 0 ? 1 : dedo ? 0 : fecha;
+    const b: Pt = [14, k * 7];
+    const comp = dedo && i === 0 ? 30 : 19 - Math.abs(k) * 2;
+    return [b, [14 + comp * (1 - 0.62 * fd), k * 8 + fd * 9]];
   });
-  // indicador = o de cima (lado do polegar)
   const ordem = l > 0 ? ds : ds.slice().reverse();
-  const curva = (b: Pt, p: Pt, i: number) => `M${f1(b[0])} ${f1(b[1])} Q${f1((b[0] + p[0]) / 2 + 2)} ${f1((b[1] + p[1]) / 2 - 3 + i)} ${f1(p[0])} ${f1(p[1])}`;
-  const pol = `M8 ${-l * 8} Q14 ${-l * 18} 24 ${-l * 19}`;
+  const reta = ([b, p]: [Pt, Pt]) => `M${f1(b[0])} ${f1(b[1])} L${f1(p[0])} ${f1(p[1])}`;
+  const pol = `M6 ${-l * 9} Q12 ${-l * 19} 21 ${-l * 20}`;
   return (
     <g strokeLinecap="round" strokeLinejoin="round" fill="none">
-      {ordem.map(([b, p], i) => <path key={`o${i}`} d={curva(b, p, i)} stroke={L} strokeWidth={10.5} />)}
-      <path d={pol} stroke={L} strokeWidth={10.5} />
-      <ellipse cx={8} cy={0} rx={14} ry={12.5} fill={cor} stroke={L} strokeWidth={SW} />
-      {ordem.map(([b, p], i) => <path key={`f${i}`} d={curva(b, p, i)} stroke={cor} strokeWidth={4.6} />)}
-      <path d={pol} stroke={cor} strokeWidth={4.6} />
-      {ordem.map(([, p], i) => <circle key={`u${i}`} cx={p[0] + 1} cy={p[1]} r={3.1} fill={TT.unha} />)}
-      <circle cx={25} cy={-l * 19} r={2.8} fill={TT.unha} />
+      {ordem.map((d, i) => <path key={`o${i}`} d={reta(d)} stroke={L} strokeWidth={17} />)}
+      <path d={pol} stroke={L} strokeWidth={16} />
+      <ellipse cx={8} cy={0} rx={16} ry={15} fill={cor} stroke={L} strokeWidth={SW} />
+      {ordem.map((d, i) => <path key={`f${i}`} d={reta(d)} stroke={cor} strokeWidth={9.6} />)}
+      <path d={pol} stroke={cor} strokeWidth={8.6} />
+      <path d="M0 -7 q5 -4 11 -3" stroke="#fff" strokeWidth={2.4} opacity={0.35} />
     </g>
   );
 };
 
 // ------------------------------------------------------------------ rosto
-type OlhoCfg = { hu: number; hl: number; incl: number; pup: "fenda" | "ponto" };
-const OLHO: Record<ExprT, OlhoCfg> = {
-  sorri: { hu: 5.2, hl: 5.5, incl: 6, pup: "fenda" },
-  fala: { hu: 8.5, hl: 6.5, incl: 5, pup: "fenda" },
-  bravo: { hu: 4.2, hl: 5, incl: 9, pup: "fenda" },
-  recua: { hu: 11, hl: 10.5, incl: 0, pup: "ponto" },
+/** pálpebra de cima: fração do olho coberta e inclinação (+ = canto de dentro mais baixo: ar maroto/bravo) */
+const PALP: Record<ExprT, { f: number; incl: number }> = {
+  sorri: { f: 0.4, incl: 7 },
+  fala: { f: 0.2, incl: 3 },
+  bravo: { f: 0.46, incl: 12 },
+  recua: { f: 0, incl: -4 },
 };
-/** sobrancelha: [y da ponta de fora, y da ponta de dentro] (relativo a -322) — cada lado pode ser diferente */
+/** sobrancelha: [y da ponta de fora, y da ponta de dentro] (relativo a −318) — cada lado pode ser diferente */
 const SOBR: Record<ExprT, [[number, number], [number, number]]> = {
-  sorri: [[-22, -14], [-22, -14]],
-  fala: [[-27, -24], [-21, -13]], // esquerda erguida (debochada)
-  bravo: [[-24, -8], [-24, -8]],
-  recua: [[-13, -26], [-13, -26]],
+  sorri: [[-36, -30], [-38, -28]],
+  fala: [[-44, -40], [-34, -26]], // esquerda erguida (debochada)
+  bravo: [[-40, -24], [-40, -24]],
+  recua: [[-30, -44], [-30, -44]],
 };
+const OY = -316; // linha dos olhos
 
 const OlhoT: React.FC<{ id: string; x: number; l: number; sx: number; expr: ExprT; piscar: number; olhar: number }> = ({ id, x, l, sx, expr, piscar, olhar }) => {
-  const c = OLHO[expr], y = -322, ew = 13.5 * sx;
-  const p = Math.min(1, Math.max(0, piscar));
-  const xo = x + l * ew, xi = x - l * ew, yo = y - c.incl / 2, yi = y + c.incl / 2;
-  const hu = c.hu * (1 - p), hl = c.hl * (1 - p * 0.6);
-  if (p > 0.85) return <path d={`M${f1(xo)} ${f1(yo + 2)} Q${f1(x)} ${f1(y + 7)} ${f1(xi)} ${f1(yi)}`} stroke={L} strokeWidth={3.6} fill="none" strokeLinecap="round" />;
-  const d = `M${f1(xo)} ${f1(yo)} Q${f1(x)} ${f1(y - hu * 2)} ${f1(xi)} ${f1(yi)} Q${f1(x)} ${f1(y + hl * 2)} ${f1(xo)} ${f1(yo)} Z`;
+  const rx = 16.5 * sx, ry = 19.5;
+  const c = PALP[expr];
+  const f = c.f + (1 - c.f) * Math.min(1, Math.max(0, piscar));
+  if (f > 0.9) {
+    // fechado: arquinho feliz (sorri/fala) ou traço apertado
+    const feliz = expr === "sorri" || expr === "fala";
+    return <path d={`M${f1(x - rx)} ${OY + 2} Q${f1(x)} ${OY + (feliz ? -14 : 6)} ${f1(x + rx)} ${OY + 2}`} stroke={L} strokeWidth={4.6} fill="none" strokeLinecap="round" />;
+  }
   const cid = `${id}ol${l > 0 ? "d" : "e"}`;
-  const px = x + olhar * 4;
+  const pr = expr === "recua" ? 6.5 : 10;
+  const px = x + olhar * 5.5, py = OY + 3;
+  const topo = OY - ry, yl = topo + f * 2 * ry;
+  const xo = x + l * rx, xi = x - l * rx; // fora / dentro
+  const lid = `M${f1(xo - l * 4)} ${f1(topo - 6)} L${f1(xi + l * 4)} ${f1(topo - 6)} L${f1(xi + l * 2)} ${f1(yl + c.incl / 2)} L${f1(xo - l * 2)} ${f1(yl - c.incl / 2)} Z`;
   return (
     <g>
-      <clipPath id={cid}><path d={d} /></clipPath>
-      <path d={d} fill={TT.olho} />
+      <clipPath id={cid}><ellipse cx={x} cy={OY} rx={rx} ry={ry} /></clipPath>
+      <ellipse cx={x} cy={OY} rx={rx} ry={ry} fill="#fffaf0" />
       <g clipPath={`url(#${cid})`}>
-        <path d={`M${f1(xo)} ${f1(yo)} Q${f1(x)} ${f1(y - hu * 2)} ${f1(xi)} ${f1(yi)} L${f1(xi)} ${f1(yi - 9)} L${f1(xo)} ${f1(yo - 9)} Z`} fill="#c99a1c" opacity={0.35} transform="translate(0 3)" />
-        {c.pup === "fenda" ? <ellipse cx={px} cy={y + 0.5} rx={2.6} ry={8} fill={L} /> : <circle cx={px} cy={y} r={3.2} fill={L} />}
-        <circle cx={px - 3.5} cy={y - 3} r={1.9} fill="#fff" />
+        <circle cx={px} cy={py} r={pr} fill="#2b1a12" />
+        <circle cx={px - 3.6} cy={py - 4.4} r={pr * 0.36} fill="#fff" />
+        <circle cx={px + 3.4} cy={py + 3.2} r={pr * 0.15} fill="#fff" />
+        {f > 0.02 && <path d={lid} fill={TT.pele} />}
+        {f > 0.02 && <path d={`M${f1(xi + l * 2)} ${f1(yl + c.incl / 2)} L${f1(xo - l * 2)} ${f1(yl - c.incl / 2)}`} stroke={L} strokeWidth={4.2} />}
       </g>
-      <path d={d} fill="none" stroke={L} strokeWidth={3.2} strokeLinejoin="round" />
-      {/* pálpebra de cima mais grossa (olhar estreito) */}
-      {expr !== "recua" && <path d={`M${f1(xo + l * 2)} ${f1(yo - 1)} Q${f1(x)} ${f1(y - hu * 2 - 1)} ${f1(xi)} ${f1(yi)}`} stroke={L} strokeWidth={5} fill="none" strokeLinecap="round" />}
+      <ellipse cx={x} cy={OY} rx={rx} ry={ry} fill="none" stroke={L} strokeWidth={SW} />
     </g>
   );
 };
 
 const BocaT: React.FC<{ expr: ExprT; boca: number }> = ({ expr, boca }) => {
-  const y = -290;
+  const y = -278;
   if (expr === "sorri" || (expr === "fala" && boca < 0.2)) return (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d={`M-19 ${y - 3} Q-2 ${y + 9} 15 ${y - 3} Q20 ${y - 6} 22 ${y - 12}`} fill="none" stroke={L} strokeWidth={3.6} />
-      <path d={`M5 ${y + 1.5} L9 ${y + 9} L12.5 ${y}`} fill="#fffaf0" stroke={L} strokeWidth={2.2} />
-      <path d={`M-21 ${y - 6} q-1 4 2 6`} fill="none" stroke={L} strokeWidth={2.4} opacity={0.7} />
+      <path d={`M-20 ${y - 4} Q-2 ${y + 11} 19 ${y - 5} Q24 ${y - 8} 25 ${y - 14}`} fill="none" stroke={L} strokeWidth={4.2} />
+      <path d={`M3 ${y + 2.2} L7 ${y + 9} L11 ${y + 1}`} fill="#fffaf0" stroke={L} strokeWidth={2.4} />
     </g>
   );
   if (expr === "fala") {
-    const k = 4 + 13 * Math.min(1, boca);
+    const k = 6 + 14 * Math.min(1, boca);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
-        <path d={`M-16 ${y - 3} Q2 ${y - 1} 18 ${y - 8} Q8 ${y + k} -4 ${y + k * 0.8} Q-14 ${y + k * 0.5} -16 ${y - 3} Z`} fill={TT.boca} stroke={L} strokeWidth={3.2} />
-        {boca > 0.45 && <ellipse cx={0} cy={y + k * 0.62} rx={6} ry={2.6 + boca * 1.4} fill="#c86d86" />}
-        <path d={`M6 ${y - 2.4} L9 ${y + 5} L12.5 ${y - 4}`} fill="#fffaf0" stroke={L} strokeWidth={2} />
+        <path d={`M-19 ${y - 4} Q2 ${y - 1} 21 ${y - 8} Q10 ${y + k} -3 ${y + k * 0.85} Q-15 ${y + k * 0.55} -19 ${y - 4} Z`} fill={TT.boca} stroke={L} strokeWidth={3.6} />
+        {boca > 0.35 && <ellipse cx={1} cy={y + k * 0.62} rx={7} ry={2.6 + boca * 1.6} fill="#ef8f9a" />}
+        <path d={`M5 ${y - 2.6} L8.5 ${y + 4.5} L12 ${y - 4}`} fill="#fffaf0" stroke={L} strokeWidth={2.2} />
       </g>
     );
   }
   if (expr === "bravo") return (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={`M-19 ${y - 4} Q0 ${y - 9} 19 ${y - 4} L17 ${y + 9} Q0 ${y + 5} -17 ${y + 9} Z`} fill="#fffaf0" stroke={L} strokeWidth={3.2} />
-      <path d={`M-17 ${y + 2} Q0 ${y - 1} 17 ${y + 2} M-8 ${y - 6} L-8 ${y + 7} M0 ${y - 7} L0 ${y + 6} M8 ${y - 6} L8 ${y + 7}`} stroke={L} strokeWidth={2} fill="none" />
-      <path d={`M-21 ${y - 6} q-4 6 -3 13 M21 ${y - 6} q4 6 3 13`} stroke={L} strokeWidth={2.4} fill="none" opacity={0.7} />
+      <path d={`M-19 ${y - 5} Q0 ${y - 10} 19 ${y - 5} L17 ${y + 8} Q0 ${y + 4} -17 ${y + 8} Z`} fill="#fffaf0" stroke={L} strokeWidth={3.6} />
+      <path d={`M-17 ${y + 1} Q0 ${y - 2} 17 ${y + 1}`} stroke={L} strokeWidth={2.2} fill="none" />
     </g>
   );
-  // recua: boquinha torta e tremida
+  // recua: boquinha tremida
   return (
-    <path d={`M-14 ${y + 2} q3.5 -6 7 0 q3.5 6 7 0 q3.5 -6 7 0 q3.5 6 7 0`} fill="none" stroke={L} strokeWidth={3.4} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={`M-14 ${y} q3.5 -6 7 0 q3.5 6 7 0 q3.5 -6 7 0 q3.5 6 7 0`} fill="none" stroke={L} strokeWidth={3.8} strokeLinecap="round" strokeLinejoin="round" />
   );
 };
 
 // ------------------------------------------------------------------ corpo
-const ROSTO_T = "M0 -372 C29 -372 43 -351 43 -322 C43 -294 27 -267 0 -259 C-27 -267 -43 -294 -43 -322 C-43 -351 -29 -372 0 -372 Z";
-const CAPUZ = "M-62 -214 C-86 -262 -90 -344 -64 -384 C-46 -413 -14 -423 8 -421 C37 -417 61 -401 73 -379 C91 -341 85 -262 62 -214 C46 -200 24 -198 0 -209 C-24 -198 -46 -200 -62 -214 Z";
-const BOCA_CAPUZ = "M-51 -300 C-53 -352 -30 -387 0 -387 C30 -387 53 -352 51 -300 C49 -266 27 -246 0 -246 C-27 -246 -49 -266 -51 -300 Z";
-const MANTO = (() => {
-  let d = "M-40 -232 C-54 -228 -60 -214 -60 -196 C-63 -140 -71 -80 -82 -20";
-  const n = 8;
-  for (let i = 0; i <= n; i++) { const x = -82 + (164 * i) / n; d += ` L${f1(x)} ${i % 2 ? -18 : -3}`; }
-  return d + " C71 -80 63 -140 60 -196 C60 -214 54 -228 40 -232 Z";
-})();
+const CABECA = { cy: -318, rx: 74, ry: 68 };
+const MANTO = "M-36 -246 C-58 -240 -68 -220 -68 -196 C-70 -136 -80 -76 -90 -20 C-62 -4 -30 -2 0 -5 C30 -2 62 -4 90 -20 C80 -76 70 -136 68 -196 C68 -220 58 -240 36 -246 Z";
 
-/** O Tentador, pés na origem, altura ≈ 400 até o alto do capuz (chifres até ≈ 445). `id` único por instância.
- *  expr: sorri (malicioso) · fala (use `boca` 0..1) · bravo · recua (perdeu: olho arregalado, capuz e chifres murcham, suor).
+/** O Tentador (diabinho), pés na origem, altura ≈ 390 até o alto da cabeça (chifres até ≈ 425). `id` único por instância.
+ *  expr: sorri (maroto) · fala (use `boca` 0..1) · bravo · recua (perdeu: olho arregalado, chifres e orelhas murcham, suor).
  *  maoE/maoD = posição da mão (parado ≈ [∓58, -132]; apontando pra baixo ≈ [120, -170] + dedoD; segurando algo no peito ≈ [∓40, -200]).
  *  Mão acima de y −250 (ou com objeto) passa na frente da cabeça. vira −1..1 vira o rosto. piscar 0..1 fecha os olhos. objE/objD: objeto preso na mão (desenhado na frente do corpo, por baixo dos dedos).
  *  Extras opcionais: dedoE/dedoD (indicador esticado), fechaE/fechaD (dedos dobrados), rabo (−1..1 balanço do rabo), incl (inclina a cabeça, graus), olhar (−1..1 pupila). */
@@ -142,19 +135,22 @@ export const Tentador2: React.FC<{
   dedoE?: boolean; dedoD?: boolean; fechaE?: number; fechaD?: number; rabo?: number; incl?: number; olhar?: number;
 }> = ({ id, expr = "sorri", maoE = [-58, -132], maoD = [58, -132], vira = 0, piscar = 0, boca = 0.6, objD, objE, dedoE, dedoD, fechaE = 0, fechaD = 0, rabo = 0, incl = 0, olhar = 0 }) => {
   const murcha = expr === "recua" ? 1 : 0;
-  const dx = vira * 11, dxF = vira * 4;
-  const sxE = 1 - 0.28 * Math.max(0, -vira), sxD = 1 - 0.28 * Math.max(0, vira);
-  const exE = -19 * (1 - 0.12 * Math.max(0, -vira)), exD = 19 * (1 - 0.12 * Math.max(0, vira));
-  const braco = (l: number, mao: Pt, dedo?: boolean, fecha = 0) => {
-    const omb: Pt = [l * 42, -222];
+  const dx = vira * 14;
+  const sxE = 1 - 0.25 * Math.max(0, -vira), sxD = 1 - 0.25 * Math.max(0, vira);
+  const exE = -27 * (1 - 0.12 * Math.max(0, -vira)), exD = 27 * (1 - 0.12 * Math.max(0, vira));
+  /** parte: "tudo" (mão por baixo da manga), "manga" ou "mao" — segurando objeto: manga atrás do objeto, só a mão por cima */
+  const braco = (l: number, mao: Pt, dedo?: boolean, fecha = 0, parte: "tudo" | "manga" | "mao" = "tudo") => {
+    const omb: Pt = [l * 44, -224];
     const sobe = mao[1] < omb[1] - 10;
-    const m = manga(omb, mao, sobe ? 0.16 : 0.1, l, 11, 20);
+    const m = manga(omb, mao, sobe ? 0.16 : 0.1, l, 13, 22);
+    const maoG = <g transform={`translate(${mao[0]} ${mao[1]}) rotate(${m.ang})`}><MaoT l={l * (Math.abs(m.ang) > 90 ? -1 : 1)} dedo={dedo} fecha={fecha} /></g>;
+    if (parte === "mao") return maoG;
     return (
       <g>
-        <g transform={`translate(${mao[0]} ${mao[1]}) rotate(${m.ang})`}><MaoT l={l * (Math.abs(m.ang) > 90 ? -1 : 1)} dedo={dedo} fecha={fecha} /></g>
+        {parte === "tudo" && maoG}
         <path d={m.d} fill={TT.roxo} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
-        <path d={`M${f1(m.punhoA[0])} ${f1(m.punhoA[1])} L${f1(m.punhoB[0])} ${f1(m.punhoB[1])}`} stroke={TT.roxo2} strokeWidth={7} strokeLinecap="round" />
-        <path d={`M${f1(m.punhoA[0])} ${f1(m.punhoA[1])} L${f1(m.punhoB[0])} ${f1(m.punhoB[1])}`} stroke={L} strokeWidth={SW} strokeLinecap="round" opacity={0} />
+        <path d={`M${f1(m.punhoA[0])} ${f1(m.punhoA[1])} L${f1(m.punhoB[0])} ${f1(m.punhoB[1])}`} stroke={L} strokeWidth={13} strokeLinecap="round" />
+        <path d={`M${f1(m.punhoA[0])} ${f1(m.punhoA[1])} L${f1(m.punhoB[0])} ${f1(m.punhoB[1])}`} stroke={TT.roxo3} strokeWidth={6} strokeLinecap="round" />
       </g>
     );
   };
@@ -163,25 +159,36 @@ export const Tentador2: React.FC<{
   const naFrente = maoE[1] < -250 || maoD[1] < -250 || !!objE || !!objD;
   const ra = rabo * 14;
   const chifre = (l: number) => (
-    <g transform={`translate(${l * 30 + dxF * 0.5} -396) rotate(${l * (10 + murcha * 40)}) scale(${l} 1)`}>
-      <path d="M-14 8 C-16 -12 -10 -34 10 -52 C8 -34 14 -14 15 6 C5 12 -5 12 -14 8 Z" fill={TT.chifre} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
-      <path d="M8 -44 C6 -30 9 -14 11 4 C13 -14 12 -32 10 -50 Z" fill="#c9b48c" />
-      <path d="M-11 -6 q10 -3 22 0 M-8 -20 q8 -2 17 0 M-3 -33 q5 -1 10 0" stroke={L} strokeWidth={2.2} fill="none" opacity={0.5} strokeLinecap="round" />
+    <g transform={`translate(${l * 40 + dx * 0.3} -372) rotate(${l * (16 + murcha * 34)}) scale(${l} 1)`}>
+      <path d="M-13 8 C-15 -8 -10 -26 4 -40 C8 -42 11 -40 11 -35 C10 -20 13 -6 14 8 C4 13 -5 13 -13 8 Z" fill={TT.chifre} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+      <path d="M6 -32 C5 -20 8 -8 10 6 C12 -8 11 -22 9 -34 Z" fill="#d8c49a" />
     </g>
   );
+  const orelha = (l: number) => (
+    <g transform={`translate(${l * 68 - dx * 0.3} -316) rotate(${l * murcha * 28}) scale(${l} 1)`}>
+      <path d="M-4 -14 C12 -20 30 -30 42 -36 C38 -18 26 2 -2 14 Z" fill={TT.pele} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+      <path d="M4 -6 C14 -12 24 -18 32 -24 C28 -12 20 -2 6 6 Z" fill={TT.pele2} opacity={0.7} />
+    </g>
+  );
+  const { cy, rx, ry } = CABECA;
   return (
     <g>
-      <ellipse cx={4} cy={3} rx={92} ry={12} fill={L} opacity={0.14} />
+      <ellipse cx={4} cy={3} rx={96} ry={12} fill={L} opacity={0.14} />
       {/* rabo (atrás do manto) */}
       <g transform={`rotate(${ra} 30 -70)`} strokeLinecap="round" fill="none">
-        <path d="M24 -64 C78 -60 108 -34 102 -4 C98 16 112 28 130 20" stroke={L} strokeWidth={12} />
-        <path d="M24 -64 C78 -60 108 -34 102 -4 C98 16 112 28 130 20" stroke={TT.roxo2} strokeWidth={5} />
-        <g transform="translate(132 18) rotate(-30)"><path d="M-6 -11 C6 -12 18 -6 24 1 C16 4 8 9 2 16 C2 8 -2 3 -8 0 C-4 -3 -4 -7 -6 -11 Z" fill={TT.roxo2} stroke={L} strokeWidth={3.4} strokeLinejoin="round" /></g>
+        <path d="M24 -64 C78 -60 108 -34 102 -4 C98 16 112 28 130 20" stroke={L} strokeWidth={14} />
+        <path d="M24 -64 C78 -60 108 -34 102 -4 C98 16 112 28 130 20" stroke={TT.pele} strokeWidth={6.5} />
+        <g transform="translate(134 17) rotate(-28)"><path d="M-4 -2 C2 -16 14 -18 22 -12 C28 -6 26 4 30 10 C20 8 10 12 2 16 C4 8 0 4 -4 -2 Z" fill={TT.pele} stroke={L} strokeWidth={3.6} strokeLinejoin="round" /></g>
       </g>
-      {/* sapatinhos de bico */}
+      {/* pezinhos */}
       {[-1, 1].map((l) => (
-        <g key={l} transform={`translate(${l * 24} -4) scale(${l} 1)`}>
-          <path d="M-12 -8 C6 -14 22 -12 32 -4 C40 2 46 -4 46 -12 C52 -4 48 8 34 8 C18 10 0 9 -12 6 Z" fill={TT.roxo2} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+        <ellipse key={l} cx={l * 30} cy={-8} rx={26} ry={13} fill={TT.pele} stroke={L} strokeWidth={SW} />
+      ))}
+      {/* gola alta de vilão (atrás da cabeça) */}
+      {[-1, 1].map((l) => (
+        <g key={l} transform={`scale(${l} 1)`}>
+          <path d="M-34 -232 C-60 -250 -84 -276 -96 -308 C-76 -296 -58 -290 -40 -292 C-46 -272 -44 -252 -28 -238 Z" fill={TT.roxo3} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+          <path d="M-40 -246 C-58 -262 -74 -280 -84 -298 C-70 -290 -58 -287 -46 -288 C-50 -272 -48 -258 -40 -246 Z" fill={TT.roxo2} opacity={0.8} />
         </g>
       ))}
       {/* manto */}
@@ -189,49 +196,54 @@ export const Tentador2: React.FC<{
         <path d={MANTO} fill={TT.roxo} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
         <clipPath id={`${id}mt`}><path d={MANTO} /></clipPath>
         <g clipPath={`url(#${id}mt)`}>
-          <path d="M-9 -232 C-13 -150 -19 -80 -26 0 L26 0 C19 -80 13 -150 9 -232 Z" fill={TT.roxo2} stroke={L} strokeWidth={3} />
-          <path d="M28 -240 C44 -170 54 -100 66 -10 L120 -10 L120 -240 Z" fill="#1b1028" opacity={0.18} />
-          <path d="M-36 -150 C-42 -104 -50 -62 -60 -22 M36 -150 C42 -104 50 -62 60 -22" stroke={L} strokeWidth={2.6} opacity={0.38} fill="none" strokeLinecap="round" />
-          <path d="M-62 -152 C-22 -141 22 -141 62 -152 L62 -139 C22 -128 -22 -128 -62 -139 Z" fill={TT.roxo2} stroke={L} strokeWidth={3} strokeLinejoin="round" />
+          <path d="M28 -250 C44 -170 56 -100 70 -10 L120 -10 L120 -250 Z" fill="#1b1028" opacity={0.16} />
+          <path d="M-8 -246 C-10 -160 -14 -80 -18 0 L18 0 C14 -80 10 -160 8 -246 Z" fill={TT.roxo3} opacity={0.55} />
+          <path d="M-36 -128 C-44 -90 -52 -56 -62 -22 M36 -128 C44 -90 52 -56 62 -22" stroke={L} strokeWidth={2.6} opacity={0.32} fill="none" strokeLinecap="round" />
+          <path d="M-72 -150 C-24 -139 24 -139 72 -150 L72 -134 C24 -123 -24 -123 -72 -134 Z" fill={TT.roxo2} stroke={L} strokeWidth={3} strokeLinejoin="round" />
         </g>
-        <circle cx={0} cy={-140} r={8} fill={TT.ouro} stroke={L} strokeWidth={3} />
-        <path d="M-3 -144 l5 5" stroke="#fff6d0" strokeWidth={2} strokeLinecap="round" />
+        <circle cx={0} cy={-137} r={9} fill={TT.ouro} stroke={L} strokeWidth={3} />
+        <path d="M-3.5 -141 l5 5" stroke="#fff6d0" strokeWidth={2} strokeLinecap="round" />
       </g>
       {!naFrente && bracos}
-      {/* cabeça: capuz + rosto */}
-      <g transform={`rotate(${incl} 0 -230)`}>
+      {/* cabeça */}
+      <g transform={`rotate(${incl} 0 -240) translate(0 -240) scale(1.12) translate(0 240)`}>
         {chifre(-1)}{chifre(1)}
-        <g transform={`translate(0 ${murcha * 10}) scale(1 ${1 - murcha * 0.05})`} style={{ transformBox: "fill-box" }}>
-          <path d={CAPUZ} fill={TT.roxo} stroke={L} strokeWidth={SW} strokeLinejoin="round" transform="scale(0.92 1)" />
-          <path d="M44 -404 C60 -394 70 -380 76 -360" stroke={L} strokeWidth={2.6} opacity={0.35} fill="none" strokeLinecap="round" />
-          <path d="M-70 -300 C-72 -270 -68 -240 -58 -222 M66 -300 C68 -270 64 -240 56 -222" stroke={L} strokeWidth={2.6} opacity={0.35} fill="none" strokeLinecap="round" />
-          <path d={BOCA_CAPUZ} fill={TT.roxo2} />
+        {orelha(-1)}{orelha(1)}
+        <clipPath id={`${id}cb`}><ellipse cx={0} cy={cy} rx={rx} ry={ry} /></clipPath>
+        <ellipse cx={0} cy={cy} rx={rx} ry={ry} fill={TT.pele} />
+        <g clipPath={`url(#${id}cb)`}>
+          <ellipse cx={-22 + dx} cy={cy + 6} rx={rx} ry={ry + 6} fill={TT.pele2} opacity={0.42} transform="translate(46 4)" />
+          <ellipse cx={-22 + dx * 0.6} cy={cy - 6} rx={rx * 0.92} ry={ry * 0.95} fill={TT.pele} />
+          <ellipse cx={-34} cy={cy - 44} rx={20} ry={9} fill="#fff" opacity={0.22} transform={`rotate(-24 -34 ${cy - 44})`} />
         </g>
-        {/* brilho amarelo dos olhos */}
-        <ellipse cx={dx} cy={-322} rx={46} ry={14} fill={TT.brilho} opacity={expr === "recua" ? 0.12 : 0.4} filter="url(#bri2)" />
-        <g transform={`translate(${dxF} 0)`}>
-          <path d={ROSTO_T} fill={TT.pele} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
-          <path d="M22 -364 C38 -350 42 -322 38 -300 C34 -284 26 -272 14 -264 C30 -290 32 -330 22 -364 Z" fill={TT.pele2} opacity={0.5} />
-          {expr === "bravo" && <path d={ROSTO_T} fill="#d05a72" opacity={0.16} />}
-        </g>
+        <ellipse cx={0} cy={cy} rx={rx} ry={ry} fill="none" stroke={L} strokeWidth={SW} />
+        {/* topetinho */}
+        <path d={`M-12 ${cy - ry + 2} C-10 ${cy - ry - 16} 6 ${cy - ry - 20} 14 ${cy - ry - 10} C6 ${cy - ry - 12} 0 ${cy - ry - 6} 2 ${cy - ry + 3}`} fill={TT.pele} stroke={L} strokeWidth={3.4} strokeLinejoin="round" />
+        {expr === "bravo" && <ellipse cx={0} cy={cy} rx={rx} ry={ry} fill="#b0303a" opacity={0.14} />}
         <g transform={`translate(${dx} 0)`}>
-          <g opacity={0.55}><ellipse cx={-27} cy={-299} rx={7.5} ry={4} fill="#9a78b4" /><ellipse cx={27} cy={-299} rx={7.5} ry={4} fill="#9a78b4" /></g>
+          <g opacity={0.6}><ellipse cx={-46} cy={-288} rx={11} ry={6.5} fill="#ff9d8c" /><ellipse cx={46} cy={-288} rx={11} ry={6.5} fill="#ff9d8c" /></g>
           <OlhoT id={id} x={exE} l={-1} sx={sxE} expr={expr} piscar={piscar} olhar={olhar} />
           <OlhoT id={id} x={exD} l={1} sx={sxD} expr={expr} piscar={piscar} olhar={olhar} />
           {[[-1, exE], [1, exD]].map(([l, x], i) => {
             const [fo, di] = SOBR[expr][i];
-            return <path key={i} d={`M${f1(x + l * 16)} ${-322 + fo} Q${f1(x + l * 2)} ${-322 + Math.min(fo, di) - 3} ${f1(x - l * 12)} ${-322 + di}`} stroke={L} strokeWidth={expr === "bravo" ? 5.4 : 4.4} fill="none" strokeLinecap="round" />;
+            return <path key={i} d={`M${f1(x + l * 15)} ${OY + fo} Q${f1(x + l * 2)} ${OY + Math.min(fo, di) - 4} ${f1(x - l * 12)} ${OY + di}`} stroke={L} strokeWidth={expr === "bravo" ? 7 : 6} fill="none" strokeLinecap="round" />;
           })}
-          <path d="M1 -316 q8 6 1 11" stroke={L} strokeWidth={3} fill="none" strokeLinecap="round" />
-          <g transform={`translate(${vira * 4} 0)`}><BocaT expr={expr} boca={boca} /></g>
-          {expr === "recua" && <path d="M48 -356 q7 11 0 16 q-7 -5 0 -16 z" fill="#bfdcea" stroke={L} strokeWidth={2.4} strokeLinejoin="round" />}
-          {expr === "bravo" && <path d="M38 -372 l8 -8 M44 -366 l10 -3 M34 -378 l2 -10" stroke="#b8432e" strokeWidth={3.4} strokeLinecap="round" />}
+          <path d="M-5 -297 q5 4 10 0" stroke={L} strokeWidth={3.2} fill="none" strokeLinecap="round" />
+          <g transform={`translate(${vira * 5} 0)`}><BocaT expr={expr} boca={boca} /></g>
+          {expr === "recua" && <path d="M60 -356 q8 12 0 18 q-8 -6 0 -18 z" fill="#bfdcea" stroke={L} strokeWidth={2.6} strokeLinejoin="round" />}
+          {expr === "bravo" && <path d="M50 -370 l9 -9 M57 -363 l11 -3 M45 -377 l2 -11" stroke="#b8432e" strokeWidth={3.6} strokeLinecap="round" />}
         </g>
-        {/* aba do capuz por cima da testa */}
-        <path d="M-46 -330 C-40 -368 -20 -386 0 -387 C20 -386 40 -368 46 -330 C34 -360 18 -372 0 -373 C-18 -372 -34 -360 -46 -330 Z" fill={TT.roxo} stroke={L} strokeWidth={3} strokeLinejoin="round" transform={`translate(0 ${murcha * 12})`} />
       </g>
-      {naFrente && objs}
-      {naFrente && bracos}
+      {naFrente && (objE || objD) ? (
+        <g>
+          {/* braço que segura: manga atrás do objeto, mão por cima (dedos agarrando a borda) */}
+          {objE ? braco(-1, maoE, dedoE, fechaE, "manga") : braco(-1, maoE, dedoE, fechaE)}
+          {objD ? braco(1, maoD, dedoD, fechaD, "manga") : braco(1, maoD, dedoD, fechaD)}
+          {objs}
+          {objE && braco(-1, maoE, dedoE, fechaE, "mao")}
+          {objD && braco(1, maoD, dedoD, fechaD, "mao")}
+        </g>
+      ) : naFrente && bracos}
     </g>
   );
 };
@@ -291,17 +303,13 @@ export const Garra: React.FC<{ abre?: number; braco?: number }> = ({ abre = 0.5,
       </g>
       {/* mão: palma, polegar no anel de cima, dedos longos no de baixo */}
       <g strokeLinecap="round" fill="none">
-        {dedos.map(([d0, d1, d2], i) => <path key={`o${i}`} d={dedo(d0, d1, d2)} stroke={L} strokeWidth={21} />)}
-        <path d={dedo(...polegar)} stroke={L} strokeWidth={21} />
+        {dedos.map(([d0, d1, d2], i) => <path key={`o${i}`} d={dedo(d0, d1, d2)} stroke={L} strokeWidth={26} />)}
+        <path d={dedo(...polegar)} stroke={L} strokeWidth={26} />
         <ellipse cx={palma[0]} cy={palma[1]} rx={38} ry={31} fill={C} stroke={L} strokeWidth={SW} transform={`rotate(-12 ${palma[0]} ${palma[1]})`} />
-        {dedos.map(([d0, d1, d2], i) => <path key={`f${i}`} d={dedo(d0, d1, d2)} stroke={C} strokeWidth={12} />)}
-        <path d={dedo(...polegar)} stroke={C} strokeWidth={12} />
+        {dedos.map(([d0, d1, d2], i) => <path key={`f${i}`} d={dedo(d0, d1, d2)} stroke={C} strokeWidth={17} />)}
+        <path d={dedo(...polegar)} stroke={C} strokeWidth={17} />
         <path d={`M${palma[0] - 24} ${palma[1] - 4} q12 -12 30 -10 M${palma[0] + 4} ${palma[1] + 4} q6 4 12 2`} stroke={L} strokeWidth={2.4} opacity={0.4} />
         {arcoA}{arcoB}
-        {[...dedos.map((d) => [d[2], d[1]] as [Pt, Pt]), [polegar[2], polegar[1]] as [Pt, Pt]].map(([p, q], i) => {
-          const ang = (Math.atan2(p[1] - q[1], p[0] - q[0]) * 180) / Math.PI;
-          return <path key={`u${i}`} transform={`translate(${f1(p[0])} ${f1(p[1])}) rotate(${f1(ang)})`} d="M-4 -6 L12 0 L-4 6 Z" fill={TT.unha} stroke={L} strokeWidth={2} strokeLinejoin="round" />;
-        })}
       </g>
     </g>
   );
