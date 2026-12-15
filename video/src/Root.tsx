@@ -55,6 +55,7 @@ import { Curto2, CapaCurto2, QUADROS_CURTO2 } from "./curtos/02-tres-frases";
 import { Curto3, CapaCurto3, QUADROS_CURTO3 } from "./curtos/03-tres-oracoes";
 import { Curto4, CapaCurto4, QUADROS_CURTO4 } from "./curtos/04-salmo-91";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
+import { Carrossel01, SLIDES as SLIDES_C01, W as W_C01, H as H_C01 } from "./carrosseis/01-pessoas-para-cortar";
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Elias" component={Ep1} durationInFrames={DURACAO_QUADROS} fps={FPS} width={1920} height={1080} defaultProps={{ semAudio: false }} />
@@ -159,6 +160,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="StorySiteUnicoMudo" component={StorySiteUnico} durationInFrames={quadrosStoryUnico} fps={30} width={1080} height={1920} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="Carrossel01" component={Carrossel01} durationInFrames={SLIDES_C01} fps={30} width={W_C01} height={H_C01} />
     <Composition id="Elenco" component={Elenco} durationInFrames={1} fps={FPS} width={1920} height={1080} />
     <Composition id="ElencoDG" component={ElencoDG} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="DGSet" component={DGSet} durationInFrames={300} fps={30} width={1080} height={1920} />
