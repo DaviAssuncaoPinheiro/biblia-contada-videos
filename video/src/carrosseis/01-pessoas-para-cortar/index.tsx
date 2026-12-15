@@ -435,7 +435,7 @@ const Cta: React.FC = () => (
     <Txt x={540} y={462} linhas={["que eu te mando o link"]} tam={40} dy={40} fonte={NUN} peso={800} ancora="middle" />
     <Ov x={128} y={470} s={0.6} p={{ id: "a", expr: "feliz", maoD: [96, -156] }} />
     <Rot x={214} y={1090} t="Histórias explicadas" rot={-4} />
-    <Rot x={540} y={1142} t="Os personagens falam" rot={1} />
+    <Rot x={540} y={1142} t="Diálogos ilustrados" rot={1} />
     <Rot x={880} y={1090} t="Pro seu momento" rot={4} />
     <Txt x={540} y={1232} linhas={[[["Manda pra alguém que ", T], ["precisa ler isso", V]]]} tam={40} dy={40} fonte={NUN} peso={900} ancora="middle" />
     <Txt x={540} y={1284} linhas={["e salva pra reler quando precisar."]} tam={32} dy={32} fonte={NUN} peso={800} ancora="middle" cor="#5b4636" />
