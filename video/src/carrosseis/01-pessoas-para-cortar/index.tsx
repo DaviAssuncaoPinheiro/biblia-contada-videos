@@ -1,20 +1,23 @@
-// Carrossel 01 — "5 PESSOAS QUE A BÍBLIA MANDA VOCÊ CORTAR DA SUA VIDA" (Instagram, 4:5, 1080x1350).
-// Um quadro por slide (0 = capa … 7 = CTA). Render: node tools/stills.mjs Carrossel01 entrega/carrossel-01/slide_ 0,1,2,3,4,5,6,7 1
+// Carrossel 01 — "4 PESSOAS QUE A BÍBLIA MANDA VOCÊ CORTAR DA SUA VIDA" (Instagram, 4:5, 1080x1350).
+// Um quadro por slide (0 = capa … 6 = CTA). Render: node tools/stills.mjs Carrossel01 entrega/carrossel-01-pessoas-para-cortar/s_ 0,1,2,3,4,5,6 1
 // Estilo v2 (mascote) — ver .claude/skills/estilo-mascote. Citações conferidas na NVI (bible.com, versão 129).
 // Regras do formato: o slide 2 também funciona como capa (Instagram reexibe começando por outro slide);
 // texto e personagem dentro de ~990 px no meio (o perfil corta a miniatura em 3:4); capa centralizada, nada encostando na borda.
 import React from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import { COR, FONTE, TintaDefs } from "../../estilo/tintaPapel";
 import { Defs2, Pt } from "../../estilo/v2/base";
 import { Nuvem2 } from "../../estilo/v2/cenario2";
-import { Lamparina2, M, Ovelha2, Ovelha2Props, Pergaminho2 } from "../../estilo/v2/ovelha2";
+import { M, Ovelha2, Ovelha2Props } from "../../estilo/v2/ovelha2";
 import { PELE, Pessoa2, Pessoa2Props } from "../../estilo/v2/pessoa2";
 
-export const W = 1080, H = 1350, SLIDES = 8;
+export const W = 1080, H = 1350, SLIDES = 7;
 const L = M.linha;
 const V = COR.verm;
 const T = COR.tinta;
+/** texto corrido legível (Nunito, OFL). Londrina continua nos títulos. */
+const NUN = "Nun";
+const NUN_CSS = [600, 800, 900].map((w) => `@font-face{font-family:Nun;font-weight:${w};src:url('${staticFile(`fonts/nunito-latin-${w}-normal.woff2`)}')}`).join("");
 
 /* ───────────────────────── peças ───────────────────────── */
 
@@ -27,24 +30,26 @@ const Papel: React.FC = () => (
   </g>
 );
 
-const Quadro: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+const Quadro: React.FC<{ children: React.ReactNode; html?: React.ReactNode }> = ({ children, html }) => (
   <AbsoluteFill style={{ background: COR.papel }}>
-    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute" }}>
+      <style>{NUN_CSS}</style>
       <TintaDefs ferver={false} /><Defs2 />
       {children}
       <Papel />
     </svg>
+    {html}
   </AbsoluteFill>
 );
 
 type Seg = [string, string?]; // [texto, cor]
 /** linhas de texto com trechos coloridos */
-const Txt: React.FC<{ x: number; y: number; linhas: (string | Seg[])[]; tam: number; dy: number; fonte?: string; cor?: string; ancora?: "start" | "middle" | "end"; esp?: number }> = ({
-  x, y, linhas, tam, dy, fonte = FONTE.titulo, cor = T, ancora = "start", esp = 0,
+const Txt: React.FC<{ x: number; y: number; linhas: (string | Seg[])[]; tam: number; dy: number; fonte?: string; cor?: string; ancora?: "start" | "middle" | "end"; esp?: number; peso?: number }> = ({
+  x, y, linhas, tam, dy, fonte = FONTE.titulo, cor = T, ancora = "start", esp = 0, peso,
 }) => (
   <g>
     {linhas.map((l, i) => (
-      <text key={i} x={x} y={y + i * dy} fontFamily={fonte} fontSize={tam} fill={cor} textAnchor={ancora} letterSpacing={esp}>
+      <text key={i} x={x} y={y + i * dy} fontFamily={fonte} fontWeight={peso} fontSize={tam} fill={cor} textAnchor={ancora} letterSpacing={esp}>
         {typeof l === "string" ? l : l.map(([t, c], j) => <tspan key={j} fill={c ?? cor}>{t}</tspan>)}
       </text>
     ))}
@@ -98,7 +103,7 @@ const Balao: React.FC<{ x: number; y: number; w: number; h: number; cauda: Pt; l
       <path d={`M${bx - 26} ${by} L${cx} ${cy} L${bx + 26} ${by}`} fill={fundo} stroke={L} strokeWidth={5} strokeLinejoin="round" />
       {corpo}
       <path d={`M${bx - 22} ${by + (cy > 0 ? -4 : 4)} L${bx + 22} ${by + (cy > 0 ? -4 : 4)}`} stroke={fundo} strokeWidth={9} />
-      <Txt x={0} y={tam * 0.34 - ((linhas.length - 1) * tam * 1.05) / 2} linhas={linhas} tam={tam} dy={tam * 1.05} fonte={FONTE.mao} cor={cor} ancora="middle" />
+      <Txt x={0} y={tam * 0.34 - ((linhas.length - 1) * tam * 1.05) / 2} linhas={linhas} tam={tam * 0.8} dy={tam * 1.05} fonte={NUN} peso={800} cor={cor} ancora="middle" />
     </g>
   );
 };
@@ -136,11 +141,11 @@ const Arrasta: React.FC<{ y?: number }> = ({ y = 650 }) => (
 const Cabecalho: React.FC<{ n: number }> = ({ n }) => (
   <g>
     <text x={70} y={92} fontFamily={FONTE.titulo} fontSize={36} fill={T} letterSpacing={1}>
-      5 PESSOAS QUE A BÍBLIA <tspan fill={V}>MANDA CORTAR</tspan>
+      4 PESSOAS QUE A BÍBLIA <tspan fill={V}>MANDA CORTAR</tspan>
     </text>
     <g filter="url(#tintaFixa)">
-      {[0, 1, 2, 3, 4].map((i) => (
-        <circle key={i} cx={830 + i * 44} cy={80} r={14} fill={i < n ? V : "none"} stroke={i < n ? V : T} strokeWidth={4} />
+      {[0, 1, 2, 3].map((i) => (
+        <circle key={i} cx={874 + i * 44} cy={80} r={14} fill={i < n ? V : "none"} stroke={i < n ? V : T} strokeWidth={4} />
       ))}
     </g>
     <path d="M70 118 L1010 114" stroke={T} strokeWidth={3} opacity={0.35} strokeLinecap="round" filter="url(#tintaFixa)" />
@@ -166,7 +171,7 @@ const TituloItem: React.FC<{ n: number; linhas: string[]; tam: number }> = ({ n,
 
 /** cartão do versículo + carimbo + "sinal" — retorna a altura usada */
 const Versiculo: React.FC<{ linhas: (string | Seg[])[]; ref_: string; sinal: string[]; y?: number }> = ({ linhas, ref_, sinal, y = 906 }) => {
-  const dy = 58, h = 46 + linhas.length * dy;
+  const dy = 54, h = 46 + linhas.length * dy;
   const ys = y + h + 76;
   return (
     <g>
@@ -174,10 +179,10 @@ const Versiculo: React.FC<{ linhas: (string | Seg[])[]; ref_: string; sinal: str
         <path d={`M66 ${y} L1014 ${y - 8} L1018 ${y + h} L62 ${y + h + 6} Z`} transform="translate(9 10)" fill={T} opacity={0.22} />
         <path d={`M66 ${y} L1014 ${y - 8} L1018 ${y + h} L62 ${y + h + 6} Z`} fill={COR.papelClaro} stroke={T} strokeWidth={5} strokeLinejoin="round" />
       </g>
-      <Txt x={100} y={y + 64} linhas={linhas} tam={48} dy={dy} fonte={FONTE.corrido} />
+      <Txt x={100} y={y + 62} linhas={linhas} tam={40} dy={dy} fonte={NUN} peso={600} />
       <Carimbo x={880} y={y + h + 4} t={ref_} tam={38} />
-      <Txt x={72} y={ys} linhas={[[["SINAL: ", V], [sinal[0]]]]} tam={50} dy={56} fonte={FONTE.mao} />
-      {sinal.slice(1).map((s, i) => <Txt key={i} x={72} y={ys + 56 * (i + 1)} linhas={[s]} tam={50} dy={56} fonte={FONTE.mao} />)}
+      <Txt x={72} y={ys} linhas={[[["SINAL: ", V], [sinal[0]]]]} tam={40} dy={52} fonte={NUN} peso={800} />
+      {sinal.slice(1).map((s, i) => <Txt key={i} x={72} y={ys + 52 * (i + 1)} linhas={[s]} tam={40} dy={52} fonte={NUN} peso={800} />)}
     </g>
   );
 };
@@ -203,21 +208,21 @@ const Capa: React.FC = () => (
   <Quadro>
     <Mancha cor="#f3d58e" cy={1000} rx={330} ry={260} op={0.6} />
     <g filter="url(#tintaFixa)">
-      <Txt x={540} y={238} linhas={["5 PESSOAS"]} tam={168} dy={150} ancora="middle" esp={2} />
+      <Txt x={540} y={238} linhas={["4 PESSOAS"]} tam={168} dy={150} ancora="middle" esp={2} />
       <Txt x={540} y={330} linhas={["QUE A BÍBLIA MANDA VOCÊ"]} tam={64} dy={64} ancora="middle" esp={1} />
       <g transform="translate(540 470) rotate(-3)">
         <path d="M-300 -86 L306 -96 L316 70 L-310 80 Z" fill={V} stroke={L} strokeWidth={6} strokeLinejoin="round" />
         <text y={52} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={164} fill={COR.papelClaro} letterSpacing={4}>CORTAR</text>
       </g>
-      <Txt x={540} y={630} linhas={["da sua vida"]} tam={80} dy={80} fonte={FONTE.mao} ancora="middle" />
+      <Txt x={540} y={630} linhas={["da sua vida"]} tam={64} dy={64} fonte={NUN} peso={800} ancora="middle" />
     </g>
     <Corte d="M300 1238 C420 1232 660 1244 780 1236" sw={5} />
     <Ov x={540} y={1232} s={1.42} p={{ id: "c", expr: "firme", maoD: [104, -150], maoE: [-70, -62], objD: <g transform="rotate(-62) translate(46 0)"><Tesoura s={0.62} abre={38} /></g> }} />
     <g transform="translate(540 730) rotate(2)" filter="url(#tintaFixa)">
       <rect x={-262} y={-40} width={524} height={80} rx={6} fill={COR.papelClaro} stroke={T} strokeWidth={4.5} />
-      <text y={16} textAnchor="middle" fontFamily={FONTE.mao} fontSize={50} fill={T}>a <tspan fill={V}>4ª</tspan> está na sua igreja</text>
+      <text y={16} textAnchor="middle" fontFamily={NUN} fontWeight={800} fontSize={42} fill={T}>a <tspan fill={V}>4ª</tspan> está na sua igreja</text>
     </g>
-    <Txt x={540} y={1308} linhas={[[["arrasta ", T], ["→", V]]]} tam={40} dy={40} fonte={FONTE.mao} ancora="middle" />
+    <Txt x={540} y={1308} linhas={[[["arrasta ", T], ["→", V]]]} tam={34} dy={34} fonte={NUN} peso={800} ancora="middle" />
   </Quadro>
 );
 
@@ -262,10 +267,10 @@ const Item2: React.FC = () => (
     <Balao x={580} y={418} w={420} h={108} cauda={[150, 78]} linhas={[[["JÁ FALEI MIL VEZES!", V]]]} tam={48} rot={-3} grito />
     <Versiculo
       linhas={[
-        [["“"], ["Não se associe", V], [" com quem vive de mau humor"]],
-        "nem ande em companhia de quem facilmente",
-        "se ira; do contrário, você acabará",
-        [["imitando essa conduta", V], ["…”"]],
+        [["“"], ["Não se associe", V], [" com quem vive de mau"]],
+        "humor nem ande em companhia de quem",
+        "facilmente se ira; do contrário, você",
+        [["acabará "], ["imitando essa conduta", V], ["…”"]],
       ]}
       ref_="PV 22:24-25"
       sinal={["você pisa em ovos perto dele", "e já começou a explodir igual."]}
@@ -300,9 +305,9 @@ const Item3: React.FC = () => (
     <Balao x={560} y={414} w={440} h={104} cauda={[110, 80]} linhas={["Vem! Ninguém vai saber."]} tam={44} rot={-2} />
     <Versiculo
       linhas={[
-        "“Meu filho, se pecadores tentarem seduzi-lo,",
-        [["não ceda!", V], [" (…) "], ["Afaste os pés do caminho", V]],
-        "que eles seguem.”",
+        "“Meu filho, se pecadores tentarem",
+        [["seduzi-lo, "], ["não ceda!", V], [" (…) "], ["Afaste os pés", V]],
+        [["do caminho", V], [" que eles seguem.”"]],
       ]}
       ref_="PV 1:10,15"
       sinal={["só lembra de você pra te chamar", "de volta pro que você largou."]}
@@ -354,31 +359,7 @@ const Item4: React.FC = () => (
   </Quadro>
 );
 
-/** 5 — o zombador (aqui a pessoa fica à esquerda, apontando e rindo da ovelha) */
-const Item5: React.FC = () => (
-  <Quadro>
-    <Cabecalho n={5} />
-    <TituloItem n={5} linhas={["O ZOMBADOR"]} tam={108} />
-    <Mancha cor="#b9d3a6" />
-    <Chao />
-    <CorteMeio x={560} ty={640} />
-    <Ps x={290} p={{ id: "z", expr: "sorri", vira: 0.5, tunica: "#d98b4a", faixa: "#6b4329", pele: PELE.media, cabeloTipo: "curto", cabelo: "#2f1d12", barba: "nenhuma", maoD: [116, -236], dedoD: true, maoE: [-20, -140] }} />
-    <Ov x={800} p={{ id: "a", expr: "triste", orelha: 1, vira: -0.45, maoE: [-40, -104], maoD: [40, -104], objPeito: <g transform="translate(0 -96) rotate(8)"><Livro /></g> }} />
-    <g filter="url(#tintaFixa)">
-      <text x={104} y={470} fontFamily={FONTE.mao} fontSize={58} fill={V} transform="rotate(-14 104 470)">HA HA</text>
-      <text x={150} y={392} fontFamily={FONTE.mao} fontSize={46} fill={V} transform="rotate(8 150 392)">HA!</text>
-    </g>
-    <Balao x={600} y={420} w={420} h={100} cauda={[-200, 84]} linhas={["Bíblia? Sério? KKKK"]} tam={44} rot={2} />
-    <Versiculo
-      linhas={[[["“Quando se "], ["manda embora o zombador", V], [","]], "a briga acaba; cessam as contendas", "e os insultos.”"]}
-      ref_="PV 22:10"
-      sinal={["ri de tudo que é sério,", "inclusive da sua fé."]}
-    />
-    <Arrasta />
-  </Quadro>
-);
-
-/** 6 — antes de cortar (equilíbrio bíblico: conversar, avisar, afastar sem ódio) */
+/** 5 — antes de cortar (equilíbrio bíblico: conversar, avisar, afastar sem ódio) */
 const Passo: React.FC<{ n: number; y: number; titulo: string; cit: string; ref_: string }> = ({ n, y, titulo, cit, ref_ }) => (
   <g>
     <g filter="url(#tintaFixa)" transform={`translate(124 ${y}) rotate(-4)`}>
@@ -386,7 +367,7 @@ const Passo: React.FC<{ n: number; y: number; titulo: string; cit: string; ref_:
       <text y={27} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={76} fill={COR.papelClaro}>{n}</text>
     </g>
     <g filter="url(#tintaFixa)"><Txt x={206} y={y - 4} linhas={[titulo]} tam={58} dy={58} esp={1} /></g>
-    <Txt x={208} y={y + 54} linhas={[cit]} tam={40} dy={44} fonte={FONTE.corrido} />
+    <Txt x={208} y={y + 52} linhas={[cit]} tam={34} dy={40} fonte={NUN} peso={600} />
     <Carimbo x={918} y={y - 40} t={ref_} tam={30} rot={4} />
   </g>
 );
@@ -395,7 +376,7 @@ const Antes: React.FC = () => (
     <Mancha cor="#f6e3b0" cy={1130} rx={500} ry={210} op={0.6} />
     <g filter="url(#tintaFixa)">
       <Txt x={540} y={150} linhas={[[["ANTES DE ", T], ["CORTAR", V], [",", T]]]} tam={110} dy={100} ancora="middle" esp={2} />
-      <Txt x={540} y={232} linhas={["faça na ordem que a Bíblia ensina:"]} tam={54} dy={54} fonte={FONTE.mao} ancora="middle" />
+      <Txt x={540} y={232} linhas={["faça na ordem que a Bíblia ensina:"]} tam={44} dy={44} fonte={NUN} peso={800} ancora="middle" />
     </g>
     <Passo n={1} y={370} titulo="FALE A SÓS PRIMEIRO" cit="“vá e, a sós com ele, mostre-lhe o erro.”" ref_="MT 18:15" />
     <Passo n={2} y={560} titulo="AVISE DE NOVO" cit="“após adverti-lo pela segunda vez, rejeite-o.”" ref_="TT 3:10" />
@@ -405,34 +386,63 @@ const Antes: React.FC = () => (
     <g filter="url(#tintaFixa)">
       <Txt x={400} y={964} linhas={["Você corta a", "convivência,", [["não o ", T], ["amor.", V]]]} tam={66} dy={70} esp={1} />
     </g>
-    <Txt x={402} y={1196} linhas={["“orem por aqueles que", "perseguem vocês”"]} tam={46} dy={52} fonte={FONTE.mao} />
+    <Txt x={402} y={1196} linhas={["“orem por aqueles que", "perseguem vocês”"]} tam={38} dy={48} fonte={NUN} peso={800} />
     <Carimbo x={880} y={1290} t="MT 5:44" tam={30} rot={-3} />
     <Arrasta y={1000} />
   </Quadro>
 );
 
-/** 7 — CTA */
+/** celular com print real do app (biblia-contada.vercel.app, tela 390 pt de largura) */
+const Celular: React.FC<{ src: string; cx: number; top: number; w: number; rot: number; z?: number }> = ({ src, cx, top, w, rot, z = 1 }) => {
+  const b = 12, h = w * (1992 / 1170) + b * 2;
+  return (
+    <div style={{ position: "absolute", left: cx - w / 2 - b, top, width: w + b * 2, height: h, transform: `rotate(${rot}deg)`, zIndex: z,
+      background: "#1f1b1a", borderRadius: 46, border: `5px solid ${L}`, boxShadow: "12px 14px 0 rgba(43,29,23,0.22)", padding: b, boxSizing: "border-box" }}>
+      <Img src={staticFile(`carrosseis/01/${src}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", borderRadius: 34, display: "block" }} />
+    </div>
+  );
+};
+const Rot: React.FC<{ x: number; y: number; t: string; rot?: number }> = ({ x, y, t, rot = 0 }) => {
+  const w = t.length * 15 + 36;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot})`} filter="url(#tintaFixa)">
+      <rect x={-w / 2} y={-25} width={w} height={50} rx={6} fill={COR.papelClaro} stroke={T} strokeWidth={4} />
+      <text y={10} textAnchor="middle" fontFamily={NUN} fontWeight={900} fontSize={26} fill={T}>{t}</text>
+    </g>
+  );
+};
+
+/** 6 — CTA com prints do app */
 const Cta: React.FC = () => (
-  <Quadro>
-    <Mancha cor="#f3d58e" cy={950} rx={360} ry={230} op={0.6} />
+  <Quadro
+    html={
+      <>
+        <Celular src="conv_criacao_1" cx={208} top={560} w={250} rot={-7} />
+        <Celular src="home_sentimentos" cx={872} top={560} w={250} rot={7} />
+        <Celular src="conv_jose_0" cx={540} top={500} w={300} rot={0} z={2} />
+      </>
+    }
+  >
+    <Mancha cor="#f3d58e" cy={800} rx={500} ry={330} op={0.5} />
+    <Txt x={540} y={112} linhas={["Quer a Bíblia inteira explicada assim?"]} tam={42} dy={42} fonte={NUN} peso={900} ancora="middle" />
     <g filter="url(#tintaFixa)">
-      <Txt x={540} y={150} linhas={["Quer a Bíblia inteira", "explicada assim?"]} tam={66} dy={74} fonte={FONTE.mao} ancora="middle" />
-      <Txt x={540} y={356} linhas={["COMENTA"]} tam={120} dy={110} ancora="middle" esp={3} />
-      <g transform="translate(540 470) rotate(-3)">
-        <path d="M-330 -84 L334 -92 L342 74 L-338 82 Z" fill={V} stroke={L} strokeWidth={6} strokeLinejoin="round" />
-        <text y={52} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={150} fill={COR.papelClaro} letterSpacing={3}>EU QUERO</text>
+      <Txt x={540} y={232} linhas={["COMENTA"]} tam={104} dy={100} ancora="middle" esp={3} />
+      <g transform="translate(540 336) rotate(-3)">
+        <path d="M-290 -70 L294 -78 L300 62 L-296 70 Z" fill={V} stroke={L} strokeWidth={6} strokeLinejoin="round" />
+        <text y={44} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={128} fill={COR.papelClaro} letterSpacing={3}>EU QUERO</text>
       </g>
-      <Txt x={540} y={634} linhas={["que eu te mando o link"]} tam={62} dy={62} fonte={FONTE.mao} ancora="middle" />
     </g>
-    <Ov x={540} y={1110} s={1.5} p={{ id: "a", expr: "feliz", sentada: true, cajado: true, maoE: [-52, -62], maoD: [52, -62], objPeito: <g transform="translate(0 -66)"><Pergaminho2 w={100} h={80} /></g>, objFrente: <g transform="scale(0.9)"><Lamparina2 /></g> }} />
-    <g filter="url(#tintaFixa)">
-      <Txt x={540} y={1214} linhas={[[["Manda pra alguém que ", T], ["precisa ler isso", V]]]} tam={52} dy={52} fonte={FONTE.mao} ancora="middle" />
-      <Txt x={540} y={1276} linhas={["e salva pra reler quando precisar."]} tam={42} dy={42} fonte={FONTE.mao} ancora="middle" cor="#5b4636" />
-    </g>
+    <Txt x={540} y={462} linhas={["que eu te mando o link"]} tam={40} dy={40} fonte={NUN} peso={800} ancora="middle" />
+    <Ov x={128} y={470} s={0.6} p={{ id: "a", expr: "feliz", maoD: [96, -156] }} />
+    <Rot x={200} y={1090} t="Os personagens falam" rot={-4} />
+    <Rot x={540} y={1142} t="A história em cenas" rot={1} />
+    <Rot x={880} y={1090} t="Pro seu momento" rot={4} />
+    <Txt x={540} y={1232} linhas={[[["Manda pra alguém que ", T], ["precisa ler isso", V]]]} tam={40} dy={40} fonte={NUN} peso={900} ancora="middle" />
+    <Txt x={540} y={1284} linhas={["e salva pra reler quando precisar."]} tam={32} dy={32} fonte={NUN} peso={800} ancora="middle" cor="#5b4636" />
   </Quadro>
 );
 
-const LISTA = [Capa, Item1, Item2, Item3, Item4, Item5, Antes, Cta];
+const LISTA = [Capa, Item1, Item2, Item3, Item4, Antes, Cta];
 
 export const Carrossel01: React.FC = () => {
   const f = useCurrentFrame();
