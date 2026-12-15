@@ -2,18 +2,28 @@
 
 Base: roteiro e tempos do ep10, `analise-queda-views-2026-12-13.md` (métricas de 13/12), `raiox-vencedores.md`.
 
-## 1. Os números do ep10
+## 1. Os números do ep10 (atualizado em 15/12, print dos insights)
 
-| Métrica | Ep10 | O que significa |
-|---|---|---|
-| Views | **3,78 mi** | maior vídeo do perfil (2,5x o segundo) |
-| Não seguidores | **97,7%** | quase tudo veio de gente que não te conhecia |
-| Aba Reels | **84,9%** | o Instagram empurrou para estranhos |
-| Envios por view | **3,0%** | ~113 mil envios: este é o motor |
-| Retenção | 19,7% (49 s em média) | a **pior** do perfil |
-| Pulo nos 3 s | 54% | alto |
+| Métrica | Ep10 | Comparado ao seu reel típico | Leitura |
+|---|---|---|---|
+| Visualizações | **4.101.541** | muito acima | ainda cresce (+320 mil desde 13/12) |
+| Visualizadores únicos | 3.347.762 | — | **1,23 view por pessoa**: muita gente reassiste ou volta |
+| Tempo médio | 49 s | — | 3 de cada 4 saem no 1º minuto |
+| Seguidores ganhos | **31.410** | — | 7,7 por mil views |
+| Pulados | 54,1% | **mais alto** (pior) | 1º fator de alcance e o ponto mais fraco |
+| Compartilhamentos | **125 mil · 3,6%** | **mais alto** | 2º fator de alcance: **é o que fez ele estourar** |
+| Curtidas | 449 mil · 12,8% | mais alto | |
+| Salvamentos | 70,2 mil · 2,0% | mais alto | |
+| Reposts | 28,4 mil · 0,8% | mais alto | |
+| Comentários | 22,7 mil · 0,6% | **mais baixo** | o único abaixo do típico |
 
-Conclusão: o vídeo **não estourou por retenção**. Estourou porque quem assistiu **mandou pra alguém**. Retenção e pulo são pontos fracos, e mesmo assim chegou a 3,78 mi. Ainda há espaço para crescer.
+O Instagram lista os fatores em ordem de peso para o alcance: **pulados > compartilhamentos > curtidas > salvamentos > repost > comentários**.
+
+Conclusão: o vídeo **não estourou por retenção nem pelo início**. Estourou porque quem passou do início **mandou pra alguém** (125 mil envios). O pulo alto (o fator de maior peso) e os comentários baixos são os dois pontos a corrigir. Mesmo com eles, chegou a 4,1 mi, e o teto é maior.
+
+### O que os pontos fracos ensinam
+- **Pulo de 54%:** o 1º quadro do ep10 é a ovelha de olhos fechados, calma. Não para o dedo. Nos próximos, o quadro 0 precisa de movimento e do conflito já visível (o "NÃO" carimbado ou o título grande na tela, desde 0,0 s). Testar com Reels de teste: quadro 0 atual x quadro 0 com o "NÃO" já na tela.
+- **Comentários baixos:** os dois pedidos de comentário vêm aos 60 s ("eu quero") e aos 117 s ("destrava"), depois que a maioria já saiu (média de 49 s). Nos próximos, pôr um pedido de comentário de uma palavra **antes de 40 s**, no fim do item 1.
 
 ## 2. Raio X segundo a segundo
 
