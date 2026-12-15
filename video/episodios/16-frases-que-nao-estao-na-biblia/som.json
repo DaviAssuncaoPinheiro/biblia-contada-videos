@@ -33,7 +33,7 @@
      "a little ironic",
      "not epic"
     ],
-    "ms": 18130
+    "ms": 17420
    },
    {
     "nome": "Item 1 - an ancient Greek fable",
@@ -43,7 +43,7 @@
      "a bit ironic",
      "gentle"
     ],
-    "ms": 20100
+    "ms": 17766
    },
    {
     "nome": "The weak are helped - compassion",
@@ -53,7 +53,7 @@
      "hope rising",
      "a gentle warm swell at the end"
     ],
-    "ms": 11950
+    "ms": 11538
    },
    {
     "nome": "Comment and invitation - light",
@@ -61,7 +61,7 @@
      "light playful pizzicato and celesta",
      "friendly invitation"
     ],
-    "ms": 16670
+    "ms": 15930
    },
    {
     "nome": "A funeral - delicate grief",
@@ -71,7 +71,7 @@
      "quiet and tender",
      "not horror"
     ],
-    "ms": 17950
+    "ms": 17269
    },
    {
     "nome": "Reunion - hope",
@@ -81,7 +81,7 @@
      "warm wordless choir pad",
      "emotional reunion swell"
     ],
-    "ms": 12730
+    "ms": 12233
    },
    {
     "nome": "The bill - fear of punishment",
@@ -91,7 +91,7 @@
      "guilt",
      "dark but not horror"
     ],
-    "ms": 20080
+    "ms": 14469
    },
    {
     "nome": "Paid at the cross - release",
@@ -100,7 +100,7 @@
      "warm strings and soft wordless choir pad",
      "relief and grace"
     ],
-    "ms": 12590
+    "ms": 9265
    },
    {
     "nome": "The heavy burden - weary",
@@ -111,7 +111,7 @@
      "a hidden truth revealed",
      "subtle tension"
     ],
-    "ms": 29640
+    "ms": 28510
    },
    {
     "nome": "Come to me - rest",
@@ -121,7 +121,7 @@
      "wordless choir pad",
      "rest and comfort"
     ],
-    "ms": 10790
+    "ms": 10552
    },
    {
     "nome": "Outro - warm and light",
@@ -130,7 +130,7 @@
      "gentle uplifting strings and pizzicato",
      "friendly ending"
     ],
-    "ms": 11387
+    "ms": 10671
    }
   ]
  },
@@ -139,7 +139,246 @@
   "musica_fala_db": -18,
   "musica_silencio_db": -10,
   "fade_final_s": 1.4,
-  "camas": [],
-  "batidas": []
+  "camas": [
+   {
+    "sfx": "vento_noite",
+    "de": 131.0,
+    "ate": 142.5,
+    "pico": -34
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "carimbo_forte",
+    "t": 2.83,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "risco",
+    "t": 7.62,
+    "pico": -22,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "selo_cera",
+    "t": 8.98,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "pagina",
+    "t": 17.3,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "risco",
+    "t": 28.51,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo",
+    "t": 33.5,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo",
+    "t": 38.75,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 43.87,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "notificacao",
+    "t": 48.95,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pagina",
+    "t": 49.66,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "notificacao",
+    "t": 56.59,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 57.75,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pagina",
+    "t": 62.53,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "risco",
+    "t": 69.96,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 76.38,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 83.6,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "papel_arranca",
+    "t": 88.18,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 90.3,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "pagina",
+    "t": 92.04,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pedra",
+    "t": 96.48,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "caneta",
+    "t": 97.65,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 104.25,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "tum",
+    "t": 107.65,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 114.68,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "papel_arranca",
+    "t": 118.56,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "baque",
+    "t": 120.6,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo",
+    "t": 125.44,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 127.99,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 129.83,
+    "pico": -27,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 143.16,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 153.5,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "pop",
+    "t": 160.59,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "notificacao",
+    "t": 161.87,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   }
+  ]
  }
 }
