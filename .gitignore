@@ -2,7 +2,7 @@ referencia/
 .env
 video/.env
 node_modules/
-video/entrega/*.mp4
+video/entrega/**/*.mp4
 
 # Capturas de referência de terceiros (só estudo, não versionar)
 .playwright-mcp/
