@@ -1,10 +1,10 @@
-// Planos do ep. 16 — gancho (H1–H4), item 1 "Deus ajuda quem se ajuda" (I1a–I1e + J1), "eu já" (M1) e a venda curta (V1–V3).
+// Planos do ep. 16 — gancho (H1–H4), item 1 "Deus ajuda quem se ajuda" (I1a–I1e + J1) e o CTA de ~4 s (V1, com a gravação de tela do app).
 // Todos os instantes vêm das palavras da narração (tempos.ts); nada de segundo fixo.
 import React from "react";
 import { Easing } from "remotion";
 import { COR, Carimbo, FONTE, XErrado } from "../../estilo/tintaPapel";
 import type { Ap } from "../../estilo/apoio";
-import { amassa, arco, balanco, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
+import { amassa, balanco, QuadroImpacto, tremor } from "../../estilo/dinamica";
 import { Raios } from "../../estilo/pecas";
 import { JESUS } from "../../estilo/personagens";
 import { Brilhos, Cam3, camEntre, CarimboGrande, Em, Impacto, ir, mola, passo, q, Xis } from "../04-como-vai-ser-o-ceu/kit";
@@ -15,14 +15,15 @@ import { MaoGrande } from "../05-teste-dinamica/elenco";
 import { Lupa } from "../06-miguel-vs-diabo/elenco";
 import { LivroGrande } from "../07-juizo-final/elenco";
 import { Interroga, k01, Placa, PopIn, Txt, Visto } from "../07-juizo-final/fx";
-import { Aviao, BalaoComentario, Lombadas66, Navegador, Pausa, Selo } from "../08-o-que-deus-nao-pode/elenco";
+import { BalaoComentario, Selo } from "../08-o-que-deus-nao-pode/elenco";
 import { MaoLuz } from "../09-nao-tenha-medo/elenco";
-import { Ate, ET, F, Gloria, H, Ov, Plano, Ps, push, S_ } from "./comum";
+import { ET, F, Gloria, H, Ov, Plano, Ps, push, S_ } from "./comum";
 import {
   BalaoTarja, Buraco, Canteiro, Carroca, CARROCEIRO, Chuva, Clava, CobertaSentado, CONSOLA, CoroaFlores, DOENTE, Enxada, FORTAO,
   HERCULES, Lenco, LivroFabulaVazio, Mesinha, PedestalGrego, PlacaFrase, Podio, QuadroParede, Retrato, Trofeu, Vela, VIUVA, VIZINHA, VIZINHO,
 } from "./elenco1";
 import { fala, palavra, T } from "./tempos";
+import { Celular } from "../../stories/01-site/comum";
 
 /** âncora numa palavra; se a narração mudar e a palavra sumir, cai no início do bloco (nunca quebra o vídeo) */
 const w = (bloco: string, txt: string, n = 1) => {
@@ -44,14 +45,18 @@ export const M1_ = {
   ej: T.I1d, jesus: w("I1d", "Jesus"), disse: w("I1d", "disse:"),
   j1: T.J1, sanos: w("J1", "sãos"), medico: w("J1", "médico."), saoJ: w("J1", "São", 2), doentes: w("J1", "doentes."),
   deusE: T.I1e, espera: w("I1e", "espera"), ajudarE: w("I1e", "ajudar"), teE: w("I1e", "te"), ele: w("I1e", "Ele"), ajudaE: w("I1e", "ajuda"), naoE: w("I1e", "não", 2), consegue: w("I1e", "consegue"), mais: w("I1e", "mais."),
-  // eu já
-  m1: T.M1, ouviuM: w("M1", "ouviu"), comentaM: w("M1", "comenta:"), euM: w("M1", "eu"), jaM: w("M1", "já.", 2),
-  // venda
-  v1: T.V1, fiz: w("V1", "fiz"), bibliaV: w("V1", "Bíblia"), inteira: w("V1", "inteira,"), contada: w("V1", "contada"), explicada: w("V1", "explicada,"), livro: w("V1", "livro"), livroF: w("V1", "livro.", 2),
-  v2: T.V2, comentaV: w("V2", "Comenta:"), euV: w("V2", "eu"), queV: w("V2", "Que"), mando: w("V2", "mando"), direct: w("V2", "direct."),
-  v3: T.V3, volta: w("V3", "volta."), segunda: w("V3", "segunda"), velorioV: w("V3", "velório."),
+  // venda (CTA de ~4 s)
+  v1: T.V1, fiz: w("V1", "fiz"), bibliaV: w("V1", "Bíblia"), inteira: w("V1", "inteira"), explicada: w("V1", "explicada."), comentaV: w("V1", "Comenta:"), euV: w("V1", "eu", 2), quero: w("V1", "quero."),
 };
 const M = M1_;
+
+// gravações reais do app (390x844 @2x, 30 fps), as mesmas do curto 04 — troca na palavra
+const CLIPES_CTA = [
+  { arq: "K1", de: T.V1 - 0.1, ini: 0, vel: 1.05 }, // Gênesis "A criação" (a Bíblia contada)
+  { arq: "K2", de: M.explicada - 0.05, ini: 0.3, vel: 1.1 }, // quiz: "Isso mesmo." (explicada)
+  { arq: "K3", de: M.comentaV - 0.05, ini: 0.2, vel: 0.85 }, // trilhas de 7 dias
+].map((c) => ({ ...c, pasta: "curtos/04-salmo-91" }));
+const CEL = { x: 340, y: 128, larg: 336 }; // canto de cima da tela do celular
 
 /** pulo (altura) entre t0 e t0+dur */
 const pulo = (a: number, t0: number, dur: number, h: number) => (a < t0 || a > t0 + dur ? 0 : 4 * h * ((a - t0) / dur) * (1 - (a - t0) / dur));
@@ -514,7 +519,7 @@ export const PLANOS1: Plano[] = [
   },
   // 19 · "…não consegue mais." — a mão de luz ergue a ovelha para fora, no céu dourado (o item acende)
   {
-    de: M.consegue - 0.1, cam: (a) => camEntre(a, M.consegue - 0.1, T.M1, [1.12, 960, 640], [1.0, 960, 540]),
+    de: M.consegue - 0.1, cam: (a) => camEntre(a, M.consegue - 0.1, T.V1, [1.12, 960, 640], [1.0, 960, 540]),
     cena: (a) => {
       const sobe = ir(a, M.consegue - 0.1, M.mais + 0.5, 420, 0, Easing.out(Easing.cubic));
       const HX = 980, HY = 820 + sobe, HS = 1.5;
@@ -536,123 +541,36 @@ export const PLANOS1: Plano[] = [
     },
   },
 
-  // ================================================================ "EU JÁ"
-  // 20 · "Se você já ouviu essa, comenta: eu já." — o quadrinho é riscado; balão EU JÁ
+  // ================================================================ CTA (~4 s)
+  // 20 · "Eu fiz a Bíblia inteira explicada. Comenta: eu quero." — celular com a gravação real do app (Gênesis → quiz → trilhas); EU QUERO
   {
-    de: T.M1 - 0.1, cam: (a) => camSoco(a, T.M1, M.euM, [1.0, 960, 540], [1.05, 960, 520], M.euM, [1.0, 960, 540]),
-    cena: (a) => {
-      const hit = M.euM;
-      const kb = mola(a, hit - 0.02, { damping: 9, stiffness: 260 });
-      const [sx, sy] = amassa(a, [hit], 0.25);
-      return (
-        <>
-          <F n="ep8/ceuAberto" />
-          <S_>
-            <g transform={`rotate(${a * 4} 960 430)`}><Raios cx={960} cy={430} de={0} ate={360} n={60} r0={300} r1={1100} op={0.4} achata={1} seed={6} /></g>
-            <Em x={420} y={600} s={0.56} rot={-4}><QuadroParede linhas={["Deus ajuda", "quem se ajuda"]} w={760} h={420} tam={82} risco={k01(a, M.ouviuM, M.ouviuM + 0.6)} /></Em>
-            <QuadroImpacto a={a} t={hit} x={1000} y={400} r={300} />
-            {a > hit - 0.02 && <Em x={1000} y={400}><g transform={`scale(${2.3 - 1.3 * kb}) rotate(3)`}><BalaoComentario txt="EU JÁ" tam={150} /></g></Em>}
-            <Ov a={a} x={1530} y={1060} s={1.55} ss={[sx, sy]} pulo={a > hit ? Math.abs(Math.sin((a - hit) * 7)) * 40 : 0} expr={a > hit ? "ri" : "fala"} boca={a > hit ? undefined : tagarela(a, T.M1, hit - 0.1)} olho={[-16, -14]}
-              maoE={a > hit ? [-150, -300] : [-90, -160]} maoD={[80, -150]} />
-          </S_>
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.euM], 8, 0.3),
-    hud: () => <H>{ET("COMENTA", M.comentaM - 0.05, 960, 140, 80, -3)}</H>,
-  },
-
-  // ================================================================ VENDA CURTA
-  // 21 · "Rapidinho: eu fiz a Bíblia inteira, contada e explicada," — a ovelha entra correndo; o site aparece
-  {
-    de: T.V1 - 0.12, virada: true, cam: push(1.0, 1.05, 960, 540),
-    cena: (a) => {
-      const [x, y] = arco(a, T.V1, T.V1 + 0.45, [2200, 1030], [1620, 1030], 240, Easing.out(Easing.quad));
-      const [sx, sy] = amassa(a, [T.V1 + 0.45, M.fiz], 0.25);
-      const corre = a < T.V1 + 0.45;
-      return (
-        <>
-          <F n="ep8/biblioteca" />
-          <S_ tinta={false}>
-            {a > M.fiz - 0.05 && <Em x={760} y={510}><g transform={`scale(${2 - mola(a, M.fiz - 0.05, { damping: 11, stiffness: 220 })})`}>
-              <Navegador w={1160} h={740} src="ep8/site/home_longa.png" vista={[300, ir(a, M.bibliaV, M.explicada + 0.6, 0, 560, Easing.inOut(Easing.cubic)), 2280]} />
-            </g></Em>}
-          </S_>
-          <S_>
-            <Ov a={a} x={x} y={y} s={1.6} ss={[sx, sy]} expr={corre ? "fala" : a > M.fiz ? "ri" : "fala"} boca={corre || a > M.fiz ? undefined : tagarela(a, T.V1 + 0.45, M.fiz)} olho={[-16, -6]}
-              maoE={a > M.fiz ? [-150, -230] : [-80, -150]} maoD={corre ? [120, -240] : [80, -150]} />
-            <Impacto a={a} de={M.fiz} x={760} y={510} r={200} />
-          </S_>
-        </>
-      );
-    },
-    hud: () => (
-      <H>
-        <Ate t={M.contada - 0.05}>{ET("A BÍBLIA INTEIRA", M.inteira - 0.1, 1580, 330, 62, 3, COR.verm)}</Ate>
-        {ET("CONTADA E EXPLICADA", M.contada - 0.05, 1560, 330, 58, -2, COR.verm)}
-      </H>
-    ),
-  },
-  // 22 · "livro por livro." — as 66 lombadas acendem em fila
-  {
-    de: M.livro - 0.1, cam: push(1.0, 1.04, 960, 560),
-    cena: (a) => (
-      <>
-        <F n="ep8/biblioteca" />
-        <S_>
-          <rect x={-40} y={-40} width={2000} height={1160} fill={COR.papel} opacity={0.6} />
-          <Em x={960} y={760}><Lombadas66 mostra={ir(a, M.livro - 0.05, M.livroF + 0.35, 0, 66)} w={1560} h={320} /></Em>
-          <path d="M160 770 L1760 770" stroke={COR.tinta} strokeWidth={8} />
-          <Txt x={260} y={830} t="GÊNESIS" tam={46} />
-          <Txt x={1640} y={830} t="APOCALIPSE" tam={46} />
-        </S_>
-      </>
-    ),
-    hud: () => <H>{ET("LIVRO POR LIVRO", M.livro - 0.05, 960, 260, 92, -2, COR.verm)}</H>,
-  },
-  // 23 · "Quer? Comenta: eu quero. Que eu te mando no direct." — EU QUERO enorme; o aviãozinho vai pro canto
-  {
-    de: T.V2 - 0.1, cam: (a) => camEntre(a, M.euV - 0.1, M.euV + 0.15, [1.1, 860, 560], [1.0, 960, 540], Easing.out(Easing.cubic)),
+    de: T.V1 - 0.12, virada: true, cam: (a) => camEntre(a, T.V1, M.quero + 0.6, [1.0, 960, 540], [1.04, 960, 540]),
     cena: (a) => {
       const hit = M.euV;
-      const kb = mola(a, hit - 0.02, { damping: 9, stiffness: 260 });
-      const [sx, sy] = amassa(a, [hit], 0.3);
-      const voo = (t: number) => arco(t, M.mando - 0.15, M.direct + 0.3, [960, 470], [1760, 170], 220, Easing.inOut(Easing.cubic));
-      const [px, py] = voo(a);
+      const kc = ir(a, T.V1 - 0.1, T.V1 + 0.4, 0, 1, Easing.out(Easing.cubic));
+      const kb = mola(a, hit - 0.02, { damping: 10, stiffness: 240 });
+      const [sx, sy] = amassa(a, [T.V1 + 0.2, hit], 0.22);
+      const rot = -3 + 1.2 * Math.sin(a * 1.3);
       return (
         <>
           <F n="ep8/ceuAberto" />
           <S_>
-            <g transform={`rotate(${a * 4} 960 470)`}><Raios cx={960} cy={470} de={0} ate={360} n={60} r0={300} r1={1100} op={0.45} achata={1} seed={5} /></g>
-            {a < hit && <PopIn a={a} t={T.V2 + 0.05} x={640} y={600} s={1.2} rot={10}><Interroga /></PopIn>}
-            <QuadroImpacto a={a} t={hit} x={960} y={430} r={360} />
-            {a > hit - 0.02 && <Em x={960} y={430}><g transform={`scale(${2.4 - 1.4 * kb}) rotate(-4)`}><BalaoComentario txt="EU QUERO" tam={160} /></g></Em>}
-            <Ov a={a} x={420} y={1060} s={1.5} ss={[sx, sy]} pulo={a > hit ? Math.abs(Math.sin((a - hit) * 7)) * 50 : 0} expr={a > hit ? "ri" : "fala"} boca={a > hit ? undefined : tagarela(a, T.V2, hit - 0.1)} olho={[16, -14]}
-              maoE={[-80, -150]} maoD={a > hit ? [150, -300] : [90, -160]} />
-            {a > M.mando - 0.15 && a < M.direct + 0.35 && <Rastro a={a} pos={(t) => { const [x, y] = voo(t); return [x, y]; }} larg={30} />}
-            {a > M.mando - 0.15 && <Em x={px} y={py} rot={-20} s={0.9}><Aviao /></Em>}
+            <g transform={`rotate(${a * 4} 960 470)`}><Raios cx={960} cy={470} de={0} ate={360} n={60} r0={300} r1={1100} op={0.35} achata={1} seed={5} /></g>
+            <Brilho cx={510} cy={520} rx={360} ry={480} cor="#fff3c4" op={0.5} />
           </S_>
-        </>
-      );
-    },
-    tremor: (a) => tremor(a, [M.euV], 10, 0.3),
-    hud: () => <H>{ET("COMENTA", M.comentaV - 0.05, 960, 140, 84, -3)}</H>,
-  },
-  // 24 · "Agora volta. A segunda é a do velório." — play; a cor volta na cena do velório
-  {
-    de: T.V3 - 0.1, cam: (a) => camEntre(a, M.segunda - 0.2, M.velorioV + 1.2, [1.0, 960, 540], [1.1, 1000, 560]),
-    cena: (a) => {
-      const cinza = 1 - k01(a, M.volta - 0.05, M.volta + 0.3);
-      return (
-        <>
-          <div style={{ position: "absolute", inset: 0, filter: `grayscale(${cinza})` }}>{cenaVelorio(a)}</div>
+          <Celular a={a} x={CEL.x} y={CEL.y} larg={CEL.larg} k={kc} rot={rot} clipes={CLIPES_CTA} />
           <S_>
-            {a < M.volta + 0.6 && <Em x={960} y={480}><g opacity={1 - k01(a, M.volta + 0.35, M.volta + 0.6)} transform={`scale(${(2 - mola(a, T.V3 - 0.05, { damping: 10, stiffness: 240 })) * 1.2}) rotate(5)`}><Pausa play /></g></Em>}
+            <QuadroImpacto a={a} t={hit} x={1130} y={430} r={300} />
+            {a > hit - 0.02 && <Em x={1130} y={430}><g transform={`scale(${0.55 + 0.45 * Math.min(kb, 1.12)}) rotate(-4)`}><BalaoComentario txt="EU QUERO" tam={130} /></g></Em>}
+            <Ov a={a} x={1660} y={1060} s={1.45} ss={[sx, sy]} pulo={a > hit ? Math.abs(Math.sin((a - hit) * 7)) * 40 : 0} expr={a > hit ? "ri" : "fala"} boca={a > hit ? undefined : tagarela(a, T.V1, hit - 0.1)} olho={[-16, -10]}
+              maoE={a > hit ? [-150, -300] : [-150, -220]} maoD={[80, -150]} />
+            <Brilhos a={a} pts={[[300, 200, 20], [740, 170, 16], [760, 900, 14]]} />
           </S_>
         </>
       );
     },
-    hud: () => <H>{ET("A 2ª É A DO VELÓRIO", M.segunda - 0.1, 1440, 150, 70, -2, COR.verm)}</H>,
+    tremor: (a) => tremor(a, [M.euV], 6, 0.25),
+    hud: () => <H>{ET("A BÍBLIA INTEIRA EXPLICADA", M.bibliaV - 0.05, 1240, 150, 54, -2, COR.verm)}</H>,
   },
 ];
 
@@ -682,18 +600,10 @@ export const APOIO_1: Ap[] = [
   { t: M.saoJ - 0.05, txt: "…*OS DOENTES* PRECISAM" },
   { t: T.I1e, txt: "DEUS NÃO ESPERA VOCÊ *SE AJUDAR*" },
   { t: M.ele - 0.05, txt: "ELE AJUDA QUEM *NÃO CONSEGUE MAIS*" },
-  // eu já
-  { t: T.M1, txt: "JÁ OUVIU ESSA?" },
-  { t: M.comentaM - 0.05, txt: "COMENTA: *EU JÁ*" },
-  // venda
-  { t: T.V1, txt: "*RAPIDINHO*:" },
-  { t: M.fiz - 0.1, txt: "EU FIZ A *BÍBLIA INTEIRA*" },
-  { t: M.contada - 0.05, txt: "*CONTADA E EXPLICADA*" },
-  { t: M.livro - 0.05, txt: "*LIVRO POR LIVRO*" },
-  { t: T.V2, txt: "QUER? COMENTA *EU QUERO*" },
-  { t: M.queV - 0.05, txt: "TE MANDO NO *DIRECT*" },
-  { t: T.V3, txt: "AGORA *VOLTA*" },
-  { t: M.segunda - 0.1, txt: "A 2ª É A DO *VELÓRIO*" },
+  // CTA
+  { t: T.V1, txt: "EU FIZ A *BÍBLIA INTEIRA*" },
+  { t: M.explicada - 0.05, txt: "*EXPLICADA*" },
+  { t: M.comentaV - 0.05, txt: "COMENTA *EU QUERO*" },
 ];
 
 /** o item 1 "acende" no rastreador na virada do I1e */

@@ -23,7 +23,7 @@ export const APOIO16 = montaApoio([...APOIO_1, ...APOIO_2, ...APOIO_3], PLANOS.f
 APOIO16[APOIO16.length - 1].ate = DURACAO + 1;
 
 const ITENS = [
-  { n: "1", txt: "“DEUS AJUDA QUEM SE AJUDA”", de: T.I1a, ate: T.M1 - 0.15 },
+  { n: "1", txt: "“DEUS AJUDA QUEM SE AJUDA”", de: T.I1a, ate: T.V1 - 0.15 },
   { n: "2", txt: "“MAIS UM ANJO”", de: T.I2a, ate: T.I3a - 0.15 },
   { n: "3", txt: "“AQUI SE FAZ, AQUI SE PAGA”", de: T.I3a, ate: T.I4a - 0.15 },
   { n: "4", txt: "“FARDO QUE VOCÊ AGUENTA”", de: T.I4a, ate: T.F1 - 0.15 },

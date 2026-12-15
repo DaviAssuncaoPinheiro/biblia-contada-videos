@@ -10,7 +10,7 @@ export type { Plano } from "../08-o-que-deus-nao-pode/comum";
 
 /** trechos em que o HUD de item (letreiro + rastreador) está na tela */
 export const comHud = (t: number) =>
-  t >= T.I1a - 0.2 && t < T.F1 && !(t >= T.M1 - 0.2 && t < T.I2a - 0.2);
+  t >= T.I1a - 0.2 && t < T.F1 && !(t >= T.V1 - 0.2 && t < T.I2a - 0.2);
 
 /** etiqueta; no topo durante os itens, empurra para a direita do letreiro/rastreador */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {
