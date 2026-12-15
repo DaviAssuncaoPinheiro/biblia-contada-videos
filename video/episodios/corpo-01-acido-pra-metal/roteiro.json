@@ -1,0 +1,33 @@
+{
+ "serie": "Corpo em Guerra",
+ "episodio": 1,
+ "titulo": "Ácido pra Metal",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "duracao": 90,
+ "modelo": "eleven_v4",
+ "max_tempo": 1.22,
+ "vozes": {
+  "globi": {
+   "nome": "Zozo (Glóbi, narrador)",
+   "voice_id": "4dlXQwYXFHlCAUmQAu9j",
+   "tempo": 1.0
+  },
+  "miolo": {
+   "nome": "Thiago (Miolo no megafone)",
+   "voice_id": "Xe4F5v1n6BCIxcAlTJww",
+   "megafone": true
+  }
+ },
+ "falas": {
+  "6": {
+   "voz": "miolo",
+   "tts": "ALMOÇO À VISTA!!"
+  },
+  "10": {
+   "tts": "pê agá um vírgula cinco. Nível: derrete metal."
+  },
+  "2": {
+   "atraso": 0.5
+  }
+ }
+}

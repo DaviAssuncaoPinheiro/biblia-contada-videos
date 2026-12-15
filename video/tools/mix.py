@@ -58,7 +58,7 @@ alvo = np.minimum(alvo, np.roll(alvo, -150))          # abaixa 150 ms antes da p
 env = suaviza(alvo, 400)                               # rampas de ~0,4 s (ducking por envelope)
 # nível de referência da música = RMS em janelas de 3 s (segue a dinâmica da trilha)
 mus_mono = np.abs(mus).mean(1)
-blk = 3 * SR; nb = N // blk + 1
+blk = 3 * SR; nb = -(-N // blk)  # sem bloco vazio quando a duração é múltipla de 3 s
 rb = np.array([np.sqrt(np.mean(np.square(mus_mono[i * blk:(i + 1) * blk])) + 1e-12) for i in range(nb)])
 rb_ms = np.interp(np.arange(len(env)) / MS, (np.arange(nb) + 0.5) * 3, 20 * np.log10(rb + 1e-9))
 g = voz_db - suaviza(np.maximum(rb_ms, rb_ms.max() - 18), 1500) + env

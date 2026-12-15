@@ -34,7 +34,7 @@ import { FaceTijolo } from "../../personagens/tijolinho";
 const tSo = palavra("Só"), tProblema = palavra("problema.");
 const tParede = palavra("parede"), tTambem = palavra("também"), tCarne = palavra("carne.");
 const tAcido = palavra("ácido", 3), tEncosta = palavra("encosta");
-const tDigerir = palavra("digerir"), tEle = palavra("ele", 2), tMesmo = palavra("mesmo.");
+const tDigerir = palavra("digerir"), tEle = palavra("ele", 3), tMesmo = palavra("mesmo.");
 const C2 = tParede - 0.2, C3 = tAcido - 0.63, C4 = 44.95, C5 = tDigerir - 0.15, C6 = 48.45;
 void tParede;
 

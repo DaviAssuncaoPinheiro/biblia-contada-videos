@@ -32,7 +32,7 @@ const T_MANDA = palavra("manda");
 const T_DIZ = palavra("diz");
 const CUT = palavra("ferro"); // corte pra dentro
 const T_FERRO2 = palavra("ferro", 2); // "Ferro ele derrete."
-const T_DERR = palavra("derrete", 3);
+const T_DERR = palavra("derrete", 5);
 const Z0 = 76.45, Z1 = 78.0; // zoom out
 const P0 = 79.2, P1 = 80.25; // push na barriga
 const V0 = 84.25, V1 = 84.85; // abre pro muque

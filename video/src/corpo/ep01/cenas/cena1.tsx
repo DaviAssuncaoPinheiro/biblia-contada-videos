@@ -13,14 +13,13 @@ import { Bolhas, Brilhinho, Estrela, Faiscas, Flash, LinhasVelocidade, Respingo,
 import { Gota } from "../../personagens/gota";
 import { Bucho } from "../../personagens/bucho";
 import { Rastro } from "../../../estilo/dinamica";
-import { palavra } from "../roteiro";
 import { Blop, CLOSE_METAL, GlobiBoia, LinhaDagua, Submerso, VaporMetal } from "./c1_comum";
 
 // âncoras na fala
-const HIT = palavra("caindo") - 0.09; // pneu bate no lago (≈0,90)
-const CORTE = palavra("isso", 2); // "E isso…" → close no parafuso
-const T_SOBROU = palavra("sobrou");
-const T_DELE = palavra("dele"); // blop
+const HIT = 0.99 - 0.09; // pneu bate no lago (≈0,90)
+const CORTE = 3.259; // "E isso…" → close no parafuso
+const T_SOBROU = 4.369;
+const T_DELE = 4.845; // blop
 const T_BUCHO = T_DELE + 0.3; // plano do Bucho
 const XS = 860; // onde o pneu cai
 const AG = 0.45;
@@ -177,7 +176,7 @@ const PlanoParafuso: React.FC<{ a: number }> = ({ a }) => {
   const sqG = amassa(a, [T_DELE, CORTE + 0.32], 0.16, 0.35);
   const olharG: Pt = a < ve ? [0, 0] : a < T_SOBROU ? [1, 0.25] : [0.9, 0.7];
   const g = {
-    expr: exprG as "feliz", olhar: olharG, pisca: a < ve ? piscar(a, 3) : 0, boca: tagarela(a, CORTE, palavra("dele") + 0.5) * (susto ? 0.6 : 1),
+    expr: exprG as "feliz", olhar: olharG, pisca: a < ve ? piscar(a, 3) : 0, boca: tagarela(a, CORTE, 4.845 + 0.5) * (susto ? 0.6 : 1),
     oculos: (a < choque ? "olhos" : "testa") as "olhos" | "testa", maoE, maoD, fechaE: nada ? 0.3 : 0.2, fechaD: nada ? 0.3 : 0.2, vira: a < ve ? 0.35 : 0.15,
     incl: (a < ve ? 6 : -7 * kCab) + balanco(a, [choque, T_DELE], 5, 2.2), lenco: 14 * Math.sin(a * 3.2) + balanco(a, [choque], 18, 2),
   };
@@ -254,7 +253,8 @@ export const Cena1: React.FC<{ a: number }> = ({ a: aG }) => {
   return (
     <g>
       {a < CORTE ? <PlanoPneu a={a} /> : a < T_BUCHO ? <PlanoParafuso a={a} /> : <PlanoBucho a={a} />}
-      <TituloImpacto a={a} t={-0.08} sai={CORTE - 0.12} texto={"ÁCIDO QUE\nDERRETE METAL"} destaque="METAL" y={168} tam={118} rot={-3} />
+      <TituloImpacto a={a} t={-0.08} sai={CORTE - 0.12} texto={"DERRETE\nATÉ PNEU"} destaque="PNEU" y={168} tam={118} rot={-3} />
+      <TituloImpacto a={a} t={3.12} sai={5.85} texto={"POR QUE NÃO\nTE DERRETE?"} destaque="TE" cor={C.verm} y={168} tam={112} rot={3} />
     </g>
   );
 };

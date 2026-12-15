@@ -12,15 +12,14 @@ import { Colher, Frasco } from "../../props";
 import { Flash, LinhasVelocidade, TituloImpacto } from "../../fx";
 import { Gota } from "../../personagens/gota";
 import { Bucho } from "../../personagens/bucho";
-import { palavra } from "../roteiro";
 import { DedoCamera, GlobiBoia, LinguaGota, LinhaDagua, Submerso, VaporMetal } from "./c1_comum";
 
-const T_ACIDO = palavra("ácido");
-const T_CORROI = palavra("corrói");
-const T_METAL = palavra("metal");
-const T_ENTAO = palavra("então");
-const T_DERR = palavra("derrete");
-const T_VOCE = palavra("você");
+const T_ACIDO = 7.483;
+const T_CORROI = 8.509;
+const T_METAL = 9.087;
+const T_ENTAO = 10.0;
+const T_DERR = 11.481;
+const T_VOCE = 12.090;
 const FALA1: [number, number] = [6.2, 9.6], FALA2: [number, number] = [10.0, 12.7];
 
 const BX = 1400, BY = EST.plataforma.y, GX = 1075, GS = 0.9;
@@ -199,7 +198,7 @@ export const Cena2: React.FC<{ a: number }> = ({ a: aG }) => {
       {a > W0 && a < W1 + 0.05 && <LinhasVelocidade a={a} tipo="paralelas" x={960} y={540} ang={0} larg={2200} alt={1100} n={22} cor="#fff" op={0.6} de={W0} ate={W1 + 0.05} vel={3400} esp={0.9} />}
       <LinhasVelocidade a={a} x={890} y={600} r={430} n={40} cor="#fff" op={0.55} de={T_VOCE} ate={T_VOCE + 0.5} esp={0.8} />
       <Flash a={a} t={T_VOCE} quadros={2} op={0.35} />
-      <TituloImpacto a={a} t={T_VOCE + 0.02} texto={"POR QUE NÃO\nTE DERRETE?"} destaque="TE" cor={C.verm} y={170} tam={112} rot={-3} />
+      <TituloImpacto a={a} t={T_VOCE + 0.02} texto={"COMO\nASSIM?!"} destaque="ASSIM?!" cor={C.verm} y={170} tam={112} rot={-3} />
     </g>
   );
 };

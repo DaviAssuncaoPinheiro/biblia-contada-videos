@@ -1,0 +1,428 @@
+{
+ "musica": {
+  "global": [
+   "playful cartoon animation score",
+   "instrumental",
+   "quirky and bouncy",
+   "high quality recording",
+   "120 bpm"
+  ],
+  "negativo": [
+   "vocals",
+   "lyrics",
+   "sung words",
+   "spoken word",
+   "rap",
+   "edm",
+   "dubstep",
+   "horror",
+   "sad piano ballad",
+   "lo-fi beats"
+  ],
+  "secoes": [
+   {
+    "nome": "Hook - a tire melting in acid",
+    "estilo": [
+     "mischievous suspense",
+     "plucky pizzicato and low tuba stabs",
+     "bubbling synth blips",
+     "punchy start"
+    ],
+    "ms": 6000
+   },
+   {
+    "nome": "The question - acid flex",
+    "estilo": [
+     "comedic swagger",
+     "brass stabs and bongos",
+     "quick stop and surprised orchestra hit at the end"
+    ],
+    "ms": 7000
+   },
+   {
+    "nome": "War inside you - control room",
+    "estilo": [
+     "comedic military march",
+     "snare drum and brass",
+     "building urgency",
+     "alarm-like horn at the end"
+    ],
+    "ms": 9000
+   },
+   {
+    "nome": "The attack - acid floods",
+    "estilo": [
+     "fast cartoon action chase",
+     "pizzicato runs, xylophone, brass",
+     "energetic and silly"
+    ],
+    "ms": 16000
+   },
+   {
+    "nome": "Danger - the stomach could digest itself",
+    "estilo": [
+     "comic tension",
+     "low strings tremolo and ticking woodblock",
+     "suspenseful but funny"
+    ],
+    "ms": 12000
+   },
+   {
+    "nome": "The shield - mucus to the rescue",
+    "estilo": [
+     "heroic cartoon superhero theme",
+     "bold brass fanfare",
+     "triumphant and bouncy"
+    ],
+    "ms": 13000
+   },
+   {
+    "nome": "Reconstruction - endless construction",
+    "estilo": [
+     "busy and cheerful work montage",
+     "marimba, ukulele and whistling-like flute",
+     "clockwork rhythm"
+    ],
+    "ms": 13000
+   },
+   {
+    "nome": "Ending - iron stomach punchline",
+    "estilo": [
+     "confident upbeat finale",
+     "full cartoon orchestra",
+     "ends with a comedic button sting"
+    ],
+    "ms": 14000
+   }
+  ]
+ },
+ "sfx": {
+  "queda": {
+   "prompt": "cartoon falling whistle, descending pitch, short, no music",
+   "s": 1.0
+  },
+  "splash": {
+   "prompt": "huge cartoon splash of a heavy object into thick bubbling liquid, big wet impact, no music",
+   "s": 1.5
+  },
+  "chiado": {
+   "prompt": "intense acid sizzling and fizzing, rubber and metal dissolving, bubbling hiss, no music",
+   "s": 5,
+   "loop": true
+  },
+  "mordida": {
+   "prompt": "cute cartoon chomp bite, small crunch, no music",
+   "s": 0.5
+  },
+  "blop": {
+   "prompt": "cartoon bubble blop, small object sinking into liquid, no music",
+   "s": 0.6
+  },
+  "whoosh": {
+   "prompt": "fast cartoon whoosh swish transition, no music",
+   "s": 0.6
+  },
+  "chiado_curto": {
+   "prompt": "short sharp hot metal sizzle hiss with a little steam puff, no music",
+   "s": 1.2
+  },
+  "zoom": {
+   "prompt": "cartoon zoom-in whoosh ending in a punchy hit, no music",
+   "s": 0.8
+  },
+  "sirene": {
+   "prompt": "cartoon red alert alarm siren wailing twice, comedic, no music",
+   "s": 2.2
+  },
+  "coracao": {
+   "prompt": "cartoon heartbeat thumping, clear bass thumps, no music",
+   "s": 4,
+   "loop": true
+  },
+  "torneira": {
+   "prompt": "big faucet valve cranking open then liquid gushing out fast, no music",
+   "s": 2
+  },
+  "fritura": {
+   "prompt": "frying oil crackling and sizzling with tiny cartoon squeaks, no music",
+   "s": 2.5
+  },
+  "ding": {
+   "prompt": "cartoon gauge needle spinning up then a bright ding bell, no music",
+   "s": 1.2
+  },
+  "risco_disco": {
+   "prompt": "comedic vinyl record scratch stop, no music",
+   "s": 0.7
+  },
+  "gosma": {
+   "prompt": "slimy gooey squelch, a jelly wall rising with a wobble, no music",
+   "s": 1.2
+  },
+  "splat": {
+   "prompt": "small liquid drop splat on soft jelly, squishy, no music",
+   "s": 0.5
+  },
+  "pssh": {
+   "prompt": "fizzle out, steam hiss puff like a fire extinguisher, short, no music",
+   "s": 1.0
+  },
+  "obra": {
+   "prompt": "cartoon tiny construction site, little hammers tapping, trowel scraping, bricks clinking, busy, no music",
+   "s": 5,
+   "loop": true
+  },
+  "tchan": {
+   "prompt": "cartoon ta-da sparkle chime, bright, no music",
+   "s": 1.0
+  },
+  "poof": {
+   "prompt": "soft cartoon poof puff, small cell popping away, no music",
+   "s": 0.6
+  }
+ },
+ "mix": {
+  "musica_fala_db": -17,
+  "musica_silencio_db": -9,
+  "fade_final_s": 0.8,
+  "camas": [
+   {
+    "sfx": "chiado",
+    "de": 1.0,
+    "ate": 5.8,
+    "pico": -28
+   },
+   {
+    "sfx": "coracao",
+    "de": 13.2,
+    "ate": 21.8,
+    "pico": -28
+   },
+   {
+    "sfx": "obra",
+    "de": 66.5,
+    "ate": 75.5,
+    "pico": -30
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "queda",
+    "t": 0.0,
+    "pico": -26,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "splash",
+    "t": 0.9,
+    "pico": -16,
+    "alinha": true,
+    "duck": -4
+   },
+   {
+    "sfx": "mordida",
+    "t": 1.64,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "mordida",
+    "t": 2.06,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "mordida",
+    "t": 2.48,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "blop",
+    "t": 4.85,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 5.85,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "chiado_curto",
+    "t": 8.5,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "zoom",
+    "t": 11.95,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 12.85,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sirene",
+    "t": 20.9,
+    "pico": -22,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 21.85,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "torneira",
+    "t": 28.0,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "fritura",
+    "t": 31.8,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 34.84,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "risco_disco",
+    "t": 38.9,
+    "pico": -22,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "chiado_curto",
+    "t": 44.08,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sirene",
+    "t": 48.4,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 49.8,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "gosma",
+    "t": 51.0,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "splat",
+    "t": 56.62,
+    "pico": -20,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "splat",
+    "t": 56.97,
+    "pico": -20,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "splat",
+    "t": 57.32,
+    "pico": -20,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "pssh",
+    "t": 57.66,
+    "pico": -20,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 62.85,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "poof",
+    "t": 64.9,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tchan",
+    "t": 71.12,
+    "pico": -20,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 75.85,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "zoom",
+    "t": 79.2,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "chiado_curto",
+    "t": 88.2,
+    "pico": -20,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "blop",
+    "t": 88.9,
+    "pico": -20,
+    "alinha": false,
+    "duck": -6
+   }
+  ]
+ }
+}

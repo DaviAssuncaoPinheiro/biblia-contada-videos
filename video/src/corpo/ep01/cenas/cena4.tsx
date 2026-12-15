@@ -21,7 +21,7 @@ const T = {
   comida: W("Comida"), chegando: W("chegando."), micro: W("micróbio"), pegando: W("pegando"), carona: W("carona."),
   abre: W("abre"), torneiras: W("torneiras:"), acido: W("ácido", 2), clor: W("clorídrico!"),
   desmonta: W("Desmonta"), hamb: W("hambúrguer"), frita: W("frita"), micro2: W("micróbio", 2), penetra: W("penetra."),
-  ph: W("pH"), um5: W("1,5."), nivel: W("Nível:"), derrete: W("derrete", 2), metal: W("metal.", 2),
+  ph: W("pH"), um5: W("1,5."), nivel: W("Nível:"), derrete: W("derrete", 4), metal: W("metal.", 2),
 };
 /** cortes (início de cada plano) */
 const P = {

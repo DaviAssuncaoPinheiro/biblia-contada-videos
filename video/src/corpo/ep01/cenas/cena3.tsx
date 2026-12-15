@@ -21,7 +21,7 @@ import { FALAS, palavra } from "../roteiro";
 import { CAM_GERAL, CAM_TELAO, MonitorECG, POS_SALA, Poeira, SalaMontada, TELA0, camMao } from "./c3_sala";
 import { AGENDA, TelaAgenda, TelaMapaGuerra, TelaOlhos } from "./c3_telas";
 
-const tGuerra = palavra("guerra."), tVoce = palavra("você", 2), tRolando = palavra("rolando");
+const tGuerra = palavra("guerra."), tVoce = palavra("você", 3), tRolando = palavra("rolando");
 const tTodo = palavra("Todo"), tTres = palavra("Três"), tVezes = palavra("vezes"), tDia2 = palavra("dia", 2);
 const tAlmoco = palavra("ALMOÇO"), tVista = palavra("VISTA!");
 const CORTE_B = tTodo - 0.06, CORTE_C = tAlmoco - 0.3;

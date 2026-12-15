@@ -1,0 +1,547 @@
+{
+  "vaos_sem_fala_s": [
+    [
+      0.0,
+      0.28
+    ],
+    [
+      2.68,
+      3.04
+    ],
+    [
+      4.77,
+      6.66
+    ],
+    [
+      9.32,
+      9.94
+    ],
+    [
+      11.93,
+      13.28
+    ],
+    [
+      15.79,
+      16.36
+    ],
+    [
+      17.13,
+      17.34
+    ],
+    [
+      18.69,
+      19.14
+    ],
+    [
+      20.54,
+      22.27
+    ],
+    [
+      23.22,
+      23.47
+    ],
+    [
+      26.21,
+      26.97
+    ],
+    [
+      29.99,
+      30.48
+    ],
+    [
+      34.01,
+      34.8
+    ],
+    [
+      37.78,
+      38.27
+    ],
+    [
+      39.68,
+      40.27
+    ],
+    [
+      42.56,
+      43.14
+    ],
+    [
+      45.11,
+      45.58
+    ],
+    [
+      48.09,
+      50.24
+    ],
+    [
+      51.55,
+      52.16
+    ],
+    [
+      54.95,
+      55.87
+    ],
+    [
+      57.05,
+      57.59
+    ],
+    [
+      58.43,
+      63.27
+    ],
+    [
+      65.85,
+      66.45
+    ],
+    [
+      70.64,
+      71.46
+    ],
+    [
+      73.16,
+      76.27
+    ],
+    [
+      78.61,
+      79.37
+    ],
+    [
+      83.85,
+      84.08
+    ],
+    [
+      84.26,
+      84.57
+    ],
+    [
+      87.06,
+      87.55
+    ],
+    [
+      88.85,
+      90.0
+    ]
+  ],
+  "loudnorm": {
+    "input_i": "-14.06",
+    "input_tp": "-1.41",
+    "input_lra": "3.50",
+    "input_thresh": "-24.28"
+  },
+  "voz_rms_fala_dBFS": -15.0,
+  "musica_rms_sob_fala_dBFS": -31.3,
+  "musica_rms_silencios_dBFS": -25.0,
+  "musica_vs_voz_na_fala_dB": -16.2,
+  "musica_vs_voz_nos_silencios_dB": -10.0,
+  "sfx_picos_dBFS": [
+    {
+      "tipo": "cama",
+      "sfx": "chiado",
+      "t": 1.0,
+      "pico": -27.4,
+      "alvo": -28
+    },
+    {
+      "tipo": "cama",
+      "sfx": "coracao",
+      "t": 13.2,
+      "pico": -27.4,
+      "alvo": -28
+    },
+    {
+      "tipo": "cama",
+      "sfx": "obra",
+      "t": 66.5,
+      "pico": -29.4,
+      "alvo": -30
+    },
+    {
+      "tipo": "batida",
+      "sfx": "queda",
+      "t": 0.0,
+      "pico": -25.4,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "splash",
+      "t": 0.84,
+      "pico": -19.4,
+      "alvo": -16
+    },
+    {
+      "tipo": "batida",
+      "sfx": "mordida",
+      "t": 1.64,
+      "pico": -31.8,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "mordida",
+      "t": 2.06,
+      "pico": -31.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "mordida",
+      "t": 2.48,
+      "pico": -29.0,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "blop",
+      "t": 4.85,
+      "pico": -21.4,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 5.85,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "chiado_curto",
+      "t": 8.5,
+      "pico": -31.6,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "zoom",
+      "t": 11.95,
+      "pico": -19.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 12.85,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "sirene",
+      "t": 20.9,
+      "pico": -21.4,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 21.85,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "torneira",
+      "t": 28.0,
+      "pico": -29.6,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "fritura",
+      "t": 31.8,
+      "pico": -34.5,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "ding",
+      "t": 34.8,
+      "pico": -27.4,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "risco_disco",
+      "t": 38.9,
+      "pico": -27.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "chiado_curto",
+      "t": 44.08,
+      "pico": -29.4,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "sirene",
+      "t": 48.4,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 49.8,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "gosma",
+      "t": 51.0,
+      "pico": -29.4,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "splat",
+      "t": 56.58,
+      "pico": -26.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "splat",
+      "t": 56.93,
+      "pico": -25.5,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "splat",
+      "t": 57.28,
+      "pico": -19.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pssh",
+      "t": 57.66,
+      "pico": -25.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 62.85,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "poof",
+      "t": 64.9,
+      "pico": -31.5,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tchan",
+      "t": 70.97,
+      "pico": -19.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 75.85,
+      "pico": -23.4,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "zoom",
+      "t": 79.2,
+      "pico": -28.7,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "chiado_curto",
+      "t": 88.2,
+      "pico": -25.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "blop",
+      "t": 88.9,
+      "pico": -19.4,
+      "alvo": -20
+    }
+  ],
+  "sfx_sobre_palavra": [
+    {
+      "sfx": "chiado",
+      "t": 1.0,
+      "pico_sob_fala_dBFS": -45.0
+    },
+    {
+      "sfx": "coracao",
+      "t": 13.2,
+      "pico_sob_fala_dBFS": -44.9
+    },
+    {
+      "sfx": "obra",
+      "t": 66.5,
+      "pico_sob_fala_dBFS": -53.8
+    },
+    {
+      "sfx": "queda",
+      "t": 0.0,
+      "pico_sob_fala_dBFS": -34.9
+    },
+    {
+      "sfx": "splash",
+      "t": 0.84,
+      "pico_sob_fala_dBFS": -19.4
+    },
+    {
+      "sfx": "mordida",
+      "t": 1.64,
+      "pico_sob_fala_dBFS": -31.8
+    },
+    {
+      "sfx": "mordida",
+      "t": 2.06,
+      "pico_sob_fala_dBFS": -31.4
+    },
+    {
+      "sfx": "mordida",
+      "t": 2.48,
+      "pico_sob_fala_dBFS": -31.5
+    },
+    {
+      "sfx": "blop",
+      "t": 4.85,
+      "pico_sob_fala_dBFS": -240.0
+    },
+    {
+      "sfx": "whoosh",
+      "t": 5.85,
+      "pico_sob_fala_dBFS": -240.0
+    },
+    {
+      "sfx": "chiado_curto",
+      "t": 8.5,
+      "pico_sob_fala_dBFS": -31.6
+    },
+    {
+      "sfx": "zoom",
+      "t": 11.95,
+      "pico_sob_fala_dBFS": -240.0
+    },
+    {
+      "sfx": "whoosh",
+      "t": 12.85,
+      "pico_sob_fala_dBFS": -81.9
+    },
+    {
+      "sfx": "sirene",
+      "t": 20.9,
+      "pico_sob_fala_dBFS": -30.1
+    },
+    {
+      "sfx": "whoosh",
+      "t": 21.85,
+      "pico_sob_fala_dBFS": -80.0
+    },
+    {
+      "sfx": "torneira",
+      "t": 28.0,
+      "pico_sob_fala_dBFS": -29.6
+    },
+    {
+      "sfx": "fritura",
+      "t": 31.8,
+      "pico_sob_fala_dBFS": -34.5
+    },
+    {
+      "sfx": "ding",
+      "t": 34.8,
+      "pico_sob_fala_dBFS": -27.4
+    },
+    {
+      "sfx": "risco_disco",
+      "t": 38.9,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "chiado_curto",
+      "t": 44.08,
+      "pico_sob_fala_dBFS": -29.4
+    },
+    {
+      "sfx": "sirene",
+      "t": 48.4,
+      "pico_sob_fala_dBFS": -42.1
+    },
+    {
+      "sfx": "whoosh",
+      "t": 49.8,
+      "pico_sob_fala_dBFS": -81.9
+    },
+    {
+      "sfx": "gosma",
+      "t": 51.0,
+      "pico_sob_fala_dBFS": -29.4
+    },
+    {
+      "sfx": "splat",
+      "t": 56.58,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "splat",
+      "t": 56.93,
+      "pico_sob_fala_dBFS": -25.5
+    },
+    {
+      "sfx": "splat",
+      "t": 57.28,
+      "pico_sob_fala_dBFS": -56.6
+    },
+    {
+      "sfx": "pssh",
+      "t": 57.66,
+      "pico_sob_fala_dBFS": -25.4
+    },
+    {
+      "sfx": "whoosh",
+      "t": 62.85,
+      "pico_sob_fala_dBFS": -80.0
+    },
+    {
+      "sfx": "poof",
+      "t": 64.9,
+      "pico_sob_fala_dBFS": -31.5
+    },
+    {
+      "sfx": "tchan",
+      "t": 70.97,
+      "pico_sob_fala_dBFS": -36.6
+    },
+    {
+      "sfx": "whoosh",
+      "t": 75.85,
+      "pico_sob_fala_dBFS": -80.0
+    },
+    {
+      "sfx": "zoom",
+      "t": 79.2,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "chiado_curto",
+      "t": 88.2,
+      "pico_sob_fala_dBFS": -25.4
+    },
+    {
+      "sfx": "blop",
+      "t": 88.9,
+      "pico_sob_fala_dBFS": -240.0
+    }
+  ]
+}
