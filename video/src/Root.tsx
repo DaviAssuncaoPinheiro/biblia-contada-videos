@@ -33,6 +33,8 @@ import { Capa9 } from "./episodios/09-nao-tenha-medo/capa";
 import { Ep9, QUADROS_EP9 } from "./episodios/09-nao-tenha-medo";
 import { Ep10, QUADROS_EP10 } from "./episodios/10-oracao-que-deus-nao-ouve";
 import { Capa10 } from "./episodios/10-oracao-que-deus-nao-ouve/capa";
+import { Ep16, QUADROS_EP16 } from "./episodios/16-frases-que-nao-estao-na-biblia";
+import { Capa16 } from "./episodios/16-frases-que-nao-estao-na-biblia/capa";
 import { Ep10En, QUADROS_EP10EN } from "./episodios/10en-4-prayers-god-doesnt-hear";
 import { Capa10En } from "./episodios/10en-4-prayers-god-doesnt-hear/capa";
 import { Ep11, QUADROS_EP11 } from "./episodios/11-coisas-que-deus-odeia";
@@ -101,6 +103,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OracaoNaoOuveMudo" component={Ep10} durationInFrames={QUADROS_EP10} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaOracaoNaoOuve" component={Capa10} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaOracaoNaoOuveVertical" component={Capa10} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Frases16" component={Ep16} durationInFrames={QUADROS_EP16} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Frases16Mudo" component={Ep16} durationInFrames={QUADROS_EP16} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaFrases16" component={Capa16} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaFrases16Vertical" component={Capa16} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="PrayersEn" component={Ep10En} durationInFrames={QUADROS_EP10EN} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="PrayersEnMudo" component={Ep10En} durationInFrames={QUADROS_EP10EN} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaPrayersEn" component={Capa10En} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />

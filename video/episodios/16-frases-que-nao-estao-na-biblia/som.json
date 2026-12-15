@@ -1,0 +1,145 @@
+{
+ "musica": {
+  "global": [
+   "orchestral cartoon film score",
+   "instrumental",
+   "storybook",
+   "high quality recording",
+   "78 bpm"
+  ],
+  "negativo": [
+   "lead vocals",
+   "lyrics",
+   "sung words",
+   "rap",
+   "spoken word",
+   "pop song",
+   "edm",
+   "dubstep",
+   "rock guitar",
+   "lo-fi beats",
+   "cheesy",
+   "horror",
+   "lyrics in any language",
+   "choir singing words"
+  ],
+  "secoes": [
+   {
+    "nome": "Hook - a popular saying is busted",
+    "estilo": [
+     "curious and playful mystery",
+     "solo felt piano and light pizzicato",
+     "a single low pulse",
+     "a little ironic",
+     "not epic"
+    ],
+    "ms": 18130
+   },
+   {
+    "nome": "Item 1 - an ancient Greek fable",
+    "estilo": [
+     "storybook fable",
+     "light harp and plucked lyre-like strings with pizzicato",
+     "a bit ironic",
+     "gentle"
+    ],
+    "ms": 20100
+   },
+   {
+    "nome": "The weak are helped - compassion",
+    "estilo": [
+     "tender compassion",
+     "warm strings and soft piano",
+     "hope rising",
+     "a gentle warm swell at the end"
+    ],
+    "ms": 11950
+   },
+   {
+    "nome": "Comment and invitation - light",
+    "estilo": [
+     "light playful pizzicato and celesta",
+     "friendly invitation"
+    ],
+    "ms": 16670
+   },
+   {
+    "nome": "A funeral - delicate grief",
+    "estilo": [
+     "delicate grief",
+     "solo cello and soft piano",
+     "quiet and tender",
+     "not horror"
+    ],
+    "ms": 17950
+   },
+   {
+    "nome": "Reunion - hope",
+    "estilo": [
+     "hopeful dawn",
+     "strings bloom",
+     "warm wordless choir pad",
+     "emotional reunion swell"
+    ],
+    "ms": 12730
+   },
+   {
+    "nome": "The bill - fear of punishment",
+    "estilo": [
+     "suspended tension",
+     "low strings and soft ticking pizzicato",
+     "guilt",
+     "dark but not horror"
+    ],
+    "ms": 20080
+   },
+   {
+    "nome": "Paid at the cross - release",
+    "estilo": [
+     "sacred and solemn then radiant release",
+     "warm strings and soft wordless choir pad",
+     "relief and grace"
+    ],
+    "ms": 12590
+   },
+   {
+    "nome": "The heavy burden - weary",
+    "estilo": [
+     "heavy and weary",
+     "slow low strings and piano",
+     "burden",
+     "a hidden truth revealed",
+     "subtle tension"
+    ],
+    "ms": 29640
+   },
+   {
+    "nome": "Come to me - rest",
+    "estilo": [
+     "glorious warm resolution",
+     "full strings and harp",
+     "wordless choir pad",
+     "rest and comfort"
+    ],
+    "ms": 10790
+   },
+   {
+    "nome": "Outro - warm and light",
+    "estilo": [
+     "warm and light",
+     "gentle uplifting strings and pizzicato",
+     "friendly ending"
+    ],
+    "ms": 11387
+   }
+  ]
+ },
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -18,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.4,
+  "camas": [],
+  "batidas": []
+ }
+}

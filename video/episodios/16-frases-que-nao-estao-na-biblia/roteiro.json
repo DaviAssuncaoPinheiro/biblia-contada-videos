@@ -1,0 +1,203 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 16,
+ "slug": "16-frases-que-nao-estao-na-biblia",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "4 frases que todo crente fala e NÃO estão na Bíblia (a 4ª você falou essa semana)",
+ "decupagem": "claude/raiox-ep10-e-temas.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 2.0,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus ajuda quem se ajuda. Tá na Bíblia? Não. E ela ensina outra coisa."
+  },
+  {
+   "id": "H2",
+   "texto": "Você repete achando que é versículo. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro. E uma delas você já ouviu num velório.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta… você deve ter falado essa semana. Pra consolar alguém.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: Deus ajuda quem se ajuda.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "I1b",
+   "texto": "Isso nem é da Bíblia. A ideia vem de uma fábula grega.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1c",
+   "texto": "A Bíblia manda trabalhar, sim. Mas a ajuda de Deus não é prêmio pra quem se vira sozinho. Quando nós ainda éramos fracos, Cristo morreu por nós. Romanos cinco, seis.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1d",
+   "texto": "E Jesus disse:",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "J1",
+   "texto": "Não são os sãos que precisam de médico. São os doentes.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Deus não espera você se ajudar pra te ajudar. Ele ajuda quem não consegue mais.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "M1",
+   "texto": "Se você já ouviu essa, comenta: eu já.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "V1",
+   "texto": "Rapidinho: eu fiz a Bíblia inteira, contada e explicada, livro por livro.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "V2",
+   "texto": "Quer? Comenta: eu quero. Que eu te mando no direct.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "V3",
+   "texto": "Agora volta. A segunda é a do velório.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: Deus precisava de mais um anjo.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "I2b",
+   "texto": "Todo velório tem alguém que fala isso. Mas na Bíblia, gente não vira anjo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2c",
+   "texto": "Anjo é outra criação. Jesus disse que, na ressurreição, seremos como os anjos. Como. Não anjo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2d",
+   "texto": "Paulo escreveu: os mortos em Cristo ressuscitam, e nós seremos levados juntamente com eles.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2e",
+   "texto": "Quem morreu em Cristo não virou anjo. Você vai reencontrar a pessoa.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: aqui se faz, aqui se paga.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "I3b",
+   "texto": "Você erra, e fica esperando a conta chegar. Como se Deus anotasse tudo pra cobrar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "A Bíblia fala sim em colher o que planta. Mas a conta do pecado? Salmo cento e três: ele não nos trata segundo os nossos pecados.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3d",
+   "texto": "Porque alguém já pagou. Isaías cinquenta e três: o castigo que nos traz a paz estava sobre ele.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3e",
+   "texto": "Aqui se faz… e na cruz já se pagou.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A que você falou pra consolar alguém.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "I4b",
+   "texto": "Deus não dá um fardo maior do que você pode carregar.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4c",
+   "texto": "As pessoas tiram isso de Primeira Coríntios dez, treze. Mas lá fala de tentação. E promete uma saída.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4d",
+   "texto": "Paulo escreveu: fomos sobrecarregados acima das nossas forças. Pra que não confiássemos em nós, mas em Deus.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4e",
+   "texto": "Às vezes o fardo é maior que você. Ele não é pra você carregar sozinho.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "F1",
+   "texto": "Jesus nunca disse: você aguenta. Ele disse:",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "J2",
+   "texto": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei descanso.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "F2",
+   "texto": "Manda esse vídeo pra quem tá carregando mais do que aguenta. Você sabe quem é.",
+   "silencio_antes": 0.38
+  },
+  {
+   "id": "F3",
+   "texto": "Comentou eu quero? Olha o seu direct. E segue o Bíblia Contada.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
