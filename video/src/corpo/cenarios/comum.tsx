@@ -86,9 +86,10 @@ export const CARNE_PERTO: PaletaCarne = { cor: "#a93d55", sombra: "#7a2238", bri
 export const Prega: React.FC<{
   p: Pt[]; w: number; pal?: PaletaCarne; luz?: number; a?: number; seed?: number; rim?: number; molhado?: number; manchas?: number;
   pingos?: number[]; /** posições t (0..1) de onde escorrem gotas pela borda de baixo */ compPingo?: number; vive?: number; /** respira (0..1) */
-}> = ({ p, w, pal = CARNE_MEIO, luz, a = 0, seed = 1, rim = 0, molhado = 1, manchas = 3, pingos = [], compPingo = 120, vive = 0.5 }) => {
+  perfil?: number; /** afinamento das pontas: 0,1 quase reta … 1 bem fina */
+}> = ({ p, w, pal = CARNE_MEIO, luz, a = 0, seed = 1, rim = 0, molhado = 1, manchas = 3, pingos = [], compPingo = 120, vive = 0.5, perfil = 0.5 }) => {
   const onda = vive > 0 ? (t: number) => 1 + 0.06 * vive * Math.sin(a * 1.4 + t * 5 + seed) : undefined;
-  const F = fita(p, w, { onda });
+  const F = fita(p, w, { onda, perfil });
   const brilhoF = fita(p, w * 0.2, { desl: w * 0.2, perfil: 0.9, t0: 0.08, t1: 0.86, n: 14 });
   const r = seededList(seed, 12);
   const L = luz ?? Math.max(6, w * 0.22);

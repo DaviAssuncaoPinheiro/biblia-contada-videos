@@ -107,7 +107,7 @@ const Cela: React.FC<{ x: number; y: number; w: number; h: number; rotulo: strin
 /** FolhaEstomago: cenário montado + camadas separadas + estados das props */
 export const FolhaEstomago: React.FC = () => {
   const a = useCurrentFrame() / 30 + 2.2;
-  const cw = 218, ch = 170, cy = 838;
+  const cw = 218, ch = 150, cy = 866;
   return (
     <FundoFolha>
       <Cabecalho nome="ESTÔMAGO" papel="CENÁRIO · “a caverna” · ep01 cenas 1, 2, 4–7" frase="carne rosa com pregas úmidas, lago de ácido que brilha, obra do Bucho" cor="#c9506a" folha="cenário 1/2 · montagem e props" />
@@ -134,14 +134,14 @@ export const FolhaEstomago: React.FC = () => {
       ))}
       <Secao x={44} y={cy - 22} texto="props com estado" />
       {([
-        ["alavanca 0", { z: 4.2, x: 1640, y: 430 }, <Painel key="p0" a={a} alavanca={0} />],
-        ["alavanca 1 (puxada)", { z: 4.2, x: 1640, y: 430 }, <Painel key="p1" a={a} alavanca={1} />],
-        ["pH 7 (neutro)", { z: 4.6, x: 1760, y: 252 }, <MedidorPH key="m0" a={a} ph={7} />],
-        ["pH 1,5 (alarme)", { z: 4.6, x: 1760, y: 252 }, <MedidorPH key="m1" a={a} ph={1.5} />],
-        ["torneira fechada", { z: 2.6, x: 440, y: 650 }, <Torneira key="t0" a={a} {...EST.torneiras[0]} jorro={0} />],
-        ["torneira jorrando", { z: 2.6, x: 440, y: 650 }, <Torneira key="t1" a={a} {...EST.torneiras[0]} jorro={1} />],
-        ["esôfago fechado", { z: 2.9, x: 420, y: 190 }, <Esofago key="e0" a={a} abre={0} />],
-        ["esôfago aberto", { z: 2.9, x: 420, y: 190 }, <Esofago key="e1" a={a} abre={1} />],
+        ["alavanca 0", { z: 3.6, x: 1640, y: 410 }, <Painel key="p0" a={a} alavanca={0} />],
+        ["alavanca 1 (puxada)", { z: 3.6, x: 1640, y: 410 }, <Painel key="p1" a={a} alavanca={1} />],
+        ["pH 7 (neutro)", { z: 4.4, x: 1760, y: 248 }, <MedidorPH key="m0" a={a} ph={7} />],
+        ["pH 1,5 (alarme)", { z: 4.4, x: 1760, y: 248 }, <MedidorPH key="m1" a={a} ph={1.5} />],
+        ["torneira fechada", { z: 4.6, x: 330, y: 600 }, <Torneira key="t0" a={a} {...EST.torneiras[0]} jorro={0} />],
+        ["torneira jorrando", { z: 4.2, x: 420, y: 700 }, <Torneira key="t1" a={a} {...EST.torneiras[0]} jorro={1} />],
+        ["esôfago fechado", { z: 4.6, x: 420, y: 240 }, <Esofago key="e0" a={a} abre={0} />],
+        ["esôfago aberto", { z: 4.6, x: 420, y: 240 }, <Esofago key="e1" a={a} abre={1} />],
       ] as [string, Cam, React.ReactNode][]).map(([t, cam, el], i) => (
         <Cela key={i} x={44 + i * (cw + 11)} y={cy} w={cw} h={ch} rotulo={t} cam={cam}>{el}</Cela>
       ))}

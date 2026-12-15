@@ -46,6 +46,22 @@ export const EST = {
 };
 
 /* ================================================================== FUNDO */
+// veias ramificadas e poros pintados (gerados uma vez, determinísticos)
+const VEIAS: string[] = (() => {
+  const r = seededList(404, 400); let k = 0;
+  const out: string[] = [];
+  const galho = (x: number, y: number, ang: number, len: number, prof: number) => {
+    const pts: Pt[] = [[x, y]];
+    let cx = x, cy = y, g = ang;
+    for (let i = 0; i < 6; i++) { g += (r[k++ % 400] - 0.5) * 0.9; cx += Math.cos(g) * len / 6; cy += Math.sin(g) * len / 6; pts.push([cx, cy]); }
+    out.push(linhaPor(pts));
+    if (prof > 0) { galho(pts[3][0], pts[3][1], g + 0.8, len * 0.55, prof - 1); galho(pts[5][0], pts[5][1], g - 0.7, len * 0.5, prof - 1); }
+  };
+  [[80, 120, 0.4], [1880, 150, 2.6], [760, 40, 1.4], [1150, 60, 1.9], [420, 560, -0.2], [1500, 480, 3.4]].forEach(([x, y, g]) => galho(x, y, g, 340, 2));
+  return out;
+})();
+const POROS: [number, number, number][] = (() => { const r = seededList(505, 180); return Array.from({ length: 60 }, (_, i) => [-200 + r[i] * 2300, 60 + r[i + 60] * 700, 3 + r[i + 120] * 5] as [number, number, number]); })();
+
 /** Parede do fundo, teto abobadado e rugas convergindo para o piloro. Escurecido, linha clara. */
 export const EstomagoFundo: React.FC<{ a: number; nivel?: number; luzLago?: number }> = ({ a, nivel = EST.lago, luzLago = 1 }) => {
   const id = useUid("ef");
@@ -85,6 +101,8 @@ export const EstomagoFundo: React.FC<{ a: number; nivel?: number; luzLago?: numb
         {[[300, 200, 160, 60], [900, 160, 220, 70], [1500, 260, 180, 60], [700, 470, 200, 50], [1300, 640, 240, 40]].map(([x, y, rx, ry], i) => (
           <ellipse key={i} cx={x} cy={y} rx={rx} ry={ry} fill={CARNE_LONGE.mancha} opacity={0.55} transform={`rotate(${-8 + i * 5} ${x} ${y})`} />
         ))}
+        {VEIAS.map((d, i) => <path key={"v" + i} d={d} fill="none" stroke="#6e2a40" strokeWidth={i % 3 === 0 ? 5 : 3} opacity={0.45} strokeLinecap="round" />)}
+        {POROS.map(([x, y, r], i) => <ellipse key={"p" + i} cx={x} cy={y} rx={r} ry={r * 0.6} fill="#6e2a40" opacity={0.35} />)}
       </Massa>
       {/* arcos do teto lá atrás */}
       <Prega p={[[-120, 360], [260, 10], [1660, 10], [2040, 360]]} w={78} pal={CARNE_LONGE} a={a} seed={11} manchas={4} molhado={0.6} vive={0.3} />
@@ -94,6 +112,7 @@ export const EstomagoFundo: React.FC<{ a: number; nivel?: number; luzLago?: numb
       {rugas.map((r, i) => (
         <Prega key={i} p={r.p} w={r.w} pal={CARNE_FUNDO} a={a} seed={20 + i} rim={0.12 + i * 0.12} manchas={4} pingos={r.pg} compPingo={90} vive={0.5} />
       ))}
+      <path d={`M${X0} -300 L${X1} -300 L${X1} 300 C1700 60 220 60 ${X0} 300 Z`} fill="#3a0d1f" opacity={0.35} />
       {/* luz do lago subindo pela parede e luz-chave de cima/esquerda */}
       <rect x={X0} y={300} width={X1 - X0} height={nivel - 280} fill={`url(#${id}v)`} />
       <ellipse cx={380} cy={120} rx={900} ry={520} fill={`url(#${id}l)`} />
@@ -128,16 +147,16 @@ export const EstomagoMeio: React.FC<{ a: number; abre?: number; piloro?: number;
         <ellipse cx={60} cy={300} rx={120} ry={300} fill={C.carneB} opacity={0.18} />
       </Massa>
       {ys.map((y, i) => {
-        const ab = (y - 470) * 0.55;
-        return <Prega key={"e" + i} p={[[X0, y + 30 + ab], [-60, y + ab * 0.55 - 10], [100, y + 20 + ab * 0.2], [xE[i] + 18, y + 40]]} w={(118 - i * 5) * (1 + Math.abs(ab) / 900)} a={a} seed={40 + i}
+        const ab = (y - 470) * 0.95;
+        return <Prega key={"e" + i} p={[[X0, y + 30 + ab], [-80, y + ab * 0.5 - 30], [120, y - 20 + ab * 0.12], [xE[i] + 22, y + 52]]} w={(118 - i * 5) * (1 + Math.abs(ab) / 900)} a={a} seed={40 + i}
           rim={c01((y - 250) / 480) * 0.95} pingos={i % 2 === 0 ? [0.55, 0.85] : [0.72]} compPingo={70 + i * 6} />;
       })}
       {/* parede direita */}
       <Massa d={curvaPor(PAREDE_D)} cor={C.carne} sombra={C.carneS} luz={34} brilho={null} />
       {ys.map((y, i) => {
         if (i >= 5) return null;
-        const ab = (y - 470) * 0.55;
-        return <Prega key={"d" + i} p={[[xD[i] - 18, y + 40], [1840, y + 20 + ab * 0.2], [2000, y + ab * 0.55 - 10], [X1, y + 30 + ab]]} w={(118 - i * 5) * (1 + Math.abs(ab) / 900)} a={a} seed={60 + i}
+        const ab = (y - 470) * 0.95;
+        return <Prega key={"d" + i} p={[[xD[i] - 22, y + 52], [1820, y - 20 + ab * 0.12], [2020, y + ab * 0.5 - 30], [X1, y + 30 + ab]]} w={(118 - i * 5) * (1 + Math.abs(ab) / 900)} a={a} seed={60 + i}
           rim={c01((y - 250) / 480) * 0.95} pingos={i % 2 === 1 ? [0.2] : [0.15, 0.4]} compPingo={70 + i * 6} />;
       })}
       <Prega p={[[1790, 860], [1900, 900], [2050, 960], [X1, 1000]]} w={90} a={a} seed={69} rim={0.9} />
@@ -179,8 +198,8 @@ export const Esofago: React.FC<{ a: number; abre?: number; x?: number; y?: numbe
   const ab = c01(abre);
   const labio = curvaPor(Array.from({ length: 36 }, (_, i) => { const g = (i / 36) * Math.PI * 2, k = 1 + 0.035 * Math.sin(g * 9 + 0.5) * (1 - ab * 0.6); return [Math.cos(g) * 150 * k, Math.sin(g) * 60 * k] as Pt; }));
   const per = (a * 70) % 130;
-  const vinco = Array.from({ length: 10 }, (_, i) => -40 - i * 130 + per).filter((v) => v < -50 && v > -1250);
-  const larg = (yy: number) => 96 + c01((yy + 260) / 230) * 40 + vinco.reduce((m, r) => m + 12 * Math.exp(-Math.pow((yy - (r - 65)) / 34, 2)) - 10 * Math.exp(-Math.pow((yy - r) / 14, 2)), 0)
+  const vinco = Array.from({ length: 11 }, (_, i) => -40 - i * 130 + per).filter((v) => v < -50 && v > -1400);
+  const larg = (yy: number) => 96 + c01((yy + 260) / 230) * 40 + vinco.reduce((m, r) => m + c01((-r - 50) / 90) * (12 * Math.exp(-Math.pow((yy - (r - 65)) / 34, 2)) - 10 * Math.exp(-Math.pow((yy - r) / 14, 2))), 0)
     + 18 * ab * Math.exp(-Math.pow((yy + 380 - ((a * 300) % 700)) / 90, 2));
   const ys = Array.from({ length: 54 }, (_, i) => -1300 + i * 24.5);
   const contorno = curvaPor([...ys.map((yy) => [-larg(yy), yy] as Pt), ...ys.slice().reverse().map((yy) => [larg(yy), yy] as Pt)], true);
@@ -192,7 +211,7 @@ export const Esofago: React.FC<{ a: number; abre?: number; x?: number; y?: numbe
         {vinco.map((r, i) => {
           const w = larg(r) + 10;
           return (
-            <g key={i}>
+            <g key={i} opacity={c01((-r - 50) / 90)}>
               <path d={`M${-w} ${r} Q0 ${r - 34} ${w} ${r}`} fill="none" stroke={C.carneS} strokeWidth={9} opacity={0.9} />
               <path d={`M${-w * 0.75} ${r - 52} Q${-w * 0.2} ${r - 74} ${w * 0.2} ${r - 76}`} fill="none" stroke={C.carneB} strokeWidth={6} opacity={0.6} strokeLinecap="round" />
               <ellipse cx={-w * 0.55} cy={r - 58} rx={9} ry={5} fill="#fff" opacity={0.8} />
@@ -200,7 +219,7 @@ export const Esofago: React.FC<{ a: number; abre?: number; x?: number; y?: numbe
           );
         })}
       </Massa>
-      {vinco.map((r, i) => <Risco key={i} d={`M${-larg(r) - 6} ${r} Q${-larg(r) + 8} ${r - 6} ${-larg(r) + 16} ${r - 14}`} sw={4} />)}
+      {vinco.map((r, i) => <Risco key={i} d={`M${-larg(r) - 6} ${r} Q${-larg(r) + 8} ${r - 6} ${-larg(r) + 16} ${r - 14}`} sw={4} op={c01((-r - 50) / 90)} />)}
       {/* lábio do esfíncter: espessura embaixo + anel */}
       <path d={labio} transform="translate(0 18)" fill={C.carneS} stroke={C.linha} strokeWidth={5} />
       <Massa d={labio} cor={C.carne} sombra={C.carneS} luz={10} brilho={[-80, -30, 36, 10, -8]} corBrilho={C.carneB} opBrilho={0.8}>
@@ -384,6 +403,11 @@ export const LagoAcido: React.FC<{
             stroke={escura ? C.acidoS : C.acidoB} strokeWidth={2.5 + off * 0.012} strokeLinecap="round" opacity={escura ? 0.45 : 0.85} />;
         });
       })}
+      {/* espuma na margem (junto às paredes e postes) */}
+      {ESPUMA.map(([x, r0], i) => {
+        const y = surf(x) + 4, r = r0 * (1 + 0.12 * Math.sin(a * 2 + i));
+        return <g key={"e" + i}><ellipse cx={f1(x)} cy={f1(y)} rx={f1(r * 1.6)} ry={f1(r * 0.55)} fill="#eaffb0" stroke={C.acidoS} strokeWidth={2.5} /><ellipse cx={f1(x - r * 0.4)} cy={f1(y - r * 0.15)} rx={f1(r * 0.5)} ry={f1(r * 0.18)} fill="#fff" opacity={0.8} /></g>;
+      })}
       {/* ondas concêntricas dos splashes */}
       {splash.map((sp, i) => <OndasSplash key={i} a={a} sp={sp} nivel={nivel} />)}
       {bolhas && <Bolhas a={a} surf={surf} ag={ag} nivel={nivel} />}
@@ -394,6 +418,8 @@ export const LagoAcido: React.FC<{
     </g>
   );
 };
+
+const ESPUMA: [number, number][] = [[150, 16], [196, 11], [232, 14], [268, 9], [1240, 9], [1286, 7], [1446, 10], [1478, 7], [1636, 9], [1668, 8], [1720, 14], [1760, 10], [1800, 15], [1850, 11]];
 
 /** y da superfície do lago em x (para boiar objetos/personagens no ritmo das ondas) */
 export const ondaEm = (x: number, a: number, nivel = EST.lago, agitacao = 0.35, splash: Splash[] = []) => {
@@ -823,11 +849,24 @@ const tb = (u: number, l: number): Pt => {
   return [lerp(x0, x1, u) - Math.sin(TB_ANG) * l, lerp(y0, y1, u) + Math.cos(TB_ANG) * l];
 };
 
+/** meia-elipse de anel em volta do eixo no ponto u (frente = lado da descida) */
+const anelMeio = (u: number, frente: boolean, aperta = 1): Pt[] => {
+  const Rm = (TOBOGA.R + 46) * aperta, rm = Rm * 0.3, sg = frente ? 1 : -1;
+  const tx = Math.cos(TB_ANG), ty = Math.sin(TB_ANG), nx = -Math.sin(TB_ANG), ny = Math.cos(TB_ANG);
+  const [cx, cy] = tb(u, 0);
+  return [
+    [cx + nx * Rm, cy + ny * Rm], [cx + nx * Rm + tx * rm * 1.33 * sg, cy + ny * Rm + ty * rm * 1.33 * sg],
+    [cx - nx * Rm + tx * rm * 1.33 * sg, cy - ny * Rm + ty * rm * 1.33 * sg], [cx - nx * Rm, cy - ny * Rm],
+  ];
+};
+const ANEIS_U = (a: number, vel: number) => { const d = (a * 0.03 * vel) % 0.2; return Array.from({ length: 7 }, (_, i) => -0.1 + i * 0.2 + d); };
+const apertoAnel = (a: number, vel: number, i: number) => 1 - 0.08 * Math.max(0, Math.sin(a * 3 * vel - i * 1.4));
+
 /** Tobogã do esôfago (fundo + calha). `vel` = velocidade da peristalse (anéis descendo). */
 export const EsofagoToboga: React.FC<{ a: number; vel?: number }> = ({ a, vel = 1 }) => {
   const R = TOBOGA.R;
   const desl = (a * 0.045 * vel) % (1 / 7);
-  const calha = curvaPor([tb(-0.1, -R), tb(0.5, -R - 10), tb(1.1, -R), tb(1.1, R), tb(0.5, R + 10), tb(-0.1, R)], true, 0.3);
+  const calha = curvaPor([tb(-0.1, -R - 40), tb(0.5, -R - 50), tb(1.1, -R - 40), tb(1.1, R + 40), tb(0.5, R + 50), tb(-0.1, R + 40)], true, 0.3);
   // dobras longitudinais do fundo (paralelas ao eixo)
   const dobras = [-1080, -900, -720, -560, -420, 430, 580, 740, 900, 1080];
   return (
@@ -843,6 +882,9 @@ export const EsofagoToboga: React.FC<{ a: number; vel?: number }> = ({ a, vel = 
       <path d={curvaPor([tb(-0.1, -R - 70), tb(1.1, -R - 70), tb(1.1, R + 90), tb(-0.1, R + 90)], true, 0.2)} fill="#3a0d1f" opacity={0.55} />
       {/* calha */}
       <Massa d={calha} cor={C.carne} sombra={C.carneS} luz={30} brilho={null}>
+        {/* sombreado cilíndrico do interior */}
+        <path d={`M${tb(-0.1, -R - 50).join(" ")} L${tb(1.1, -R - 50).join(" ")} L${tb(1.1, -R + 60).join(" ")} L${tb(-0.1, -R + 60).join(" ")} Z`} fill={C.carneS} opacity={0.55} />
+        <path d={`M${tb(-0.1, R - 50).join(" ")} L${tb(1.1, R - 50).join(" ")} L${tb(1.1, R + 50).join(" ")} L${tb(-0.1, R + 50).join(" ")} Z`} fill={C.carneS} opacity={0.3} />
         {/* faixa molhada no centro */}
         <path d={`M${tb(-0.1, -40).join(" ")} L${tb(1.1, -40).join(" ")} L${tb(1.1, 60).join(" ")} L${tb(-0.1, 60).join(" ")} Z`} fill={C.carneB} opacity={0.35} />
         <path d={`M${tb(-0.1, -10).join(" ")} L${tb(1.1, -10).join(" ")}`} stroke="#fff" strokeWidth={8} opacity={0.35} strokeDasharray="140 90" strokeDashoffset={-a * 600 * vel} />
@@ -851,30 +893,24 @@ export const EsofagoToboga: React.FC<{ a: number; vel?: number }> = ({ a, vel = 
           const u = -0.1 + i / 7 + desl;
           const inch = 1 + 0.25 * Math.max(0, Math.sin(a * 4 * vel - i * 1.3));
           const p: Pt[] = [tb(u, -R), tb(u + 0.018 * inch, -R * 0.35), tb(u + 0.018 * inch, R * 0.35), tb(u, R)];
-          return <Prega key={i} p={p} w={46 * inch} a={a} seed={320 + i} manchas={1} vive={0} />;
+          return <Prega key={i} p={p} w={30 * inch} a={a} seed={320 + i} manchas={1} vive={0} molhado={0.7} />;
         })}
       </Massa>
+      {/* metade de trás dos anéis (a comida passa por dentro) */}
+      {ANEIS_U(a, vel).map((u, i) => <Prega key={"at" + i} p={anelMeio(u, false, apertoAnel(a, vel, i))} w={64} pal={CARNE_FUNDO} a={a} seed={380 + i} manchas={2} vive={0} perfil={0.15} />)}
       {/* borda de cima da calha */}
-      <Prega p={[tb(-0.15, -R + 10), tb(0.35, -R - 14), tb(0.7, -R + 12), tb(1.15, -R - 8)]} w={70} a={a} seed={340} pingos={[0.2, 0.42, 0.62, 0.84]} compPingo={70} />
+      <Prega p={[tb(-0.15, -R - 30), tb(0.35, -R - 44), tb(0.7, -R - 24), tb(1.15, -R - 36)]} w={64} a={a} seed={340} pingos={[0.2, 0.42, 0.62, 0.84]} compPingo={70} />
     </g>
   );
 };
 
-/** Frente do tobogã: borda de baixo (passa na frente da comida) e anéis/arcos musculares por cima da calha, desfocados de leve. */
+/** Frente do tobogã: borda de baixo e a metade da frente dos anéis musculares (passam por cima da comida). */
 export const EsofagoTobogaFrente: React.FC<{ a: number; vel?: number; desfoque?: boolean }> = ({ a, vel = 1, desfoque = false }) => {
   const R = TOBOGA.R;
-  const desl = (a * 0.02 * vel) % 0.33;
   return (
-    <g>
-      <Prega p={[tb(-0.15, R + 6), tb(0.35, R + 26), tb(0.7, R - 6), tb(1.15, R + 14)]} w={84} a={a} seed={350} rim={0} pingos={[0.3, 0.5, 0.75]} compPingo={90} />
-      {[0, 1, 2, 3].map((i) => {
-        const u = -0.08 + i * 0.33 + desl;
-        const aperta = 1 - 0.1 * Math.max(0, Math.sin(a * 3 * vel - i * 1.6));
-        const e = tb(u, -R - 30), d = tb(u, R + 40);
-        const m: Pt = [(e[0] + d[0]) / 2 - 330 * aperta, (e[1] + d[1]) / 2 - 360 * aperta];
-        const p: Pt[] = [d, [lerp(d[0], m[0], 0.9) - 40, lerp(d[1], m[1], 0.9) + 120], [lerp(e[0], m[0], 0.9) - 120, lerp(e[1], m[1], 0.9) + 20], e];
-        return <g key={i} filter={desfoque ? "url(#borrao)" : undefined}><Prega p={p} w={92} a={a} seed={360 + i} rim={0} pingos={[0.45, 0.6]} compPingo={180} /></g>;
-      })}
+    <g filter={desfoque ? "url(#borrao)" : undefined}>
+      <Prega p={[tb(-0.15, R + 30), tb(0.35, R + 44), tb(0.7, R + 24), tb(1.15, R + 36)]} w={70} a={a} seed={350} pingos={[0.3, 0.5, 0.75]} compPingo={90} />
+      {ANEIS_U(a, vel).map((u, i) => <Prega key={i} p={anelMeio(u, true, apertoAnel(a, vel, i))} w={88} a={a} seed={360 + i} manchas={3} vive={0} pingos={[0.5]} compPingo={120} perfil={0.15} />)}
     </g>
   );
 };
