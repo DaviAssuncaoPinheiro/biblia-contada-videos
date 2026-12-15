@@ -18,7 +18,7 @@ Versão final com 4 itens (pedido do dono, 15/12/2026): saiu o zombador (Pv 22:1
 | 4 | O QUE TE PUXA PRO ERRO | Pv 1:10,15 "Meu filho, se pecadores tentarem seduzi-lo, não ceda! (…) Afaste os pés do caminho que eles seguem." | só lembra de você pra te chamar de volta pro que você largou |
 | 5 | O CRENTE DE FACHADA | 2Tm 3:5 "Embora tenham aparência de piedade, negam o seu poder. Afaste-se destes também." | fala bonito no culto e vive o contrário a semana inteira |
 | 6 | ANTES DE CORTAR | Mt 18:15 (fale a sós) · Tt 3:10 (avise de novo) · Rm 12:18 (saia em paz) · Mt 5:44 (ore por eles) | "Você corta a convivência, não o amor." |
-| 7 | CTA | Comenta EU QUERO + 3 prints reais do app (personagens conversando em Gn 2 e Gn 37, menu "Como você está hoje?") + manda pra alguém + salva | — |
+| 7 | CTA | Comenta EU QUERO + 3 prints reais do app (título de Davi e Golias, Jesus e Maria Madalena conversando em Jo 20, menu "Como você está hoje?"; capturados com a conta logada, sem o selo de preço) + manda pra alguém + salva | — |
 
 ## Decisões de formato
 - Slide 2 (item 1) funciona como capa sozinho: cabeçalho "4 PESSOAS QUE A BÍBLIA MANDA CORTAR" + progresso ●○○○ em todo item (o Instagram reexibe o carrossel começando por outro slide).
@@ -34,4 +34,4 @@ Títulos em Londrina Solid (identidade do canal). Texto corrido, balões, versí
 (OFL, `video/public/fonts/nunito-*.woff2`), no lugar de Caveat Brush/Patrick Hand, que ficaram difíceis de ler no celular.
 
 ## Prints do app
-`video/public/carrosseis/01/*.png`: capturas de https://biblia-contada.vercel.app em tela de iPhone 13 (390 pt, @3x).
+`video/public/carrosseis/01/*.png`: capturas de https://biblia-contada.vercel.app (logado com a conta do dono, sem o selo "66 livros · R$ 27") em tela de iPhone 13 (390 pt, @3x).

@@ -392,7 +392,7 @@ const Antes: React.FC = () => (
   </Quadro>
 );
 
-/** celular com print real do app (biblia-contada.vercel.app, tela 390 pt de largura) */
+/** celular com print real do app (biblia-contada.vercel.app logado, tela 390 pt de largura) */
 const Celular: React.FC<{ src: string; cx: number; top: number; w: number; rot: number; z?: number }> = ({ src, cx, top, w, rot, z = 1 }) => {
   const b = 12, h = w * (1992 / 1170) + b * 2;
   return (
@@ -417,9 +417,9 @@ const Cta: React.FC = () => (
   <Quadro
     html={
       <>
-        <Celular src="conv_criacao_1" cx={208} top={560} w={250} rot={-7} />
-        <Celular src="home_sentimentos" cx={872} top={560} w={250} rot={7} />
-        <Celular src="conv_jose_0" cx={540} top={500} w={300} rot={0} z={2} />
+        <Celular src="davi_golias" cx={208} top={560} w={250} rot={-7} />
+        <Celular src="sentimentos" cx={872} top={560} w={250} rot={7} />
+        <Celular src="jesus_maria" cx={540} top={500} w={300} rot={0} z={2} />
       </>
     }
   >
@@ -434,8 +434,8 @@ const Cta: React.FC = () => (
     </g>
     <Txt x={540} y={462} linhas={["que eu te mando o link"]} tam={40} dy={40} fonte={NUN} peso={800} ancora="middle" />
     <Ov x={128} y={470} s={0.6} p={{ id: "a", expr: "feliz", maoD: [96, -156] }} />
-    <Rot x={200} y={1090} t="Os personagens falam" rot={-4} />
-    <Rot x={540} y={1142} t="A história em cenas" rot={1} />
+    <Rot x={214} y={1090} t="Histórias explicadas" rot={-4} />
+    <Rot x={540} y={1142} t="Os personagens falam" rot={1} />
     <Rot x={880} y={1090} t="Pro seu momento" rot={4} />
     <Txt x={540} y={1232} linhas={[[["Manda pra alguém que ", T], ["precisa ler isso", V]]]} tam={40} dy={40} fonte={NUN} peso={900} ancora="middle" />
     <Txt x={540} y={1284} linhas={["e salva pra reler quando precisar."]} tam={32} dy={32} fonte={NUN} peso={800} ancora="middle" cor="#5b4636" />
