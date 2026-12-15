@@ -97,7 +97,7 @@ export const MovGlobi: React.FC = () => {
   else if (fase === 1) {
     const ciclo = Math.sin(t * Math.PI * 3);
     x = 660 + t * 300; y = 820 - Math.abs(Math.cos(t * Math.PI * 3)) * 16;
-    el = <Globi expr="determinado" vira={0.45} passo={ciclo} maoE={[-118 + ciclo * 30, -110]} maoD={[118 - ciclo * 30, -110]} lenco={lenco} incl={4} />;
+    el = <Globi expr="feliz" vira={0.45} passo={ciclo} maoE={[-118 + ciclo * 30, -110]} maoD={[118 - ciclo * 30, -110]} lenco={lenco} incl={4} />;
   } else if (fase === 2) el = <Globi expr="fala" boca={tagarela(a, 4.1, 5.8)} vira={-0.2} maoD={[150, -260]} dedoD maoE={[-118, -110]} lenco={lenco} pisca={piscar(a, 5)} />;
   else {
     const h = t < 0.3 ? 0 : t < 1.0 ? 4 * 220 * ((t - 0.3) / 0.7) * (1 - (t - 0.3) / 0.7) : 0;
