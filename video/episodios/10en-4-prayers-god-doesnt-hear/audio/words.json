@@ -1,0 +1,3975 @@
+{
+ "total": 233.096,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 7.422,
+   "speechStart": 0.0,
+   "speechEnd": 7.418
+  },
+  {
+   "id": "H2",
+   "start": 7.672,
+   "end": 13.062,
+   "speechStart": 7.672,
+   "speechEnd": 13.054
+  },
+  {
+   "id": "H3",
+   "start": 13.262,
+   "end": 19.741,
+   "speechStart": 13.262,
+   "speechEnd": 19.807
+  },
+  {
+   "id": "H4",
+   "start": 19.941,
+   "end": 25.615,
+   "speechStart": 19.941,
+   "speechEnd": 25.686
+  },
+  {
+   "id": "I1a",
+   "start": 26.065,
+   "end": 30.069,
+   "speechStart": 26.065,
+   "speechEnd": 30.138
+  },
+  {
+   "id": "I1b",
+   "start": 30.269,
+   "end": 39.07,
+   "speechStart": 30.269,
+   "speechEnd": 39.142
+  },
+  {
+   "id": "I1c",
+   "start": 39.32,
+   "end": 43.395,
+   "speechStart": 39.32,
+   "speechEnd": 43.393
+  },
+  {
+   "id": "I1d",
+   "start": 43.695,
+   "end": 51.042,
+   "speechStart": 43.695,
+   "speechEnd": 51.113
+  },
+  {
+   "id": "I1e",
+   "start": 51.342,
+   "end": 55.204,
+   "speechStart": 51.342,
+   "speechEnd": 55.269
+  },
+  {
+   "id": "P1",
+   "start": 55.704,
+   "end": 56.731,
+   "speechStart": 55.704,
+   "speechEnd": 56.723
+  },
+  {
+   "id": "P2",
+   "start": 57.031,
+   "end": 70.49,
+   "speechStart": 57.031,
+   "speechEnd": 70.558
+  },
+  {
+   "id": "P3",
+   "start": 70.74,
+   "end": 75.251,
+   "speechStart": 70.74,
+   "speechEnd": 75.322
+  },
+  {
+   "id": "P4",
+   "start": 75.851,
+   "end": 80.435,
+   "speechStart": 75.851,
+   "speechEnd": 80.505
+  },
+  {
+   "id": "I2a",
+   "start": 80.785,
+   "end": 84.207,
+   "speechStart": 80.785,
+   "speechEnd": 84.203
+  },
+  {
+   "id": "I2b",
+   "start": 84.407,
+   "end": 90.592,
+   "speechStart": 84.407,
+   "speechEnd": 90.661
+  },
+  {
+   "id": "I2c",
+   "start": 90.842,
+   "end": 96.589,
+   "speechStart": 90.842,
+   "speechEnd": 96.66
+  },
+  {
+   "id": "I2d",
+   "start": 96.889,
+   "end": 103.495,
+   "speechStart": 96.889,
+   "speechEnd": 103.58
+  },
+  {
+   "id": "I2e",
+   "start": 103.745,
+   "end": 109.714,
+   "speechStart": 103.745,
+   "speechEnd": 109.709
+  },
+  {
+   "id": "I2f",
+   "start": 110.014,
+   "end": 117.289,
+   "speechStart": 110.014,
+   "speechEnd": 117.287
+  },
+  {
+   "id": "M1",
+   "start": 117.689,
+   "end": 121.187,
+   "speechStart": 117.689,
+   "speechEnd": 121.253
+  },
+  {
+   "id": "I3a",
+   "start": 121.637,
+   "end": 125.639,
+   "speechStart": 121.637,
+   "speechEnd": 125.709
+  },
+  {
+   "id": "I3b",
+   "start": 125.839,
+   "end": 135.736,
+   "speechStart": 125.839,
+   "speechEnd": 135.802
+  },
+  {
+   "id": "I3c",
+   "start": 136.036,
+   "end": 141.417,
+   "speechStart": 136.036,
+   "speechEnd": 141.49
+  },
+  {
+   "id": "I3d",
+   "start": 141.717,
+   "end": 147.173,
+   "speechStart": 141.717,
+   "speechEnd": 147.244
+  },
+  {
+   "id": "D1",
+   "start": 147.323,
+   "end": 152.798,
+   "speechStart": 147.323,
+   "speechEnd": 152.763
+  },
+  {
+   "id": "I3e",
+   "start": 153.098,
+   "end": 156.735,
+   "speechStart": 153.098,
+   "speechEnd": 156.807
+  },
+  {
+   "id": "I4a",
+   "start": 157.235,
+   "end": 160.656,
+   "speechStart": 157.235,
+   "speechEnd": 160.654
+  },
+  {
+   "id": "I4b",
+   "start": 160.906,
+   "end": 166.724,
+   "speechStart": 160.906,
+   "speechEnd": 166.797
+  },
+  {
+   "id": "I4c",
+   "start": 167.024,
+   "end": 171.759,
+   "speechStart": 167.024,
+   "speechEnd": 171.824
+  },
+  {
+   "id": "I4d",
+   "start": 172.009,
+   "end": 175.0,
+   "speechStart": 172.009,
+   "speechEnd": 174.99
+  },
+  {
+   "id": "J1",
+   "start": 175.15,
+   "end": 179.949,
+   "speechStart": 175.15,
+   "speechEnd": 179.95
+  },
+  {
+   "id": "I4e",
+   "start": 180.249,
+   "end": 189.85,
+   "speechStart": 180.249,
+   "speechEnd": 189.922
+  },
+  {
+   "id": "I4f",
+   "start": 190.15,
+   "end": 195.681,
+   "speechStart": 190.15,
+   "speechEnd": 195.75
+  },
+  {
+   "id": "F1",
+   "start": 196.181,
+   "end": 208.037,
+   "speechStart": 196.181,
+   "speechEnd": 208.108
+  },
+  {
+   "id": "PUB",
+   "start": 208.187,
+   "end": 211.545,
+   "speechStart": 208.187,
+   "speechEnd": 211.547
+  },
+  {
+   "id": "F2",
+   "start": 211.845,
+   "end": 219.629,
+   "speechStart": 211.845,
+   "speechEnd": 219.7
+  },
+  {
+   "id": "F3",
+   "start": 220.029,
+   "end": 224.396,
+   "speechStart": 220.029,
+   "speechEnd": 224.465
+  },
+  {
+   "id": "F4",
+   "start": 224.696,
+   "end": 229.496,
+   "speechStart": 224.696,
+   "speechEnd": 229.496
+  }
+ ],
+ "words": [
+  {
+   "text": "Does",
+   "start": 0.0,
+   "end": 0.218,
+   "block": "H1"
+  },
+  {
+   "text": "God",
+   "start": 0.291,
+   "end": 0.509,
+   "block": "H1"
+  },
+  {
+   "text": "hear",
+   "start": 0.582,
+   "end": 0.8,
+   "block": "H1"
+  },
+  {
+   "text": "every",
+   "start": 0.945,
+   "end": 1.164,
+   "block": "H1"
+  },
+  {
+   "text": "prayer?",
+   "start": 1.236,
+   "end": 1.818,
+   "block": "H1"
+  },
+  {
+   "text": "No.",
+   "start": 2.109,
+   "end": 2.618,
+   "block": "H1"
+  },
+  {
+   "text": "There",
+   "start": 2.836,
+   "end": 2.909,
+   "block": "H1"
+  },
+  {
+   "text": "are",
+   "start": 2.982,
+   "end": 3.127,
+   "block": "H1"
+  },
+  {
+   "text": "prayers",
+   "start": 3.2,
+   "end": 3.564,
+   "block": "H1"
+  },
+  {
+   "text": "he",
+   "start": 3.673,
+   "end": 3.782,
+   "block": "H1"
+  },
+  {
+   "text": "doesn't",
+   "start": 3.891,
+   "end": 4.073,
+   "block": "H1"
+  },
+  {
+   "text": "hear.",
+   "start": 4.145,
+   "end": 4.582,
+   "block": "H1"
+  },
+  {
+   "text": "It's",
+   "start": 4.8,
+   "end": 4.982,
+   "block": "H1"
+  },
+  {
+   "text": "written:",
+   "start": 5.018,
+   "end": 5.527,
+   "block": "H1"
+  },
+  {
+   "text": "Isaiah",
+   "start": 5.745,
+   "end": 6.109,
+   "block": "H1"
+  },
+  {
+   "text": "fifty-nine,",
+   "start": 6.255,
+   "end": 6.945,
+   "block": "H1"
+  },
+  {
+   "text": "two.",
+   "start": 7.055,
+   "end": 7.418,
+   "block": "H1"
+  },
+  {
+   "text": "You",
+   "start": 7.672,
+   "end": 7.817,
+   "block": "H2"
+  },
+  {
+   "text": "imagine",
+   "start": 7.926,
+   "end": 8.399,
+   "block": "H2"
+  },
+  {
+   "text": "every",
+   "start": 8.472,
+   "end": 8.763,
+   "block": "H2"
+  },
+  {
+   "text": "prayer",
+   "start": 8.835,
+   "end": 9.126,
+   "block": "H2"
+  },
+  {
+   "text": "goes",
+   "start": 9.199,
+   "end": 9.417,
+   "block": "H2"
+  },
+  {
+   "text": "straight",
+   "start": 9.49,
+   "end": 9.781,
+   "block": "H2"
+  },
+  {
+   "text": "up",
+   "start": 9.854,
+   "end": 9.926,
+   "block": "H2"
+  },
+  {
+   "text": "to",
+   "start": 9.999,
+   "end": 10.072,
+   "block": "H2"
+  },
+  {
+   "text": "heaven.",
+   "start": 10.108,
+   "end": 10.908,
+   "block": "H2"
+  },
+  {
+   "text": "Just",
+   "start": 10.945,
+   "end": 11.09,
+   "block": "H2"
+  },
+  {
+   "text": "ask.",
+   "start": 11.235,
+   "end": 11.999,
+   "block": "H2"
+  },
+  {
+   "text": "Forget",
+   "start": 12.035,
+   "end": 12.399,
+   "block": "H2"
+  },
+  {
+   "text": "it.",
+   "start": 12.472,
+   "end": 13.054,
+   "block": "H2"
+  },
+  {
+   "text": "There",
+   "start": 13.262,
+   "end": 13.334,
+   "block": "H3"
+  },
+  {
+   "text": "are",
+   "start": 13.407,
+   "end": 13.625,
+   "block": "H3"
+  },
+  {
+   "text": "four",
+   "start": 13.734,
+   "end": 13.843,
+   "block": "H3"
+  },
+  {
+   "text": "prayers",
+   "start": 13.916,
+   "end": 14.28,
+   "block": "H3"
+  },
+  {
+   "text": "God",
+   "start": 14.353,
+   "end": 14.571,
+   "block": "H3"
+  },
+  {
+   "text": "doesn't",
+   "start": 14.68,
+   "end": 14.934,
+   "block": "H3"
+  },
+  {
+   "text": "hear.",
+   "start": 15.334,
+   "end": 15.783,
+   "block": "H3"
+  },
+  {
+   "text": "And",
+   "start": 15.832,
+   "end": 15.88,
+   "block": "H3"
+  },
+  {
+   "text": "the",
+   "start": 15.953,
+   "end": 16.025,
+   "block": "H3"
+  },
+  {
+   "text": "first",
+   "start": 16.171,
+   "end": 16.316,
+   "block": "H3"
+  },
+  {
+   "text": "one",
+   "start": 16.389,
+   "end": 16.534,
+   "block": "H3"
+  },
+  {
+   "text": "has",
+   "start": 16.607,
+   "end": 16.753,
+   "block": "H3"
+  },
+  {
+   "text": "to",
+   "start": 16.825,
+   "end": 16.898,
+   "block": "H3"
+  },
+  {
+   "text": "do",
+   "start": 16.971,
+   "end": 17.043,
+   "block": "H3"
+  },
+  {
+   "text": "with",
+   "start": 17.116,
+   "end": 17.189,
+   "block": "H3"
+  },
+  {
+   "text": "how",
+   "start": 17.262,
+   "end": 17.407,
+   "block": "H3"
+  },
+  {
+   "text": "you",
+   "start": 17.48,
+   "end": 17.553,
+   "block": "H3"
+  },
+  {
+   "text": "treat",
+   "start": 17.625,
+   "end": 17.771,
+   "block": "H3"
+  },
+  {
+   "text": "the",
+   "start": 17.843,
+   "end": 17.916,
+   "block": "H3"
+  },
+  {
+   "text": "people",
+   "start": 17.989,
+   "end": 18.28,
+   "block": "H3"
+  },
+  {
+   "text": "inside",
+   "start": 18.353,
+   "end": 18.789,
+   "block": "H3"
+  },
+  {
+   "text": "your",
+   "start": 18.862,
+   "end": 18.934,
+   "block": "H3"
+  },
+  {
+   "text": "home.",
+   "start": 19.334,
+   "end": 19.807,
+   "block": "H3"
+  },
+  {
+   "text": "And",
+   "start": 19.941,
+   "end": 20.013,
+   "block": "H4"
+  },
+  {
+   "text": "the",
+   "start": 20.086,
+   "end": 20.159,
+   "block": "H4"
+  },
+  {
+   "text": "fourth",
+   "start": 20.232,
+   "end": 20.523,
+   "block": "H4"
+  },
+  {
+   "text": "one",
+   "start": 20.632,
+   "end": 20.741,
+   "block": "H4"
+  },
+  {
+   "text": "is",
+   "start": 20.813,
+   "end": 20.959,
+   "block": "H4"
+  },
+  {
+   "text": "hidden",
+   "start": 21.032,
+   "end": 21.25,
+   "block": "H4"
+  },
+  {
+   "text": "inside",
+   "start": 21.323,
+   "end": 21.686,
+   "block": "H4"
+  },
+  {
+   "text": "the",
+   "start": 21.723,
+   "end": 21.759,
+   "block": "H4"
+  },
+  {
+   "text": "Lord's",
+   "start": 21.832,
+   "end": 22.123,
+   "block": "H4"
+  },
+  {
+   "text": "Prayer.",
+   "start": 22.195,
+   "end": 22.959,
+   "block": "H4"
+  },
+  {
+   "text": "You",
+   "start": 22.995,
+   "end": 23.141,
+   "block": "H4"
+  },
+  {
+   "text": "pray",
+   "start": 23.25,
+   "end": 23.359,
+   "block": "H4"
+  },
+  {
+   "text": "it…",
+   "start": 23.432,
+   "end": 23.941,
+   "block": "H4"
+  },
+  {
+   "text": "and",
+   "start": 24.013,
+   "end": 24.086,
+   "block": "H4"
+  },
+  {
+   "text": "don't",
+   "start": 24.159,
+   "end": 24.304,
+   "block": "H4"
+  },
+  {
+   "text": "even",
+   "start": 24.413,
+   "end": 24.523,
+   "block": "H4"
+  },
+  {
+   "text": "notice.",
+   "start": 24.595,
+   "end": 25.686,
+   "block": "H4"
+  },
+  {
+   "text": "One:",
+   "start": 26.065,
+   "end": 26.865,
+   "block": "I1a"
+  },
+  {
+   "text": "the",
+   "start": 26.938,
+   "end": 27.083,
+   "block": "I1a"
+  },
+  {
+   "text": "prayer",
+   "start": 27.156,
+   "end": 27.374,
+   "block": "I1a"
+  },
+  {
+   "text": "of",
+   "start": 27.447,
+   "end": 27.519,
+   "block": "I1a"
+  },
+  {
+   "text": "a",
+   "start": 27.556,
+   "end": 27.592,
+   "block": "I1a"
+  },
+  {
+   "text": "man",
+   "start": 27.665,
+   "end": 27.956,
+   "block": "I1a"
+  },
+  {
+   "text": "who",
+   "start": 28.028,
+   "end": 28.101,
+   "block": "I1a"
+  },
+  {
+   "text": "mistreats",
+   "start": 28.247,
+   "end": 28.683,
+   "block": "I1a"
+  },
+  {
+   "text": "his",
+   "start": 28.756,
+   "end": 28.828,
+   "block": "I1a"
+  },
+  {
+   "text": "own",
+   "start": 28.901,
+   "end": 29.047,
+   "block": "I1a"
+  },
+  {
+   "text": "wife.",
+   "start": 29.119,
+   "end": 30.138,
+   "block": "I1a"
+  },
+  {
+   "text": "Peter",
+   "start": 30.269,
+   "end": 30.488,
+   "block": "I1b"
+  },
+  {
+   "text": "wrote",
+   "start": 30.56,
+   "end": 30.778,
+   "block": "I1b"
+  },
+  {
+   "text": "this",
+   "start": 30.851,
+   "end": 30.997,
+   "block": "I1b"
+  },
+  {
+   "text": "to",
+   "start": 31.069,
+   "end": 31.142,
+   "block": "I1b"
+  },
+  {
+   "text": "husbands:",
+   "start": 31.251,
+   "end": 32.233,
+   "block": "I1b"
+  },
+  {
+   "text": "live",
+   "start": 32.378,
+   "end": 32.597,
+   "block": "I1b"
+  },
+  {
+   "text": "with",
+   "start": 32.669,
+   "end": 32.742,
+   "block": "I1b"
+  },
+  {
+   "text": "your",
+   "start": 32.815,
+   "end": 32.96,
+   "block": "I1b"
+  },
+  {
+   "text": "wife",
+   "start": 33.106,
+   "end": 33.251,
+   "block": "I1b"
+  },
+  {
+   "text": "with",
+   "start": 33.324,
+   "end": 33.469,
+   "block": "I1b"
+  },
+  {
+   "text": "understanding.",
+   "start": 33.542,
+   "end": 34.888,
+   "block": "I1b"
+  },
+  {
+   "text": "Give",
+   "start": 34.924,
+   "end": 35.069,
+   "block": "I1b"
+  },
+  {
+   "text": "her",
+   "start": 35.178,
+   "end": 35.288,
+   "block": "I1b"
+  },
+  {
+   "text": "honor,",
+   "start": 35.36,
+   "end": 35.978,
+   "block": "I1b"
+  },
+  {
+   "text": "because",
+   "start": 36.015,
+   "end": 36.306,
+   "block": "I1b"
+  },
+  {
+   "text": "she",
+   "start": 36.378,
+   "end": 36.451,
+   "block": "I1b"
+  },
+  {
+   "text": "is",
+   "start": 36.524,
+   "end": 36.597,
+   "block": "I1b"
+  },
+  {
+   "text": "an",
+   "start": 36.706,
+   "end": 36.815,
+   "block": "I1b"
+  },
+  {
+   "text": "heir",
+   "start": 36.888,
+   "end": 37.033,
+   "block": "I1b"
+  },
+  {
+   "text": "of",
+   "start": 37.106,
+   "end": 37.251,
+   "block": "I1b"
+  },
+  {
+   "text": "grace",
+   "start": 37.324,
+   "end": 37.615,
+   "block": "I1b"
+  },
+  {
+   "text": "together",
+   "start": 37.688,
+   "end": 37.978,
+   "block": "I1b"
+  },
+  {
+   "text": "with",
+   "start": 38.051,
+   "end": 38.197,
+   "block": "I1b"
+  },
+  {
+   "text": "you.",
+   "start": 38.269,
+   "end": 39.142,
+   "block": "I1b"
+  },
+  {
+   "text": "And",
+   "start": 39.32,
+   "end": 39.393,
+   "block": "I1c"
+  },
+  {
+   "text": "it",
+   "start": 39.466,
+   "end": 39.538,
+   "block": "I1c"
+  },
+  {
+   "text": "ends",
+   "start": 39.611,
+   "end": 39.829,
+   "block": "I1c"
+  },
+  {
+   "text": "like",
+   "start": 39.902,
+   "end": 40.047,
+   "block": "I1c"
+  },
+  {
+   "text": "this:",
+   "start": 40.12,
+   "end": 40.92,
+   "block": "I1c"
+  },
+  {
+   "text": "so",
+   "start": 40.993,
+   "end": 41.066,
+   "block": "I1c"
+  },
+  {
+   "text": "that",
+   "start": 41.138,
+   "end": 41.211,
+   "block": "I1c"
+  },
+  {
+   "text": "your",
+   "start": 41.284,
+   "end": 41.429,
+   "block": "I1c"
+  },
+  {
+   "text": "prayers",
+   "start": 41.502,
+   "end": 41.938,
+   "block": "I1c"
+  },
+  {
+   "text": "won't",
+   "start": 42.011,
+   "end": 42.229,
+   "block": "I1c"
+  },
+  {
+   "text": "be",
+   "start": 42.302,
+   "end": 42.375,
+   "block": "I1c"
+  },
+  {
+   "text": "hindered.",
+   "start": 42.411,
+   "end": 43.393,
+   "block": "I1c"
+  },
+  {
+   "text": "The",
+   "start": 43.695,
+   "end": 43.84,
+   "block": "I1d"
+  },
+  {
+   "text": "husband",
+   "start": 43.913,
+   "end": 44.277,
+   "block": "I1d"
+  },
+  {
+   "text": "who",
+   "start": 44.349,
+   "end": 44.422,
+   "block": "I1d"
+  },
+  {
+   "text": "humiliates",
+   "start": 44.495,
+   "end": 45.077,
+   "block": "I1d"
+  },
+  {
+   "text": "his",
+   "start": 45.149,
+   "end": 45.295,
+   "block": "I1d"
+  },
+  {
+   "text": "wife",
+   "start": 45.404,
+   "end": 45.513,
+   "block": "I1d"
+  },
+  {
+   "text": "at",
+   "start": 45.586,
+   "end": 45.658,
+   "block": "I1d"
+  },
+  {
+   "text": "home",
+   "start": 45.731,
+   "end": 46.167,
+   "block": "I1d"
+  },
+  {
+   "text": "and",
+   "start": 46.24,
+   "end": 46.313,
+   "block": "I1d"
+  },
+  {
+   "text": "then",
+   "start": 46.386,
+   "end": 46.458,
+   "block": "I1d"
+  },
+  {
+   "text": "prays",
+   "start": 46.531,
+   "end": 46.895,
+   "block": "I1d"
+  },
+  {
+   "text": "beautifully",
+   "start": 46.967,
+   "end": 47.404,
+   "block": "I1d"
+  },
+  {
+   "text": "at",
+   "start": 47.477,
+   "end": 47.549,
+   "block": "I1d"
+  },
+  {
+   "text": "church…",
+   "start": 47.622,
+   "end": 48.604,
+   "block": "I1d"
+  },
+  {
+   "text": "his",
+   "start": 48.64,
+   "end": 48.786,
+   "block": "I1d"
+  },
+  {
+   "text": "prayer",
+   "start": 48.858,
+   "end": 49.149,
+   "block": "I1d"
+  },
+  {
+   "text": "gets",
+   "start": 49.295,
+   "end": 49.44,
+   "block": "I1d"
+  },
+  {
+   "text": "stuck",
+   "start": 49.513,
+   "end": 49.731,
+   "block": "I1d"
+  },
+  {
+   "text": "on",
+   "start": 49.804,
+   "end": 49.877,
+   "block": "I1d"
+  },
+  {
+   "text": "the",
+   "start": 49.913,
+   "end": 49.949,
+   "block": "I1d"
+  },
+  {
+   "text": "way.",
+   "start": 50.022,
+   "end": 51.113,
+   "block": "I1d"
+  },
+  {
+   "text": "How",
+   "start": 51.342,
+   "end": 51.487,
+   "block": "I1e"
+  },
+  {
+   "text": "you",
+   "start": 51.56,
+   "end": 51.705,
+   "block": "I1e"
+  },
+  {
+   "text": "treat",
+   "start": 51.742,
+   "end": 51.924,
+   "block": "I1e"
+  },
+  {
+   "text": "the",
+   "start": 51.996,
+   "end": 52.069,
+   "block": "I1e"
+  },
+  {
+   "text": "one",
+   "start": 52.142,
+   "end": 52.215,
+   "block": "I1e"
+  },
+  {
+   "text": "who",
+   "start": 52.287,
+   "end": 52.433,
+   "block": "I1e"
+  },
+  {
+   "text": "sleeps",
+   "start": 52.578,
+   "end": 52.796,
+   "block": "I1e"
+  },
+  {
+   "text": "next",
+   "start": 52.869,
+   "end": 53.087,
+   "block": "I1e"
+  },
+  {
+   "text": "to",
+   "start": 53.16,
+   "end": 53.233,
+   "block": "I1e"
+  },
+  {
+   "text": "you",
+   "start": 53.378,
+   "end": 53.524,
+   "block": "I1e"
+  },
+  {
+   "text": "is",
+   "start": 53.596,
+   "end": 53.742,
+   "block": "I1e"
+  },
+  {
+   "text": "part",
+   "start": 53.815,
+   "end": 53.96,
+   "block": "I1e"
+  },
+  {
+   "text": "of",
+   "start": 54.033,
+   "end": 54.105,
+   "block": "I1e"
+  },
+  {
+   "text": "your",
+   "start": 54.178,
+   "end": 54.251,
+   "block": "I1e"
+  },
+  {
+   "text": "prayer.",
+   "start": 54.324,
+   "end": 55.269,
+   "block": "I1e"
+  },
+  {
+   "text": "Quick",
+   "start": 55.704,
+   "end": 55.85,
+   "block": "P1"
+  },
+  {
+   "text": "pause.",
+   "start": 55.923,
+   "end": 56.723,
+   "block": "P1"
+  },
+  {
+   "text": "A",
+   "start": 57.031,
+   "end": 57.103,
+   "block": "P2"
+  },
+  {
+   "text": "lot",
+   "start": 57.176,
+   "end": 57.249,
+   "block": "P2"
+  },
+  {
+   "text": "of",
+   "start": 57.321,
+   "end": 57.394,
+   "block": "P2"
+  },
+  {
+   "text": "people",
+   "start": 57.54,
+   "end": 57.685,
+   "block": "P2"
+  },
+  {
+   "text": "asked",
+   "start": 57.758,
+   "end": 57.976,
+   "block": "P2"
+  },
+  {
+   "text": "me,",
+   "start": 58.049,
+   "end": 58.449,
+   "block": "P2"
+  },
+  {
+   "text": "so",
+   "start": 58.485,
+   "end": 58.776,
+   "block": "P2"
+  },
+  {
+   "text": "I",
+   "start": 58.921,
+   "end": 58.97,
+   "block": "P2"
+  },
+  {
+   "text": "made",
+   "start": 59.019,
+   "end": 59.067,
+   "block": "P2"
+  },
+  {
+   "text": "it:",
+   "start": 59.14,
+   "end": 59.685,
+   "block": "P2"
+  },
+  {
+   "text": "the",
+   "start": 59.721,
+   "end": 59.867,
+   "block": "P2"
+  },
+  {
+   "text": "whole",
+   "start": 59.94,
+   "end": 60.231,
+   "block": "P2"
+  },
+  {
+   "text": "Bible,",
+   "start": 60.303,
+   "end": 60.958,
+   "block": "P2"
+  },
+  {
+   "text": "from",
+   "start": 61.031,
+   "end": 61.103,
+   "block": "P2"
+  },
+  {
+   "text": "Genesis",
+   "start": 61.358,
+   "end": 61.612,
+   "block": "P2"
+  },
+  {
+   "text": "to",
+   "start": 61.685,
+   "end": 61.758,
+   "block": "P2"
+  },
+  {
+   "text": "Revelation,",
+   "start": 61.831,
+   "end": 62.667,
+   "block": "P2"
+  },
+  {
+   "text": "told",
+   "start": 62.703,
+   "end": 63.067,
+   "block": "P2"
+  },
+  {
+   "text": "and",
+   "start": 63.103,
+   "end": 63.14,
+   "block": "P2"
+  },
+  {
+   "text": "explained.",
+   "start": 63.212,
+   "end": 64.303,
+   "block": "P2"
+  },
+  {
+   "text": "Book",
+   "start": 64.376,
+   "end": 64.521,
+   "block": "P2"
+  },
+  {
+   "text": "by",
+   "start": 64.594,
+   "end": 64.74,
+   "block": "P2"
+  },
+  {
+   "text": "book,",
+   "start": 64.994,
+   "end": 65.321,
+   "block": "P2"
+  },
+  {
+   "text": "with",
+   "start": 65.394,
+   "end": 65.467,
+   "block": "P2"
+  },
+  {
+   "text": "maps,",
+   "start": 65.54,
+   "end": 66.121,
+   "block": "P2"
+  },
+  {
+   "text": "a",
+   "start": 66.194,
+   "end": 66.231,
+   "block": "P2"
+  },
+  {
+   "text": "family",
+   "start": 66.267,
+   "end": 66.558,
+   "block": "P2"
+  },
+  {
+   "text": "tree,",
+   "start": 66.631,
+   "end": 67.188,
+   "block": "P2"
+  },
+  {
+   "text": "and",
+   "start": 67.237,
+   "end": 67.285,
+   "block": "P2"
+  },
+  {
+   "text": "readings",
+   "start": 67.358,
+   "end": 67.721,
+   "block": "P2"
+  },
+  {
+   "text": "for",
+   "start": 67.794,
+   "end": 67.867,
+   "block": "P2"
+  },
+  {
+   "text": "when",
+   "start": 67.94,
+   "end": 68.012,
+   "block": "P2"
+  },
+  {
+   "text": "you're",
+   "start": 68.061,
+   "end": 68.158,
+   "block": "P2"
+  },
+  {
+   "text": "anxious,",
+   "start": 68.231,
+   "end": 68.849,
+   "block": "P2"
+  },
+  {
+   "text": "sad,",
+   "start": 68.885,
+   "end": 69.358,
+   "block": "P2"
+  },
+  {
+   "text": "or",
+   "start": 69.394,
+   "end": 69.467,
+   "block": "P2"
+  },
+  {
+   "text": "afraid.",
+   "start": 69.576,
+   "end": 70.558,
+   "block": "P2"
+  },
+  {
+   "text": "If",
+   "start": 70.74,
+   "end": 70.885,
+   "block": "P3"
+  },
+  {
+   "text": "you",
+   "start": 70.922,
+   "end": 70.958,
+   "block": "P3"
+  },
+  {
+   "text": "want",
+   "start": 71.031,
+   "end": 71.176,
+   "block": "P3"
+  },
+  {
+   "text": "it,",
+   "start": 71.249,
+   "end": 71.576,
+   "block": "P3"
+  },
+  {
+   "text": "comment:",
+   "start": 71.613,
+   "end": 72.303,
+   "block": "P3"
+  },
+  {
+   "text": "I",
+   "start": 72.413,
+   "end": 72.485,
+   "block": "P3"
+  },
+  {
+   "text": "want",
+   "start": 72.558,
+   "end": 72.631,
+   "block": "P3"
+  },
+  {
+   "text": "it.",
+   "start": 72.922,
+   "end": 73.237,
+   "block": "P3"
+  },
+  {
+   "text": "And",
+   "start": 73.261,
+   "end": 73.285,
+   "block": "P3"
+  },
+  {
+   "text": "I'll",
+   "start": 73.358,
+   "end": 73.431,
+   "block": "P3"
+  },
+  {
+   "text": "send",
+   "start": 73.503,
+   "end": 73.649,
+   "block": "P3"
+  },
+  {
+   "text": "you",
+   "start": 73.685,
+   "end": 73.722,
+   "block": "P3"
+  },
+  {
+   "text": "the",
+   "start": 73.794,
+   "end": 73.867,
+   "block": "P3"
+  },
+  {
+   "text": "link",
+   "start": 73.976,
+   "end": 74.085,
+   "block": "P3"
+  },
+  {
+   "text": "in",
+   "start": 74.122,
+   "end": 74.158,
+   "block": "P3"
+  },
+  {
+   "text": "your",
+   "start": 74.231,
+   "end": 74.303,
+   "block": "P3"
+  },
+  {
+   "text": "DMs.",
+   "start": 74.376,
+   "end": 75.322,
+   "block": "P3"
+  },
+  {
+   "text": "Now",
+   "start": 75.851,
+   "end": 75.996,
+   "block": "P4"
+  },
+  {
+   "text": "back",
+   "start": 76.142,
+   "end": 76.287,
+   "block": "P4"
+  },
+  {
+   "text": "to",
+   "start": 76.36,
+   "end": 76.432,
+   "block": "P4"
+  },
+  {
+   "text": "it,",
+   "start": 76.505,
+   "end": 76.942,
+   "block": "P4"
+  },
+  {
+   "text": "because",
+   "start": 77.014,
+   "end": 77.232,
+   "block": "P4"
+  },
+  {
+   "text": "the",
+   "start": 77.305,
+   "end": 77.451,
+   "block": "P4"
+  },
+  {
+   "text": "second",
+   "start": 77.596,
+   "end": 77.742,
+   "block": "P4"
+  },
+  {
+   "text": "one",
+   "start": 77.887,
+   "end": 78.105,
+   "block": "P4"
+  },
+  {
+   "text": "is",
+   "start": 78.178,
+   "end": 78.251,
+   "block": "P4"
+  },
+  {
+   "text": "the",
+   "start": 78.287,
+   "end": 78.323,
+   "block": "P4"
+  },
+  {
+   "text": "one",
+   "start": 78.396,
+   "end": 78.614,
+   "block": "P4"
+  },
+  {
+   "text": "most",
+   "start": 78.687,
+   "end": 78.905,
+   "block": "P4"
+  },
+  {
+   "text": "people",
+   "start": 78.978,
+   "end": 79.196,
+   "block": "P4"
+  },
+  {
+   "text": "need",
+   "start": 79.269,
+   "end": 79.414,
+   "block": "P4"
+  },
+  {
+   "text": "to",
+   "start": 79.487,
+   "end": 79.56,
+   "block": "P4"
+  },
+  {
+   "text": "hear.",
+   "start": 79.996,
+   "end": 80.505,
+   "block": "P4"
+  },
+  {
+   "text": "Two:",
+   "start": 80.785,
+   "end": 81.512,
+   "block": "I2a"
+  },
+  {
+   "text": "the",
+   "start": 81.585,
+   "end": 81.731,
+   "block": "I2a"
+  },
+  {
+   "text": "prayer",
+   "start": 81.803,
+   "end": 82.094,
+   "block": "I2a"
+  },
+  {
+   "text": "with",
+   "start": 82.24,
+   "end": 82.385,
+   "block": "I2a"
+  },
+  {
+   "text": "sin",
+   "start": 82.458,
+   "end": 82.749,
+   "block": "I2a"
+  },
+  {
+   "text": "kept",
+   "start": 82.822,
+   "end": 83.04,
+   "block": "I2a"
+  },
+  {
+   "text": "secret.",
+   "start": 83.112,
+   "end": 84.203,
+   "block": "I2a"
+  },
+  {
+   "text": "Psalm",
+   "start": 84.407,
+   "end": 84.698,
+   "block": "I2b"
+  },
+  {
+   "text": "sixty-six:",
+   "start": 84.77,
+   "end": 86.08,
+   "block": "I2b"
+  },
+  {
+   "text": "if",
+   "start": 86.152,
+   "end": 86.298,
+   "block": "I2b"
+  },
+  {
+   "text": "I",
+   "start": 86.37,
+   "end": 86.443,
+   "block": "I2b"
+  },
+  {
+   "text": "had",
+   "start": 86.552,
+   "end": 86.661,
+   "block": "I2b"
+  },
+  {
+   "text": "cherished",
+   "start": 86.734,
+   "end": 87.17,
+   "block": "I2b"
+  },
+  {
+   "text": "sin",
+   "start": 87.316,
+   "end": 87.461,
+   "block": "I2b"
+  },
+  {
+   "text": "in",
+   "start": 87.534,
+   "end": 87.607,
+   "block": "I2b"
+  },
+  {
+   "text": "my",
+   "start": 87.716,
+   "end": 87.825,
+   "block": "I2b"
+  },
+  {
+   "text": "heart,",
+   "start": 87.97,
+   "end": 88.48,
+   "block": "I2b"
+  },
+  {
+   "text": "the",
+   "start": 88.552,
+   "end": 88.625,
+   "block": "I2b"
+  },
+  {
+   "text": "Lord",
+   "start": 88.698,
+   "end": 88.916,
+   "block": "I2b"
+  },
+  {
+   "text": "would",
+   "start": 88.989,
+   "end": 89.134,
+   "block": "I2b"
+  },
+  {
+   "text": "not",
+   "start": 89.207,
+   "end": 89.352,
+   "block": "I2b"
+  },
+  {
+   "text": "have",
+   "start": 89.425,
+   "end": 89.57,
+   "block": "I2b"
+  },
+  {
+   "text": "heard",
+   "start": 89.68,
+   "end": 89.789,
+   "block": "I2b"
+  },
+  {
+   "text": "me.",
+   "start": 89.861,
+   "end": 90.661,
+   "block": "I2b"
+  },
+  {
+   "text": "It's",
+   "start": 90.842,
+   "end": 91.06,
+   "block": "I2c"
+  },
+  {
+   "text": "not",
+   "start": 91.132,
+   "end": 91.205,
+   "block": "I2c"
+  },
+  {
+   "text": "about",
+   "start": 91.278,
+   "end": 91.496,
+   "block": "I2c"
+  },
+  {
+   "text": "having",
+   "start": 91.642,
+   "end": 91.787,
+   "block": "I2c"
+  },
+  {
+   "text": "sin.",
+   "start": 91.932,
+   "end": 92.623,
+   "block": "I2c"
+  },
+  {
+   "text": "Everyone",
+   "start": 92.66,
+   "end": 93.096,
+   "block": "I2c"
+  },
+  {
+   "text": "does.",
+   "start": 93.169,
+   "end": 93.932,
+   "block": "I2c"
+  },
+  {
+   "text": "It's",
+   "start": 93.969,
+   "end": 94.042,
+   "block": "I2c"
+  },
+  {
+   "text": "about",
+   "start": 94.114,
+   "end": 94.405,
+   "block": "I2c"
+  },
+  {
+   "text": "hiding",
+   "start": 94.478,
+   "end": 94.769,
+   "block": "I2c"
+  },
+  {
+   "text": "it",
+   "start": 94.842,
+   "end": 95.06,
+   "block": "I2c"
+  },
+  {
+   "text": "and",
+   "start": 95.169,
+   "end": 95.278,
+   "block": "I2c"
+  },
+  {
+   "text": "carrying",
+   "start": 95.387,
+   "end": 95.714,
+   "block": "I2c"
+  },
+  {
+   "text": "on.",
+   "start": 95.787,
+   "end": 96.66,
+   "block": "I2c"
+  },
+  {
+   "text": "David",
+   "start": 96.889,
+   "end": 97.18,
+   "block": "I2d"
+  },
+  {
+   "text": "knew",
+   "start": 97.326,
+   "end": 97.471,
+   "block": "I2d"
+  },
+  {
+   "text": "this.",
+   "start": 97.544,
+   "end": 98.271,
+   "block": "I2d"
+  },
+  {
+   "text": "He",
+   "start": 98.344,
+   "end": 98.489,
+   "block": "I2d"
+  },
+  {
+   "text": "wrote:",
+   "start": 98.587,
+   "end": 99.289,
+   "block": "I2d"
+  },
+  {
+   "text": "while",
+   "start": 99.399,
+   "end": 99.508,
+   "block": "I2d"
+  },
+  {
+   "text": "I",
+   "start": 99.58,
+   "end": 99.653,
+   "block": "I2d"
+  },
+  {
+   "text": "kept",
+   "start": 99.762,
+   "end": 99.871,
+   "block": "I2d"
+  },
+  {
+   "text": "silent",
+   "start": 99.944,
+   "end": 100.308,
+   "block": "I2d"
+  },
+  {
+   "text": "about",
+   "start": 100.38,
+   "end": 100.599,
+   "block": "I2d"
+  },
+  {
+   "text": "my",
+   "start": 100.708,
+   "end": 100.817,
+   "block": "I2d"
+  },
+  {
+   "text": "sin,",
+   "start": 100.889,
+   "end": 101.435,
+   "block": "I2d"
+  },
+  {
+   "text": "my",
+   "start": 101.471,
+   "end": 101.689,
+   "block": "I2d"
+  },
+  {
+   "text": "bones",
+   "start": 101.908,
+   "end": 102.126,
+   "block": "I2d"
+  },
+  {
+   "text": "wasted",
+   "start": 102.199,
+   "end": 102.562,
+   "block": "I2d"
+  },
+  {
+   "text": "away.",
+   "start": 102.635,
+   "end": 103.58,
+   "block": "I2d"
+  },
+  {
+   "text": "Then",
+   "start": 103.745,
+   "end": 103.963,
+   "block": "I2e"
+  },
+  {
+   "text": "he",
+   "start": 104.036,
+   "end": 104.181,
+   "block": "I2e"
+  },
+  {
+   "text": "opened",
+   "start": 104.254,
+   "end": 104.545,
+   "block": "I2e"
+  },
+  {
+   "text": "his",
+   "start": 104.618,
+   "end": 104.69,
+   "block": "I2e"
+  },
+  {
+   "text": "mouth.",
+   "start": 104.763,
+   "end": 105.49,
+   "block": "I2e"
+  },
+  {
+   "text": "I",
+   "start": 105.563,
+   "end": 105.709,
+   "block": "I2e"
+  },
+  {
+   "text": "confessed.",
+   "start": 105.89,
+   "end": 106.8,
+   "block": "I2e"
+  },
+  {
+   "text": "And",
+   "start": 106.872,
+   "end": 107.018,
+   "block": "I2e"
+  },
+  {
+   "text": "you",
+   "start": 107.09,
+   "end": 107.236,
+   "block": "I2e"
+  },
+  {
+   "text": "forgave",
+   "start": 107.381,
+   "end": 107.745,
+   "block": "I2e"
+  },
+  {
+   "text": "the",
+   "start": 107.818,
+   "end": 107.963,
+   "block": "I2e"
+  },
+  {
+   "text": "guilt",
+   "start": 108.0,
+   "end": 108.181,
+   "block": "I2e"
+  },
+  {
+   "text": "of",
+   "start": 108.254,
+   "end": 108.327,
+   "block": "I2e"
+  },
+  {
+   "text": "my",
+   "start": 108.4,
+   "end": 108.545,
+   "block": "I2e"
+  },
+  {
+   "text": "sin.",
+   "start": 108.618,
+   "end": 109.709,
+   "block": "I2e"
+  },
+  {
+   "text": "Hidden",
+   "start": 110.014,
+   "end": 110.305,
+   "block": "I2f"
+  },
+  {
+   "text": "sin",
+   "start": 110.451,
+   "end": 110.669,
+   "block": "I2f"
+  },
+  {
+   "text": "blocks",
+   "start": 110.814,
+   "end": 111.105,
+   "block": "I2f"
+  },
+  {
+   "text": "prayer.",
+   "start": 111.178,
+   "end": 112.051,
+   "block": "I2f"
+  },
+  {
+   "text": "Sin",
+   "start": 112.196,
+   "end": 112.342,
+   "block": "I2f"
+  },
+  {
+   "text": "that's",
+   "start": 112.414,
+   "end": 112.56,
+   "block": "I2f"
+  },
+  {
+   "text": "confessed,",
+   "start": 112.633,
+   "end": 113.505,
+   "block": "I2f"
+  },
+  {
+   "text": "God",
+   "start": 113.578,
+   "end": 113.796,
+   "block": "I2f"
+  },
+  {
+   "text": "forgives.",
+   "start": 113.869,
+   "end": 114.887,
+   "block": "I2f"
+  },
+  {
+   "text": "First",
+   "start": 115.033,
+   "end": 115.251,
+   "block": "I2f"
+  },
+  {
+   "text": "John",
+   "start": 115.323,
+   "end": 115.542,
+   "block": "I2f"
+  },
+  {
+   "text": "one,",
+   "start": 115.687,
+   "end": 116.269,
+   "block": "I2f"
+  },
+  {
+   "text": "nine.",
+   "start": 116.342,
+   "end": 117.287,
+   "block": "I2f"
+  },
+  {
+   "text": "If",
+   "start": 117.689,
+   "end": 117.835,
+   "block": "M1"
+  },
+  {
+   "text": "this",
+   "start": 117.908,
+   "end": 118.053,
+   "block": "M1"
+  },
+  {
+   "text": "one",
+   "start": 118.126,
+   "end": 118.199,
+   "block": "M1"
+  },
+  {
+   "text": "was",
+   "start": 118.271,
+   "end": 118.417,
+   "block": "M1"
+  },
+  {
+   "text": "for",
+   "start": 118.526,
+   "end": 118.635,
+   "block": "M1"
+  },
+  {
+   "text": "you,",
+   "start": 118.889,
+   "end": 119.241,
+   "block": "M1"
+  },
+  {
+   "text": "write",
+   "start": 119.338,
+   "end": 119.435,
+   "block": "M1"
+  },
+  {
+   "text": "here:",
+   "start": 119.762,
+   "end": 120.126,
+   "block": "M1"
+  },
+  {
+   "text": "unlock.",
+   "start": 120.162,
+   "end": 121.253,
+   "block": "M1"
+  },
+  {
+   "text": "Three:",
+   "start": 121.637,
+   "end": 122.509,
+   "block": "I3a"
+  },
+  {
+   "text": "the",
+   "start": 122.582,
+   "end": 122.655,
+   "block": "I3a"
+  },
+  {
+   "text": "prayer",
+   "start": 122.727,
+   "end": 123.018,
+   "block": "I3a"
+  },
+  {
+   "text": "that",
+   "start": 123.127,
+   "end": 123.237,
+   "block": "I3a"
+  },
+  {
+   "text": "only",
+   "start": 123.309,
+   "end": 123.527,
+   "block": "I3a"
+  },
+  {
+   "text": "asks",
+   "start": 123.673,
+   "end": 124.109,
+   "block": "I3a"
+  },
+  {
+   "text": "so",
+   "start": 124.182,
+   "end": 124.255,
+   "block": "I3a"
+  },
+  {
+   "text": "it",
+   "start": 124.327,
+   "end": 124.4,
+   "block": "I3a"
+  },
+  {
+   "text": "can",
+   "start": 124.473,
+   "end": 124.546,
+   "block": "I3a"
+  },
+  {
+   "text": "spend.",
+   "start": 124.691,
+   "end": 125.709,
+   "block": "I3a"
+  },
+  {
+   "text": "James",
+   "start": 125.839,
+   "end": 126.202,
+   "block": "I3b"
+  },
+  {
+   "text": "wrote",
+   "start": 126.239,
+   "end": 126.42,
+   "block": "I3b"
+  },
+  {
+   "text": "to",
+   "start": 126.493,
+   "end": 126.566,
+   "block": "I3b"
+  },
+  {
+   "text": "Christians",
+   "start": 126.711,
+   "end": 127.148,
+   "block": "I3b"
+  },
+  {
+   "text": "full",
+   "start": 127.293,
+   "end": 127.439,
+   "block": "I3b"
+  },
+  {
+   "text": "of",
+   "start": 127.548,
+   "end": 127.657,
+   "block": "I3b"
+  },
+  {
+   "text": "fighting",
+   "start": 127.802,
+   "end": 128.093,
+   "block": "I3b"
+  },
+  {
+   "text": "and",
+   "start": 128.202,
+   "end": 128.311,
+   "block": "I3b"
+  },
+  {
+   "text": "envy.",
+   "start": 128.384,
+   "end": 129.148,
+   "block": "I3b"
+  },
+  {
+   "text": "And",
+   "start": 129.184,
+   "end": 129.257,
+   "block": "I3b"
+  },
+  {
+   "text": "he",
+   "start": 129.329,
+   "end": 129.402,
+   "block": "I3b"
+  },
+  {
+   "text": "said:",
+   "start": 129.475,
+   "end": 130.166,
+   "block": "I3b"
+  },
+  {
+   "text": "you",
+   "start": 130.202,
+   "end": 130.348,
+   "block": "I3b"
+  },
+  {
+   "text": "ask",
+   "start": 130.493,
+   "end": 130.784,
+   "block": "I3b"
+  },
+  {
+   "text": "and",
+   "start": 130.857,
+   "end": 131.002,
+   "block": "I3b"
+  },
+  {
+   "text": "don't",
+   "start": 131.075,
+   "end": 131.22,
+   "block": "I3b"
+  },
+  {
+   "text": "receive,",
+   "start": 131.584,
+   "end": 132.045,
+   "block": "I3b"
+  },
+  {
+   "text": "because",
+   "start": 132.141,
+   "end": 132.239,
+   "block": "I3b"
+  },
+  {
+   "text": "you",
+   "start": 132.311,
+   "end": 132.384,
+   "block": "I3b"
+  },
+  {
+   "text": "ask",
+   "start": 132.457,
+   "end": 132.675,
+   "block": "I3b"
+  },
+  {
+   "text": "wrongly.",
+   "start": 132.748,
+   "end": 133.584,
+   "block": "I3b"
+  },
+  {
+   "text": "Only",
+   "start": 133.62,
+   "end": 133.839,
+   "block": "I3b"
+  },
+  {
+   "text": "to",
+   "start": 133.948,
+   "end": 134.057,
+   "block": "I3b"
+  },
+  {
+   "text": "spend",
+   "start": 134.202,
+   "end": 134.42,
+   "block": "I3b"
+  },
+  {
+   "text": "on",
+   "start": 134.493,
+   "end": 134.566,
+   "block": "I3b"
+  },
+  {
+   "text": "your",
+   "start": 134.639,
+   "end": 134.711,
+   "block": "I3b"
+  },
+  {
+   "text": "pleasures.",
+   "start": 134.784,
+   "end": 135.802,
+   "block": "I3b"
+  },
+  {
+   "text": "It's",
+   "start": 136.036,
+   "end": 136.254,
+   "block": "I3c"
+  },
+  {
+   "text": "treating",
+   "start": 136.327,
+   "end": 136.617,
+   "block": "I3c"
+  },
+  {
+   "text": "God",
+   "start": 136.69,
+   "end": 136.908,
+   "block": "I3c"
+  },
+  {
+   "text": "like",
+   "start": 136.981,
+   "end": 137.054,
+   "block": "I3c"
+  },
+  {
+   "text": "an",
+   "start": 137.127,
+   "end": 137.272,
+   "block": "I3c"
+  },
+  {
+   "text": "ATM.",
+   "start": 137.345,
+   "end": 138.399,
+   "block": "I3c"
+  },
+  {
+   "text": "Type",
+   "start": 138.436,
+   "end": 138.654,
+   "block": "I3c"
+  },
+  {
+   "text": "in",
+   "start": 138.69,
+   "end": 138.727,
+   "block": "I3c"
+  },
+  {
+   "text": "the",
+   "start": 138.763,
+   "end": 138.799,
+   "block": "I3c"
+  },
+  {
+   "text": "request",
+   "start": 139.09,
+   "end": 139.381,
+   "block": "I3c"
+  },
+  {
+   "text": "and",
+   "start": 139.454,
+   "end": 139.599,
+   "block": "I3c"
+  },
+  {
+   "text": "wait",
+   "start": 139.672,
+   "end": 139.817,
+   "block": "I3c"
+  },
+  {
+   "text": "for",
+   "start": 139.89,
+   "end": 139.963,
+   "block": "I3c"
+  },
+  {
+   "text": "the",
+   "start": 140.036,
+   "end": 140.108,
+   "block": "I3c"
+  },
+  {
+   "text": "money",
+   "start": 140.217,
+   "end": 140.327,
+   "block": "I3c"
+  },
+  {
+   "text": "to",
+   "start": 140.363,
+   "end": 140.399,
+   "block": "I3c"
+  },
+  {
+   "text": "come",
+   "start": 140.472,
+   "end": 140.617,
+   "block": "I3c"
+  },
+  {
+   "text": "out.",
+   "start": 140.69,
+   "end": 141.49,
+   "block": "I3c"
+  },
+  {
+   "text": "Solomon",
+   "start": 141.717,
+   "end": 142.154,
+   "block": "I3d"
+  },
+  {
+   "text": "had",
+   "start": 142.226,
+   "end": 142.299,
+   "block": "I3d"
+  },
+  {
+   "text": "the",
+   "start": 142.372,
+   "end": 142.444,
+   "block": "I3d"
+  },
+  {
+   "text": "chance",
+   "start": 142.517,
+   "end": 142.808,
+   "block": "I3d"
+  },
+  {
+   "text": "to",
+   "start": 142.881,
+   "end": 142.954,
+   "block": "I3d"
+  },
+  {
+   "text": "ask",
+   "start": 143.026,
+   "end": 143.244,
+   "block": "I3d"
+  },
+  {
+   "text": "for",
+   "start": 143.354,
+   "end": 143.463,
+   "block": "I3d"
+  },
+  {
+   "text": "anything.",
+   "start": 143.535,
+   "end": 144.456,
+   "block": "I3d"
+  },
+  {
+   "text": "And",
+   "start": 144.505,
+   "end": 144.554,
+   "block": "I3d"
+  },
+  {
+   "text": "he",
+   "start": 144.626,
+   "end": 144.699,
+   "block": "I3d"
+  },
+  {
+   "text": "asked",
+   "start": 144.772,
+   "end": 144.99,
+   "block": "I3d"
+  },
+  {
+   "text": "for",
+   "start": 145.099,
+   "end": 145.208,
+   "block": "I3d"
+  },
+  {
+   "text": "wisdom",
+   "start": 145.281,
+   "end": 145.644,
+   "block": "I3d"
+  },
+  {
+   "text": "to",
+   "start": 145.717,
+   "end": 145.79,
+   "block": "I3d"
+  },
+  {
+   "text": "care",
+   "start": 145.863,
+   "end": 146.081,
+   "block": "I3d"
+  },
+  {
+   "text": "for",
+   "start": 146.117,
+   "end": 146.154,
+   "block": "I3d"
+  },
+  {
+   "text": "the",
+   "start": 146.226,
+   "end": 146.299,
+   "block": "I3d"
+  },
+  {
+   "text": "people.",
+   "start": 146.735,
+   "end": 147.244,
+   "block": "I3d"
+  },
+  {
+   "text": "You",
+   "start": 147.323,
+   "end": 147.483,
+   "block": "D1"
+  },
+  {
+   "text": "didn't",
+   "start": 147.563,
+   "end": 147.723,
+   "block": "D1"
+  },
+  {
+   "text": "ask",
+   "start": 147.803,
+   "end": 148.043,
+   "block": "D1"
+  },
+  {
+   "text": "for",
+   "start": 148.123,
+   "end": 148.203,
+   "block": "D1"
+  },
+  {
+   "text": "riches",
+   "start": 148.283,
+   "end": 148.603,
+   "block": "D1"
+  },
+  {
+   "text": "for",
+   "start": 148.683,
+   "end": 148.763,
+   "block": "D1"
+  },
+  {
+   "text": "yourself.",
+   "start": 148.843,
+   "end": 149.603,
+   "block": "D1"
+  },
+  {
+   "text": "So",
+   "start": 149.803,
+   "end": 150.043,
+   "block": "D1"
+  },
+  {
+   "text": "I",
+   "start": 150.283,
+   "end": 150.363,
+   "block": "D1"
+  },
+  {
+   "text": "will",
+   "start": 150.443,
+   "end": 150.523,
+   "block": "D1"
+  },
+  {
+   "text": "give",
+   "start": 150.603,
+   "end": 150.683,
+   "block": "D1"
+  },
+  {
+   "text": "you,",
+   "start": 150.763,
+   "end": 150.923,
+   "block": "D1"
+  },
+  {
+   "text": "too,",
+   "start": 151.043,
+   "end": 151.403,
+   "block": "D1"
+  },
+  {
+   "text": "what",
+   "start": 151.483,
+   "end": 151.563,
+   "block": "D1"
+  },
+  {
+   "text": "you",
+   "start": 151.643,
+   "end": 151.723,
+   "block": "D1"
+  },
+  {
+   "text": "didn't",
+   "start": 151.803,
+   "end": 151.963,
+   "block": "D1"
+  },
+  {
+   "text": "ask",
+   "start": 152.043,
+   "end": 152.203,
+   "block": "D1"
+  },
+  {
+   "text": "for.",
+   "start": 152.283,
+   "end": 152.763,
+   "block": "D1"
+  },
+  {
+   "text": "The",
+   "start": 153.098,
+   "end": 153.171,
+   "block": "I3e"
+  },
+  {
+   "text": "question",
+   "start": 153.244,
+   "end": 153.607,
+   "block": "I3e"
+  },
+  {
+   "text": "isn't",
+   "start": 153.753,
+   "end": 154.044,
+   "block": "I3e"
+  },
+  {
+   "text": "what",
+   "start": 154.116,
+   "end": 154.189,
+   "block": "I3e"
+  },
+  {
+   "text": "you",
+   "start": 154.262,
+   "end": 154.334,
+   "block": "I3e"
+  },
+  {
+   "text": "ask",
+   "start": 154.48,
+   "end": 154.698,
+   "block": "I3e"
+  },
+  {
+   "text": "for.",
+   "start": 154.771,
+   "end": 155.389,
+   "block": "I3e"
+  },
+  {
+   "text": "It's",
+   "start": 155.425,
+   "end": 155.644,
+   "block": "I3e"
+  },
+  {
+   "text": "what",
+   "start": 155.716,
+   "end": 155.934,
+   "block": "I3e"
+  },
+  {
+   "text": "for.",
+   "start": 156.007,
+   "end": 156.807,
+   "block": "I3e"
+  },
+  {
+   "text": "And",
+   "start": 157.235,
+   "end": 157.308,
+   "block": "I4a"
+  },
+  {
+   "text": "the",
+   "start": 157.381,
+   "end": 157.454,
+   "block": "I4a"
+  },
+  {
+   "text": "fourth.",
+   "start": 157.526,
+   "end": 158.29,
+   "block": "I4a"
+  },
+  {
+   "text": "The",
+   "start": 158.326,
+   "end": 158.399,
+   "block": "I4a"
+  },
+  {
+   "text": "one",
+   "start": 158.472,
+   "end": 158.69,
+   "block": "I4a"
+  },
+  {
+   "text": "hidden",
+   "start": 158.763,
+   "end": 159.054,
+   "block": "I4a"
+  },
+  {
+   "text": "in",
+   "start": 159.126,
+   "end": 159.199,
+   "block": "I4a"
+  },
+  {
+   "text": "the",
+   "start": 159.235,
+   "end": 159.272,
+   "block": "I4a"
+  },
+  {
+   "text": "Lord's",
+   "start": 159.344,
+   "end": 159.635,
+   "block": "I4a"
+  },
+  {
+   "text": "Prayer.",
+   "start": 159.708,
+   "end": 160.654,
+   "block": "I4a"
+  },
+  {
+   "text": "You've",
+   "start": 160.906,
+   "end": 161.124,
+   "block": "I4b"
+  },
+  {
+   "text": "prayed",
+   "start": 161.197,
+   "end": 161.415,
+   "block": "I4b"
+  },
+  {
+   "text": "this",
+   "start": 161.488,
+   "end": 161.56,
+   "block": "I4b"
+  },
+  {
+   "text": "a",
+   "start": 161.633,
+   "end": 161.779,
+   "block": "I4b"
+  },
+  {
+   "text": "thousand",
+   "start": 161.851,
+   "end": 162.215,
+   "block": "I4b"
+  },
+  {
+   "text": "times:",
+   "start": 162.288,
+   "end": 163.197,
+   "block": "I4b"
+  },
+  {
+   "text": "forgive",
+   "start": 163.233,
+   "end": 163.524,
+   "block": "I4b"
+  },
+  {
+   "text": "us",
+   "start": 163.597,
+   "end": 163.669,
+   "block": "I4b"
+  },
+  {
+   "text": "our",
+   "start": 163.742,
+   "end": 163.888,
+   "block": "I4b"
+  },
+  {
+   "text": "debts,",
+   "start": 163.96,
+   "end": 164.579,
+   "block": "I4b"
+  },
+  {
+   "text": "just",
+   "start": 164.615,
+   "end": 164.833,
+   "block": "I4b"
+  },
+  {
+   "text": "as",
+   "start": 164.906,
+   "end": 165.051,
+   "block": "I4b"
+  },
+  {
+   "text": "we",
+   "start": 165.124,
+   "end": 165.197,
+   "block": "I4b"
+  },
+  {
+   "text": "forgive",
+   "start": 165.269,
+   "end": 165.56,
+   "block": "I4b"
+  },
+  {
+   "text": "our",
+   "start": 165.633,
+   "end": 165.706,
+   "block": "I4b"
+  },
+  {
+   "text": "debtors.",
+   "start": 165.779,
+   "end": 166.797,
+   "block": "I4b"
+  },
+  {
+   "text": "Just",
+   "start": 167.024,
+   "end": 167.315,
+   "block": "I4c"
+  },
+  {
+   "text": "as.",
+   "start": 167.388,
+   "end": 168.261,
+   "block": "I4c"
+  },
+  {
+   "text": "You're",
+   "start": 168.297,
+   "end": 168.479,
+   "block": "I4c"
+  },
+  {
+   "text": "asking",
+   "start": 168.552,
+   "end": 168.842,
+   "block": "I4c"
+  },
+  {
+   "text": "God",
+   "start": 168.915,
+   "end": 169.133,
+   "block": "I4c"
+  },
+  {
+   "text": "to",
+   "start": 169.17,
+   "end": 169.206,
+   "block": "I4c"
+  },
+  {
+   "text": "forgive",
+   "start": 169.279,
+   "end": 169.642,
+   "block": "I4c"
+  },
+  {
+   "text": "you",
+   "start": 169.715,
+   "end": 169.861,
+   "block": "I4c"
+  },
+  {
+   "text": "the",
+   "start": 169.97,
+   "end": 170.079,
+   "block": "I4c"
+  },
+  {
+   "text": "same",
+   "start": 170.224,
+   "end": 170.37,
+   "block": "I4c"
+  },
+  {
+   "text": "way",
+   "start": 170.442,
+   "end": 170.588,
+   "block": "I4c"
+  },
+  {
+   "text": "you",
+   "start": 170.661,
+   "end": 170.806,
+   "block": "I4c"
+  },
+  {
+   "text": "forgive.",
+   "start": 170.879,
+   "end": 171.824,
+   "block": "I4c"
+  },
+  {
+   "text": "And",
+   "start": 172.009,
+   "end": 172.154,
+   "block": "I4d"
+  },
+  {
+   "text": "right",
+   "start": 172.227,
+   "end": 172.372,
+   "block": "I4d"
+  },
+  {
+   "text": "after",
+   "start": 172.445,
+   "end": 172.663,
+   "block": "I4d"
+  },
+  {
+   "text": "the",
+   "start": 172.7,
+   "end": 172.736,
+   "block": "I4d"
+  },
+  {
+   "text": "prayer,",
+   "start": 172.809,
+   "end": 173.354,
+   "block": "I4d"
+  },
+  {
+   "text": "Jesus",
+   "start": 173.39,
+   "end": 173.681,
+   "block": "I4d"
+  },
+  {
+   "text": "explains:",
+   "start": 173.754,
+   "end": 174.99,
+   "block": "I4d"
+  },
+  {
+   "text": "If",
+   "start": 175.15,
+   "end": 175.31,
+   "block": "J1"
+  },
+  {
+   "text": "you",
+   "start": 175.35,
+   "end": 175.39,
+   "block": "J1"
+  },
+  {
+   "text": "don't",
+   "start": 175.47,
+   "end": 175.63,
+   "block": "J1"
+  },
+  {
+   "text": "forgive",
+   "start": 175.71,
+   "end": 176.03,
+   "block": "J1"
+  },
+  {
+   "text": "others,",
+   "start": 176.11,
+   "end": 176.91,
+   "block": "J1"
+  },
+  {
+   "text": "your",
+   "start": 176.99,
+   "end": 177.15,
+   "block": "J1"
+  },
+  {
+   "text": "Father",
+   "start": 177.23,
+   "end": 177.55,
+   "block": "J1"
+  },
+  {
+   "text": "also",
+   "start": 177.63,
+   "end": 178.03,
+   "block": "J1"
+  },
+  {
+   "text": "will",
+   "start": 178.11,
+   "end": 178.27,
+   "block": "J1"
+  },
+  {
+   "text": "not",
+   "start": 178.35,
+   "end": 178.51,
+   "block": "J1"
+  },
+  {
+   "text": "forgive",
+   "start": 178.59,
+   "end": 178.91,
+   "block": "J1"
+  },
+  {
+   "text": "your",
+   "start": 178.99,
+   "end": 179.07,
+   "block": "J1"
+  },
+  {
+   "text": "offenses.",
+   "start": 179.15,
+   "end": 179.95,
+   "block": "J1"
+  },
+  {
+   "text": "And",
+   "start": 180.249,
+   "end": 180.322,
+   "block": "I4e"
+  },
+  {
+   "text": "he",
+   "start": 180.394,
+   "end": 180.467,
+   "block": "I4e"
+  },
+  {
+   "text": "told",
+   "start": 180.54,
+   "end": 180.758,
+   "block": "I4e"
+  },
+  {
+   "text": "of",
+   "start": 180.794,
+   "end": 180.831,
+   "block": "I4e"
+  },
+  {
+   "text": "a",
+   "start": 180.903,
+   "end": 181.049,
+   "block": "I4e"
+  },
+  {
+   "text": "servant",
+   "start": 181.122,
+   "end": 181.485,
+   "block": "I4e"
+  },
+  {
+   "text": "forgiven",
+   "start": 181.594,
+   "end": 181.849,
+   "block": "I4e"
+  },
+  {
+   "text": "a",
+   "start": 181.994,
+   "end": 182.031,
+   "block": "I4e"
+  },
+  {
+   "text": "debt",
+   "start": 182.067,
+   "end": 182.285,
+   "block": "I4e"
+  },
+  {
+   "text": "he",
+   "start": 182.358,
+   "end": 182.431,
+   "block": "I4e"
+  },
+  {
+   "text": "could",
+   "start": 182.576,
+   "end": 182.722,
+   "block": "I4e"
+  },
+  {
+   "text": "never",
+   "start": 182.794,
+   "end": 183.085,
+   "block": "I4e"
+  },
+  {
+   "text": "pay.",
+   "start": 183.522,
+   "end": 183.994,
+   "block": "I4e"
+  },
+  {
+   "text": "He",
+   "start": 184.031,
+   "end": 184.103,
+   "block": "I4e"
+  },
+  {
+   "text": "walked",
+   "start": 184.176,
+   "end": 184.394,
+   "block": "I4e"
+  },
+  {
+   "text": "out,",
+   "start": 184.54,
+   "end": 185.049,
+   "block": "I4e"
+  },
+  {
+   "text": "found",
+   "start": 185.122,
+   "end": 185.194,
+   "block": "I4e"
+  },
+  {
+   "text": "a",
+   "start": 185.34,
+   "end": 185.364,
+   "block": "I4e"
+  },
+  {
+   "text": "fellow",
+   "start": 185.388,
+   "end": 185.631,
+   "block": "I4e"
+  },
+  {
+   "text": "servant",
+   "start": 185.703,
+   "end": 185.994,
+   "block": "I4e"
+  },
+  {
+   "text": "who",
+   "start": 186.067,
+   "end": 186.14,
+   "block": "I4e"
+  },
+  {
+   "text": "owed",
+   "start": 186.212,
+   "end": 186.285,
+   "block": "I4e"
+  },
+  {
+   "text": "him",
+   "start": 186.322,
+   "end": 186.358,
+   "block": "I4e"
+  },
+  {
+   "text": "a",
+   "start": 186.503,
+   "end": 186.576,
+   "block": "I4e"
+  },
+  {
+   "text": "few",
+   "start": 186.649,
+   "end": 186.722,
+   "block": "I4e"
+  },
+  {
+   "text": "coins…",
+   "start": 186.794,
+   "end": 187.703,
+   "block": "I4e"
+  },
+  {
+   "text": "and",
+   "start": 187.74,
+   "end": 187.812,
+   "block": "I4e"
+  },
+  {
+   "text": "had",
+   "start": 187.885,
+   "end": 187.958,
+   "block": "I4e"
+  },
+  {
+   "text": "him",
+   "start": 188.067,
+   "end": 188.176,
+   "block": "I4e"
+  },
+  {
+   "text": "thrown",
+   "start": 188.322,
+   "end": 188.467,
+   "block": "I4e"
+  },
+  {
+   "text": "in",
+   "start": 188.54,
+   "end": 188.685,
+   "block": "I4e"
+  },
+  {
+   "text": "jail.",
+   "start": 188.758,
+   "end": 189.922,
+   "block": "I4e"
+  },
+  {
+   "text": "Holding",
+   "start": 190.15,
+   "end": 190.514,
+   "block": "I4f"
+  },
+  {
+   "text": "a",
+   "start": 190.586,
+   "end": 190.659,
+   "block": "I4f"
+  },
+  {
+   "text": "grudge",
+   "start": 190.732,
+   "end": 191.096,
+   "block": "I4f"
+  },
+  {
+   "text": "and",
+   "start": 191.168,
+   "end": 191.241,
+   "block": "I4f"
+  },
+  {
+   "text": "praying",
+   "start": 191.314,
+   "end": 191.605,
+   "block": "I4f"
+  },
+  {
+   "text": "at",
+   "start": 191.677,
+   "end": 191.75,
+   "block": "I4f"
+  },
+  {
+   "text": "the",
+   "start": 191.823,
+   "end": 191.896,
+   "block": "I4f"
+  },
+  {
+   "text": "same",
+   "start": 192.041,
+   "end": 192.186,
+   "block": "I4f"
+  },
+  {
+   "text": "time",
+   "start": 192.441,
+   "end": 192.696,
+   "block": "I4f"
+  },
+  {
+   "text": "is",
+   "start": 192.805,
+   "end": 192.914,
+   "block": "I4f"
+  },
+  {
+   "text": "asking",
+   "start": 192.986,
+   "end": 193.277,
+   "block": "I4f"
+  },
+  {
+   "text": "for",
+   "start": 193.35,
+   "end": 193.423,
+   "block": "I4f"
+  },
+  {
+   "text": "forgiveness",
+   "start": 193.496,
+   "end": 194.077,
+   "block": "I4f"
+  },
+  {
+   "text": "with",
+   "start": 194.15,
+   "end": 194.223,
+   "block": "I4f"
+  },
+  {
+   "text": "your",
+   "start": 194.296,
+   "end": 194.368,
+   "block": "I4f"
+  },
+  {
+   "text": "hand",
+   "start": 194.441,
+   "end": 194.659,
+   "block": "I4f"
+  },
+  {
+   "text": "closed.",
+   "start": 194.732,
+   "end": 195.75,
+   "block": "I4f"
+  },
+  {
+   "text": "So,",
+   "start": 196.181,
+   "end": 196.69,
+   "block": "F1"
+  },
+  {
+   "text": "which",
+   "start": 196.763,
+   "end": 196.981,
+   "block": "F1"
+  },
+  {
+   "text": "prayer",
+   "start": 197.054,
+   "end": 197.272,
+   "block": "F1"
+  },
+  {
+   "text": "does",
+   "start": 197.381,
+   "end": 197.49,
+   "block": "F1"
+  },
+  {
+   "text": "God",
+   "start": 197.599,
+   "end": 197.708,
+   "block": "F1"
+  },
+  {
+   "text": "hear?",
+   "start": 197.781,
+   "end": 198.654,
+   "block": "F1"
+  },
+  {
+   "text": "Jesus",
+   "start": 198.799,
+   "end": 199.09,
+   "block": "F1"
+  },
+  {
+   "text": "told",
+   "start": 199.163,
+   "end": 199.381,
+   "block": "F1"
+  },
+  {
+   "text": "of",
+   "start": 199.49,
+   "end": 199.599,
+   "block": "F1"
+  },
+  {
+   "text": "two",
+   "start": 199.672,
+   "end": 199.818,
+   "block": "F1"
+  },
+  {
+   "text": "men",
+   "start": 199.89,
+   "end": 200.036,
+   "block": "F1"
+  },
+  {
+   "text": "at",
+   "start": 200.108,
+   "end": 200.181,
+   "block": "F1"
+  },
+  {
+   "text": "the",
+   "start": 200.218,
+   "end": 200.254,
+   "block": "F1"
+  },
+  {
+   "text": "temple.",
+   "start": 200.327,
+   "end": 201.272,
+   "block": "F1"
+  },
+  {
+   "text": "One",
+   "start": 201.345,
+   "end": 201.49,
+   "block": "F1"
+  },
+  {
+   "text": "listed",
+   "start": 201.563,
+   "end": 201.999,
+   "block": "F1"
+  },
+  {
+   "text": "every",
+   "start": 202.072,
+   "end": 202.363,
+   "block": "F1"
+  },
+  {
+   "text": "good",
+   "start": 202.436,
+   "end": 202.581,
+   "block": "F1"
+  },
+  {
+   "text": "thing",
+   "start": 202.69,
+   "end": 202.799,
+   "block": "F1"
+  },
+  {
+   "text": "he",
+   "start": 202.872,
+   "end": 202.945,
+   "block": "F1"
+  },
+  {
+   "text": "did.",
+   "start": 203.018,
+   "end": 203.745,
+   "block": "F1"
+  },
+  {
+   "text": "The",
+   "start": 203.781,
+   "end": 203.818,
+   "block": "F1"
+  },
+  {
+   "text": "other",
+   "start": 203.89,
+   "end": 204.254,
+   "block": "F1"
+  },
+  {
+   "text": "wouldn't",
+   "start": 204.327,
+   "end": 204.472,
+   "block": "F1"
+  },
+  {
+   "text": "even",
+   "start": 204.545,
+   "end": 204.763,
+   "block": "F1"
+  },
+  {
+   "text": "lift",
+   "start": 204.836,
+   "end": 204.908,
+   "block": "F1"
+  },
+  {
+   "text": "his",
+   "start": 204.981,
+   "end": 205.127,
+   "block": "F1"
+  },
+  {
+   "text": "eyes.",
+   "start": 205.199,
+   "end": 205.89,
+   "block": "F1"
+  },
+  {
+   "text": "He",
+   "start": 205.927,
+   "end": 205.999,
+   "block": "F1"
+  },
+  {
+   "text": "just",
+   "start": 206.072,
+   "end": 206.29,
+   "block": "F1"
+  },
+  {
+   "text": "beat",
+   "start": 206.363,
+   "end": 206.436,
+   "block": "F1"
+  },
+  {
+   "text": "his",
+   "start": 206.508,
+   "end": 206.727,
+   "block": "F1"
+  },
+  {
+   "text": "chest",
+   "start": 206.872,
+   "end": 207.018,
+   "block": "F1"
+  },
+  {
+   "text": "and",
+   "start": 207.09,
+   "end": 207.236,
+   "block": "F1"
+  },
+  {
+   "text": "said:",
+   "start": 207.636,
+   "end": 208.108,
+   "block": "F1"
+  },
+  {
+   "text": "O",
+   "start": 208.187,
+   "end": 208.347,
+   "block": "PUB"
+  },
+  {
+   "text": "God,",
+   "start": 208.427,
+   "end": 209.147,
+   "block": "PUB"
+  },
+  {
+   "text": "have",
+   "start": 209.227,
+   "end": 209.467,
+   "block": "PUB"
+  },
+  {
+   "text": "mercy",
+   "start": 209.547,
+   "end": 209.947,
+   "block": "PUB"
+  },
+  {
+   "text": "on",
+   "start": 210.027,
+   "end": 210.107,
+   "block": "PUB"
+  },
+  {
+   "text": "me,",
+   "start": 210.187,
+   "end": 210.627,
+   "block": "PUB"
+  },
+  {
+   "text": "a",
+   "start": 210.667,
+   "end": 210.747,
+   "block": "PUB"
+  },
+  {
+   "text": "sinner.",
+   "start": 210.827,
+   "end": 211.547,
+   "block": "PUB"
+  },
+  {
+   "text": "And",
+   "start": 211.845,
+   "end": 211.918,
+   "block": "F2"
+  },
+  {
+   "text": "Jesus",
+   "start": 211.991,
+   "end": 212.282,
+   "block": "F2"
+  },
+  {
+   "text": "said:",
+   "start": 212.354,
+   "end": 213.082,
+   "block": "F2"
+  },
+  {
+   "text": "this",
+   "start": 213.154,
+   "end": 213.372,
+   "block": "F2"
+  },
+  {
+   "text": "one",
+   "start": 213.445,
+   "end": 213.591,
+   "block": "F2"
+  },
+  {
+   "text": "went",
+   "start": 213.7,
+   "end": 213.809,
+   "block": "F2"
+  },
+  {
+   "text": "home",
+   "start": 213.954,
+   "end": 214.1,
+   "block": "F2"
+  },
+  {
+   "text": "justified.",
+   "start": 214.172,
+   "end": 215.372,
+   "block": "F2"
+  },
+  {
+   "text": "God",
+   "start": 215.409,
+   "end": 215.627,
+   "block": "F2"
+  },
+  {
+   "text": "doesn't",
+   "start": 215.7,
+   "end": 215.918,
+   "block": "F2"
+  },
+  {
+   "text": "hear",
+   "start": 215.991,
+   "end": 216.209,
+   "block": "F2"
+  },
+  {
+   "text": "pretty",
+   "start": 216.282,
+   "end": 216.5,
+   "block": "F2"
+  },
+  {
+   "text": "prayers.",
+   "start": 216.572,
+   "end": 217.482,
+   "block": "F2"
+  },
+  {
+   "text": "He",
+   "start": 217.518,
+   "end": 217.663,
+   "block": "F2"
+  },
+  {
+   "text": "hears",
+   "start": 217.7,
+   "end": 217.882,
+   "block": "F2"
+  },
+  {
+   "text": "a",
+   "start": 218.027,
+   "end": 218.063,
+   "block": "F2"
+  },
+  {
+   "text": "heart",
+   "start": 218.1,
+   "end": 218.318,
+   "block": "F2"
+  },
+  {
+   "text": "that's",
+   "start": 218.391,
+   "end": 218.609,
+   "block": "F2"
+  },
+  {
+   "text": "broken.",
+   "start": 219.118,
+   "end": 219.7,
+   "block": "F2"
+  },
+  {
+   "text": "Send",
+   "start": 220.029,
+   "end": 220.247,
+   "block": "F3"
+  },
+  {
+   "text": "this",
+   "start": 220.356,
+   "end": 220.465,
+   "block": "F3"
+  },
+  {
+   "text": "video",
+   "start": 220.611,
+   "end": 220.756,
+   "block": "F3"
+  },
+  {
+   "text": "to",
+   "start": 220.829,
+   "end": 220.975,
+   "block": "F3"
+  },
+  {
+   "text": "someone",
+   "start": 221.12,
+   "end": 221.265,
+   "block": "F3"
+  },
+  {
+   "text": "who",
+   "start": 221.338,
+   "end": 221.411,
+   "block": "F3"
+  },
+  {
+   "text": "needs",
+   "start": 221.52,
+   "end": 221.629,
+   "block": "F3"
+  },
+  {
+   "text": "to",
+   "start": 221.702,
+   "end": 221.775,
+   "block": "F3"
+  },
+  {
+   "text": "hear",
+   "start": 221.847,
+   "end": 221.92,
+   "block": "F3"
+  },
+  {
+   "text": "the",
+   "start": 221.993,
+   "end": 222.138,
+   "block": "F3"
+  },
+  {
+   "text": "first",
+   "start": 222.284,
+   "end": 222.429,
+   "block": "F3"
+  },
+  {
+   "text": "one.",
+   "start": 222.502,
+   "end": 223.12,
+   "block": "F3"
+  },
+  {
+   "text": "You",
+   "start": 223.156,
+   "end": 223.229,
+   "block": "F3"
+  },
+  {
+   "text": "know",
+   "start": 223.302,
+   "end": 223.447,
+   "block": "F3"
+  },
+  {
+   "text": "who",
+   "start": 223.484,
+   "end": 223.52,
+   "block": "F3"
+  },
+  {
+   "text": "it",
+   "start": 223.593,
+   "end": 223.665,
+   "block": "F3"
+  },
+  {
+   "text": "is.",
+   "start": 223.738,
+   "end": 224.465,
+   "block": "F3"
+  },
+  {
+   "text": "And",
+   "start": 224.696,
+   "end": 224.842,
+   "block": "F4"
+  },
+  {
+   "text": "if",
+   "start": 224.878,
+   "end": 224.915,
+   "block": "F4"
+  },
+  {
+   "text": "you",
+   "start": 224.987,
+   "end": 225.06,
+   "block": "F4"
+  },
+  {
+   "text": "commented",
+   "start": 225.133,
+   "end": 225.642,
+   "block": "F4"
+  },
+  {
+   "text": "I",
+   "start": 225.86,
+   "end": 225.896,
+   "block": "F4"
+  },
+  {
+   "text": "want",
+   "start": 225.933,
+   "end": 226.151,
+   "block": "F4"
+  },
+  {
+   "text": "it,",
+   "start": 226.369,
+   "end": 226.624,
+   "block": "F4"
+  },
+  {
+   "text": "check",
+   "start": 226.66,
+   "end": 226.805,
+   "block": "F4"
+  },
+  {
+   "text": "your",
+   "start": 226.878,
+   "end": 226.951,
+   "block": "F4"
+  },
+  {
+   "text": "DMs.",
+   "start": 227.024,
+   "end": 227.969,
+   "block": "F4"
+  },
+  {
+   "text": "Follow",
+   "start": 228.042,
+   "end": 228.333,
+   "block": "F4"
+  },
+  {
+   "text": "Bíblia",
+   "start": 228.405,
+   "end": 228.696,
+   "block": "F4"
+  },
+  {
+   "text": "Contada.",
+   "start": 228.842,
+   "end": 229.496,
+   "block": "F4"
+  }
+ ]
+}

@@ -1,0 +1,680 @@
+{
+ "musica": {
+  "global": [
+   "orchestral cartoon film score",
+   "instrumental",
+   "storybook",
+   "high quality recording",
+   "78 bpm"
+  ],
+  "negativo": [
+   "lead vocals",
+   "lyrics",
+   "sung words",
+   "rap",
+   "spoken word",
+   "pop song",
+   "edm",
+   "dubstep",
+   "rock guitar",
+   "lo-fi beats",
+   "cheesy",
+   "horror",
+   "lyrics in any language",
+   "choir singing words"
+  ],
+  "secoes": [
+   {
+    "nome": "Hook - a prayer that is not heard",
+    "estilo": [
+     "intimate mystery",
+     "solo felt piano and soft high strings",
+     "prayerful hush",
+     "a single low pulse",
+     "curious and personal",
+     "not epic"
+    ],
+    "ms": 26065
+   },
+   {
+    "nome": "Item 1 - tension at home",
+    "estilo": [
+     "gentle domestic tension",
+     "pizzicato and warm cello",
+     "a bit uneasy",
+     "storybook"
+    ],
+    "ms": 6313
+   },
+   {
+    "nome": "Honor her - tender",
+    "estilo": [
+     "tender warm strings and soft harp",
+     "love and respect",
+     "gentle"
+    ],
+    "ms": 6942
+   },
+   {
+    "nome": "Prayers hindered - stuck",
+    "estilo": [
+     "suspended tension",
+     "low strings hold a dissonant chord",
+     "ticking",
+     "unease"
+    ],
+    "ms": 12022
+   },
+   {
+    "nome": "Peace at home - release",
+    "estilo": [
+     "warm resolution",
+     "soft strings and piano",
+     "hopeful",
+     "light"
+    ],
+    "ms": 4362
+   },
+   {
+    "nome": "Pause - light invitation",
+    "estilo": [
+     "light playful pizzicato and celesta",
+     "friendly invitation"
+    ],
+    "ms": 25081
+   },
+   {
+    "nome": "Hidden sin - heavy",
+    "estilo": [
+     "heavy and somber",
+     "low cello drone",
+     "slow muffled heartbeat-like timpani",
+     "guilt",
+     "dark but not horror"
+    ],
+    "ms": 24747
+   },
+   {
+    "nome": "Confession - release",
+    "estilo": [
+     "sudden release",
+     "bright strings bloom",
+     "warm choir pad without words",
+     "relief and forgiveness"
+    ],
+    "ms": 12157
+   },
+   {
+    "nome": "Comment - light",
+    "estilo": [
+     "light playful pizzicato",
+     "friendly"
+    ],
+    "ms": 3948
+   },
+   {
+    "nome": "Asking only to spend - playful greed",
+    "estilo": [
+     "playful cartoon orchestral",
+     "bouncy bassoon and pizzicato",
+     "a little cheeky",
+     "comic timing"
+    ],
+    "ms": 20080
+   },
+   {
+    "nome": "Solomon asks for wisdom - majestic",
+    "estilo": [
+     "majestic night",
+     "warm brass and harp",
+     "wise and noble",
+     "then a radiant swell"
+    ],
+    "ms": 11381
+   },
+   {
+    "nome": "What for - question",
+    "estilo": [
+     "soft reflective piano",
+     "one lingering question"
+    ],
+    "ms": 4137
+   },
+   {
+    "nome": "The Lord's prayer - solemn",
+    "estilo": [
+     "solemn reflective",
+     "soft organ-like strings",
+     "contemplative",
+     "a hidden truth being revealed",
+     "subtle tension"
+    ],
+    "ms": 23014
+   },
+   {
+    "nome": "Unforgiving servant - drama",
+    "estilo": [
+     "dramatic parable",
+     "tense low strings",
+     "rising",
+     "a harsh accent at the end"
+    ],
+    "ms": 9901
+   },
+   {
+    "nome": "Closed hand - reflection",
+    "estilo": [
+     "quiet dark reflection",
+     "single sustained cello note and soft piano"
+    ],
+    "ms": 6031
+   },
+   {
+    "nome": "Two men in the temple - humble",
+    "estilo": [
+     "humble and intimate",
+     "soft strings",
+     "sacred hush",
+     "growing light"
+    ],
+    "ms": 15664
+   },
+   {
+    "nome": "Justified - glorious",
+    "estilo": [
+     "glorious warm resolution",
+     "full strings and wordless choir pad",
+     "grace",
+     "broken heart healed"
+    ],
+    "ms": 8184
+   },
+   {
+    "nome": "Outro - warm and light",
+    "estilo": [
+     "warm and light",
+     "gentle uplifting strings and pizzicato",
+     "friendly ending"
+    ],
+    "ms": 13067
+   }
+  ]
+ },
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -18,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.4,
+  "camas": [
+   {
+    "sfx": "vento_noite",
+    "de": 13.262,
+    "ate": 19.741,
+    "pico": -31
+   },
+   {
+    "sfx": "noite_deserto",
+    "de": 141.717,
+    "ate": 152.898,
+    "pico": -30
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "baque",
+    "t": 0.628,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 2.109,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "selo_cera",
+    "t": 5.745,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 12.137,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "selo_cera",
+    "t": 13.734,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 25.947,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "vapor_raiva",
+    "t": 28.028,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 30.269,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 42.457,
+    "pico": -13,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 42.597,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "cadeado",
+    "t": 49.513,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 53.596,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tape_stop",
+    "t": 55.653,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 55.722,
+    "pico": -16,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boing",
+    "t": 57.567,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "aparicao",
+    "t": 58.965,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 61.261,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "brilho_roupa",
+    "t": 61.914,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 64.329,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 65.493,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 66.212,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 67.226,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 68.198,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 68.848,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 69.535,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 72.413,
+    "pico": -11,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 72.434,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 73.869,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tape_play",
+    "t": 75.807,
+    "pico": -13,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 77.442,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 80.686,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "cadeado",
+    "t": 89.207,
+    "pico": -16,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pedra",
+    "t": 105.967,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 106.045,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "cadeado",
+    "t": 120.162,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 120.199,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 121.536,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "moedas",
+    "t": 124.261,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "rolo_papel",
+    "t": 129.475,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tic_tac",
+    "t": 138.436,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "notificacao",
+    "t": 140.929,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boing",
+    "t": 141.008,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 145.281,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "moedas",
+    "t": 151.043,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 151.4,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 156.007,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 157.117,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "rolo_papel",
+    "t": 158.763,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risco",
+    "t": 167.183,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 167.222,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 170.224,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "rasgo",
+    "t": 181.651,
+    "pico": -17,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 181.679,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "vapor_raiva",
+    "t": 185.526,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "cela",
+    "t": 189.025,
+    "pico": -12,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 194.732,
+    "pico": -15,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 196.061,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 209.547,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 214.172,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 218.1,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 220.314,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 222.383,
+    "pico": -18,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 226.369,
+    "pico": -14,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 226.981,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 228.042,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   }
+  ]
+ }
+}

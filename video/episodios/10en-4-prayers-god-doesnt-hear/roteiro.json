@@ -1,0 +1,229 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 10,
+ "slug": "10en-4-prayers-god-doesnt-hear",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel",
+ "titulo": "4 prayers God DOESN'T hear (the 4th is hidden in the Lord's Prayer)",
+ "decupagem": "mesma do ep. 10 (versão em inglês, só tradução)",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 3.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Does God hear every prayer? No. There are prayers he doesn't hear. It's written: Isaiah fifty-nine, two."
+  },
+  {
+   "id": "H2",
+   "texto": "You imagine every prayer goes straight up to heaven. Just ask. Forget it.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "There are four prayers God doesn't hear. And the first one has to do with how you treat the people inside your home.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "And the fourth one is hidden inside the Lord's Prayer. You pray it… and don't even notice.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1a",
+   "texto": "One: the prayer of a man who mistreats his own wife.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "Peter wrote this to husbands: live with your wife with understanding. Give her honor, because she is an heir of grace together with you.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1c",
+   "texto": "And it ends like this: so that your prayers won't be hindered.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1d",
+   "texto": "The husband who humiliates his wife at home and then prays beautifully at church… his prayer gets stuck on the way.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1e",
+   "texto": "How you treat the one who sleeps next to you is part of your prayer.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Quick pause.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "P2",
+   "texto": "A lot of people asked me, so I made it: the whole Bible, from Genesis to Revelation, told and explained. Book by book, with maps, a family tree, and readings for when you're anxious, sad, or afraid.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P3",
+   "texto": "If you want it, comment: I want it. And I'll send you the link in your DMs.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "Now back to it, because the second one is the one most people need to hear.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "I2a",
+   "texto": "Two: the prayer with sin kept secret.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "I2b",
+   "texto": "Psalm sixty-six: if I had cherished sin in my heart, the Lord would not have heard me.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2c",
+   "texto": "It's not about having sin. Everyone does. It's about hiding it and carrying on.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2d",
+   "texto": "David knew this. He wrote: while I kept silent about my sin, my bones wasted away.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2e",
+   "texto": "Then he opened his mouth. I confessed. And you forgave the guilt of my sin.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2f",
+   "texto": "Hidden sin blocks prayer. Sin that's confessed, God forgives. First John one, nine.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "M1",
+   "texto": "If this one was for you, write here: unlock.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I3a",
+   "texto": "Three: the prayer that only asks so it can spend.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I3b",
+   "texto": "James wrote to Christians full of fighting and envy. And he said: you ask and don't receive, because you ask wrongly. Only to spend on your pleasures.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3c",
+   "texto": "It's treating God like an ATM. Type in the request and wait for the money to come out.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3d",
+   "texto": "Solomon had the chance to ask for anything. And he asked for wisdom to care for the people.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D1",
+   "texto": "You didn't ask for riches for yourself. So I will give you, too, what you didn't ask for.",
+   "voz": "deus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "The question isn't what you ask for. It's what for.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4a",
+   "texto": "And the fourth. The one hidden in the Lord's Prayer.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I4b",
+   "texto": "You've prayed this a thousand times: forgive us our debts, just as we forgive our debtors.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4c",
+   "texto": "Just as. You're asking God to forgive you the same way you forgive.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4d",
+   "texto": "And right after the prayer, Jesus explains:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J1",
+   "texto": "If you don't forgive others, your Father also will not forgive your offenses.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4e",
+   "texto": "And he told of a servant forgiven a debt he could never pay. He walked out, found a fellow servant who owed him a few coins… and had him thrown in jail.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4f",
+   "texto": "Holding a grudge and praying at the same time is asking for forgiveness with your hand closed.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "So, which prayer does God hear? Jesus told of two men at the temple. One listed every good thing he did. The other wouldn't even lift his eyes. He just beat his chest and said:",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "PUB",
+   "texto": "O God, have mercy on me, a sinner.",
+   "voz": "jesus",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "F2",
+   "texto": "And Jesus said: this one went home justified. God doesn't hear pretty prayers. He hears a heart that's broken.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F3",
+   "texto": "Send this video to someone who needs to hear the first one. You know who it is.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F4",
+   "texto": "And if you commented I want it, check your DMs. Follow Bíblia Contada.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
