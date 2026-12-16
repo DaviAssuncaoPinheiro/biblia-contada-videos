@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ep = ROOT / sys.argv[1] if not Path(sys.argv[1]).is_absolute() else Path(sys.argv[1])
 only = [int(x) for x in sys.argv[2].split(",")] if len(sys.argv) > 2 else None
 R = json.loads((ep / "roteiro.json").read_text())
-src = (ROOT / "src/corpo/ep01/roteiro.ts").read_text()
+src = (ROOT / R.get("roteiro_ts", "src/corpo/ep01/roteiro.ts")).read_text()
 FALAS = [{"de": float(m[0]), "ate": float(m[1]), "texto": m[2]} for m in re.findall(r'\{ de: ([\d.]+), ate: ([\d.]+), texto: "([^"]+)"', src)]
 DUR = R["duracao"]; SR = 48000
 out = ep / "audio" / "voz"; out.mkdir(parents=True, exist_ok=True)

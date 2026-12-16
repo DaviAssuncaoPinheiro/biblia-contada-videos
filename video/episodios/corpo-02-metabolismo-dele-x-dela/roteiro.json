@@ -1,0 +1,18 @@
+{
+ "serie": "Corpo em Guerra",
+ "episodio": 2,
+ "titulo": "Metabolismo dele x dela",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "duracao": 82,
+ "roteiro_ts": "src/corpo/ep02/roteiro.ts",
+ "modelo": "eleven_v4",
+ "max_tempo": 1.18,
+ "vozes": {
+  "globi": { "nome": "Zozo (Glóbi, narrador)", "voice_id": "4dlXQwYXFHlCAUmQAu9j", "tempo": 1.0 }
+ },
+ "falas": {
+  "13": { "tts": "Três: o corpo dela muda as regras... todo mês." },
+  "16": { "tts": "A balança sobe. Mas boa parte disso é água... não gordura." },
+  "23": { "tts": "Manda pro marido que vive falando: é só comer igual a mim." }
+ }
+}
