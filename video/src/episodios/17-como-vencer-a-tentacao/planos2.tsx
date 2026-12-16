@@ -4,7 +4,7 @@
 //   "quem fica pra conversar já perdeu") e o pedido de comentário M1 "corri".
 // Todos os instantes vêm das palavras da narração (tempos.ts); nada de segundo fixo.
 import React from "react";
-import { Easing } from "remotion";
+import { Easing, staticFile } from "remotion";
 import { COR, Carimbo } from "../../estilo/tintaPapel";
 import type { Ap } from "../../estilo/apoio";
 import { Pt } from "../../estilo/personagens";
@@ -20,7 +20,7 @@ import { Jarro17, Jose, MantoPuxado, MulherPotifar, POTIFAR } from "./elenco";
 import { PauloEscreve, SeloVerbo, Tentador17, TimoteoLe, CartaFoge } from "./elenco2";
 import {
   ApertoMao, BalaoDigita, Banquinho, BarraPlayer, BolhaPedido, Calendario, CartaoNao, CelularGrande, Chegada, Confete, Coracoes,
-  Medalha, MesaConversa, SetaMao, SH, SW, TelaCapa, TelaComentarios, TelaGenesis, TelaIndice, TelaLivros, TelaPagina,
+  Medalha, MesaConversa, SetaMao, SH, SW, TelaComentarios,
 } from "./extra2";
 import { PLANOS1 } from "./planos1";
 import { fala, fimPalavra, palavra, T } from "./tempos";
@@ -101,13 +101,32 @@ const TelaBloqueio: React.FC<{ a: number }> = ({ a }) => (
   </g>
 );
 
+/** print REAL do app (Playwright, iPhone 390×844 @3x, em public/ep17/app/), com barra de status; z = zoom lento */
+const PW = (SH - 40) * (1170 / 2532);
+const TelaPrint: React.FC<{ n: string; z?: number }> = ({ n, z = 0 }) => (
+  <g>
+    <rect x={0} y={0} width={SW} height={SH} fill="#ffffff" />
+    <g transform={`translate(${SW / 2} 40) scale(${1 + 0.05 * z}) translate(${-SW / 2} 0)`}>
+      <image href={staticFile(`ep17/app/${n}.png`)} x={(SW - PW) / 2} y={0} width={PW} height={SH - 40} preserveAspectRatio="xMidYMin meet" />
+    </g>
+    <rect x={0} y={0} width={SW} height={40} fill="#ffffff" />
+    <text x={34} y={28} fontFamily="Arial, sans-serif" fontWeight={700} fontSize={16} fill="#111">9:41</text>
+    <g transform={`translate(${SW - 66} 16)`} fill="none" stroke="#111" strokeWidth={1.8}>
+      <rect x={0} y={0} width={26} height={12} rx={3} /><rect x={3} y={3} width={17} height={6} fill="#111" stroke="none" /><path d="M28 4 l0 5" />
+    </g>
+  </g>
+);
+const zoom = (a: number, t0: number, t1: number) => k01(a, t0, t1 + 0.6);
+
 type Tela = { t: number; el: (a: number) => React.ReactNode };
+// sequência: início do app → biblioteca → capas de capítulo de vários livros (Gn, Êx, Mt, Ap) → personagens conversando → "Como você está hoje?" → comentários
+const capas: [string, number][] = [["criacao", M.inteira - 0.05], ["exodo_mar", M.de - 0.05], ["mateus_sermao", M.genesis + 0.2], ["apoc_nova", M.apoc - 0.05]];
 const TELAS: Tela[] = [
-  { t: M.fiz - 0.05, el: (a) => <TelaCapa a={a} k={k01(a, M.fiz - 0.05, M.fiz + 0.5)} /> },
-  { t: M.inteira - 0.05, el: (a) => <TelaGenesis a={a} k={k01(a, M.inteira, M.genesis + 0.3)} /> },
-  { t: M.a2 - 0.12, el: (a) => <TelaLivros pos={ir(a, M.a2 - 0.05, M.fimApoc - 0.05, 0, 4, Easing.inOut(Easing.cubic))} /> },
-  { t: M.explicada - 0.05, el: (a) => <TelaPagina mk={k01(a, M.explicada + 0.15, M.explicada + 0.75)} mk2={k01(a, M.explicada + 0.8, M.livro)} /> },
-  { t: M.livro - 0.05, el: (a) => <TelaIndice k={k01(a, M.livro, M.fimP2 + 0.15)} rola={ir(a, M.livro + 0.4, T.P3, 0, 260)} /> },
+  { t: M.fiz - 0.05, el: (a) => <TelaPrint n="home" z={zoom(a, M.fiz, M.bibliaP)} /> },
+  { t: M.bibliaP - 0.05, el: (a) => <TelaPrint n="biblioteca" z={zoom(a, M.bibliaP, M.inteira)} /> },
+  ...capas.map(([n, t]) => ({ t, el: (a: number) => <TelaPrint n={n} z={zoom(a, t, t + 0.5)} /> })),
+  { t: M.explicada - 0.05, el: (a) => <TelaPrint n="conversa_jose" z={zoom(a, M.explicada, M.livro)} /> },
+  { t: M.livro - 0.05, el: (a) => <TelaPrint n="sentir" z={zoom(a, M.livro, T.P3)} /> },
   {
     t: T.P3 - 0.08,
     el: (a) => <TelaComentarios a={a} txt={a >= M.que ? "" : "EU QUERO".slice(0, Math.floor(digita(a, M.eu, M.fimQuero - 0.05, 8)))} enviado={a >= M.que ? a - M.que : -1} link={k01(a, M.mando + 0.1, M.mando + 0.45)} />,
