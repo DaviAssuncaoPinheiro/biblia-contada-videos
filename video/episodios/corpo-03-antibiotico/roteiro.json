@@ -1,0 +1,18 @@
+{
+ "serie": "Corpo em Guerra",
+ "episodio": 3,
+ "titulo": "Antibiótico não sabe quem é o vilão",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "duracao": 55.4,
+ "roteiro_ts": "src/corpo/ep03/roteiro.ts",
+ "modelo": "eleven_v4",
+ "max_tempo": 1.18,
+ "vozes": {
+  "globi": {
+   "nome": "Zozo (Glóbi, narrador)",
+   "voice_id": "4dlXQwYXFHlCAUmQAu9j",
+   "tempo": 1.0
+  }
+ },
+ "falas": {}
+}

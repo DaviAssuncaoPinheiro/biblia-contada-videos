@@ -1,0 +1,495 @@
+{
+ "musica": {
+  "origem": "colagem de trilhas já geradas (sem crédito novo)",
+  "secoes": [
+   {
+    "nome": "Hook - the capsule soldier shoots everyone",
+    "ms": 8050
+   },
+   {
+    "nome": "The good bacteria village",
+    "ms": 8850
+   },
+   {
+    "nome": "The massacre",
+    "ms": 8200
+   },
+   {
+    "nome": "Empty gut - then the party",
+    "ms": 10350
+   },
+   {
+    "nome": "Mom was right",
+    "ms": 13400
+   },
+   {
+    "nome": "Send it",
+    "ms": 6550
+   }
+  ],
+  "colagem": [
+   {
+    "t": 0,
+    "de": "corpo-01-acido-pra-metal",
+    "ini": 22.0
+   },
+   {
+    "t": 8.05,
+    "de": "16-frases-que-nao-estao-na-biblia",
+    "ini": 17.4
+   },
+   {
+    "t": 16.9,
+    "de": "06-miguel-vs-diabo",
+    "ini": 169.2
+   },
+   {
+    "t": 25.1,
+    "de": "16-frases-que-nao-estao-na-biblia",
+    "ini": 0.0
+   },
+   {
+    "t": 28.1,
+    "de": "06-miguel-vs-diabo",
+    "ini": 232.1
+   },
+   {
+    "t": 35.45,
+    "de": "06-miguel-vs-diabo",
+    "ini": 19.9
+   },
+   {
+    "t": 44.0,
+    "de": "corpo-01-acido-pra-metal",
+    "ini": 76.0
+   }
+  ],
+  "xfade": 0.4
+ },
+ "sfx": {
+  "whoosh": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/whoosh.mp3"
+  },
+  "impacto_terra": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/impacto_terra.mp3"
+  },
+  "boom": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/boom.mp3"
+  },
+  "asas": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/asas.mp3"
+  },
+  "pop": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/pop.mp3"
+  },
+  "tum": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/tum.mp3"
+  },
+  "risadinha": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/risadinha.mp3"
+  },
+  "sting": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/sting.mp3"
+  },
+  "tilintar": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/tilintar.mp3"
+  },
+  "multidao": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/multidao.mp3"
+  },
+  "tremor_chao": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/tremor_chao.mp3"
+  },
+  "vento_seco": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/vento_seco.mp3"
+  },
+  "carimbo_forte": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/carimbo_forte.mp3"
+  },
+  "boing": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/boing.mp3"
+  },
+  "sinos_alegria": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/sinos_alegria.mp3"
+  },
+  "apagar": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/apagar.mp3"
+  },
+  "splash": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/splash.mp3"
+  },
+  "martelo": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/martelo.mp3"
+  },
+  "rasgo": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/rasgo.mp3"
+  },
+  "notificacao": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/notificacao.mp3"
+  },
+  "clarao": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/clarao.mp3"
+  },
+  "fanfarra": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/fanfarra.mp3"
+  },
+  "tic_tac": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/tic_tac.mp3"
+  },
+  "mastigar": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/mastigar.mp3"
+  },
+  "papel_arranca": {
+   "origem": "episodios/17-como-vencer-a-tentacao/audio/sfx/papel_arranca.mp3"
+  },
+  "espada_saca": {
+   "origem": "episodios/06-miguel-vs-diabo/audio/sfx/espada_saca.mp3"
+  },
+  "choque_espadas": {
+   "origem": "episodios/06-miguel-vs-diabo/audio/sfx/choque_espadas.mp3"
+  },
+  "raio": {
+   "origem": "episodios/06-miguel-vs-diabo/audio/sfx/raio.mp3"
+  },
+  "sirene": {
+   "origem": "episodios/corpo-01-acido-pra-metal/audio/sfx/sirene.mp3"
+  },
+  "ding": {
+   "origem": "episodios/corpo-01-acido-pra-metal/audio/sfx/ding.mp3"
+  },
+  "tchan": {
+   "origem": "episodios/corpo-01-acido-pra-metal/audio/sfx/tchan.mp3"
+  },
+  "zoom": {
+   "origem": "episodios/corpo-01-acido-pra-metal/audio/sfx/zoom.mp3"
+  }
+ },
+ "mix": {
+  "musica_fala_db": -17,
+  "musica_silencio_db": -9,
+  "fade_final_s": 0.8,
+  "camas": [
+   {
+    "sfx": "vento_seco",
+    "de": 25.4,
+    "ate": 27.28,
+    "pico": -34
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "zoom",
+    "t": 0.05,
+    "pico": -28,
+    "alinha": false
+   },
+   {
+    "sfx": "raio",
+    "t": 0.15,
+    "pico": -32,
+    "alinha": false
+   },
+   {
+    "sfx": "tic_tac",
+    "t": 2.12,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "espada_saca",
+    "t": 3.34,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boom",
+    "t": 3.637,
+    "pico": -24,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "asas",
+    "t": 4.06,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "sting",
+    "t": 5.35,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "risadinha",
+    "t": 7.24,
+    "pico": -30,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 8.57,
+    "pico": -30,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "tilintar",
+    "t": 9.58,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "multidao",
+    "t": 10.67,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "impacto_terra",
+    "t": 5.85,
+    "pico": -28,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 13.16,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 14.49,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boing",
+    "t": 15.74,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 18.4,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boom",
+    "t": 19.87,
+    "pico": -26,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 20.92,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 21.76,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 22.59,
+    "pico": -26,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 22.84,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 23.09,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "asas",
+    "t": 23.84,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "apagar",
+    "t": 26.71,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tchan",
+    "t": 27.53,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 28.51,
+    "pico": -26,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pop",
+    "t": 28.71,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pop",
+    "t": 28.89,
+    "pico": -30,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "sirene",
+    "t": 29.36,
+    "pico": -30,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "splash",
+    "t": 30.01,
+    "pico": -30,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "tremor_chao",
+    "t": 31.76,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "boing",
+    "t": 32.43,
+    "pico": -26,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "mastigar",
+    "t": 33.65,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 34.43,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "martelo",
+    "t": 38.487,
+    "pico": -26,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "rasgo",
+    "t": 41.28,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "fanfarra",
+    "t": 42.45,
+    "pico": -34,
+    "alinha": false,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 44.46,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "clarao",
+    "t": 45.24,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "tic_tac",
+    "t": 46.79,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "ding",
+    "t": 47.96,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "notificacao",
+    "t": 49.06,
+    "pico": -28,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 49.77,
+    "pico": -30,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "papel_arranca",
+    "t": 52.94,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 53.59,
+    "pico": -32,
+    "alinha": false,
+    "duck": -10
+   }
+  ]
+ }
+}

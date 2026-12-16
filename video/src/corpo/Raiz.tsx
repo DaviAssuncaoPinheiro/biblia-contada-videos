@@ -8,6 +8,7 @@ import { CapaMetab, CapaMetabV } from "./ep02/capa";
 import { Episodio01, QUADROS_EP01 } from "./ep01";
 import { REG_ELENCO } from "./folhas/registroElenco";
 import { Episodio02, QUADROS_EP02 } from "./ep02";
+import { Episodio03, QUADROS_EP03 } from "./ep03";
 import { REG_CENARIO } from "./folhas/registroCenario";
 import { REG_ELENCO2 } from "./folhas/registroElenco2";
 import { REG_FX } from "./folhas/registroFx";
@@ -15,6 +16,9 @@ import { REG_EP02_A } from "./folhas/registroEp02A";
 import { REG_EP02_B } from "./folhas/registroEp02B";
 import { REG_EP02_C } from "./folhas/registroEp02C";
 import { REG_EP02_D } from "./folhas/registroEp02D";
+import { REG_EP03_A } from "./folhas/registroEp03A";
+import { REG_EP03_B } from "./folhas/registroEp03B";
+import { REG_EP03_C } from "./folhas/registroEp03C";
 const W = { fps: 30, width: 1920, height: 1080 } as const;
 export const RaizCorpo: React.FC = () => (
   <>
@@ -29,6 +33,7 @@ export const RaizCorpo: React.FC = () => (
     <Composition id="CapaMetabV" component={CapaMetabV} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="AcidoMudo" component={Episodio01} durationInFrames={QUADROS_EP01} {...W} />
     <Composition id="MetabolismoMudo" component={Episodio02} durationInFrames={QUADROS_EP02} {...W} />
-    {[...REG_ELENCO, ...REG_ELENCO2, ...REG_CENARIO, ...REG_FX, ...REG_EP02_A, ...REG_EP02_B, ...REG_EP02_C, ...REG_EP02_D].map((r) => <Composition key={r.id} id={r.id} component={r.component} durationInFrames={r.frames} {...W} />)}
+    <Composition id="AntibioticoMudo" component={Episodio03} durationInFrames={QUADROS_EP03} {...W} />
+    {[...REG_ELENCO, ...REG_ELENCO2, ...REG_CENARIO, ...REG_FX, ...REG_EP02_A, ...REG_EP02_B, ...REG_EP02_C, ...REG_EP02_D, ...REG_EP03_A, ...REG_EP03_B, ...REG_EP03_C].map((r) => <Composition key={r.id} id={r.id} component={r.component} durationInFrames={r.frames} {...W} />)}
   </>
 );
