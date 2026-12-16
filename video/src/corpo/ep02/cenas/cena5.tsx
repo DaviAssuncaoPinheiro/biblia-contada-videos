@@ -310,11 +310,11 @@ const VISOR: Pt = [BANHO.balanca.x, BANHO.balanca.y - 73 * S_BAL];
 const ELA_PE: Pt = [BANHO.balanca.x, BANHO.balanca.y - 40 * S_BAL];
 type Bal2 = { t: number; alvo: Pt; s: number; seed: number };
 const BALOES_B: Bal2[] = [
-  { t: 51.88, alvo: [1250, 610], s: 0.9, seed: 11 },
-  { t: 52.0, alvo: [1330, 450], s: 0.8, seed: 12 },
-  { t: 52.12, alvo: [1190, 380], s: 0.85, seed: 13 },
-  { t: 52.24, alvo: [760, 345], s: 0.75, seed: 14 },
-  { t: 52.36, alvo: [990, 250], s: 0.9, seed: 15 },
+  { t: T.disso + 0.18, alvo: [1250, 610], s: 0.9, seed: 11 },
+  { t: T.disso + 0.30, alvo: [1330, 450], s: 0.8, seed: 12 },
+  { t: T.disso + 0.42, alvo: [1190, 380], s: 0.85, seed: 13 },
+  { t: T.disso + 0.54, alvo: [760, 345], s: 0.75, seed: 14 },
+  { t: T.disso + 0.66, alvo: [990, 250], s: 0.9, seed: 15 },
 ];
 
 const PlanoBanheiro: React.FC<{ a: number }> = ({ a }) => {
