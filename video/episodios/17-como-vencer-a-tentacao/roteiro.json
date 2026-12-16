@@ -1,0 +1,199 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 17,
+ "slug": "17-como-vencer-a-tentacao",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Como vencer a tentação segundo a Bíblia (não é força de vontade)",
+ "decupagem": "claude/roteiro-17-como-vencer-a-tentacao.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.13
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 1.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Como vencer a tentação? Força de vontade? Esquece. A Bíblia nunca mandou você aguentar."
+  },
+  {
+   "id": "H2",
+   "texto": "O homem mais forte da Bíblia caiu por causa de um segredo. E um escravo sem arma venceu correndo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que a Bíblia manda fazer com a tentação. E a primeira começa dentro da sua casa.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "A quarta dá vergonha. E é a que mais funciona.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: levanta do sofá.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1b",
+   "texto": "Era a época em que os reis saíam pra guerra. Davi mandou o exército… e ficou em casa."
+  },
+  {
+   "id": "I1c",
+   "texto": "Uma tarde, ele levantou da cama, foi andar no terraço… e viu uma mulher se banhando."
+  },
+  {
+   "id": "I1d",
+   "texto": "O homem que derrubou Golias de longe caiu sem sair de casa. Segundo Samuel, onze."
+  },
+  {
+   "id": "I1e",
+   "texto": "A tentação mais perigosa não te pega na rua. Te pega no sofá, de madrugada, com o celular na mão."
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P2",
+   "texto": "Muita gente me pediu, então eu fiz: a Bíblia inteira, de Gênesis a Apocalipse, explicada. Livro por livro."
+  },
+  {
+   "id": "P3",
+   "texto": "Se você quer, comenta: eu quero. Que eu te mando o link."
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta, porque a segunda salvou um escravo."
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: corre.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2b",
+   "texto": "José era escravo na casa de Potifar. E a mulher do patrão insistia com ele todo dia."
+  },
+  {
+   "id": "I2c",
+   "texto": "Um dia ela agarrou a roupa dele. José largou a roupa na mão dela… e fugiu. Gênesis trinta e nove."
+  },
+  {
+   "id": "I2d",
+   "texto": "Paulo escreveu: foge. Não é discute. Não é negocia. Foge."
+  },
+  {
+   "id": "I2e",
+   "texto": "Com a tentação, quem fica pra conversar já perdeu."
+  },
+  {
+   "id": "M1",
+   "texto": "Se você já correu de alguma coisa e venceu, escreve aqui: corri.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: responde com a palavra.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3b",
+   "texto": "Jesus ficou quarenta dias no deserto, com fome. E o diabo propôs: manda essa pedra virar pão."
+  },
+  {
+   "id": "J1",
+   "texto": "Está escrito: nem só de pão viverá o homem, mas de toda palavra que sai da boca de Deus.",
+   "voz": "jesus"
+  },
+  {
+   "id": "I3c",
+   "texto": "Foram três propostas. Jesus não discutiu nenhuma. Respondeu: está escrito."
+  },
+  {
+   "id": "I3d",
+   "texto": "A tentação sempre chega com argumento. Você precisa chegar com a resposta."
+  },
+  {
+   "id": "O1",
+   "texto": "Mas pera. Se até Jesus foi tentado… sentir a tentação já é pecado?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "O2",
+   "texto": "Não. Hebreus quatro, quinze: ele foi tentado em tudo, mas sem pecado. Sentir não é cair."
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A que dá mais vergonha: conta pra alguém.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Tiago escreveu: confessem os pecados uns aos outros e orem uns pelos outros, pra serem curados."
+  },
+  {
+   "id": "I4c",
+   "texto": "Tentação vive de segredo. Quando você conta, ela perde metade da força."
+  },
+  {
+   "id": "I4d",
+   "texto": "Sansão guardou tudo sozinho. Até o dia em que acordou sem força nenhuma."
+  },
+  {
+   "id": "F1",
+   "texto": "Lá no começo da Bíblia, Deus avisou Caim:",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D1",
+   "texto": "O pecado está à porta, querendo te dominar. Mas você deve dominá-lo.",
+   "voz": "deus"
+  },
+  {
+   "id": "F2",
+   "texto": "A tentação não arromba a porta. Ela espera você abrir."
+  },
+  {
+   "id": "F3",
+   "texto": "E se você já abriu… Primeira Coríntios dez, treze: Deus é fiel. Com a tentação, ele sempre abre uma saída."
+  },
+  {
+   "id": "F4",
+   "texto": "Força de vontade acaba. A saída que Deus abre, não."
+  },
+  {
+   "id": "F5",
+   "texto": "Manda esse vídeo pra quem tá lutando sozinho com alguma coisa. Você sabe quem é.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F6",
+   "texto": "Comentou eu quero? Olha o seu direct. E segue o Bíblia Contada."
+  }
+ ]
+}

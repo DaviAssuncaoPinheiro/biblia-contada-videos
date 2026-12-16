@@ -19,3 +19,4 @@ for (const f of frames.split(",").map(Number)) {
     browserExecutable, chromiumOptions, timeoutInMilliseconds: 300000, onBrowserLog });
   console.log("quadro", f, ((Date.now() - t0) / 1000).toFixed(1) + "s");
 }
+fs.rmSync(serveUrl, { recursive: true, force: true });

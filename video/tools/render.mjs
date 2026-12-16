@@ -20,3 +20,4 @@ await renderMedia({
   onProgress: ({ renderedFrames }) => { if (renderedFrames - last >= 25) { last = renderedFrames; console.log(`${out} ${renderedFrames}/${Number(ate) - Number(de) + 1} ${((Date.now() - t0) / 1000).toFixed(0)}s`); } },
 });
 console.log("FIM", out, ((Date.now() - t0) / 1000).toFixed(0) + "s");
+fs.rmSync(serveUrl, { recursive: true, force: true });
