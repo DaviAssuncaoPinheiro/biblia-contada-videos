@@ -12,6 +12,7 @@ import { Fundos15, NOMES15 } from "./episodios/15-deus-guarda-suas-lagrimas/cena
 import { Ep15, QUADROS_EP15 } from "./episodios/15-deus-guarda-suas-lagrimas";
 import { Story1, Story2, Story3, Story4, Story5, quadros as quadrosStory } from "./stories/01-site";
 import { StorySiteUnico, StorySiteUnicoComSom, quadrosStoryUnico } from "./stories/02-site";
+import { StoryEuQuero } from "./stories/03-eu-quero";
 import { Ep1, Capa, CapaVertical, DURACAO_QUADROS, FPS } from "./episodios/01-elias-carmelo";
 import { Ep2, Capa2, DURACAO_QUADROS2 } from "./episodios/02-vulto-da-noite";
 import { Ep3, Capa3, DURACAO_QUADROS3 } from "./episodios/03-davi-golias";
@@ -164,6 +165,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="StorySite4" component={Story4} durationInFrames={quadrosStory("S4")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite5" component={Story5} durationInFrames={quadrosStory("S5")} fps={30} width={1080} height={1920} />
     <Composition id="StorySiteUnico" component={StorySiteUnicoComSom} durationInFrames={quadrosStoryUnico} fps={30} width={1080} height={1920} />
+    <Composition id="StoryEuQuero" component={StoryEuQuero} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySiteUnicoMudo" component={StorySiteUnico} durationInFrames={quadrosStoryUnico} fps={30} width={1080} height={1920} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
