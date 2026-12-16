@@ -1,0 +1,31 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-05",
+ "slug": "curto-05-celular-na-cama",
+ "formato": "vertical 1080x1920, 30 fps, ~75 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Tem um terceiro na cama de vocês",
+ "voz": {"nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "model": "eleven_v4"},
+ "vozes": {"narr": {"nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "tempo": 1.2}},
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {"id": "H1", "texto": "Vocês não dormem mais só os dois. Tem um terceiro na cama. Toda noite."},
+  {"id": "H2", "texto": "Ele é o último que você olha antes de dormir... e o primeiro quando acorda.", "silencio_antes": 0.2},
+  {"id": "H3", "texto": "E a Bíblia fala de um terceiro que tem que estar ali. Não é ele.", "silencio_antes": 0.25},
+  {"id": "B1", "texto": "Jesus disse: os dois se tornarão uma só carne. Dois. Não três.", "silencio_antes": 0.35},
+  {"id": "B2", "texto": "Só que agora ele deita no meio. Um rola um vídeo, o outro rola outro. Cada um no seu brilho.", "silencio_antes": 0.25},
+  {"id": "B3", "texto": "E a cada noite, o espaço entre vocês cresce mais um pouco.", "silencio_antes": 0.2},
+  {"id": "R1", "texto": "O celular não é o pecado. Cantares avisa: são as raposinhas que estragam a vinha. Não é a briga grande. É o pouquinho, toda noite.", "silencio_antes": 0.35},
+  {"id": "Q1", "texto": "Responde aqui embaixo, sem mentir: quem ganha a última olhada do teu dia?", "silencio_antes": 0.3},
+  {"id": "L1", "texto": "Três passos pra tirar ele da cama.", "silencio_antes": 0.35},
+  {"id": "P1", "texto": "Um: faz uma aliança com os olhos, como Jó fez. O celular dorme fora do quarto.", "silencio_antes": 0.25},
+  {"id": "P2", "texto": "Dois: os últimos minutos são de vocês. Se dois dormem juntos, se aquecem. Mas um sozinho, como vai se aquecer?", "silencio_antes": 0.3},
+  {"id": "V1", "texto": "Eu fiz a Bíblia inteira explicada. Comenta: eu quero, que eu te mando.", "silencio_antes": 0.3},
+  {"id": "P3", "texto": "E o três: o terceiro que tem que estar na cama é Deus. Orem juntos antes de apagar a luz.", "silencio_antes": 0.3},
+  {"id": "P3b", "texto": "Porque o cordão de três dobras não se rompe com facilidade.", "silencio_antes": 0.2},
+  {"id": "F1", "texto": "Hoje à noite, deixa o celular na sala. Vira pro lado... e segura a mão.", "silencio_antes": 0.4},
+  {"id": "F2", "texto": "E manda esse vídeo pra quem dorme do teu lado.", "silencio_antes": 0.35}
+ ]
+}
