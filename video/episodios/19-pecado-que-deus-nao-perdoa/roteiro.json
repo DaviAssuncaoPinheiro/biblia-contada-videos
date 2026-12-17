@@ -1,0 +1,136 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 19,
+ "slug": "19-pecado-que-deus-nao-perdoa",
+ "formato": "horizontal 1920x1080, 30 fps, ~90 s",
+ "estilo": "Tinta e Papel v1 (o dos hits: céu claro, ovelha grande de frente)",
+ "titulo": "Tem um pecado que Deus não perdoa",
+ "decupagem": "claude/roteiro-19-pecado-que-deus-nao-perdoa.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.1,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tem um pecado que Deus não perdoa."
+  },
+  {
+   "id": "H2",
+   "texto": "Nem hoje, nem nunca. Tá escrito: Mateus doze, trinta e dois.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "E quase todo mundo pensa: e se eu já cometi?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "H4",
+   "texto": "São três coisas. E a terceira tira esse peso de você.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: Deus perdoa quase tudo. Jesus disse:",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "J1",
+   "texto": "Todo pecado e blasfêmia será perdoado aos homens. Mas a blasfêmia contra o Espírito não será perdoada.",
+   "voz": "jesus",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I1b",
+   "texto": "Pedro negou Jesus: perdoado. Paulo perseguia cristãos: perdoado. Davi, adultério e assassinato: perdoado.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I1c",
+   "texto": "Menos um.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "Eu fiz a Bíblia inteira contada como história, com explicação e quiz.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "P3",
+   "texto": "Comenta EU QUERO, que eu te mando. Agora volta.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: o que é. Jesus tinha acabado de curar um homem cego e mudo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2b",
+   "texto": "O povo ficou espantado. E os fariseus disseram: é pelo poder do Belzebu.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I2c",
+   "texto": "Viram Deus agindo na frente deles e chamaram de obra do diabo. De propósito. Sabendo.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I2d",
+   "texto": "É olhar pra luz e jurar que é trevas, até o coração não sentir mais nada.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: o que não é.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3b",
+   "texto": "Não é um pensamento que escapou. Não é uma palavra na raiva. Não é aquele pecado que você repete e chora.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "I3c",
+   "texto": "Quem comete esse pecado não perde o sono por ele. Os fariseus não perderam.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "F1",
+   "texto": "Se você tem medo de ter cometido, esse medo é a prova: o Espírito Santo ainda fala com você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F2",
+   "texto": "Você não cometeu.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "F4",
+   "texto": "Manda pra quem vive com esse medo calado.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

@@ -1,0 +1,1660 @@
+{
+ "musica": {
+  "global": [
+   "cinematic orchestral film score",
+   "instrumental",
+   "storybook"
+  ],
+  "negativo": [
+   "lyrics",
+   "vocals"
+  ],
+  "secoes": [
+   {
+    "nome": "Gancho: carimbo metralhadora e o pecado que quica",
+    "estilo": [
+     "colagem de 05-o-que-o-diabo-nao-pode"
+    ],
+    "ms": 24000
+   },
+   {
+    "nome": "Galeria dos perdoados: Pedro, Paulo, Davi",
+    "estilo": [
+     "colagem de 04-como-vai-ser-o-ceu"
+    ],
+    "ms": 10100
+   },
+   {
+    "nome": "Menos um",
+    "estilo": [
+     "colagem de 05-o-que-o-diabo-nao-pode"
+    ],
+    "ms": 1200
+   },
+   {
+    "nome": "Pausa: EU QUERO",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 8750
+   },
+   {
+    "nome": "Jesus cura o cego e mudo",
+    "estilo": [
+     "colagem de 13-quando-deus-nao-responde"
+    ],
+    "ms": 7250
+   },
+   {
+    "nome": "Fariseus: Belzebu, luz chamada de trevas",
+    "estilo": [
+     "colagem de 05-o-que-o-diabo-nao-pode"
+    ],
+    "ms": 14900
+   },
+   {
+    "nome": "O que não é: três X",
+    "estilo": [
+     "colagem de 05-o-que-o-diabo-nao-pode"
+    ],
+    "ms": 9400
+   },
+   {
+    "nome": "Fariseu ronca, ovelha acordada",
+    "estilo": [
+     "colagem de 04-como-vai-ser-o-ceu"
+    ],
+    "ms": 4600
+   },
+   {
+    "nome": "O medo é a prova: o Espírito fala",
+    "estilo": [
+     "colagem de 13-quando-deus-nao-responde"
+    ],
+    "ms": 6300
+   },
+   {
+    "nome": "Você não cometeu: NÃO dourado e avião",
+    "estilo": [
+     "colagem de 04-como-vai-ser-o-ceu"
+    ],
+    "ms": 4509
+   }
+  ],
+  "colagem": [
+   {
+    "t": 0,
+    "de": "05-o-que-o-diabo-nao-pode",
+    "ini": 0
+   },
+   {
+    "t": 24.0,
+    "de": "04-como-vai-ser-o-ceu",
+    "ini": 60.5
+   },
+   {
+    "t": 34.1,
+    "de": "05-o-que-o-diabo-nao-pode",
+    "ini": 161.5
+   },
+   {
+    "t": 35.3,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 60.7
+   },
+   {
+    "t": 44.05,
+    "de": "13-quando-deus-nao-responde",
+    "ini": 58.0
+   },
+   {
+    "t": 51.3,
+    "de": "05-o-que-o-diabo-nao-pode",
+    "ini": 161.5
+   },
+   {
+    "t": 66.2,
+    "de": "05-o-que-o-diabo-nao-pode",
+    "ini": 148.0
+   },
+   {
+    "t": 75.6,
+    "de": "04-como-vai-ser-o-ceu",
+    "ini": 173.6
+   },
+   {
+    "t": 80.2,
+    "de": "13-quando-deus-nao-responde",
+    "ini": 126.9
+   },
+   {
+    "t": 86.5,
+    "de": "04-como-vai-ser-o-ceu",
+    "ini": 210.2
+   }
+  ],
+  "xfade": 0.5
+ },
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -19,
+  "musica_silencio_db": -11,
+  "fade_final_s": 1.2,
+  "camas": [
+   {
+    "sfx": "fogueira",
+    "de": 24.74,
+    "ate": 27.5,
+    "pico": -34
+   },
+   {
+    "sfx": "vento_noite",
+    "de": 75.5,
+    "ate": 80.1,
+    "pico": -37
+   },
+   {
+    "sfx": "vento_noite",
+    "de": 89.48,
+    "ate": 91.0,
+    "pico": -36
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "carimbo",
+    "t": 0.02,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 0.22,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 0.32,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "paginas_voando",
+    "t": 0.4,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "carimbo",
+    "t": 0.77,
+    "pico": -23,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 0.9,
+    "pico": -23,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 1.15,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 1.28,
+    "pico": -16,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 1.47,
+    "pico": -16,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 2.53,
+    "pico": -18,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "pop",
+    "t": 2.56,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 3.21,
+    "pico": -16,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "rasgo",
+    "t": 3.23,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 3.24,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "baque",
+    "t": 3.96,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "livro_abre",
+    "t": 4.02,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "caneta",
+    "t": 4.1,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "carimbo",
+    "t": 4.77,
+    "pico": -23,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "risco",
+    "t": 5.73,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "risco",
+    "t": 6.12,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "gole",
+    "t": 6.4,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pop",
+    "t": 7.16,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 7.42,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 7.68,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 8.0,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coracao1",
+    "t": 8.0,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 8.4,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 8.8,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 9.2,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pano",
+    "t": 9.39,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coracao1",
+    "t": 9.6,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "papel_arranca",
+    "t": 9.69,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "tilintar",
+    "t": 9.95,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coracao1",
+    "t": 10.0,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 10.35,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 10.67,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 10.99,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "cadeado",
+    "t": 12.25,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "esticar",
+    "t": 12.5,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pedra",
+    "t": 13.03,
+    "pico": -18,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "poeira",
+    "t": 13.06,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 13.8,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pagina",
+    "t": 14.45,
+    "pico": -23,
+    "alinha": true
+   },
+   {
+    "sfx": "luz",
+    "t": 15.32,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 15.58,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 15.77,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 15.94,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 16.09,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 16.2,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 16.31,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 16.39,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 16.49,
+    "pico": -17,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 16.52,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.3,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.4,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.5,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.6,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.7,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.8,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 18.9,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 19.0,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 19.07,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 20.02,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "paginas_voando",
+    "t": 20.4,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "tape_stop",
+    "t": 21.52,
+    "pico": -22,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "tum",
+    "t": 21.88,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 22.38,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 22.81,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tum",
+    "t": 23.09,
+    "pico": -27,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 23.52,
+    "pico": -19,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 24.02,
+    "pico": -17,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "rasgo",
+    "t": 24.05,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pagina",
+    "t": 24.74,
+    "pico": -24,
+    "alinha": true
+   },
+   {
+    "sfx": "pop",
+    "t": 25.26,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 25.56,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 25.86,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "galinha",
+    "t": 25.96,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 26.54,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 27.56,
+    "pico": -27,
+    "alinha": true
+   },
+   {
+    "sfx": "slam",
+    "t": 27.91,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "corrente",
+    "t": 28.36,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "clarao",
+    "t": 28.94,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 29.42,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 30.37,
+    "pico": -27,
+    "alinha": true
+   },
+   {
+    "sfx": "tilintar",
+    "t": 30.52,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "slam",
+    "t": 31.24,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "slam",
+    "t": 31.82,
+    "pico": -23,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 32.84,
+    "pico": -16,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "tilintar",
+    "t": 32.88,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 33.34,
+    "pico": -27,
+    "alinha": true
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 34.06,
+    "pico": -22,
+    "alinha": true
+   },
+   {
+    "sfx": "coracao1",
+    "t": 34.1,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "baque",
+    "t": 34.54,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coracao1",
+    "t": 34.933,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "tape_stop",
+    "t": 35.37,
+    "pico": -21,
+    "alinha": true
+   },
+   {
+    "sfx": "baque",
+    "t": 35.57,
+    "pico": -21,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 35.69,
+    "pico": -21,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pagina",
+    "t": 36.2,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 36.46,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 36.68,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "whoosh",
+    "t": 37.67,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "whoosh",
+    "t": 38.19,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "whoosh",
+    "t": 38.86,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "risco",
+    "t": 39.02,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 39.96,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "risco",
+    "t": 40.1,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "risco",
+    "t": 40.34,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 40.44,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "baque",
+    "t": 40.84,
+    "pico": -23,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 41.14,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 41.2,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 42.11,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 42.16,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "tape_play",
+    "t": 43.22,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 43.24,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 43.47,
+    "pico": -26,
+    "alinha": true
+   },
+   {
+    "sfx": "pagina",
+    "t": 44.05,
+    "pico": -23,
+    "alinha": true
+   },
+   {
+    "sfx": "passos_leves",
+    "t": 44.3,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 45.54,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "riser",
+    "t": 46.8,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "clarao",
+    "t": 47.45,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 47.47,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "olhos_abrem",
+    "t": 48.12,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo",
+    "t": 48.14,
+    "pico": -24,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "rasgo",
+    "t": 48.68,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 48.72,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "baque",
+    "t": 49.17,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "multidao",
+    "t": 49.6,
+    "pico": -30,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.27,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.32,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.37,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.42,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.46,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "pop",
+    "t": 50.5,
+    "pico": -28,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "chicote",
+    "t": 51.23,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "vapor",
+    "t": 51.6,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 52.82,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pop",
+    "t": 53.07,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "sombra_sting",
+    "t": 53.66,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 53.68,
+    "pico": -24,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "luz",
+    "t": 54.98,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "boing",
+    "t": 55.3,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 57.37,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 57.86,
+    "pico": -17,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo",
+    "t": 57.9,
+    "pico": -24,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 58.97,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 59.27,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "zoom",
+    "t": 60.38,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "ding",
+    "t": 60.48,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 61.8,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 62.28,
+    "pico": -22,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 62.93,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coracao1",
+    "t": 63.4,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 63.95,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 64.53,
+    "pico": -25,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 65.0,
+    "pico": -29,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pedra",
+    "t": 65.13,
+    "pico": -19,
+    "alinha": true,
+    "duck": -6
+   },
+   {
+    "sfx": "baque",
+    "t": 65.38,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 66.19,
+    "pico": -23,
+    "alinha": true
+   },
+   {
+    "sfx": "pop",
+    "t": 67.1,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pop",
+    "t": 67.23,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pop",
+    "t": 67.42,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo",
+    "t": 67.69,
+    "pico": -25,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "blop",
+    "t": 69.06,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 69.66,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 70.1,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pisada",
+    "t": 71.25,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "vapor_raiva",
+    "t": 71.76,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 72.1,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 72.92,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 73.17,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 73.39,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 73.69,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 74.02,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 74.28,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 74.48,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "caneta",
+    "t": 74.69,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 75.07,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ronco",
+    "t": 75.6,
+    "pico": -27,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 76.85,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coracao1",
+    "t": 76.9,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 77.341,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "ding",
+    "t": 77.56,
+    "pico": -29,
+    "alinha": true,
+    "duck": -14
+   },
+   {
+    "sfx": "ronco",
+    "t": 77.6,
+    "pico": -27,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "coracao1",
+    "t": 77.782,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 78.224,
+    "pico": -28,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "respiracao",
+    "t": 78.65,
+    "pico": -28,
+    "alinha": false,
+    "duck": -12
+   },
+   {
+    "sfx": "ronco",
+    "t": 79.5,
+    "pico": -20,
+    "alinha": false
+   },
+   {
+    "sfx": "coracao1",
+    "t": 80.25,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 80.75,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 81.22,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 81.665,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 82.088,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 82.45,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "pedra",
+    "t": 82.83,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "coracao1",
+    "t": 82.919,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "tum",
+    "t": 83.17,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coracao1",
+    "t": 83.388,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 83.856,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "asas",
+    "t": 83.93,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 85.3,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "coracao1",
+    "t": 85.44,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "coracao1",
+    "t": 85.869,
+    "pico": -27,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "riser",
+    "t": 86.04,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 86.44,
+    "pico": -26,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 87.01,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "sino",
+    "t": 87.03,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 87.14,
+    "pico": -25,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "escorrega",
+    "t": 87.32,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pedra",
+    "t": 87.66,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "poeira",
+    "t": 87.7,
+    "pico": -27,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pano",
+    "t": 88.4,
+    "pico": -28,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "pop",
+    "t": 88.62,
+    "pico": -26,
+    "alinha": true,
+    "duck": -12
+   },
+   {
+    "sfx": "whoosh",
+    "t": 89.02,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 90.32,
+    "pico": -24,
+    "alinha": true,
+    "duck": -10
+   }
+  ]
+ }
+}
