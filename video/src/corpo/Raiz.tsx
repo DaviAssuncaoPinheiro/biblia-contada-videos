@@ -5,6 +5,7 @@ import { FolhaGlobi1, FolhaGlobi2, MovGlobi } from "./folhas/globi";
 import { PerfilGlobi } from "./folhas/perfil";
 import { CapaAcido, CapaAcidoV } from "./ep01/capa";
 import { CapaMetab, CapaMetabV } from "./ep02/capa";
+import { CapaAntib, CapaAntibV } from "./ep03/capa";
 import { Episodio01, QUADROS_EP01 } from "./ep01";
 import { REG_ELENCO } from "./folhas/registroElenco";
 import { Episodio02, QUADROS_EP02 } from "./ep02";
@@ -31,6 +32,8 @@ export const RaizCorpo: React.FC = () => (
     <Composition id="CapaAcidoV" component={CapaAcidoV} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="CapaMetab" component={CapaMetab} durationInFrames={1} {...W} />
     <Composition id="CapaMetabV" component={CapaMetabV} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="CapaAntib" component={CapaAntib} durationInFrames={1} {...W} />
+    <Composition id="CapaAntibV" component={CapaAntibV} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="AcidoMudo" component={Episodio01} durationInFrames={QUADROS_EP01} {...W} />
     <Composition id="MetabolismoMudo" component={Episodio02} durationInFrames={QUADROS_EP02} {...W} />
     <Composition id="AntibioticoMudo" component={Episodio03} durationInFrames={QUADROS_EP03} {...W} />
