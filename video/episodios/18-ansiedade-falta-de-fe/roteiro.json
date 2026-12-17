@@ -1,0 +1,157 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 18,
+ "slug": "18-ansiedade-falta-de-fe",
+ "formato": "horizontal 1920x1080, 30 fps, ~2:00",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Ansiedade é falta de fé? Não.",
+ "decupagem": "claude/roteiro-18-ansiedade-falta-de-fe.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.21
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.05
+  }
+ },
+ "silencio_padrao": 0.1,
+ "silencio_inicial": 0,
+ "silencio_final": 0.8,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Ansiedade é falta de fé? Não."
+  },
+  {
+   "id": "H2",
+   "texto": "Davi escreveu que o coração dele disparava. E Jesus suou como gotas de sangue.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "H3",
+   "texto": "Se ansiedade fosse falta de fé, os dois seriam os mais fracos da Bíblia.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "H4",
+   "texto": "Três coisas que Deus faz com o ansioso. A terceira quase ninguém conta.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: não finge que tá tudo bem.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1b",
+   "texto": "Davi escreveu: meu coração dispara no peito. Quem me dera asas de pomba, pra voar e descansar. Salmo cinquenta e cinco."
+  },
+  {
+   "id": "I1c",
+   "texto": "Ele não escondeu. E no mesmo salmo: entrega tuas preocupações ao Senhor, que ele te sustenta."
+  },
+  {
+   "id": "I1d",
+   "texto": "Tem mãe que chora no banheiro com a torneira aberta pra ninguém ouvir. Isso não é falta de fé. É ali que Deus te encontra."
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "Eu fiz a Bíblia inteira explicada."
+  },
+  {
+   "id": "P3",
+   "texto": "Comenta: eu quero, que eu te mando."
+  },
+  {
+   "id": "P4",
+   "texto": "Agora volta."
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: vem cansado mesmo. Jesus disse:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J1",
+   "texto": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei descanso.",
+   "voz": "jesus"
+  },
+  {
+   "id": "I2b",
+   "texto": "Não é: se resolve e depois vem. E ele sabe como é. No Getsêmani:"
+  },
+  {
+   "id": "J2",
+   "texto": "A minha alma está profundamente triste, até a morte.",
+   "voz": "jesus"
+  },
+  {
+   "id": "M1",
+   "texto": "Comenta: tua ansiedade aperta mais de dia ou de madrugada?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: entrega.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Paulo escreveu: não andem ansiosos por nada. Apresentem tudo a Deus em oração, e a paz de Deus guardará a mente de vocês."
+  },
+  {
+   "id": "I3c",
+   "texto": "E ele escreveu isso preso, vigiado por um soldado."
+  },
+  {
+   "id": "I3d",
+   "texto": "Guardar, ali, é palavra de soldado. Fora, um soldado guardava Paulo. Dentro, a paz de Deus guardava a mente dele."
+  },
+  {
+   "id": "I3e",
+   "texto": "Não é paz porque o problema sumiu. É paz com o problema ainda na mesa."
+  },
+  {
+   "id": "O1",
+   "texto": "Mas e se eu oro e não passa?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O2",
+   "texto": "Paulo pediu três vezes pra Deus tirar um espinho. E ouviu:"
+  },
+  {
+   "id": "J3",
+   "texto": "A minha graça te basta.",
+   "voz": "jesus"
+  },
+  {
+   "id": "O3",
+   "texto": "Às vezes Deus não tira o peso. Ele te segura debaixo dele."
+  },
+  {
+   "id": "F1",
+   "texto": "Cabeça que não desliga não prova que Deus te largou. Lança sobre ele toda a tua ansiedade, porque ele cuida de você.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Manda esse vídeo pra quem acorda ansioso e finge que tá tudo bem.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

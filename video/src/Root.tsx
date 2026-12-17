@@ -38,6 +38,10 @@ import { Ep16, QUADROS_EP16 } from "./episodios/16-frases-que-nao-estao-na-bibli
 import { Ep17, QUADROS_EP17 } from "./episodios/17-como-vencer-a-tentacao";
 import { FOLHAS17 } from "./episodios/17-como-vencer-a-tentacao/folhas";
 import { Capa17 } from "./episodios/17-como-vencer-a-tentacao/capa";
+import { Capa18 } from "./episodios/18-ansiedade-falta-de-fe/capa";
+import { Ep18, PARTES18, QUADROS_EP18 } from "./episodios/18-ansiedade-falta-de-fe";
+import { FOLHAS18 } from "./episodios/18-ansiedade-falta-de-fe/folhas";
+import { Fundos18, NOMES18 } from "./episodios/18-ansiedade-falta-de-fe/cenarios";
 import { Capa16 } from "./episodios/16-frases-que-nao-estao-na-biblia/capa";
 import { Ep10En, QUADROS_EP10EN } from "./episodios/10en-4-prayers-god-doesnt-hear";
 import { Capa10En } from "./episodios/10en-4-prayers-god-doesnt-hear/capa";
@@ -111,10 +115,17 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Frases16" component={Ep16} durationInFrames={QUADROS_EP16} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="Tentacao17" component={Ep17} durationInFrames={QUADROS_EP17} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="Tentacao17Mudo" component={Ep17} durationInFrames={QUADROS_EP17} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Ansiedade18" component={Ep18} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Ansiedade18Mudo" component={Ep18} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    {PARTES18.map((C, i) => <Composition key={i} id={`Ansiedade18Parte${i + 1}`} component={C} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} />)}
+    <Composition id="Fundos18" component={Fundos18} durationInFrames={Math.max(1, NOMES18.length)} fps={30} width={1920} height={1080} defaultProps={{ nomes: NOMES18 }} />
+    {FOLHAS18.map((f) => <Composition key={f.id} id={f.id} component={f.C} durationInFrames={f.quadros ?? 1} fps={30} width={1920} height={1080} />)}
     {FOLHAS17.map((f) => <Composition key={f.id} id={f.id} component={f.C} durationInFrames={f.quadros ?? 1} fps={30} width={1920} height={1080} />)}
     <Composition id="Frases16Mudo" component={Ep16} durationInFrames={QUADROS_EP16} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaFrases16" component={Capa16} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaFrases16Vertical" component={Capa16} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="CapaAnsiedade18" component={Capa18} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaAnsiedade18Vertical" component={Capa18} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="CapaTentacao17" component={Capa17} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaTentacao17Vertical" component={Capa17} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="PrayersEn" component={Ep10En} durationInFrames={QUADROS_EP10EN} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
