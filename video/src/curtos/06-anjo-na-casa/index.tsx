@@ -20,7 +20,7 @@ export const Curto6: React.FC<{ semAudio?: boolean }> = ({ semAudio }) => <Monta
 export const INICIOS_CURTO6 = PLANOS.map((p) => p.de);
 
 /** capa vertical: a casinha à noite com o anjo acampado no quintal + título centralizado e contido */
-const A_CAPA = 16.4;
+const A_CAPA = 24.2;
 export const CapaCurto6: React.FC = () => {
   const p = PLANOS.filter((q) => q.de <= A_CAPA).pop();
   return (
