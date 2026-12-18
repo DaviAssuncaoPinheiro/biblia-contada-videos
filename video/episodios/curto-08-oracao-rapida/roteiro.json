@@ -1,0 +1,90 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-08",
+ "slug": "curto-08-oracao-rapida",
+ "formato": "vertical 1080x1920, 30 fps, ~68 s (teto 70 s)",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "A oração mais rápida da Bíblia tem três palavras",
+ "modelagem": "gancho novo contra taxa de pulo: voz e ação no quadro 0 (sem silêncio inicial), quadro 0 = Pedro afundando em close + placa com 3 caixinhas vazias (laço aberto que só fecha no item 1), fato surpreendente em vez de pergunta com resposta óbvia, capa = quadro 0 = 1ª fala · Mt 14:30-31 · Lc 18:13-14 · Lc 23:42-43 · Lc 6:12 · CTA igual ao curto 06 · fim 'Deus, me ajuda' (três palavras de novo) emendando no quadro 0",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.34
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "A oração mais rápida da Bíblia tem três palavras. E Jesus respondeu antes dele afundar."
+  },
+  {
+   "id": "H2",
+   "texto": "Se você acha que Deus só ouve oração comprida e bonita, esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia tem três orações de uma frase. E a terceira foi feita por um homem pregado numa cruz.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "A1",
+   "texto": "Um: Senhor, salva-me. Pedro tava afundando. Não dava tempo de frase bonita.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "A2",
+   "texto": "E logo Jesus estendeu a mão. Logo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C1",
+   "texto": "Antes do dois: a Bíblia inteira explicada tá no meu site. Comenta eu quero, que eu te mando.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D1",
+   "texto": "Dois: Ó Deus, tem misericórdia de mim, pecador. O cobrador de impostos nem levantou os olhos.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D2",
+   "texto": "O fariseu orou bonito e comprido. Quem voltou justificado foi o da frase curta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "E1",
+   "texto": "Três: Jesus, lembra-te de mim. Um ladrão, na cruz, nos últimos minutos de vida.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "E2",
+   "texto": "E Jesus respondeu: hoje mesmo você vai estar comigo no paraíso.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O1",
+   "texto": "Oração longa é errada? Não. Jesus passou noites orando. Mas tamanho nunca foi a senha.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F1",
+   "texto": "Às vezes a oração mais forte que você vai fazer cabe numa frase: Deus, me ajuda.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Se alguém perto de você diz que não sabe orar, mostra isso. Três palavras bastam.",
+   "silencio_antes": 0.25
+  }
+ ]
+}
