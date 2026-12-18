@@ -1,0 +1,90 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-07",
+ "slug": "curto-07-castigo",
+ "formato": "vertical 1080x1920, 30 fps, ~68 s (teto 70 s)",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Tua dor é castigo de Deus? Não.",
+ "modelagem": "fórmula 'Deus ouve toda oração? Não.': pergunta + Não + Esquece + 3 itens numerados + segredo no 3º (a resposta saiu da boca de Jesus) · item 1 doméstico: a pessoa sozinha de madrugada se culpando · Jó 1:8/42:7 · João 9:2-3,6 · Sl 103:10 · Is 53:5 · metáfora que costura: a CONTA/cobrança (Deus não tá te cobrando → recibo de pecado → a conta paga na cruz) · CTA igual ao curto 06, depois do item 1 · envio no fim sem forçar",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.28
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tua dor é castigo de Deus? Não. Tá escrito na Bíblia."
+  },
+  {
+   "id": "H2",
+   "texto": "Se você pensou: eu devo ter feito alguma coisa pra merecer isso. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia mostra isso três vezes. E a terceira saiu da boca de Jesus.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "A1",
+   "texto": "Um: Deus não tá te cobrando. Três da manhã, a conta na mesa, e você fazendo a lista do que errou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "A2",
+   "texto": "A Bíblia diz: ele não nos trata segundo os nossos pecados.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C1",
+   "texto": "Antes do dois: a Bíblia inteira explicada tá no meu site. Comenta eu quero, que eu te mando.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D1",
+   "texto": "Dois: Jó perdeu tudo num dia. E os amigos disseram: alguma coisa você fez.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D2",
+   "texto": "No fim, Deus ficou bravo foi com os amigos.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "E1",
+   "texto": "Três: um cego de nascença. Os discípulos perguntaram: quem pecou, ele ou os pais?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "E2",
+   "texto": "Jesus respondeu: nenhum dos dois. Fez lama, passou nos olhos, e ele enxergou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O1",
+   "texto": "Então pecado não tem consequência? Tem. Mas nem toda dor é recibo de pecado.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "O castigo que traz a paz caiu sobre Jesus. Deus não cobra duas vezes a mesma conta.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Se alguém perto de você tá carregando essa culpa calado, deixa esse vídeo chegar nele.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
