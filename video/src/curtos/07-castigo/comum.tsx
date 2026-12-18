@@ -49,3 +49,8 @@ export type Cam = [number, number, number];
 /** de = início (s, absoluto). flash=false tira o clarão branco de troca de plano. cena = SVG 1080x1920 debaixo da câmera. html = divs por cima. hud = SVG por cima de tudo (fora da câmera). */
 export type Plano = { de: number; flash?: boolean; html?: (a: number) => React.ReactNode; fundo?: string; cx?: number; escuro?: (a: number) => number; cam?: (a: number, de: number, ate: number) => Cam; cena: (a: number) => React.ReactNode; hud?: (a: number) => React.ReactNode };
 export const leve = (z0 = 1, z1 = 1.06, x = 540, y = 1100): Plano["cam"] => (a, de, ate) => [ir(a, de, ate, z0, z1), x, y];
+
+/** QUADRO 0 / LOOP: a cozinha do gancho (quadro 0) e o último plano do final usam o MESMO enquadramento:
+ *  CozinhaMadrugada dentro de translate(0, DY_COZ) com a faixa de cima (0..DY_COZ) preenchida com a parede da cozinha,
+ *  câmera [1.0, 540, 960], letreiro centrado em y ≈ 360 (cartão entre y 270 e 450). */
+export const DY_COZ = 140;
