@@ -21,7 +21,7 @@ export const Curto7: React.FC<{ semAudio?: boolean }> = ({ semAudio }) => <Monta
 export const INICIOS_CURTO7 = PLANOS.map((p) => p.de);
 
 /** capa vertical: o Carneiro na cozinha de madrugada + título centralizado e contido (A_CAPA ajustar depois das cenas) */
-const A_CAPA = 24.2;
+const A_CAPA = 3.2;
 export const CapaCurto7: React.FC = () => {
   const p = PLANOS.filter((q) => q.de <= A_CAPA).pop();
   return (
