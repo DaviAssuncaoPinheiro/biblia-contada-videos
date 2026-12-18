@@ -59,6 +59,7 @@ import { Curto2, CapaCurto2, QUADROS_CURTO2 } from "./curtos/02-tres-frases";
 import { Curto3, CapaCurto3, QUADROS_CURTO3 } from "./curtos/03-tres-oracoes";
 import { Curto4, CapaCurto4, QUADROS_CURTO4 } from "./curtos/04-salmo-91";
 import { Curto5, CapaCurto5, QUADROS_CURTO5 } from "./curtos/05-celular-na-cama";
+import { Curto6, CapaCurto6, QUADROS_CURTO6 } from "./curtos/06-anjo-na-casa";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -163,6 +164,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TerceiroNaCama" component={Curto5} durationInFrames={QUADROS_CURTO5} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
     <Composition id="TerceiroNaCamaMudo" component={Curto5} durationInFrames={QUADROS_CURTO5} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
     <Composition id="CapaTerceiroNaCama" component={CapaCurto5} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AnjoNaCasa" component={Curto6} durationInFrames={QUADROS_CURTO6} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="AnjoNaCasaMudo" component={Curto6} durationInFrames={QUADROS_CURTO6} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaAnjoNaCasa" component={CapaCurto6} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySite1" component={Story1} durationInFrames={quadrosStory("S1")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite2" component={Story2} durationInFrames={quadrosStory("S2")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite3" component={Story3} durationInFrames={quadrosStory("S3")} fps={30} width={1080} height={1920} />

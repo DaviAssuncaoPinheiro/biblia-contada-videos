@@ -1,0 +1,90 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-06",
+ "slug": "curto-06-anjo-na-casa",
+ "formato": "vertical 1080x1920, 30 fps, ~68 s (teto 70 s)",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "Deus não deixa tua casa sozinha à noite",
+ "modelagem": "tema provado 'anjo protegendo a casa' (Sl 34:7); hook com Deus como sujeito; mãe com a mão na testa do filho; CTA só no fim, com o site por dentro, sem preço · roteiro v2 na fórmula do 'Deus ouve toda oração? Não.': pergunta + Não + Esquece + 3 itens numerados + segredo no 3º · CTA movido para depois do item 1 (~1/3 do vídeo), a pedido do dono",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.28
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tua casa fica sozinha quando todo mundo dorme? Não. Tá escrito na Bíblia."
+  },
+  {
+   "id": "H2",
+   "texto": "Você acha que quem guarda tua casa à noite é a fechadura. Esquece.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "H3",
+   "texto": "Deus faz três coisas pela tua casa enquanto você dorme. E a terceira quase ninguém percebe.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "A1",
+   "texto": "Um: ele manda acampar. O anjo do Senhor acampa ao redor dos que o temem.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "A2",
+   "texto": "Não é visita. É barraca armada no teu quintal, a noite inteira.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C1",
+   "texto": "Antes do dois: a Bíblia inteira explicada tá no meu site. Comenta eu quero, que eu te mando.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D1",
+   "texto": "Dois: ele não cochila. Você põe a mão na testa do teu filho de madrugada, fica um minuto, e o sono vence.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "D2",
+   "texto": "Deus não. Aquele que te guarda não cochila.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "E1",
+   "texto": "Três: ele abre teus olhos. Eliseu acordou cercado, e o servo gelou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "E2",
+   "texto": "Eliseu orou: Senhor, abre os olhos dele. E o monte estava cheio de cavalos e carros de fogo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O1",
+   "texto": "Nada de ruim acontece? Não é isso. Você só nunca passa a noite sozinho.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "Hoje, antes de apagar a luz, ora pela tua casa, nome por nome.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "E manda esse vídeo pra tua família orar junto.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

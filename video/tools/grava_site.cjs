@@ -11,6 +11,21 @@ const BASE = process.env.BASE || "http://localhost:3111"; // BASE=https://biblia
   if (!process.env.BASE) await ctx.addCookies([{ name: "bc_comprou", value: "1", url: BASE }]);
   // a sincronização de progresso fica pendurada no site local (sem banco) e impede o "networkidle"
   await ctx.route("**/api/progresso", (r) => r.abort());
+  // ESCONDE_PRECO=1: some com tudo que mostra preço (botão "66 livros · R$ 27", cartão de compra) antes de cada foto
+  if (process.env.ESCONDE_PRECO) await ctx.addInitScript(() => {
+    const esconde = () => {
+      document.querySelectorAll('a[href="/comprar"]').forEach((a) => { a.style.visibility = "hidden"; });
+      const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+        if (!/R\$/.test(n.nodeValue)) continue;
+        if (n.parentElement.closest('a[href="/comprar"]')) continue;
+        let e = n.parentElement;
+        while (e.parentElement && e.parentElement !== document.body && e.parentElement.getBoundingClientRect().height < 460) e = e.parentElement;
+        e.style.display = "none";
+      }
+    };
+    document.addEventListener("DOMContentLoaded", () => { esconde(); new MutationObserver(esconde).observe(document.body, { childList: true, subtree: true, characterData: true }); });
+  });
   const p = await ctx.newPage();
   fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
   let n = 0, tap = null, ultimo = null;
