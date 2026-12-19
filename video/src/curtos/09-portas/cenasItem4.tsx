@@ -63,7 +63,8 @@ const FIM = T.F1 - 0.15;
 
 // ================================================================== v1 — "Quatro: a mais perigosa," (a porta 4)
 const BATE4 = M.quatro - 0.02, VOA4 = M.quatro + 0.42, CHEGA4 = M.quatro + 0.72;
-const L1 = M.perigosa - 0.05; // letreiro + HIT
+const L1 = M.quatro - 0.02; // letreiro entra no 1º quadro do trecho (o HIT é em "perigosa")
+const LX = 400, LY = 520; // letreiro descido (y ≥ 470) pra conviver com o rastreador; carimbo "4" à direita dele
 const abre1 = (a: number) => {
   // range devagar: um tranco em "Quatro" e depois vai abrindo devagarinho até "casa"
   const k = 0.07 * ir(a, M.quatro + 0.12, M.quatro + 0.5, 0, 1, sai) + 0.2 * ir(a, M.mais, M.casa, 0, 1, io);
@@ -71,7 +72,7 @@ const abre1 = (a: number) => {
 };
 const cenaPorta = (a: number) => {
   const ab = abre1(a);
-  const ld = 1 - 0.55 * ir(a, M.quatro, L1, 0, 1);
+  const ld = 1 - 0.55 * ir(a, M.quatro, M.perigosa, 0, 1);
   const fresta = PORTA.x1 - 4 - (PORTA.x1 - PORTA.x0) * 0.06 * c01(ab / 0.3);
   return (
     <g>
@@ -96,11 +97,11 @@ const hudPorta = (a: number) => {
   const [dx, dy] = tremor(a, [M.perigosa], 14, 0.4);
   return (
     <g>
-      <Rastreador9 a={a} visivel={1 - ir(a, L1 - 0.1, L1, 0, 1, lin)} />
-      <CarimboNumero a={a} n="4" x={540} y={760} r={150} bate={BATE4} voa={VOA4} chega={CHEGA4} alvo={RASTREADOR.slots[3] as [number, number]} />
-      <g transform={`translate(${f1(dx)} ${f1(dy)})`}>
-        <Letreiro9 a={a} de={L1} linhas={["A MAIS", "PERIGOSA"]} destaque="PERIGOSA" y={430} tam={112} id="v9L1" />
+      <Rastreador9 a={a} />
+      <g transform={`translate(${f1(dx + LX)} ${f1(dy + LY)}) scale(${f1(1 + 0.16 * bump(a, M.perigosa, 0.05, 0.35))}) translate(${-LX} ${-LY})`}>
+        <Letreiro9 a={a} de={L1} linhas={["A MAIS", "PERIGOSA"]} destaque="PERIGOSA" x={LX} y={LY} tam={98} id="v9L1" />
       </g>
+      <CarimboNumero a={a} n="4" x={748} y={500} r={92} rot={12} bate={BATE4} voa={VOA4} chega={CHEGA4} alvo={RASTREADOR.slots[3] as [number, number]} />
       <Clarao a={a} t={M.perigosa} op={0.45} />
     </g>
   );
@@ -129,19 +130,27 @@ const hudSala2 = (a: number) => (
 const HS = M.espera; // hit-stop: 6 quadros parados
 const ZOOM3 = M.limpa2 - 0.04;
 const cenaSala3 = (a: number) => (
-  <SalaLimpa a={a} aBrilho={congela(a, [HS], 6)} olhosReflexo={ir(a, ZOOM3 + 0.3, ZOOM3 + 0.55, 0, 1) * (1 - 0.85 * bump(a, M.limpa2 + 0.62, 0.03, 0.12))} id="v9s3" />
+  <SalaLimpa a={a} aBrilho={congela(a, [HS], 6)} olhosReflexo={ir(a, ZOOM3 + 0.08, ZOOM3 + 0.4, 0, 1) * (1 - 0.6 * bump(a, M.limpa2 + 0.62, 0.03, 0.12))} id="v9s3" />
 );
+/** metade do zoom: o sofá continua no quadro (em cima) e o reflexo da Sombra ocupa o meio */
+const Z3 = 1.55, CX3 = 470, CY3 = SALA4.chao + 468 * SALA4.sombraReflexo - 130;
 const camSala3: Plano["cam"] = (a) => {
   const k = ir(a, ZOOM3, ZOOM3 + 0.3, 0, 1, sai);
-  const z = mix(Z2, 2.35, k) + 0.08 * ir(a, ZOOM3 + 0.3, S4, 0, 1, lin);
-  const [bx, by] = SALA4.brilho;
-  return camT(z, mix(CX2, bx + 10, k), mix(CY2, by + 10, k), a, [HS], 10);
+  const z = mix(Z2, Z3, k) + 0.05 * ir(a, ZOOM3 + 0.3, S4, 0, 1, lin);
+  return camT(z, mix(CX2, CX3, k), mix(CY2, CY3, k), a, [HS], 10);
 };
-const hudSala3 = (a: number) => (
-  <g>
-    <LetreiroPergunta a={a} de={S3} pula={M.limpa2} txt="LIMPA" y={430} />
-  </g>
-);
+const hudSala3 = (a: number) => {
+  const v = ir(a, ZOOM3, ZOOM3 + 0.35, 0, 1, sai);
+  return (
+    <g>
+      <defs>
+        <radialGradient id="v9vg3" cx={0.5} cy={0.55} r={0.72}><stop offset={0.5} stopColor="#120c1e" stopOpacity={0} /><stop offset={1} stopColor="#120c1e" stopOpacity={0.9} /></radialGradient>
+      </defs>
+      <rect x={-50} y={-50} width={1180} height={2020} fill="url(#v9vg3)" opacity={0.35 + 0.55 * v} />
+      <LetreiroPergunta a={a} de={S3} pula={M.limpa2} txt="LIMPA" y={360} />
+    </g>
+  );
+};
 
 // ================================================================== v4 — "O espírito volta e encontra a casa" (exterior sem cúpula)
 const JAN = CASA9.janelas[0]; // [548, 1070]

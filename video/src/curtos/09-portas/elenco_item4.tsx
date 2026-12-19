@@ -7,7 +7,7 @@ import React from "react";
 import { COR, FONTE } from "../../estilo/tintaPapel";
 import { Glow } from "../06-anjo-na-casa/elenco_casa_anjo";
 import { Cintila } from "../05-celular-na-cama/elenco_terceiro";
-import { OlhosNoEscuro } from "./elenco_portas";
+import { OlhosNoEscuro, Sombra } from "./elenco_portas";
 import type { Pt } from "./comum";
 
 // ------------------------------------------------------------------ utilidades
@@ -16,6 +16,7 @@ const f1 = (n: number) => n.toFixed(1);
 const c01 = (v: number) => Math.min(1, Math.max(0, v));
 const mix = (x: number, y: number, t: number) => x + (y - x) * t;
 const eo = (t: number) => 1 - Math.pow(1 - c01(t), 3);
+const est4 = (R: number) => `M0 ${f1(-R)} Q${f1(R * 0.16)} ${f1(-R * 0.16)} ${f1(R)} 0 Q${f1(R * 0.16)} ${f1(R * 0.16)} 0 ${f1(R)} Q${f1(-R * 0.16)} ${f1(R * 0.16)} ${f1(-R)} 0 Q${f1(-R * 0.16)} ${f1(-R * 0.16)} 0 ${f1(-R)} Z`;
 const hs = (i: number, k = 0) => { const v = Math.sin(i * 127.1 + k * 311.7 + 0.5) * 43758.5453; return v - Math.floor(v); };
 const st = (sw = 4, ln: string = L) => ({ stroke: ln, strokeWidth: sw, strokeLinejoin: "round" as const, strokeLinecap: "round" as const });
 const cor = (c1: string, c2: string, t: number) => {
@@ -26,9 +27,9 @@ const cor = (c1: string, c2: string, t: number) => {
 const back = (t: number) => { const k = 2.2, u = c01(t) - 1; return 1 + (k + 1) * u * u * u + k * u * u; };
 
 // paleta da sala (neutra-fria)
-const PAREDE = "#e8e6dd", PAREDE2 = "#dedcd2", LAMBRI = "#d3d8d3", LAMBRI2 = "#c4cac5", RODA = "#f5f4ee";
+const PAREDE = "#d3d8dc", PAREDE2 = "#c7cdd3", LAMBRI = "#b7c2c6", LAMBRI2 = "#a3afb4", RODA = "#f5f4ee";
 const SOFA = "#a5bcbd", SOFA2 = "#8ea7a9", SOFA3 = "#b9cdcc", ALMO = "#f3efe4", ALMO2 = "#d9d2c0";
-const PISO = "#dccbad", PISO2 = "#cdb995", LENCOL = "#efeee9", LENCOL2 = "#d9d9d6";
+const PISO = "#d8c29c", PISO2 = "#bfa67d", LENCOL = "#efeee9", LENCOL2 = "#d9d9d6";
 
 // ------------------------------------------------------------------ geometria (coords de TELA, 1080×1920 com sangria)
 export const SALA4 = {
@@ -46,6 +47,8 @@ export const SALA4 = {
   /** o brilho do chão onde a câmera dá zoom em "Limpa?" (e onde aparecem os olhos no reflexo) */
   brilho: [430, 1500] as Pt,
   luminaria: [560, 300] as Pt,
+  /** escala da Sombra refletida no piso ("Limpa?") */
+  sombraReflexo: 0.62,
 } as const;
 
 // ================================================================== VASSOURA
@@ -154,7 +157,8 @@ export const SalaLimpa: React.FC<SalaLimpaProps> = ({
     const S = SALA4.sofa;
     return (
       <g>
-        <ellipse cx={S.cx} cy={FL + 2} rx={280} ry={14} fill="#2a2a3a" opacity={refl ? 0 : 0.14} />
+        <ellipse cx={S.cx} cy={FL + 4} rx={300} ry={22} fill="#2a2638" opacity={refl ? 0 : 0.34} />
+        <ellipse cx={S.cx} cy={FL + 1} rx={250} ry={9} fill="#2a2638" opacity={refl ? 0 : 0.4} />
         {/* pés */}
         <path d="M346 1148 L350 1180 L364 1180 L368 1148 Z M752 1148 L756 1180 L770 1180 L774 1148 Z" fill="#8f7b62" {...st(3)} />
         {/* encosto */}
@@ -189,6 +193,7 @@ export const SalaLimpa: React.FC<SalaLimpaProps> = ({
     const [mx] = SALA4.mesinha;
     return (
       <g>
+        {!refl && <ellipse cx={mx} cy={FL + 3} rx={70} ry={10} fill="#2a2638" opacity={0.3} />}
         <path d={`M${mx - 30} 1018 L${mx - 44} 1180 M${mx + 30} 1018 L${mx + 44} 1180 M${mx} 1018 L${mx} 1180`} stroke={L} strokeWidth={11} strokeLinecap="round" />
         <path d={`M${mx - 30} 1018 L${mx - 44} 1180 M${mx + 30} 1018 L${mx + 44} 1180 M${mx} 1018 L${mx} 1180`} stroke="#b9a184" strokeWidth={5} strokeLinecap="round" />
         <ellipse cx={mx} cy={1014} rx={66} ry={16} fill="#cdb594" {...st()} />
@@ -208,7 +213,7 @@ export const SalaLimpa: React.FC<SalaLimpaProps> = ({
   const vassouraG = vassoura ? (() => {
     const [bx, by] = SALA4.vassoura, [tx, ty] = SALA4.vassouraTopo;
     const ang = (Math.atan2(tx - bx, -(ty - by)) * 180) / Math.PI;
-    return <g transform={`translate(${bx} ${by}) rotate(${f1(ang)})`}><Vassoura s={0.98} /></g>;
+    return <g><ellipse cx={bx} cy={by + 5} rx={58} ry={9} fill="#2a2638" opacity={0.3} /><g transform={`translate(${bx} ${by}) rotate(${f1(ang)})`}><Vassoura s={0.98} /></g></g>;
   })() : null;
   // ---------- lençóis (caem e cobrem o sofá e a mesinha)
   const lencois = lc > 0.001 ? (() => {
@@ -348,9 +353,9 @@ export const SalaLimpa: React.FC<SalaLimpaProps> = ({
         const s = (0.75 + 0.7 * tw) * brilhoK;
         return (
           <g key={i} transform={`translate(${x} ${y}) rotate(${f1(ab * 20 + ph * 30)}) scale(${f1(s)})`}>
-            <Glow id={`${id}b${i}`} rx={r * 2.6} cor="#ffffff" op={0.75 * tw + 0.15} />
-            <Cintila r={r} cor="#ffffff" />
-            <Cintila r={r * 0.45} cor="#e8f6ff" />
+            <Glow id={`${id}b${i}`} rx={r * 2.2} cor="#ffffff" op={0.6 * tw + 0.15} />
+            <path d={est4(r)} fill="#ffffff" stroke="#7d8fa6" strokeWidth={2.2} strokeLinejoin="round" />
+            <path d={est4(r * 0.42)} fill="#cfeaff" />
           </g>
         );
       })}
@@ -365,11 +370,26 @@ export const SalaLimpa: React.FC<SalaLimpaProps> = ({
         );
       })()}
       {/* olhos de brasa no reflexo do brilho (de ponta-cabeça, bem fraquinhos) */}
-      {olhosReflexo > 0.01 && (
-        <g transform={`translate(${SALA4.brilho[0] + 6} ${SALA4.brilho[1] + 58}) scale(.62 -.62)`} opacity={c01(olhosReflexo) * 0.9}>
-          <OlhosNoEscuro a={a} pares={1} acesos={c01(olhosReflexo)} espalha={0} cabecas={false} id={`${id}or`} />
-        </g>
-      )}
+      {olhosReflexo > 0.01 && (() => {
+        // a SILHUETA da Sombra refletida no piso (de cabeça pra baixo, roxa, translúcida) — ela não está na sala, só no reflexo
+        const k = c01(olhosReflexo), [rx] = SALA4.brilho, s = SALA4.sombraReflexo;
+        const oy = FL + 468 * s; // altura dos olhos no reflexo
+        return (
+          <g>
+            <clipPath id={`${id}rc`}><rect x={-300} y={FL + 2} width={1700} height={1000} /></clipPath>
+            <g clipPath={`url(#${id}rc)`}>
+              <Glow id={`${id}rg`} cx={rx} cy={FL + 300 * s} rx={300} ry={380} cor="#6a4c9a" op={0.55 * k} />
+              <g opacity={0.62 * k} transform={`translate(${rx} ${FL}) scale(1 -1)`}>
+                <Sombra a={a} pose="pe" s={s} olhos={1} sorriso={1} aura={0.6} id={`${id}rs`} />
+              </g>
+              <rect x={-300} y={FL} width={1700} height={1000} fill="#5b3f8f" opacity={0.12 * k} style={{ mixBlendMode: "multiply" }} />
+              <g transform={`translate(${rx + 10} ${oy}) scale(1.9 -1.9)`} opacity={k}>
+                <OlhosNoEscuro a={a} pares={1} acesos={k} espalha={0} cabecas={false} id={`${id}or`} />
+              </g>
+            </g>
+          </g>
+        );
+      })()}
       {/* frio/vazio + escuro */}
       {vz > 0.01 && <rect x={-400} y={-400} width={1880} height={2720} fill="#3c4a70" opacity={0.26 * vz} style={{ mixBlendMode: "multiply" }} />}
       {es > 0.01 && <rect x={-400} y={-400} width={1880} height={2720} fill="#0d0b18" opacity={0.62 * es} />}
