@@ -535,11 +535,48 @@ export const MesaPaulo: React.FC<{ parte: "tampo" | "frente" }> = ({ parte }) =>
       <path d="M-100 1176 q300 -6 600 2 t600 -2 M-80 1214 q320 6 640 -2 t620 4" stroke={L} strokeWidth={2.4} fill="none" opacity={0.25} />
     </g>
   ) : (
-    <g filter="url(#t2)">
-      <rect x={-120} y={1250} width={1320} height={760} fill="#8a5230" {...st()} />
-      <rect x={-120} y={1250} width={1320} height={22} fill="#c4875a" {...st(3.4)} />
-      <path d="M-120 1420 L1200 1420 M-120 1600 L1200 1600" stroke={L} strokeWidth={2.6} opacity={0.35} />
-      <path d="M80 1320 q60 -8 120 0 M520 1480 q70 8 140 0 M860 1330 q50 -6 100 2" stroke={L} strokeWidth={2.2} fill="none" opacity={0.3} />
+    <g>
+      {/* chão de pedra (aparece embaixo da escrivaninha) */}
+      <rect x={-300} y={1500} width={1700} height={700} fill="#a88a6a" />
+      <g filter="url(#t2)">
+        {Array.from({ length: 4 }, (_, r) => Array.from({ length: 8 }, (_, c) => {
+          const y = 1540 + r * 120, x = -260 + c * 230 + (r % 2 ? 115 : 0), sh = hs(r * 8 + c, 41);
+          return <rect key={`${r}-${c}`} x={x} y={y} width={222} height={112} rx={18} fill={sh > 0.6 ? "#b3946f" : sh > 0.3 ? "#a3845f" : "#ab8c68"} stroke="#7a5e48" strokeWidth={2.6} opacity={0.9} />;
+        }))}
+      </g>
+      <rect x={-300} y={1520} width={1700} height={90} fill="#3a2418" opacity={0.28} />
+      {/* frente da escrivaninha: dois painéis entalhados */}
+      <g filter="url(#t2)">
+        <rect x={-120} y={1250} width={1320} height={262} fill="#8a5230" {...st()} />
+        <rect x={-120} y={1250} width={1320} height={22} fill="#c4875a" {...st(3.4)} />
+        {[[-60, 470], [520, 1110]].map(([x0, x1], i) => (
+          <g key={i}>
+            <rect x={x0} y={1300} width={x1 - x0} height={160} rx={14} fill="#7a4626" {...st(3.4)} />
+            <rect x={x0 + 18} y={1316} width={x1 - x0 - 36} height={128} rx={10} fill="none" stroke="#a7683e" strokeWidth={3} />
+          </g>
+        ))}
+        <rect x={-130} y={1500} width={1340} height={34} rx={6} fill="#6e3f22" {...st()} />
+      </g>
+      {/* cesto de rolos e jarro no chão */}
+      <g filter="url(#t2)">
+        <g transform="translate(110 1800)">
+          {[[-40, -150, -12], [0, -170, 4], [40, -146, 16]].map(([x, y, r], i) => (
+            <g key={i} transform={`translate(${x} ${y}) rotate(${r})`}>
+              <rect x={-20} y={-10} width={40} height={130} rx={20} fill="#f0dcb0" {...st(3.4)} />
+              <ellipse cx={0} cy={-8} rx={20} ry={9} fill="#e3c894" {...st(3)} />
+              <path d="M-20 40 L20 40" stroke="#b8573e" strokeWidth={6} />
+            </g>
+          ))}
+          <path d="M-110 -70 L110 -70 L90 40 L-90 40 Z" fill="#c9a062" {...st()} />
+          {[-40, -10, 20].map((y) => <path key={y} d={`M${-104 + (y + 70) * 0.18} ${y} L${104 - (y + 70) * 0.18} ${y}`} stroke={L} strokeWidth={2.6} opacity={0.4} />)}
+          <rect x={-118} y={-84} width={236} height={22} rx={10} fill="#b88a4e" {...st(3.4)} />
+        </g>
+        <g transform="translate(790 1790)">
+          <path d="M-30 -170 L30 -170 L26 -140 C80 -120 92 -20 52 20 L-52 20 C-92 -20 -80 -120 -26 -140 Z" fill="#c97b63" {...st()} />
+          <rect x={-40} y={-184} width={80} height={20} rx={8} fill="#b8674f" {...st(3.4)} />
+          <path d="M-70 -70 Q0 -50 70 -70" stroke="#f0dcb0" strokeWidth={6} fill="none" />
+        </g>
+      </g>
     </g>
   );
 
@@ -653,3 +690,36 @@ export const MaoLuz: React.FC<{ k?: number; id: string }> = ({ k = 1, id }) => (
     </g>
   </g>
 );
+
+/**
+ * Rastro roxo GROSSO da Sombra rastejando pelo chão (vem do vão da porta). `k` 0..1 = quanto já avançou de (x0,y0) a (x1,y1).
+ * Fumaça escura com miolo roxo e contorno brilhante; um halo roxo embaixo deixa visível no escuro.
+ */
+export const RastroRoxo: React.FC<{ a: number; k: number; x0: number; y0: number; x1: number; y1: number; op?: number; id: string }> = ({ a, k, x0, y0, x1, y1, op = 1, id }) => {
+  const u = eo(k);
+  if (u < 0.01 || op < 0.01) return null;
+  const hx = mix(x0, x1, u), hy = mix(y0, y1, u);
+  const N = Math.max(4, Math.round((hx - x0) / 34));
+  const bolas = Array.from({ length: N + 1 }, (_, i) => {
+    const t = i / N, x = mix(x0, hx, t), y = mix(y0, hy, t);
+    const r = mix(30, 62, Math.min(1, t * 1.6)) * (t > 0.9 ? 0.85 : 1) + 6 * Math.sin(a * 6 + i * 1.7);
+    return { x: x + 4 * Math.sin(a * 4 + i), y: y - r * 0.55 + 5 * Math.sin(a * 5 + i * 0.9), r };
+  });
+  return (
+    <g opacity={op}>
+      <g style={{ mixBlendMode: "screen" }}>
+        <Glow id={`${id}h`} cx={(x0 + hx) / 2} cy={(y0 + hy) / 2 - 30} rx={(hx - x0) / 2 + 120} ry={120} cor="#a35cff" op={0.75} />
+      </g>
+      <g filter="url(#t2)">
+        {bolas.map((b, i) => <circle key={`c${i}`} cx={f1(b.x)} cy={f1(b.y)} r={f1(b.r + 5)} fill="#c79bff" />)}
+        {bolas.map((b, i) => <circle key={`d${i}`} cx={f1(b.x)} cy={f1(b.y)} r={f1(b.r)} fill="#2a1640" />)}
+        {bolas.map((b, i) => (i % 2 ? <circle key={`m${i}`} cx={f1(b.x - b.r * 0.15)} cy={f1(b.y - b.r * 0.3)} r={f1(b.r * 0.5)} fill="#6a34b0" opacity={0.85} /> : null))}
+        {/* garrinhas na ponta */}
+        {[-1, 0, 1].map((j) => (
+          <path key={j} d={`M${f1(hx + 40)} ${f1(hy - 30 + j * 22)} q34 ${f1(-6 + j * 4)} 58 ${f1(8 + j * 10)} q-30 -2 -56 ${f1(6 - j * 2)} Z`} fill="#2a1640" stroke="#c79bff" strokeWidth={3} strokeLinejoin="round" />
+        ))}
+      </g>
+      <FumacaRoxa a={a} x={(x0 + hx) / 2} y={hy - 40} k={0.8} s={0.7} n={5} sobe={160} espalha={(hx - x0) * 0.6 + 40} id={`${id}f`} />
+    </g>
+  );
+};

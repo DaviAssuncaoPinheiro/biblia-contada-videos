@@ -18,14 +18,14 @@ import type { Plano, Pt, Cam } from "./comum";
 import { congela } from "../../estilo/dinamica";
 import { Pessoa2 } from "../../estilo/v2/pessoa2";
 import {
-  PortaClose, pontoPorta, PORTA, Letreiro9, CarimboRef, Sombra, SombraRasteja, FumacaRoxa, RASTREADOR,
-  QuartoFrente, CamaCasal, CabecaDeitada, Ovelhinha, Glow, Abajur, CriadoMudo, Janela, Cintila,
+  PortaClose, pontoPorta, PORTA, Letreiro9, CarimboRef, Sombra, FumacaRoxa, RASTREADOR,
+  QuartoFrente, CamaCasal, CabecaDeitada, Ovelhinha, Glow, Abajur, CriadoMudo, Janela, Cintila, SOMBRA_REF,
 } from "./elenco";
 import type { ExprCasal } from "./elenco";
 import { Rastreador9 } from "./rastreador";
 import {
   CarimboVoa, NuvemRaiva, MarcaRaiva, Bufo, ParedeQuarto, JanelaPorDoSol, JP, PeCama, Bau, CaixaMagoa,
-  PAULO9, CabeloPaulo, ParedePedra, MesaPaulo, LamparinaAcesa, CartaPaulo, CARTA, MoedasVantagem, MaoLuz, corMix,
+  PAULO9, CabeloPaulo, ParedePedra, MesaPaulo, LamparinaAcesa, CartaPaulo, CARTA, MoedasVantagem, MaoLuz, corMix, RastroRoxo,
 } from "./elenco_itens12";
 
 // ------------------------------------------------------------------ utilidades
@@ -192,9 +192,13 @@ const cenaJanela = (a: number) => {
     <g>
       <ParedeQuarto id="i9pq3" />
       <JanelaPorDoSol a={a} k={k} solY={solY(a)} id="i9jp" parte="moldura" />
-      <g transform="translate(470 1200) scale(1.2)" filter="url(#t2)"><CamaCasal parte="fundo" travesseiros={["esq", "dir"]} id="i9cc3" /></g>
-      <CabecasBravas a={a} id="i9h3" xs={[XE3, XA3]} y={YC3} s={S_CAB3} olhaEla={olha} />
-      <g transform="translate(470 1200) scale(1.2)" filter="url(#t2)"><CamaCasal parte="frente" cobertor="dois" puxa={-42} id="i9cc3" /></g>
+      {/* chão (a cama encolhida deixa ver o assoalho embaixo) */}
+      <rect x={-300} y={1560} width={1700} height={700} fill="#a7714a" />
+      <g transform="translate(470 822) scale(0.9) translate(-470 -842)">
+        <g transform="translate(470 1200) scale(1.2)" filter="url(#t2)"><CamaCasal parte="fundo" travesseiros={["esq", "dir"]} id="i9cc3" /></g>
+        <CabecasBravas a={a} id="i9h3" xs={[XE3, XA3]} y={YC3} s={S_CAB3} olhaEla={olha} />
+        <g transform="translate(470 1200) scale(1.2)" filter="url(#t2)"><CamaCasal parte="frente" cobertor="dois" puxa={-42} id="i9cc3" /></g>
+      </g>
       {/* luz da cena: tarde dourada → noite azul (multiplica tudo, menos o céu) */}
       <rect x={-300} y={-300} width={1680} height={2520} fill={corMix("#ffd2a2", "#6c74b6", k)} opacity={0.5} style={{ mixBlendMode: "multiply" }} />
       <JanelaPorDoSol a={a} k={k} solY={solY(a)} id="i9jp" parte="ceu" />
@@ -204,11 +208,11 @@ const cenaJanela = (a: number) => {
         <path d={`M${JP.x} ${JP.y + 40} L${JP.x + JP.w} ${JP.y} L1180 1640 L360 1760 Z`} fill="#ffb35c" opacity={0.2 * (1 - c01(k * 1.4))} />
         <Glow id="i9jl" cx={470} cy={760} rx={620} ry={560} cor={corMix("#ffb46a", "#8b7ad8", k)} op={0.4 - 0.15 * k} />
       </g>
-      {at(470, 1020, 1, <NuvemRaiva a={a} k={1} s={0.62} id="i9nr3" />)}
+      {at(470, 822 + (1020 - 842) * 0.9, 0.9, <NuvemRaiva a={a} k={1} s={0.62} id="i9nr3" />)}
     </g>
   );
 };
-const camJanela: Plano["cam"] = (a) => [ir(a, S3, S4, 1.0, 1.05, lin), 470, ir(a, S3, S4, 900, 950, lin)];
+const camJanela: Plano["cam"] = (a) => [ir(a, S3, S4, 1.02, 1.06, lin), 530, ir(a, S3, S4, 975, 1000, lin)];
 const hudJanela = (a: number) => (
   <g>
     <Rastreador9 a={a} />
@@ -217,8 +221,8 @@ const hudJanela = (a: number) => (
 );
 
 // ================================================================== i4 — "ainda tá com raiva." (HIT: a Sombra entra por baixo da porta)
-const RAST0 = HIT1 + 0.02, RAST1 = HIT1 + 0.52;
-const SOBE0 = HIT1 + 0.42, SOBE1 = SOBE0 + 0.26;
+const RAST0 = HIT1 + 0.02, RAST1 = HIT1 + 0.5;
+const SOBE0 = HIT1 + 0.5, SOBE1 = SOBE0 + 0.26;
 const cenaPortaQuarto = (a: number) => {
   const aa = congela(a, [HIT1], 3);
   const frio = ir(aa, HIT1, HIT1 + 0.22, 0, 1, sai);
@@ -226,7 +230,7 @@ const cenaPortaQuarto = (a: number) => {
   const luz = mix(0.85, 0, frio) * pisc;
   const kR = ir(aa, RAST0, RAST1, 0, 1, lin);
   const sobe = ir(aa, SOBE0, SOBE1, 0, 1, sai);
-  const opR = 1 - ir(aa, SOBE0 + 0.05, SOBE1, 0, 1, lin);
+  const opR = 1 - 0.7 * ir(aa, SOBE0 + 0.1, SOBE1 + 0.25, 0, 1, lin);
   const opN = mix(0.42, 0.62, frio);
   const cN = [corMix("#8f96cc", "#4f5aa6", frio)].map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255))[0];
   const fN = cN.map((c) => (1 - opN * (1 - c) * 1.1).toFixed(3));
@@ -244,11 +248,13 @@ const cenaPortaQuarto = (a: number) => {
       {/* noite: tudo mais azul; no HIT esfria de vez */}
       <rect x={-300} y={-300} width={1680} height={2520} fill={corMix("#8f96cc", "#4f5aa6", frio)} opacity={mix(0.42, 0.62, frio)} style={{ mixBlendMode: "multiply" }} />
       {frio > 0.01 && <FumacaRoxa a={aa} x={420} y={1296} k={frio} s={0.9} n={6} sobe={150} espalha={260} id="i9f4" />}
-      {kR > 0.001 && opR > 0.01 && (
-        <g opacity={opR} transform="translate(300 1356)">
-          <SombraRasteja a={aa} k={kR} comprimento={470} id="i9sr4" />
+      {/* a fumaça roxa GROSSA sai do vão da porta e rasteja até a cama */}
+      {frio > 0.01 && (
+        <g style={{ mixBlendMode: "screen" }}>
+          <Glow id="i9pv4" cx={540} cy={1296} rx={380} ry={70} cor="#a35cff" op={0.8 * frio} />
         </g>
       )}
+      {kR > 0.001 && <RastroRoxo a={aa} k={kR} x0={330} y0={1312} x1={760} y1={1372} op={opR} id="i9rr4" />}
       {/* ela levanta atrás do pé da cama: só a cabeça e os olhos aparecem */}
       {sobe > 0.001 && (
         <g transform={`translate(880 ${f1(mix(1500, 1300, sobe))})`}>
@@ -359,34 +365,62 @@ const hudBau = (a: number) => (
 );
 
 // ================================================================== i6 — Paulo perdoa; a Sombra perde a vantagem (B2)
-const PA = { x: 230, y: 1570, s: 1.85 };
-const SB = { y: 1420, s: 0.75 };
+// Coordenadas do primeiro plano em "espaço mesa" (o grupo inteiro é deslocado DX): Paulo, carta, moedas, Sombra e lamparina.
+// Enquadramento final: z 1,15 centrado (540, 1077) → Paulo inteiro com centro em x≈330 / y≈900; Sombra entre x≈565–820.
+const DX = 127;
+const PA = { x: 230, y: 1500, s: 1.85 };
+const CX = -60; // a carta vai 60 px pra esquerda (fica bem na frente do Paulo)
+const cartaPt = (p: Pt): Pt => [p[0] + CX, p[1]];
+const MV: Pt = [456, 1236]; // pilha de moedas VANTAGEM
+const SB = { x: 548, y: 1184, s: 0.6, lean: -14 };
 const ERGUE = M.perdoou - 0.24, BATE = M.perdoou;
 const SURGE = M.satanas - 0.02;
-/** mão local (coords da Pessoa2) a partir de um ponto de tela */
+/** mão local (coords da Pessoa2) a partir de um ponto do espaço mesa */
 const loc = (p: Pt): Pt => [(p[0] - PA.x) / PA.s, (p[1] - PA.y) / PA.s];
+const escreve = (a: number, y: number, x0: number, x1: number): Pt => {
+  const c = cartaPt([mix(x0, x1, fr(a * 0.55)), y]);
+  return [c[0] + Math.sin(a * 31) * 5, c[1] + Math.sin(a * 23) * 3];
+};
 const maoEscreve = (a: number): Pt => {
-  const esc: Pt = [mix(235, 395, fr(a * 0.55)) + Math.sin(a * 31) * 5, 1192 + Math.sin(a * 23) * 3];
-  const alto: Pt = [CARTA.carimbo[0] + 30, 1020];
-  const bate: Pt = [CARTA.carimbo[0] + 4, CARTA.carimbo[1] - 22];
-  const solto: Pt = [CARTA.carimbo[0] + 70, 1150];
+  const esc = escreve(a, 1192, 235, 395);
+  const carimbo = cartaPt(CARTA.carimbo);
+  const alto: Pt = [carimbo[0] + 30, 1020];
+  const bate: Pt = [carimbo[0] + 4, carimbo[1] - 22];
+  const solto: Pt = [carimbo[0] + 70, 1150];
   if (a < ERGUE) return loc(esc);
   if (a < BATE - 0.05) return loc([mix(esc[0], alto[0], io(c01((a - ERGUE) / 0.19))), mix(esc[1], alto[1], io(c01((a - ERGUE) / 0.19)))]);
   if (a < BATE) return loc([mix(alto[0], bate[0], entra(c01((a - BATE + 0.05) / 0.05))), mix(alto[1], bate[1], entra(c01((a - BATE + 0.05) / 0.05)))]);
   if (a < BATE + 0.14) return loc(bate);
-  return loc([mix(bate[0], solto[0], io(c01((a - BATE - 0.14) / 0.25))), mix(bate[1], solto[1], io(c01((a - BATE - 0.14) / 0.25)))]);
+  const s0: Pt = [mix(bate[0], solto[0], io(c01((a - BATE - 0.14) / 0.25))), mix(bate[1], solto[1], io(c01((a - BATE - 0.14) / 0.25)))];
+  // depois do tapa ele volta a escrever (embaixo do PERDOEI)
+  const kV = io(c01((a - HIT2 - 0.45) / 0.35));
+  if (kV <= 0) return loc(s0);
+  const e2 = escreve(a, 1240, 215, 380);
+  return loc([mix(s0[0], e2[0], kV), mix(s0[1], e2[1], kV)]);
 };
-/** posição x da base da Sombra: surge longe, vem se esticando até a pilha; no tapa recua */
-const sombraX = (a: number) => (a < HIT2 ? ir(a, SURGE, HIT2, 1010, 916, sai) : ir(a, HIT2, HIT2 + 0.4, 916, 1000, sai));
+/** inclinação da Sombra (graus): vai se debruçando sobre as moedas; no tapa joga o corpo pra trás */
+const sombraLean = (a: number) => (a < HIT2 ? ir(a, SURGE + 0.15, HIT2, 0, SB.lean, sai) : ir(a, HIT2, HIT2 + 0.25, SB.lean, 3, sai));
+const sombraX = (a: number) => SB.x + (a < HIT2 ? ir(a, SURGE, HIT2, 30, 0, sai) : ir(a, HIT2, HIT2 + 0.4, 0, 14, sai));
+/** sobe de trás da mesa */
+const sombraDY = (a: number) => ir(a, SURGE, SURGE + 0.4, 300, 0, sai);
+const rot = (p: Pt, g: number): Pt => { const r = (g * Math.PI) / 180, c = Math.cos(r), s = Math.sin(r); return [p[0] * c - p[1] * s, p[0] * s + p[1] * c]; };
+/** ponta da garra (espaço mesa) na pose "pe", virada pra esquerda */
+const garraSombra = (lean: number): Pt => {
+  const g = SOMBRA_REF.garra.pe;
+  const q = rot([-g[0] * SB.s, g[1] * SB.s], lean);
+  return [SB.x + q[0], SB.y + q[1]];
+};
 /** mão de luz: sai da carta, faz um arco e estapeia a garra em HIT2 */
 const maoLuzPos = (a: number): { x: number; y: number; r: number; k: number } => {
   const u = c01((a - (HIT2 - 0.24)) / 0.24);
-  const alvo: Pt = [916 - 464 * SB.s + 10, SB.y - 254 * SB.s - 30];
-  const x = mix(CARTA.centro[0], alvo[0], io(u)), y = mix(CARTA.centro[1] - 60, alvo[1], u) - Math.sin(u * Math.PI) * 230;
+  const g = garraSombra(SB.lean);
+  const alvo: Pt = [g[0] - 40, g[1] - 50];
+  const c = cartaPt(CARTA.p[1]);
+  const x = mix(c[0], alvo[0], io(u)), y = mix(c[1] - 30, alvo[1], u) - Math.sin(u * Math.PI) * 110;
   const k = u <= 0 ? 0 : a < HIT2 + 0.1 ? 1 : 1 - c01((a - HIT2 - 0.1) / 0.3);
-  return { x, y, r: mix(-30, 28, u), k };
+  return { x, y, r: mix(-30, 10, u), k };
 };
-const PauloMao: React.FC<{ p: Pt; carimbo: boolean; vazia?: boolean }> = ({ p, carimbo, vazia }) => (
+const PauloMao: React.FC<{ p: Pt; carimbo: boolean; vazia?: boolean; pena?: number }> = ({ p, carimbo, vazia, pena = 0 }) => (
   <g transform={`translate(${f1(p[0])} ${f1(p[1])})`}>
     {carimbo ? (
       <g>
@@ -397,7 +431,7 @@ const PauloMao: React.FC<{ p: Pt; carimbo: boolean; vazia?: boolean }> = ({ p, c
         <circle cx={0} cy={-38} r={14} fill="#a87048" stroke="#3b2416" strokeWidth={3.4} />
       </g>
     ) : vazia ? null : (
-      <g>
+      <g transform={`rotate(${f1(pena)})`}>
         {/* pena de escrever */}
         <path d="M-2 10 L-10 26" stroke="#3b2416" strokeWidth={4} strokeLinecap="round" />
         <path d="M-2 10 C14 -30 40 -70 74 -100 C62 -62 40 -28 6 12 Z" fill="#fffaf0" stroke="#3b2416" strokeWidth={3} strokeLinejoin="round" />
@@ -411,72 +445,77 @@ const PauloMao: React.FC<{ p: Pt; carimbo: boolean; vazia?: boolean }> = ({ p, c
 const cenaPaulo = (a: number) => {
   const aa = congela(a, [HIT2], 4);
   const mD = maoEscreve(aa);
-  const mE = loc([CARTA.p[0][0] + 4, 1206]);
+  const mE = loc(cartaPt([CARTA.p[0][0] + 4, 1206]));
   const comCarimbo = aa >= ERGUE - 0.02 && aa < BATE + 0.2;
   const escrito = ir(aa, S6, ERGUE, 0.35, 0.85, lin);
   const perdoei = pk(aa, BATE, 0.3);
   const brilho = ir(aa, BATE + 0.04, BATE + 0.4, 0, 1, sai) * (0.85 + 0.15 * Math.sin(a * 4));
-  const olhaSombra = ir(aa, SURGE + 0.2, SURGE + 0.45, 0, 1, sai);
+  const olhaSombra = ir(aa, SURGE + 0.2, SURGE + 0.45, 0, 1, sai) * (1 - ir(aa, HIT2 + 0.5, HIT2 + 0.8, 0, 1, sai));
   const tapa = aa >= HIT2 + 0.02;
   const exprP = aa < BATE - 0.3 ? "calmo" : aa < BATE + 0.25 ? "firme" : aa < SURGE + 0.2 ? "sorri" : tapa && aa > HIT2 + 0.15 ? "sorri" : "firme";
-  const sx = sombraX(aa);
-  const opS = ir(aa, SURGE, SURGE + 0.35, 0, 1, lin) * (1 - ir(aa, HIT2 + 0.45, HIT2 + 0.95, 0, 1, lin));
-  const kFu = ir(aa, HIT2 + 0.35, HIT2 + 0.7, 0, 1, sai) * (1 - ir(aa, HIT2 + 1.2, HIT2 + 1.8, 0, 1, lin));
+  const sx = sombraX(aa), lean = sombraLean(aa), sdy = sombraDY(aa);
+  const opS = ir(aa, SURGE, SURGE + 0.2, 0, 1, lin) * (1 - ir(aa, HIT2 + 0.35, HIT2 + 0.85, 0, 1, lin));
+  const kFu = ir(aa, HIT2 + 0.3, HIT2 + 0.6, 0, 1, sai) * (1 - ir(aa, HIT2 + 1.1, HIT2 + 1.7, 0, 1, lin));
   const ml = maoLuzPos(aa);
   const choque = ir(aa, HIT2, HIT2 + 0.5, 0, 1, lin);
   const PS = { ...PAULO9 };
-  const pl = <g transform={`translate(${PA.x} ${PA.y}) scale(${PA.s})`}><PauloMao p={mD} carimbo={comCarimbo} /><PauloMao p={mE} carimbo={false} vazia /></g>;
+  const resp = 1 + 0.014 * Math.sin(a * 2.4); // respiração do Paulo
+  const tP = `translate(${PA.x} ${PA.y}) scale(${PA.s} ${(PA.s * resp).toFixed(4)})`;
+  const pena = 6 * Math.sin(a * 9) + 4 * Math.sin(a * 23);
+  const pl = <g transform={tP}><PauloMao p={mD} carimbo={comCarimbo} pena={pena} /><PauloMao p={mE} carimbo={false} vazia /></g>;
   return (
     <g>
       <ParedePedra a={a} id="i9pp6" />
       {/* frio do lado de onde a Sombra vem */}
       <defs>
-        <linearGradient id="i9fr6" x1={520} y1={0} x2={1080} y2={0} gradientUnits="userSpaceOnUse"><stop offset={0} stopColor="#1c1a3a" stopOpacity={0} /><stop offset={1} stopColor="#1c1a3a" stopOpacity={0.7} /></linearGradient>
+        <linearGradient id="i9fr6" x1={560} y1={0} x2={1080} y2={0} gradientUnits="userSpaceOnUse"><stop offset={0} stopColor="#1c1a3a" stopOpacity={0} /><stop offset={1} stopColor="#1c1a3a" stopOpacity={0.6} /></linearGradient>
       </defs>
       <rect x={-300} y={-300} width={1680} height={2520} fill="url(#i9fr6)" />
-      <MesaPaulo parte="tampo" />
-      {/* Paulo (atrás da mesa) */}
-      <g transform={`translate(${PA.x} ${PA.y}) scale(${PA.s})`} filter="url(#t2)">
-        <Pessoa2 id="i9pa6" {...PS} expr={exprP} maoD={mD} maoE={mE} vira={0.12 + 0.4 * olhaSombra} incl={mix(6, -2, olhaSombra)} piscar={pisca(a, 7)} />
-        <CabeloPaulo incl={mix(6, -2, olhaSombra)} />
+      <g transform={`translate(${DX} 0)`}>
+        {/* a Sombra (vem da direita, no frio) — atrás da mesa: sobe de trás do tampo */}
+        {opS > 0.001 && (
+          <g transform={`translate(${f1(sx)} ${f1(SB.y + sdy)}) rotate(${f1(lean)})`} opacity={opS}>
+            <Sombra a={aa} pose={tapa ? "recua" : "pe"} s={SB.s} vira={-1} garra={tapa ? 0.2 : ir(aa, SURGE + 0.2, HIT2, 0.3, 1)} queimada={tapa ? 1 - 0.4 * choque : 0}
+              brilho={0.25 + 0.45 * brilho} olhos={1} id="i9sb6" />
+          </g>
+        )}
+        <MesaPaulo parte="tampo" />
+        {/* Paulo (atrás da mesa) */}
+        <g transform={tP} filter="url(#t2)">
+          <Pessoa2 id="i9pa6" {...PS} expr={exprP} maoD={mD} maoE={mE} vira={0.12 + 0.4 * olhaSombra} incl={mix(6, -2, olhaSombra) + 1.2 * Math.sin(a * 1.3)} piscar={pisca(a, 7)} />
+          <CabeloPaulo incl={mix(6, -2, olhaSombra) + 1.2 * Math.sin(a * 1.3)} />
+        </g>
+        {kFu > 0.001 && <FumacaRoxa a={aa} x={sx - 20} y={1150} k={kFu} s={0.8} n={5} sobe={200} espalha={150} id="i9f6" />}
+        <MesaPaulo parte="frente" />
+        {/* a lamparina (luz quente) na ponta esquerda da mesa */}
+        <g transform="translate(-14 1215)"><LamparinaAcesa a={a} id="i9lp6" s={2.4} /></g>
+        <g transform={`translate(${CX} 0)`}><CartaPaulo a={a} escrito={escrito} perdoei={perdoei} brilho={brilho} id="i9ct6" /></g>
+        <g transform={`translate(${MV[0]} ${MV[1]})`}><MoedasVantagem a={a} tomba={bump(aa, HIT2 + 0.05, 0.02, 0.4)} /></g>
+        {pl}
+        {/* o tapa de luz */}
+        {ml.k > 0.01 && at(ml.x, ml.y, 1, <MaoLuz k={ml.k} id="i9ml6" />, ml.r)}
+        {aa > HIT2 && aa < HIT2 + 0.6 && (
+          <g>
+            {Array.from({ length: 10 }, (_, i) => {
+              const u = c01((aa - HIT2) / 0.55), g = (i / 10) * Math.PI * 2 + 0.2, d = 30 + 150 * sai(u);
+              return <g key={i} transform={`translate(${f1(ml.x + Math.cos(g) * d)} ${f1(ml.y + 30 + Math.sin(g) * d * 0.7)}) rotate(${f1(a * 200 + i * 30)})`} opacity={1 - u}><Cintila r={16 - 8 * u} cor="#fff1b8" /></g>;
+            })}
+          </g>
+        )}
       </g>
-      {/* a Sombra (vem da direita, no frio) */}
-      {opS > 0.001 && (
-        <g transform={`translate(${f1(sx)} ${SB.y})`} opacity={opS}>
-          <Sombra a={aa} pose={tapa ? "recua" : "estende"} s={SB.s} vira={-1} garra={tapa ? 0.2 : ir(aa, SURGE + 0.2, HIT2, 0.3, 1)} queimada={tapa ? 1 - 0.4 * choque : 0}
-            brilho={0.25 + 0.45 * brilho} olhos={1} id="i9sb6" />
-        </g>
-      )}
-      {kFu > 0.001 && <FumacaRoxa a={aa} x={960} y={1330} k={kFu} s={0.9} n={5} sobe={180} espalha={160} id="i9f6" />}
-      <MesaPaulo parte="frente" />
-      {/* a lamparina (luz quente) na ponta esquerda da mesa */}
-      <g transform="translate(20 1215)"><LamparinaAcesa a={a} id="i9lp6" s={2.4} /></g>
-      <CartaPaulo a={a} escrito={escrito} perdoei={perdoei} brilho={brilho} id="i9ct6" />
-      <g transform="translate(560 1236)"><MoedasVantagem a={a} tomba={bump(aa, HIT2 + 0.05, 0.02, 0.4)} /></g>
-      {pl}
-      {/* o tapa de luz */}
-      {ml.k > 0.01 && at(ml.x, ml.y, 1, <MaoLuz k={ml.k} id="i9ml6" />, ml.r)}
-      {aa > HIT2 && aa < HIT2 + 0.6 && (
-        <g>
-          {Array.from({ length: 10 }, (_, i) => {
-            const u = c01((aa - HIT2) / 0.55), g = (i / 10) * Math.PI * 2 + 0.2, d = 30 + 170 * sai(u);
-            return <g key={i} transform={`translate(${f1(ml.x + Math.cos(g) * d)} ${f1(ml.y + 30 + Math.sin(g) * d * 0.7)}) rotate(${f1(a * 200 + i * 30)})`} opacity={1 - u}><Cintila r={16 - 8 * u} cor="#fff1b8" /></g>;
-          })}
-        </g>
-      )}
     </g>
   );
 };
 const camPaulo: Plano["cam"] = (a) => {
-  const u = ir(a, SURGE - 0.06, SURGE + 0.28, 0, 1, sai);
-  const zc = ir(a, S6, SURGE, 1.3, 1.36, lin);
-  const zw = 1.08 + ir(a, HIT2 + 0.35, FIM, 0, 0.05, lin) + 0.03 * bump(a, HIT2, 0.03, 0.3);
-  return camT(mix(zc, zw, u), mix(330, 550, u), mix(1090, 990, u), a, [HIT2], 18);
+  const u = ir(a, SURGE - 0.06, SURGE + 0.3, 0, 1, sai);
+  const zc = ir(a, S6, SURGE, 1.3, 1.34, lin);
+  const zw = 1.15 + ir(a, HIT2 + 0.35, FIM, 0, 0.04, lin) + 0.03 * bump(a, HIT2, 0.03, 0.3);
+  return camT(mix(zc, zw, u), mix(420, 540, u), mix(1050, 1077, u), a, [HIT2], 18);
 };
 const hudPaulo = (a: number) => (
   <g>
     <Rastreador9 a={a} />
-    <CarimboRef a={a} de={M.segunda} txt="2 CO 2:11" x={600} y={600} rot={-6} id="i9C6" />
+    <CarimboRef a={a} de={M.segunda} txt="2 CO 2:11" x={640} y={520} rot={-6} id="i9C6" />
     <Clarao a={a} t={HIT2} op={0.42} />
   </g>
 );
