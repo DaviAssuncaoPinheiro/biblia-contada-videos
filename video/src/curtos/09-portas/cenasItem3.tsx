@@ -2,9 +2,9 @@
 // coração dele.", At 5:3). Faixa: T.D1 − 0,15 até T.E1 − 0,15. ids SVG com prefixo "m9". Tudo ancorado na fala (w/T).
 // Ritmo: 3 planos de ≈ 2,2 s, imagem nova a cada trecho; câmera parada (empurrão lento), 1–2 coisas animando por vez.
 //   m1  "Três: a mentira pequena."  carimbo "3" cai e voa pro rastreador (a portinha 3 abre pelo Rastreador9). Close do Carneiro
-//       na sala à noite, abajur aceso na frente-esquerda: ele olha o papelzinho-bichinho "SÓ UMA MENTIRINHA" e, em "mentira",
-//       esconde atrás das costas e assobia, inocente. Em "pequena" a sombra dele na parede vira a SOMBRA enorme (olhos de brasa
-//       acendendo), a lâmpada treme, a sala esfria pro roxo e o papelzinho ganha olhinhos de brasa. Letreiro A MENTIRA / PEQUENA.
+//       na sala à noite, abajur aceso à esquerda: ele olha o bilhete-bichinho "SÓ UMA MENTIRINHA" e, em "mentira", afasta-o pro
+//       lado (bilhete grande e legível na mão, x≈560–820) e assobia, inocente. O abajur projeta o bilhete na parede; em "pequena"
+//       a projeção cresce e vira a SOMBRA enorme (olhos de brasa), a sala esfria pro roxo e o bilhete ganha olhinhos de brasa.
 //   m2  "Ananias mentiu, e Pedro perguntou"  dissolve pro Pórtico de Salomão (dia), os dois de frente um pro outro: Ananias (rico:
 //       túnica vinho bordada, turbante dourado, barba ruiva) chega e solta um saquinho na pilha aos pés de Pedro (grisalho, no degrau
 //       alto), com OUTRO saquinho escondido na mão de trás (brilho + setinha "!" + fiapo roxo; em "mentiu" ele olha de lado pro saco
@@ -23,7 +23,7 @@ import type { ExprP2 } from "../../estilo/v2/pessoa2";
 import { Sombra, Letreiro9, CarimboRef, FumacaRoxa, RASTREADOR } from "./elenco_portas";
 import { Rastreador9 } from "./rastreador";
 import {
-  DefsItem3, SalaMentira, SALA, Mentirinha, NotasAssobio, CarimboNumero, ANANIAS2, SacoMoedas, PilhaOferta, FundoPortico, PORTICO,
+  DefsItem3, SalaMentira, Mentirinha, NotasAssobio, CarimboNumero, ANANIAS2, SacoMoedas, PilhaOferta, FundoPortico, PORTICO,
   RaioXCoracao, FioFumaca, Suor, Risquinhos, BordadoRico, SetaAviso, PEDRO_GRISALHO,
 } from "./elenco_item3";
 
@@ -52,37 +52,36 @@ const HIT = M.encheu;
 const XF = 0.23;
 
 // ================================================================== m1 — "Três: a mentira pequena." (close do Carneiro, sombra na parede)
-const C1 = { x: 420, y: 1500, s: 3.0 };
+const C1 = { x: 320, y: 1480, s: 2.7 };
 const KS = C1.s * 1.05; // o Carneiro tem escala 1,05 interna
 const tela1 = (p: Pt): Pt => [C1.x + p[0] * KS, C1.y + p[1] * KS];
-// mãos (coords locais do Carneiro): segurando o papel no peito → abrindo pros lados → atrás das costas
+// mãos (coords locais do Carneiro): segurando o bilhete no peito → tirando ele de lado e segurando pela pontinha, longe do corpo
 const MAO = {
   frente: [[-40, -104], [42, -104]] as [Pt, Pt],
-  lado: [[-96, -60], [100, -62]] as [Pt, Pt],
-  atras: [[-54, -72], [60, -78]] as [Pt, Pt],
+  lado: [[-72, -62], [131, -99]] as [Pt, Pt],
 };
-const ESC0 = M.mentira - 0.1, ESC1 = M.mentira + 0.03, ESC2 = M.mentira + 0.2; // o gesto de esconder
-/** a sombra na parede vira a SOMBRA */
+/** o bilhete à vista na mão, do lado dele (centro na tela) e o tamanho dele */
+const NOTA: Pt = [675, 1072];
+const NOTA_S = 1.9, NOTA_S0 = 1.8;
+const ESC0 = M.mentira - 0.12, ESC2 = M.mentira + 0.2; // o gesto de tirar o bilhete do peito e "esconder" de lado
+/** a projeção do bilhete na parede vira a SOMBRA */
 const VIRA = M.pequena - 0.04;
-const SB1 = { x: 760, y: SALA.rodape + 40, s: 1.6 };
+const SB1 = { x: 560, y: 1220, s: 0.94 };
+/** onde a luz do abajur projeta o bilhete na parede (= centro da cabeça da Sombra, que nasce dali) */
+const PROJ: Pt = [SB1.x, SB1.y - 462 * SB1.s];
 const BATE3 = M.tres - 0.06;
 
 const estadoMaos = (a: number) => {
-  const u1 = ir(a, ESC0, ESC1, 0, 1, entra), u2 = ir(a, ESC1, ESC2, 0, 1, sai);
-  const atras = a >= ESC1;
-  const e = mixP(mixP(MAO.frente[0], MAO.lado[0], u1), MAO.atras[0], u2);
-  const d = mixP(mixP(MAO.frente[1], MAO.lado[1], u1), MAO.atras[1], u2);
-  // papel: no meio das duas mãos (frente) → na mão direita, saindo de trás do corpo
-  const pF: Pt = [(MAO.frente[0][0] + MAO.frente[1][0]) / 2, -108];
-  const pL: Pt = [MAO.lado[1][0] + 14, MAO.lado[1][1] - 18];
-  const pA: Pt = [MAO.atras[1][0] + 44, MAO.atras[1][1] - 6];
-  const papel = mixP(mixP(pF, pL, u1), pA, u2);
-  return { e, d, atras, papel, giro: -14 * u1 + 4 * u2 };
+  const u = ir(a, ESC0, ESC2, 0, 1, Easing.inOut(Easing.cubic));
+  const e = mixP(MAO.frente[0], MAO.lado[0], u);
+  const d = mixP(MAO.frente[1], MAO.lado[1], u);
+  const papel = mixP(tela1([1, -108]), NOTA, u);
+  return { e, d, u, papel, s: mix(NOTA_S0, NOTA_S, u), giro: mix(-3, -7, u) + 10 * Math.sin(Math.PI * u) };
 };
 
 const cenaMentira = (a: number) => {
   const m = estadoMaos(a);
-  const kS = ir(a, VIRA, VIRA + 0.45, 0, 1, sai); // a Sombra cresce na parede
+  const kS = ir(a, VIRA, VIRA + 0.5, 0, 1, sai); // a Sombra nasce da projeção do bilhete e cresce
   const frio = ir(a, VIRA, VIRA + 0.7, 0, 0.85, lin);
   const piscaL = bump(a, VIRA + 0.05, 0.04, 0.55);
   const mau = ir(a, VIRA + 0.12, VIRA + 0.4, 0, 1, lin);
@@ -90,39 +89,50 @@ const cenaMentira = (a: number) => {
   const expr = inocente ? "feliz" : "desconfia";
   const olhar: Pt = inocente ? [-3, -3] : [1, 3];
   const resp = 1 + 0.008 * Math.sin(a * 2.6);
-  const pap = tela1(m.papel);
-  const papel = at(pap[0], pap[1], m.atras ? 1.25 : 1.55, <Mentirinha a={a} mau={mau} rot={m.giro + (m.atras ? -10 : -3) + 3 * Math.sin(a * 2.4)} anda={m.atras ? 0.6 : 0} id="m9mt1" />);
+  const rotN = m.giro + 3 * Math.sin(a * 2.4);
+  // projeção do bilhete na parede: aparece quando ele sai do peito, cresce e some enquanto a Sombra nasce
+  const kP = ir(a, ESC0 + 0.1, ESC2 + 0.1, 0, 1, sai);
+  const projS = NOTA_S * mix(1.0, 1.45, kP) * (1 + 0.9 * kS);
+  const projOp = 0.34 * kP * (1 - ir(a, VIRA + 0.05, VIRA + 0.4, 0, 1, lin));
+  const projP = mixP(m.papel, PROJ, kP);
   const carneiro = (camada: "corpo" | "bracos", id: string) => (
     <g transform={`translate(${C1.x} ${C1.y}) scale(${C1.s} ${f1(C1.s * resp)})`} filter="url(#t2)">
       <Carneiro id={id} camada={camada} expr={expr} olhar={olhar} maoE={m.e} maoD={m.d} piscar={pisca(a, 2)} incl={inocente ? -4 + 2 * Math.sin(a * 2) : 3} />
     </g>
   );
+  const kSb = 0.3 + 0.7 * kS;
   return (
     <g>
       <DefsItem3 />
       <SalaMentira a={a} frio={frio} pisca={piscaL} parte="fundo" id="m9sl1" />
-      {/* sombra projetada do Carneiro na parede (some quando a Sombra toma o lugar dela) */}
-      {kS < 0.999 && (
-        <g opacity={0.16 * (1 - kS)} filter="url(#m9sil)">
-          <g transform={`translate(${C1.x + 64} ${C1.y - 46}) scale(${f1(C1.s * 1.02)})`}>
-            <Carneiro id="m9cs" expr={expr} maoE={m.e} maoD={m.d} sombra={false} />
+      {/* sombra normal do Carneiro: pequena e suave, quase toda escondida atrás dele */}
+      <g opacity={0.16} filter="url(#m9sil)">
+        <g transform={`translate(${C1.x + 56} ${C1.y - 40}) scale(${f1(C1.s * 1.02)})`}>
+          <Carneiro id="m9cs" expr={expr} maoE={m.e} maoD={m.d} sombra={false} />
+        </g>
+      </g>
+      {/* a luz do abajur projeta o BILHETE na parede (silhueta maior, atrás e acima dele) */}
+      {projOp > 0.005 && (
+        <g opacity={projOp} filter="url(#m9sil)">
+          {at(projP[0], projP[1], projS, <Mentirinha a={a} rot={rotN - 4} id="m9mtp" />)}
+        </g>
+      )}
+      {/* a SOMBRA nasce da projeção do bilhete (escala em volta de PROJ) */}
+      {kS > 0.001 && (
+        <g transform={`translate(${PROJ[0]} ${PROJ[1]}) scale(${f1(kSb)}) translate(${-PROJ[0]} ${-PROJ[1]})`} opacity={c01(kS * 2.2)}>
+          <g transform={`translate(${SB1.x} ${SB1.y})`}>
+            <Sombra a={a} pose="pe" s={SB1.s} vira={-1} olhos={ir(a, VIRA + 0.25, VIRA + 0.55, 0, 1, lin)} sorriso={ir(a, VIRA + 0.42, VIRA + 0.75, 0, 1)} garra={0.2 * kS} aura={0.8} opacidade={0.92} id="m9Sb1" />
           </g>
         </g>
       )}
-      {/* a SOMBRA na parede */}
-      {kS > 0.001 && (
-        <g transform={`translate(${SB1.x} ${SB1.y}) scale(${f1(0.6 + 0.4 * kS)} ${f1(0.25 + 0.75 * kS)})`} opacity={c01(kS * 2.2)}>
-          <Sombra a={a} pose="pe" s={SB1.s} vira={-1} olhos={ir(a, VIRA + 0.22, VIRA + 0.5, 0, 1, lin)} sorriso={ir(a, VIRA + 0.42, VIRA + 0.75, 0, 1)} garra={0.6 * kS} aura={0.8} opacidade={0.92} id="m9Sb1" />
-        </g>
-      )}
-      {/* o Carneiro: atrás das costas = braços (e papel) antes do corpo */}
-      {m.atras ? (
-        <>{carneiro("bracos", "m9cb")}{papel}{carneiro("corpo", "m9cc")}</>
-      ) : (
-        <>{carneiro("corpo", "m9cc")}{papel}{carneiro("bracos", "m9cb")}</>
-      )}
+      {/* o Carneiro, com o bilhete entre o corpo e as mãos (o casco segura por cima) */}
+      {carneiro("corpo", "m9cc")}
+      {/* no peito as mãos seguram por cima; de lado o bilhete fica por cima da manga (texto sempre inteiro) */}
+      {m.u < 0.5 && at(m.papel[0], m.papel[1], m.s, <Mentirinha a={a} mau={mau} rot={rotN} anda={0.5 * m.u} id="m9mt1" />)}
+      {carneiro("bracos", "m9cb")}
+      {m.u >= 0.5 && at(m.papel[0], m.papel[1], m.s, <Mentirinha a={a} mau={mau} rot={rotN} anda={0.5 * m.u} id="m9mt1" />)}
       {/* assobio inocente */}
-      {at(C1.x - 130, C1.y - 160 * KS, 1.25, <NotasAssobio a={a} k={ir(a, ESC2, ESC2 + 0.2, 0, 1)} />)}
+      {at(C1.x - 120, C1.y - 162 * KS, 1.2, <NotasAssobio a={a} k={ir(a, ESC2, ESC2 + 0.2, 0, 1)} />)}
       <SalaMentira a={a} frio={frio} pisca={piscaL} parte="frente" id="m9sl1" />
     </g>
   );
@@ -142,7 +152,7 @@ const hudMentira = (a: number) => {
 // ================================================================== m2 — "Ananias mentiu, e Pedro perguntou" (Pórtico de Salomão)
 // Os dois de FRENTE um pro outro: Ananias (rico, turbante dourado) à esquerda, meio de perfil pra direita, com o 2º saquinho
 // escondido atrás das costas (do lado esquerdo, o público vê: brilho + setinha "!"); Pedro (grisalho) no degrau alto à direita.
-const AN = { x0: 190, x: 300, y: 1335, s: 2.0 };
+const AN = { x0: 180, x: 285, y: 1335, s: 2.0 };
 const PD = { x: 748, y: PORTICO.degrau.y - 22, s: 1.9 };
 const PILHA: Pt = [600, PORTICO.degrau.y - 20];
 const SOLTA = M.ananias + 0.22, CAI = SOLTA + 0.36; // o saquinho sai da mão e cai na pilha
@@ -151,7 +161,7 @@ const APONTA = M.perguntou - 0.06;
 const SUSTO = APONTA + 0.12;
 const CARIMBO_AT = { x: 712, y: 318 };
 /** zoom de saída do m2 pro peito do Ananias (troca pro m3 sem dissolver) */
-const ZOOM0 = S3 - 0.24;
+const ZOOM0 = S3 - 0.34; // 10 quadros, ease-out
 const anPos = (a: number) => {
   const u = ir(a, S2, S2 + 0.5, 0, 1, sai);
   const pulo = -16 * bump(a, SUSTO, 0.04, 0.3) - 7 * Math.abs(Math.sin(u * Math.PI * 2)) * (u < 1 ? 1 : 0);
@@ -190,9 +200,10 @@ const cenaAnanias = (a: number) => {
   const quica = bump(a, CAI, 0.02, 0.25);
   // Pedro: aponta firme em "perguntou" e segura apontado
   const kA = ir(a, APONTA, APONTA + 0.2, 0, 1, sai);
-  const maoPd: Pt = mixP([66, -128], [132, -238], kA);
+  // aponta pra baixo-esquerda, na direção do saquinho escondido (onde está o "!"); o dedo para ~70 px antes do Ananias
+  const maoPd: Pt = mixP([66, -128], [118, -180], kA);
   const exprP: ExprP2 = a < M.pedro - 0.1 ? "calmo" : "firme";
-  const ponta: Pt = [PD.x - (maoPd[0] + 40) * PD.s, PD.y + (maoPd[1] - 4) * PD.s];
+  const ponta: Pt = [PD.x - (maoPd[0] + 34) * PD.s, PD.y + (maoPd[1] + 18) * PD.s];
   const esc = mE(an);
   const kSeta = pk(a, M.mentiu - 0.02, 0.3);
   return (
@@ -205,7 +216,7 @@ const cenaAnanias = (a: number) => {
       {/* pilha de ofertas aos pés do apóstolo */}
       {at(PILHA[0], PILHA[1], 0.85, <PilhaOferta a={a} id="m9po2" />)}
       {/* golpe do dedo: risquinhos e estalo na ponta */}
-      {kA > 0.02 && at(ponta[0] - 16, ponta[1], 1.2 + 0.3 * bump(a, APONTA + 0.2, 0.05, 0.4), <Risquinhos k={Math.min(1, kA * 2) * (1 - 0.6 * ir(a, APONTA + 0.6, APONTA + 1.0, 0, 1))} />, 180)}
+      {kA > 0.02 && at(ponta[0] - 16, ponta[1], 1.2 + 0.3 * bump(a, APONTA + 0.2, 0.05, 0.4), <Risquinhos k={Math.min(1, kA * 2) * (1 - 0.6 * ir(a, APONTA + 0.6, APONTA + 1.0, 0, 1))} />, 150)}
       {/* saquinho escondido: desenhado ANTES do Ananias (fica atrás das costas, aparecendo pelo lado de trás) */}
       <SacoEscondido a={a} x={esc[0] - 18} y={esc[1] - 4} s={1.25} id="m9se2" />
       {/* Ananias (roupa rica + bordado) */}
@@ -229,9 +240,18 @@ const cenaAnanias = (a: number) => {
 const camAnanias: Plano["cam"] = (a) => {
   const k = ir(a, APONTA, APONTA + 0.32, 0, 1, sai);
   // saída: arranque de câmera pro peito do Ananias (o m3 continua o movimento já de perto)
-  const z = ir(a, ZOOM0, S3, 0, 1, Easing.in(Easing.cubic));
-  const peito: Pt = [AN.x - 14 + 10, AN.y - 186 * AN.s];
-  return [mix(1 + 0.035 * k, 2.1, z), mix(mix(540, 520, k), peito[0], z), mix(mix(960, 930, k), peito[1], z)];
+  // casado com o 1º quadro do m3: mesmo tamanho (2,0 × 2,1 = 4,0 × 1,05) e o peito no mesmo ponto da tela
+  const z = ir(a, ZOOM0, S3 - 0.02, 0, 1, sai);
+  const alvo = PEITO_M2();
+  return [mix(1 + 0.035 * k, 2.1, z), mix(mix(540, 520, k), alvo[0], z), mix(mix(960, 930, k), alvo[1], z)];
+};
+/** centro de câmera do m2 (zoom 2,1) que põe o peito do Ananias onde o visor do m3 aparece no 1º quadro (zoom 1,05, já com a trava de borda) */
+const PEITO_M2 = (): Pt => {
+  const z3 = 1.05;
+  const cx3 = Math.min(Math.max(VISOR[0], 540 / z3), 1080 - 540 / z3), cy3 = Math.min(Math.max(VISOR[1], 960 / z3), 1920 - 960 / z3);
+  const sx = 540 + (VISOR[0] - cx3) * z3, sy = 960 + (VISOR[1] - cy3) * z3;
+  const peito: Pt = [AN.x - 14, AN.y - 190 * AN.s];
+  return [peito[0] - (sx - 540) / 2.1, peito[1] - (sy - 960) / 2.1];
 };
 const hudAnanias = (a: number) => (
   <g>
@@ -247,7 +267,7 @@ const camRaioX = (a: number, de: number): Cam => {
   const [dx, dy] = tremor(a, [HIT], 18, 0.45);
   // chega ainda perto (continuação do zoom do m2) e assenta em 0,3 s
   const ch = ir(a, de, de + 0.3, 0, 1, sai);
-  const z = mix(1.22, ir(a, de, de + 2.2, 1.0, 1.04, lin), ch);
+  const z = mix(1.05, ir(a, de, de + 2.2, 1.0, 1.04, lin), ch);
   const x = mix(VISOR[0], 520, ch), y = mix(VISOR[1], 980, ch);
   return [z, x - dx / z, y - dy / z];
 };
@@ -261,7 +281,7 @@ const cenaRaioX = (a: number) => {
   const susto = a >= HIT;
   const mao = mixP([58, -120], [64, -134], 0.5 + 0.5 * Math.sin(a * 9));
   const escuro = ir(a, HIT, M.coracao + 0.4, 0, 0.85, lin);
-  const exprA: ExprP2 = susto ? "espanto" : "calmo";
+  const exprA: ExprP2 = "espanto";
   return (
     <g>
       <g transform="translate(470 980) scale(1.55) translate(-420 -920)">
@@ -270,7 +290,7 @@ const cenaRaioX = (a: number) => {
       {/* saquinho escondido ainda na mão (continuidade) */}
       <SacoEscondido a={a} x={AN3.x - 104 * AN3.s} y={AN3.y - 168 * AN3.s} s={1.6} id="m9se3" />
       <g transform={`translate(${AN3.x} ${AN3.y + 6 * soco}) scale(${AN3.s})`} filter="url(#t2)">
-        <Pessoa2 id="m9An3" {...ANANIAS2} expr={exprA} vira={0.32} incl={susto ? -3 : 2} maoD={mao} maoE={[-98, -168]} piscar={!susto && pisca(a, 3)} />
+        <Pessoa2 id="m9An3" {...ANANIAS2} expr={exprA} vira={susto ? 0.32 : 0.6} incl={susto ? -4 : 2} maoD={mao} maoE={[-98, -168]} piscar={!susto && pisca(a, 3)} />
         <BordadoRico larg={ANANIAS2.larg} />
       </g>
       {/* gotinhas de nervoso */}
