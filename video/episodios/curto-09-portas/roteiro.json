@@ -1,0 +1,97 @@
+{
+ "serie": "Bíblia Contada",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.4
+  }
+ },
+ "silencio_padrao": 0.15,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "episodio": "curto-09",
+ "slug": "curto-09-portas",
+ "formato": "vertical 1080x1920, 30 fps, ~45-48 s (skill /ig-reel: 15-45 s)",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "O diabo não pode entrar na tua casa (as 4 portas)",
+ "modelagem": "seguindo as skills /ig-reel, /ig-human, /ig-caption e as medidas da cartoon-3d-short: gancho 100/100 no hookscore, beats.py sem alertas, 1 pedido só no fim (EU QUERO, pedido do dono), loop na última frase · Ef 4:26-27 · 2Co 2:10-11 · At 5:3 · Mt 12:43-45 · roteiro em claude/ep18-portas/roteiro.md",
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "O diabo não pode entrar na tua casa."
+  },
+  {
+   "id": "H2",
+   "texto": "A não ser que você abra uma porta.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H3",
+   "texto": "Efésios quatro: não deem lugar ao diabo."
+  },
+  {
+   "id": "H4",
+   "texto": "E você abre quatro."
+  },
+  {
+   "id": "A1",
+   "texto": "Um: dormir brigado."
+  },
+  {
+   "id": "A2",
+   "texto": "Não deixe o sol se pôr enquanto você ainda tá com raiva."
+  },
+  {
+   "id": "B1",
+   "texto": "Dois: guardar mágoa."
+  },
+  {
+   "id": "B2",
+   "texto": "Paulo perdoou pra Satanás não levar vantagem. Segunda Coríntios dois."
+  },
+  {
+   "id": "D1",
+   "texto": "Três: a mentira pequena."
+  },
+  {
+   "id": "D2",
+   "texto": "Ananias mentiu, e Pedro perguntou por que Satanás encheu o coração dele."
+  },
+  {
+   "id": "E1",
+   "texto": "Quatro: a mais perigosa, uma casa limpa."
+  },
+  {
+   "id": "E2",
+   "texto": "Espera. Limpa?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "E3",
+   "texto": "O espírito volta e encontra a casa varrida e arrumada.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "E4",
+   "texto": "Mas vazia. E traz outros sete. Mateus doze."
+  },
+  {
+   "id": "F1",
+   "texto": "Fechar a porta não basta. A casa tem que estar cheia de Deus."
+  },
+  {
+   "id": "Q1",
+   "texto": "Comenta eu quero, que eu te mando a Bíblia inteira explicada."
+  },
+  {
+   "id": "F2",
+   "texto": "Casa cheia? O diabo não entra."
+  }
+ ]
+}

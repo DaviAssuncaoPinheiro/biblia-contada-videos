@@ -22,7 +22,7 @@ As ferramentas leem inglês: cada fala foi medida pela tradução fiel em `scrip
 **CTA**
 - `/ig-reel`: "**Um pedido só, no fim.** Comentar palavra-chave, salvar ou seguir. Um."
 - `/ig-caption`: "A palavra-chave tem que ser **uma palavra, sem espaço**, e tem que ser **falada no vídeo também**. 'Comment CONTRACT' funciona; 'Comment the contract guide' não."
-  → **"EU QUERO" quebra a regra** (duas palavras). Troquei por **BÍBLIA**.
+  → "EU QUERO" tem duas palavras (a skill pede uma). **Decisão do dono: fica EU QUERO** por enquanto.
 - `/ig-reel`: pedido de envio ("manda pra quem…") seria o **segundo** pedido. Saiu.
 - `cartoon-3d-short`: os 20 vídeos medidos não têm CTA nenhum. Aqui vale o `/ig-reel`, que é a skill de Instagram.
 
@@ -48,7 +48,7 @@ As ferramentas leem inglês: cada fala foi medida pela tradução fiel em `scrip
 | 0:33 | Mas vazia. E traz outros sete. Mateus 12. | MAS VAZIA · MT 12:44 |
 | 0:36 | Fechar a porta não basta. | — |
 | 0:37 | A casa tem que estar cheia de Deus. | CHEIA DE DEUS |
-| 0:38 | Comenta BÍBLIA que eu te mando a Bíblia inteira explicada. | COMENTA BÍBLIA |
+| 0:38 | Comenta EU QUERO que eu te mando a Bíblia inteira explicada. | COMENTA EU QUERO |
 | 0:42 | Casa cheia? O diabo não entra. | CASA CHEIA? NÃO ENTRA. |
 
 Formato do gancho: o fato vira um paradoxo sem preparação (`cartoon-3d-short`) e já fala com "você" (`hookscore`).
@@ -79,19 +79,19 @@ O diabo não pode entrar na tua casa. A não ser que você abra uma porta. E a m
 
 Efésios 4:27 · 2 Coríntios 2:10-11 · Atos 5:3 · Mateus 12:43-45
 
-Comenta BÍBLIA que eu te mando a Bíblia inteira explicada.
+Comenta EU QUERO que eu te mando a Bíblia inteira explicada.
 
 #biblia #diabo #jesus #familia #oracao
 
-**Comentário fixado:** Comenta BÍBLIA que eu te mando o link no direct 📖
+**Comentário fixado:** Comenta EU QUERO que eu te mando o link no direct 📖
 
-## Direct automático para quem comentar BÍBLIA (`/ig-dm`, modelo de entrega da palavra-chave)
+## Direct automático para quem comentar EU QUERO (`/ig-dm`, modelo de entrega da palavra-chave)
 
 > {nome}, tá aqui: {link do site}
 > Começa pela história que você mais gosta. Cada uma tem um quiz no final.
 > Qual livro você vai abrir primeiro?
 
-A skill manda **entregar o link na primeira mensagem, sem pedir nada antes**. A resposta automática por palavra-chave pelas ferramentas oficiais do Instagram (ou um parceiro aprovado) está liberada. **Trocar o gatilho da automação de EU QUERO para BÍBLIA.**
+A skill manda **entregar o link na primeira mensagem, sem pedir nada antes**. A resposta automática por palavra-chave pelas ferramentas oficiais do Instagram (ou um parceiro aprovado) está liberada. Gatilho da automação: **EU QUERO** (decisão do dono; ele troca depois).
 
 ## Stories do dia do post (`/ig-story`, 5 telas)
 
@@ -111,7 +111,7 @@ Texto entre y=250 e y=1600.
 
 ## O que as skills derrubaram do seu padrão antigo
 
-1. "EU QUERO" virou **BÍBLIA** (uma palavra).
+1. Palavra-chave: **EU QUERO** (decisão do dono).
 2. Saiu o "manda pra quem…" (pedido único).
 3. Saiu o CTA de 6 s depois do item 1. O pedido vem só no fim.
 4. Duração de ~45 s, contra ~68 s dos curtos.
