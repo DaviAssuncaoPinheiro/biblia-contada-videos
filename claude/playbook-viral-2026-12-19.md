@@ -11,7 +11,7 @@ Base: pesquisa de mercado de 19/12/2026 (2 frentes: virais do nicho e técnicas 
 | Sinais que mais pesam (Mosseri, jan/2025, repetido em 2026) | tempo assistido, curtidas por alcance, **envios por alcance** | Envio pesa mais para alcançar quem não segue. Mosseri (fev/2025): conta o total de segundos assistidos, não a % concluída. |
 | Teste com não seguidores (Mosseri, set/2026) | o post vai para um grupo pequeno de não seguidores; se for melhor que o esperado, repete com mais gente | Viralizar = passar várias rodadas. Sinal: % de views vindo da Aba Reels. |
 | Formato | todos os vídeos acima de 1 mi são longos (4 min); curto 45–70 s teto 150 mil | Longo dá mais segundos assistidos por pessoa (49–93 s contra 16–31 s). |
-| Horizontal x vertical | o horizontal ocupa ~1/3 da tela no Reels | O quadro 0 em tela cheia (vertical) é a maior alavanca de pulo ainda não testada no longo. |
+| Horizontal x vertical | o horizontal ocupa ~1/3 da tela no Reels; não há estudo sério comparando os dois em Reels | Os 4 vídeos acima de 1 mi são horizontais. Decisão do dono: horizontal. |
 
 ## 2. Técnicas para o pulo (com evidência)
 
@@ -38,31 +38,34 @@ Base: pesquisa de mercado de 19/12/2026 (2 frentes: virais do nicho e técnicas 
 
 Tudo o que viraliza no nicho em 2025–2026 com IA fotorrealista recebe crítica (NPR, set/2025). Seu diferencial é traço próprio, o que também conta a favor na regra de originalidade (abr/2026).
 
-## 4. Tema escolhido: "O que acontece 1 segundo depois que você morre"
+## 4. Tema escolhido: "4 coisas que NÃO te salvam" (Mt 7:21-23, "nunca te conheci")
+
+O primeiro candidato ("1 segundo depois que você morre") foi trocado porque o canal já tem um vídeo sobre o que acontece depois da morte.
 
 Por que este (filtro de `analise-queda-views-2026-12-13.md`, seção 4):
-- [x] **NÃO / limite**: "você NÃO dorme quando morre".
-- [x] **Alta ativação**: medo e espanto (a morte é o medo mais universal que existe).
-- [x] **Vale pra você, hoje**: todo mundo que assiste vai morrer.
-- [x] **Destinatário para envio**: "pra quem você quer encontrar do outro lado" e, em dezembro, "pra quem perdeu alguém esse ano" (primeiro Natal sem a pessoa).
-- [x] **Objeto plantado** que paga no fim: "uma palavra que Jesus disse pra um ladrão" → "HOJE" (Lc 23:43).
-- [x] **Arco ameaça → alívio**: sem segunda chance (medo) → o ladrão salvo no último segundo (alívio).
-- Era o 2º da fila de `raiox-ep10-e-temas.md` e ainda não foi feito.
+- [x] **NÃO + você + presente**: "Ir pra igreja te salva? Não." (mesma fórmula do ep10).
+- [x] **Alta ativação**: medo ("nunca te conheci") e espanto ("Judas expulsou demônio", "o diabo sabe a Bíblia").
+- [x] **Destinatário de envio**: "pra alguém que você quer ver do lado de dentro daquela porta".
+- [x] **Objeto plantado** que paga no fim: o sino "1 PALAVRA" → **CONHECER** (Jo 10:14,27), que ainda liga com a ovelha do canal.
+- [x] **Arco ameaça → alívio**: "não te salva" → "ele reconhece a voz de quem fala com ele".
+- [x] **Objeção respondida** antes do fim ("então não precisa ir na igreja?"), que gera debate.
 
 ## 5. Formato
 
-- **Vertical 1080x1920, longo de ~2:30** (o motor do longo, com o quadro 0 em tela cheia dos curtos).
-- 4 itens, **item 1 completo antes de 45 s**, CTA EU QUERO de 6 s logo depois (prints reais do app, como no curto 09).
+- **Horizontal 1920x1080, ~3:45** (decisão do dono, e é o formato dos 4 vídeos acima de 1 mi). Não existe estudo sério comparando horizontal e vertical em Reels; o único teste controlado (Buffer/Animoto, 2019) foi de anúncio no feed, quadrado contra vertical.
+- 4 itens, item 1 com ~30 s, CTA EU QUERO de 6 s logo depois (prints reais do app).
 - Estilo Mascote v2 + Tinta e Papel, plano médio 2,3–2,6 s, 1–2 coisas animando por vez, letreiro um por vez.
-- Rastreador 1-2-3-4 no topo o vídeo inteiro (quem chega no meio entende o tema em 1 s).
+- Rastreador 1-2-3-4 no topo o vídeo inteiro.
 
 ## 6. Ganchos (pontuados no `hookscore.py` da skill /ig-reel, versão em inglês)
 
-| Versão | Fala (0–3 s) | Nota | Quadro 0 |
-|---|---|---|---|
-| **A** | "Quando você morre, você não dorme. Jesus contou quatro coisas que acontecem no primeiro segundo." | **82,3 forte** | Close da ovelha numa cama de hospital, monitor fazendo bip → linha reta; os olhos dela ABREM. Texto: "VOCÊ NÃO DORME" |
-| **B** | "Quatro coisas acontecem um segundo depois que você morre. E ninguém te contou a terceira." | **81,6 forte** | Mesmo close + relógio "00:01" grande no alto |
-| **C** | "O primeiro segundo depois que você morre muda tudo. Jesus contou em Lucas dezesseis." | **78,7 forte** | Close dos olhos abrindo no escuro + 2 mãos de luz (anjos) entrando pelas bordas |
+| Versão | Fala (0–3 s) | Nota |
+|---|---|---|
+| **A** | "Ir pra igreja te salva? Não. Jesus disse isso em Mateus sete." | **80,8 forte** |
+| **B** | "Fazer milagre não te salva. Jesus vai dizer: nunca te conheci. Mateus sete." | **82,3 forte** |
+| **C** | "Ir pra igreja não te salva. Jesus disse em Mateus sete." | **78,0 forte** |
+
+Quadro 0 (todas): porta dourada fechando na cara de uma ovelha de terno com a Bíblia debaixo do braço, som da porta no quadro 0, "IGREJA TE SALVA?" grande e o carimbo "NÃO". Roteiro completo em `roteiro-proximo-nunca-te-conheci.md`.
 
 Publicar as 3 como **Reels de teste**; a vencedora (retenção aos 3 s + views em 72 h) vai para o perfil num dia sem outro post, entre 9h e 12h.
 
@@ -73,7 +76,7 @@ Publicar as 3 como **Reels de teste**; a vencedora (retenção aos 3 s + views e
 | Pulo | < 40% já é recorde do perfil; < 30% é o alvo |
 | Envios ÷ pessoas | > 3% (ep10 teve 3,6%) |
 | Views vindas da Aba Reels | > 80% em 24 h (sinal de que passou no teste com não seguidores) |
-| Tempo médio | > 40 s |
+| Tempo médio | > 49 s (o do ep10) |
 
 ## Fontes
 
