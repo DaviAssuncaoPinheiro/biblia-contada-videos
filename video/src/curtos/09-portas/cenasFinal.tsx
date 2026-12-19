@@ -56,9 +56,10 @@ const HIT = M.deus;
 const SLAM0 = M.fechar - 0.03, SLAM1 = M.fechar + 0.1;
 const ABRE_CAM = M.nao - 0.03;
 const camF1 = (a: number): Cam => {
-  const k = ir(a, ABRE_CAM, ABRE_CAM + 0.33, 0, 1, sai);
-  const z = mix(2.6, 1.0, k) + ir(a, ABRE_CAM + 0.33, S2 + 0.25, 0, 0.025, lin);
-  return [z, mix(680, 540, k), mix(1135, 960, k)];
+  // recuo em 10 quadros com ease-out (quadrático), interpolado em log do zoom (a velocidade percebida fica constante)
+  const k = ir(a, ABRE_CAM, ABRE_CAM + 10 / FPS, 0, 1, Easing.out(Easing.quad));
+  const z = Math.exp(mix(Math.log(2.3), 0, k)) + ir(a, ABRE_CAM + 10 / FPS, S2 + 0.25, 0, 0.025, lin);
+  return [z, mix(680, 540, k), mix(1120, 960, k)];
 };
 const cenaF1 = (a: number) => {
   const porta = a < SLAM0 ? 0.82 + 0.03 * Math.sin(a * 3) : ir(a, SLAM0, SLAM1, 0.82, 0, entra);
@@ -96,7 +97,7 @@ const luzF2 = (a: number): [number, number, number] => [
   ir(a, M.cheia + 0.08, M.cheia + 0.34, 0, 1, sai),
   ir(a, M.cheia + 0.18, HIT - 0.02, 0, 1, sai),
 ];
-const camF2 = (a: number): Cam => camT(ir(a, S2, S3, 1.0, 1.045), 520, 1000, a, [HIT], 18);
+const camF2 = (a: number): Cam => camT(ir(a, S2, S3, 1.0, 1.02), 500, 1000, a, [HIT], 18);
 const cenaF2 = (a: number) => {
   const est = ir(a, HIT, HIT + 0.6, 0, 1, lin);
   const foge = ir(a, HIT - 0.02, HIT + 0.5, 0, 1, lin);

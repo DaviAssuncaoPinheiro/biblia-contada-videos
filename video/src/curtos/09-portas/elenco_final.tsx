@@ -35,12 +35,12 @@ export const CORTE = {
   x0: 120, x1: 870, xi0: 142, xi1: 848, cx: 495,
   forro: 868, laje: 846, rodape: 1190, pes: 1250, piso: 1268, base: 1292,
   apice: [495, 568] as Pt, telhado: { e: [72, 884] as Pt, topo: [495, 516] as Pt, d: [918, 884] as Pt },
-  biblia: [470, 1180] as Pt,
+  biblia: [420, 1180] as Pt,
   /** fonte da luz de cada cômodo: sala (a Bíblia) · quarto · sótão */
-  fontes: [[470, 1168], [330, 790], [660, 790]] as Pt[],
+  fontes: [[420, 1168], [330, 790], [660, 790]] as Pt[],
   janelas: [
     { x: 182, y: 892, w: 128, h: 92 }, // sala, esquerda (acima da Ovelhinha)
-    { x: 405, y: 892, w: 130, h: 132 }, // sala, centro (acima do Cordeirinho)
+    { x: 355, y: 892, w: 130, h: 132 }, // sala, centro (acima do Cordeirinho)
     { x: 382, y: 690, w: 84, h: 80 }, // quarto do filho
   ],
   redonda: { cx: 600, cy: 742, r: 42 }, // sótão
@@ -115,7 +115,8 @@ const FamiliaOrando: React.FC<{ a: number; luz: number; id: string }> = ({ a, lu
   const resp = (k: number) => 1 + 0.012 * Math.sin(a * 2.4 + k);
   const sus = (k: number) => 0.08 + 0.14 * Math.abs(Math.sin(a * 8 + k));
   const SA = 1.12, SF = 1.42, SJ = 0.9;
-  const XM = 300, XF = 470, XP = 640, XJ = 772, YP = C.pes;
+  // (deslocados 50 px pra esquerda: o manto de Jesus não passa de x 850 na tela)
+  const XM = 250, XF = 420, XP = 590, XJ = 722, YP = C.pes;
   // mão de Jesus no ombro direito do Carneiro (tela) → coords locais de Jesus
   const ombro: Pt = [XP + 50 * SA * 1.05, YP - 80 * SA * 1.05];
   const maoJ: Pt = [(ombro[0] - XJ) / SJ, (ombro[1] - (YP + 4)) / SJ];
@@ -303,11 +304,11 @@ export const CasaCorteF9: React.FC<CasaCorteF9Props> = ({ a, luz, estouro = 0, f
           })}
           <path d={`M${C.xi0} ${C.rodape} L${C.xi1} ${C.rodape}`} stroke={L} strokeWidth={4} />
           {/* tapete */}
-          <ellipse cx={470} cy={1238} rx={300} ry={26} fill="#c8513a" stroke={L} strokeWidth={4} />
-          <ellipse cx={470} cy={1238} rx={262} ry={18} fill="none" stroke="#f0c768" strokeWidth={3} strokeDasharray="10 8" />
+          <ellipse cx={420} cy={1238} rx={300} ry={26} fill="#c8513a" stroke={L} strokeWidth={4} />
+          <ellipse cx={420} cy={1238} rx={262} ry={18} fill="none" stroke="#f0c768" strokeWidth={3} strokeDasharray="10 8" />
           {/* quadrinho e arandela à direita (atrás de Jesus) */}
-          <rect x={612} y={930} width={96} height={76} rx={6} fill="#fff1d2" stroke={L} strokeWidth={4} />
-          <path d={`M660 944 L660 994 M642 960 L678 960`} stroke="#c8513a" strokeWidth={6} strokeLinecap="round" />
+          <rect x={560} y={930} width={96} height={76} rx={6} fill="#fff1d2" stroke={L} strokeWidth={4} />
+          <path d={`M608 944 L608 994 M590 960 L626 960`} stroke="#c8513a" strokeWidth={6} strokeLinecap="round" />
           <path d={`M790 960 l0 40 M772 960 h36 l-8 -26 h-20 Z`} fill="#fff1d2" stroke={L} strokeWidth={3.4} strokeLinejoin="round" />
         </g>
         {/* quarto do filho (azul-clarinho com estrelas) */}
@@ -374,9 +375,9 @@ export const CasaCorteF9: React.FC<CasaCorteF9Props> = ({ a, luz, estouro = 0, f
       {/* mesinha vazia no escuro (antes da luz): a família ainda não está */}
       {ls < 0.999 && (
         <g filter="url(#t2)" opacity={1}>
-          <ellipse cx={470} cy={1196} rx={150} ry={26} fill="#b47a52" stroke={L} strokeWidth={4} />
-          <path d="M320 1196 Q470 1240 620 1196 L620 1206 Q470 1252 320 1206 Z" fill="#8a5631" stroke={L} strokeWidth={4} strokeLinejoin="round" />
-          <path d="M358 1206 L374 1252 M582 1206 L566 1252" stroke={L} strokeWidth={10} strokeLinecap="round" />
+          <ellipse cx={420} cy={1196} rx={150} ry={26} fill="#b47a52" stroke={L} strokeWidth={4} />
+          <path d="M270 1196 Q420 1240 570 1196 L570 1206 Q420 1252 270 1206 Z" fill="#8a5631" stroke={L} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M308 1206 L324 1252 M532 1206 L516 1252" stroke={L} strokeWidth={10} strokeLinecap="round" />
         </g>
       )}
       {/* ---------------- a família (só aparece onde a luz da sala chegou) */}
@@ -537,7 +538,7 @@ export const CelularF9: React.FC<CelularF9Props> = ({ a, digita, pop, entra = 1,
   const yC = S.y0 + 712; // centro da linha do comentário novo
   const sobe = (1 - eo(entra)) * 1100;
   return (
-    <g transform={`translate(0 ${f1(sobe)}) rotate(-2.5 ${P.cx} 860) translate(0 ${f1(5 * Math.sin(a * 1.7))})`}>
+    <g transform={`translate(0 ${f1(sobe)}) rotate(${f1(-2.5 + 1.1 * Math.sin(a * 1.3))} ${P.cx} 860) translate(0 ${f1(11 * Math.sin(a * 1.9))})`}>
       <defs>
         <clipPath id={`${id}tl`}><rect x={S.x0} y={S.y0} width={W} height={S.y1 - S.y0} rx={46} /></clipPath>
         <clipPath id={`${id}im`}><rect x={S.x0} y={S.y0 + 112} width={W} height={360} /></clipPath>
@@ -601,7 +602,7 @@ export const CelularF9: React.FC<CelularF9Props> = ({ a, digita, pop, entra = 1,
             return <rect x={xc} y={yC - 26} width={5} height={52} rx={2} fill="#e8574d" />;
           })()}
           {/* coraçãozinho do comentário */}
-          <g transform={`translate(${S.x1 - 52} ${yC})`}><CoracaoIcone s={1.2} cheio={kp} /></g>
+          <g transform={`translate(${S.x1 - 52} ${yC}) scale(${f1(kp >= 1 ? 1 + 0.16 * Math.abs(Math.sin(a * 4.4)) : 1)})`}><CoracaoIcone s={1.2} cheio={kp} /></g>
         </g>
       </g>
       {/* corações subindo do comentário (fora do recorte: escapam do celular) */}
@@ -665,10 +666,10 @@ export const BolhaDMF9: React.FC<{ a: number; k: number; x: number; y: number; y
   const yy = mix(y0, y, eo(e));
   const w = 470, h = 470;
   return (
-    <g transform={`translate(${f1(x)} ${f1(yy + 6 * Math.sin(a * 2))}) scale(${f1(s)})`}>
+    <g transform={`translate(${f1(x)} ${f1(yy + 9 * Math.sin(a * 2.1))}) rotate(${f1(1.2 * Math.sin(a * 1.5))}) scale(${f1(s)})`}>
       {/* raios e glow atrás */}
-      <Glow id={`${id}gl`} rx={360} ry={360} cor="#ffe39a" op={0.85} miolo={0.35} />
-      <g transform={`rotate(${f1(a * 12)})`} opacity={0.55}>
+      <Glow id={`${id}gl`} rx={360} ry={360} cor="#ffe39a" op={0.75 + 0.2 * Math.sin(a * 3.4)} miolo={0.35} />
+      <g transform={`rotate(${f1(a * 32)})`} opacity={0.5 + 0.2 * Math.sin(a * 2.6)}>
         {Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30})`} d="M0 -14 L330 -46 L330 46 L0 14 Z" fill="#fff3c4" opacity={0.5} />)}
       </g>
       {/* bolha */}
@@ -681,8 +682,19 @@ export const BolhaDMF9: React.FC<{ a: number; k: number; x: number; y: number; y
         <circle r={30} fill="#e8574d" stroke={L} strokeWidth={4} />
         <path d="M-15 -1 L15 -12 L6 14 L0 3 Z M0 3 L15 -12" fill="#fffaf0" stroke={L} strokeWidth={2.6} strokeLinejoin="round" />
       </g>
-      <Glow id={`${id}gl2`} cy={20} rx={190} ry={210} cor="#ffd36b" op={0.6} miolo={0.3} />
-      <g transform="translate(0 28) rotate(-4)"><LivroDourado a={a} id={`${id}lv`} /></g>
+      <Glow id={`${id}gl2`} cy={20} rx={190} ry={210} cor="#ffd36b" op={0.5 + 0.25 * Math.abs(Math.sin(a * 3.4))} miolo={0.3} />
+      {/* brilho girando logo atrás do livro */}
+      <g transform={`translate(0 28) rotate(${f1(-a * 45)})`} opacity={0.75}>
+        {Array.from({ length: 8 }, (_, i) => <path key={i} transform={`rotate(${i * 45})`} d="M0 -10 L205 -26 L205 26 L0 10 Z" fill="#fff6d0" opacity={0.55} />)}
+      </g>
+      {/* livro pulsa devagar e balança */}
+      <g transform={`translate(0 28) rotate(${f1(-4 + 2.5 * Math.sin(a * 1.8))}) scale(${f1(1 + 0.04 * Math.sin(a * 3.4))})`}><LivroDourado a={a} id={`${id}lv`} /></g>
+      {/* cintilas subindo do livro */}
+      {Array.from({ length: 7 }, (_, i) => {
+        const ph = fr(a * 0.6 + i / 7);
+        const px = (hs(i, 21) - 0.5) * 300 + Math.sin(a * 2 + i) * 14, py = 150 - ph * 380;
+        return <g key={`s${i}`} transform={`translate(${f1(px)} ${f1(py)}) rotate(${f1(a * 90 + i * 40)})`} opacity={sino(ph)}><Cintila r={8 + 6 * hs(i, 22)} cor={OURO_C} /></g>;
+      })}
       {[[-180, -120, 0], [170, -170, 1.2], [190, 120, 2.4], [-170, 160, 3.6], [0, -205, 4.8]].map(([px, py, ph], i) => {
         const tw = Math.abs(Math.sin(a * 2.6 + ph));
         return <g key={i} transform={`translate(${px} ${py}) rotate(${f1(a * 40 + i * 20)})`} opacity={0.4 + 0.6 * tw}><Cintila r={12 + 10 * tw} cor={OURO_C} /></g>;
