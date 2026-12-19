@@ -1,0 +1,142 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 19,
+ "slug": "19-deus-fala-por-sonho",
+ "formato": "vertical 1080x1920, 30 fps, ~2:15",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Sonhou com cobra e acha que é Deus? Esquece. (3 lugares de onde o sonho vem; Jó 33)",
+ "decupagem": "claude/roteiro-19-deus-fala-por-sonho.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 1.0,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Sonhou com cobra e acha que é Deus te avisando? Esquece."
+  },
+  {
+   "id": "H2",
+   "texto": "Mas Deus fala, sim, em sonho. Tá escrito: Jó trinta e três."
+  },
+  {
+   "id": "H3",
+   "texto": "Só que a Bíblia mostra três lugares de onde o sonho vem. E só um é Deus."
+  },
+  {
+   "id": "H4",
+   "texto": "E o sonho que vem dele tem uma marca que os outros não têm."
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: da tua cabeça.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1b",
+   "texto": "Eclesiastes cinco: da muita ocupação vêm os sonhos."
+  },
+  {
+   "id": "I1c",
+   "texto": "Viu vídeo de cobra antes de dormir? Brigou com alguém? Comeu pizza meia-noite?"
+  },
+  {
+   "id": "I1d",
+   "texto": "A cabeça passa tudo de novo de noite. Isso não é aviso. É gaveta bagunçada."
+  },
+  {
+   "id": "Q1",
+   "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira, contada de um jeito fácil. De Gênesis a Apocalipse, uma história por vez, com mapas, personagens e linha do tempo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: de mentira. E esse é o perigoso.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2b",
+   "texto": "Tem gente que usa sonho pra mandar em você. Sonhei que você tem que me dar dinheiro. Sonhei que fulano tá contra você."
+  },
+  {
+   "id": "I2c",
+   "texto": "Deus avisou em Jeremias vinte e três: tem gente contando sonho que eu nunca mandei."
+  },
+  {
+   "id": "I2d",
+   "texto": "E perguntou: o que a palha tem a ver com o trigo?"
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: de Deus. E esses mudaram a história.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3b",
+   "texto": "José, o marido de Maria, sonhou: levanta, pega o menino e foge pro Egito."
+  },
+  {
+   "id": "I3c",
+   "texto": "Ele levantou na mesma noite. Dias depois, Herodes mandou matar os meninos de Belém."
+  },
+  {
+   "id": "I3d",
+   "texto": "E no julgamento de Jesus, a mulher de Pilatos mandou um recado: não te mete com esse justo. Hoje eu sofri muito num sonho por causa dele."
+  },
+  {
+   "id": "I3e",
+   "texto": "Pilatos não ouviu.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "M1",
+   "texto": "Agora repara na marca.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "M2",
+   "texto": "Nenhum sonho de Deus na Bíblia mandou alguém contra o que ele já tinha falado."
+  },
+  {
+   "id": "M3",
+   "texto": "Deuteronômio treze: se o sonho até se cumprir, mas te levar pra longe de Deus, não é Deus."
+  },
+  {
+   "id": "M4",
+   "texto": "A marca é uma palavra só: confere."
+  },
+  {
+   "id": "M5",
+   "texto": "Sonhou? Confere com o que tá escrito."
+  },
+  {
+   "id": "O1",
+   "texto": "Então Deus não fala mais por sonho? Fala. Atos dois: nos últimos dias, os velhos vão sonhar sonhos.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "O2",
+   "texto": "Mas o Deus que fala de noite deixou tudo escrito de dia. E ele não se contradiz."
+  },
+  {
+   "id": "F1",
+   "texto": "Se você acordou de madrugada com o coração apertado, abre a Bíblia antes de abrir o WhatsApp.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "E manda esse vídeo pra aquela pessoa que todo dia acorda te contando um sonho."
+  }
+ ]
+}
