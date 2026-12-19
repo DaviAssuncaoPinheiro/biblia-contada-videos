@@ -52,7 +52,7 @@ Por que este (filtro de `analise-queda-views-2026-12-13.md`, seção 4):
 
 ## 5. Formato
 
-- **Horizontal 1920x1080, ~3:45** (decisão do dono, e é o formato dos 4 vídeos acima de 1 mi). Não existe estudo sério comparando horizontal e vertical em Reels; o único teste controlado (Buffer/Animoto, 2019) foi de anúncio no feed, quadrado contra vertical.
+- **Horizontal 1920x1080, 2:54 (sempre abaixo de 3:00)**: o Instagram não recomenda Reels acima de 3 min a quem não segue (Buffer, 2,7 mi Reels: ≥180 s = −49,3% de alcance). Formato horizontal por decisão do dono, e é o formato dos 4 vídeos acima de 1 mi. Não existe estudo sério comparando horizontal e vertical em Reels; o único teste controlado (Buffer/Animoto, 2019) foi de anúncio no feed, quadrado contra vertical.
 - 4 itens, item 1 com ~30 s, CTA EU QUERO de 6 s logo depois (prints reais do app).
 - Estilo Mascote v2 + Tinta e Papel, plano médio 2,3–2,6 s, 1–2 coisas animando por vez, letreiro um por vez.
 - Rastreador 1-2-3-4 no topo o vídeo inteiro.

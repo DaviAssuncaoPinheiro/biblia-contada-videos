@@ -1,0 +1,184 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 18,
+ "slug": "18-nunca-te-conheci",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Ir pra igreja te salva? Não. (4 coisas que não te salvam, Mt 7:21-23)",
+ "decupagem": "claude/roteiro-18-nunca-te-conheci.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 1.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Ir pra igreja te salva? Não. Jesus disse que muita gente que chama ele de Senhor vai ouvir isso:"
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "texto": "Eu nunca conheci vocês.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "H1b",
+   "texto": "Tá escrito: Mateus sete, vinte e três.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que, se faz tudo certo na igreja, tá garantido. Esquece.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que parecem garantia e não são. E a primeira você fez domingo passado.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H4",
+   "texto": "A quarta é uma palavra só. E é a chave daquela porta.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: chamar ele de Senhor.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus disse: nem todo mundo que me diz Senhor, Senhor, vai entrar no reino. Mateus sete, vinte e um."
+  },
+  {
+   "id": "I1c",
+   "texto": "Dá pra cantar o nome dele no culto inteiro… e nunca ter falado com ele."
+  },
+  {
+   "id": "I1d",
+   "texto": "Dá pra dizer Senhor com a boca… e na vida quem manda é você."
+  },
+  {
+   "id": "I1e",
+   "texto": "Ele não procura quem fala o nome. Procura quem faz a vontade do Pai."
+  },
+  {
+   "id": "Q1",
+   "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira, contada de um jeito fácil. De Gênesis a Apocalipse, uma história por vez, com mapas, personagens e linha do tempo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: fazer milagre no nome dele. E aqui entra o Judas.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2b",
+   "texto": "Jesus disse que naquele dia muitos vão falar: Senhor, a gente expulsou demônio no teu nome."
+  },
+  {
+   "id": "I2c",
+   "texto": "Sabe quem também expulsou demônio? Judas."
+  },
+  {
+   "id": "I2d",
+   "texto": "Jesus mandou os doze expulsar demônios. E Judas tava no meio. Mateus dez."
+  },
+  {
+   "id": "I2e",
+   "texto": "O poder passou pela mão dele. Mas o coração tava na bolsa de dinheiro."
+  },
+  {
+   "id": "I2f",
+   "texto": "Deus pode usar a tua mão… sem nunca ter o teu coração."
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: saber a Bíblia de cor.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3b",
+   "texto": "Jesus falou pros fariseus: vocês estudam as Escrituras achando que nelas tem vida. Mas não querem vir a mim. João cinco."
+  },
+  {
+   "id": "I3c",
+   "texto": "E sabe quem conhece a Bíblia melhor que muito crente? O diabo."
+  },
+  {
+   "id": "I3d",
+   "texto": "No deserto, ele citou o Salmo noventa e um pra Jesus."
+  },
+  {
+   "id": "I3e",
+   "texto": "Saber o que tá escrito não é conhecer quem escreveu."
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A palavra da chave.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Repara: Jesus não falou: vocês não me conheceram. Falou: eu nunca conheci vocês."
+  },
+  {
+   "id": "I4c",
+   "texto": "A palavra é essa: conhecer."
+  },
+  {
+   "id": "J2",
+   "voz": "jesus",
+   "texto": "Eu sou o bom pastor. Conheço as minhas ovelhas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "Ele não vai olhar o teu currículo. Vai ver se reconhece a tua voz.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "E a voz que ele reconhece é a de quem fala com ele quando ninguém tá vendo."
+  },
+  {
+   "id": "O1",
+   "texto": "Então não precisa ir na igreja?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "O2",
+   "texto": "Precisa. A ovelha anda com o rebanho. Mas o rebanho não te salva. O pastor salva."
+  },
+  {
+   "id": "F1",
+   "texto": "Naquele dia, Jesus não vai perguntar o quanto você fez. Vai ver se ele te conhece.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "E essa porta ainda tá aberta. Hoje."
+  },
+  {
+   "id": "F3",
+   "texto": "Manda esse vídeo pra alguém que você quer ver do lado de dentro dela. Você sabe quem é.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

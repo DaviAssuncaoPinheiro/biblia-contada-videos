@@ -63,6 +63,9 @@ import { Curto6, CapaCurto6, QUADROS_CURTO6 } from "./curtos/06-anjo-na-casa";
 import { Curto7, CapaCurto7, QUADROS_CURTO7 } from "./curtos/07-castigo";
 import { Curto8, Curto8B, CapaCurto8, CapaCurto8B, QUADROS_CURTO8 } from "./curtos/08-oracao-rapida";
 import { Curto9, CapaCurto9, QUADROS_CURTO9 } from "./curtos/09-portas";
+import { FolhaTerno18 } from "./episodios/18-nunca-te-conheci/dev";
+import { Ep18, QUADROS_EP18 } from "./episodios/18-nunca-te-conheci";
+import { Capa18 } from "./episodios/18-nunca-te-conheci/capa";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -190,6 +193,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="StorySiteUnico" component={StorySiteUnicoComSom} durationInFrames={quadrosStoryUnico} fps={30} width={1080} height={1920} />
     <Composition id="StoryEuQuero" component={StoryEuQuero} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySiteUnicoMudo" component={StorySiteUnico} durationInFrames={quadrosStoryUnico} fps={30} width={1080} height={1920} />
+    <Composition id="Nunca18" component={Ep18} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Nunca18Mudo" component={Ep18} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaNunca18" component={Capa18} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaNunca18Vertical" component={Capa18} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="FolhaTerno18" component={FolhaTerno18} durationInFrames={2} fps={30} width={1920} height={1080} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="Elenco" component={Elenco} durationInFrames={1} fps={FPS} width={1920} height={1080} />
