@@ -3,11 +3,14 @@
 //   MarcaAbertura · contorno roxo pulsando + número + cadeado abrindo + fumaça entrando numa abertura da casa (H4)
 //   JanelaPorao  · janelinha do porão no rodapé da casa (fecha/abre), pra 4ª abertura do H4
 //   FlashHit     · clarão branco de HIT dentro de um plano (HUD)
+//   CarneiroPorta · o Carneiro DE COSTAS (pijama listrado, cabeça fofa) estendendo o casco até a maçaneta (H2/H3)
 // Estilo Mascote v2: linha marrom #3b2416, cor chapada, url(#t2).
 import React from "react";
 import { COR, FONTE } from "../../estilo/tintaPapel";
 import { Glow } from "../06-anjo-na-casa/elenco_casa_anjo";
 import { FumacaRoxa } from "./elenco_portas";
+import { Carneiro, ESCALA_ELE } from "../05-celular-na-cama/elenco_casal";
+import type { Pt } from "./comum";
 import { DOURADO, BRASA } from "./comum";
 
 const L = "#3b2416";
@@ -120,4 +123,22 @@ export const JanelaPorao: React.FC<{ abre: number }> = ({ abre }) => {
 export const FlashHit: React.FC<{ a: number; t: number; op?: number; dur?: number }> = ({ a, t, op = 0.32, dur = 0.14 }) => {
   if (a < t || a > t + dur) return null;
   return <rect x={0} y={0} width={1080} height={1920} fill="#fffaf0" opacity={f1(op * (1 - (a - t) / dur))} />;
+};
+
+/**
+ * Carneiro de costas na frente da porta (coordenadas da cena do PortaClose). base = pés (tela), S = escala.
+ * alvo = ponto da TELA onde o casco direito vai (a maçaneta) ou undefined (braço baixado). O braço alcança ≤ 132·S·1,05 a partir do ombro.
+ * incl = inclinação (graus, negativo = pra trás/esquerda). treme = tremedeira de susto (px).
+ */
+export const CarneiroPorta: React.FC<{ base: Pt; S: number; alvo?: Pt; incl?: number; treme?: number; a: number; id: string }> = ({ base, S, alvo, incl = 0, treme = 0, a, id }) => {
+  const k = S * ESCALA_ELE;
+  const loc: Pt | undefined = alvo ? [(alvo[0] - base[0]) / k, (alvo[1] - base[1]) / k] : undefined;
+  // respiração (o corpo sobe e desce de leve) + tremedeira
+  const resp = Math.sin(a * 3.1) * 1.2;
+  const tx = base[0] + Math.sin(a * 53) * treme, ty = base[1] + resp;
+  return (
+    <g transform={`translate(${f1(tx)} ${f1(ty)}) scale(${S})`} filter="url(#t2)">
+      <Carneiro id={id} pose="costas" maoD={loc} maoE={[-74, -60]} incl={incl} sombra={false} />
+    </g>
+  );
 };

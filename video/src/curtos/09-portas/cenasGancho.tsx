@@ -15,11 +15,11 @@
 //       janela da sala, porão) com cadeado abrindo e número; a cúpula enfraquece; rastreador pipoca em "quatro" (HIT).
 //       Letreiro VOCÊ ABRE 4 (mais baixo, pra não bater no rastreador).
 import { Easing, T, w, ir, tremor } from "./comum";
-import type { Plano, Cam } from "./comum";
-import { CASA9, ExteriorCasa9, PortaClose, Sombra, SombraRasteja, Letreiro9, CarimboRef } from "./elenco";
+import type { Plano, Cam, Pt } from "./comum";
+import { CASA9, ExteriorCasa9, PortaClose, Sombra, SombraRasteja, Letreiro9, CarimboRef, pontoPorta, PORTA } from "./elenco";
 import { CenaQuadro0, PlacaQuadro0, CAM_QUADRO0 } from "./quadro0";
 import { Rastreador9 } from "./rastreador";
-import { MarcaAbertura, JanelaPorao, FlashHit } from "./elenco_gancho";
+import { MarcaAbertura, JanelaPorao, FlashHit, CarneiroPorta } from "./elenco_gancho";
 
 // ------------------------------------------------------------------ utilidades
 const c01 = (v: number) => Math.min(1, Math.max(0, v));
@@ -58,12 +58,14 @@ const recuaH1 = (a: number) => {
   return 0;
 };
 /** a Sombra recuando com a mão queimada (depois de "casa") — desenhada por conta própria pra ficar inteira no quadro */
-const RECUA_X = 330;
+const RECUA_X = 400;
 const camH1 = (a: number, de: number, ate: number): Cam => {
   const [z0, x0, y0] = CAM_QUADRO0!(a, de, ate);
-  const k = arr(a, M.entrar + 0.02);
-  const z = mix(z0, 1.36 + 0.04 * c01((a - M.entrar) / 1.1), k);
-  return camT(z, mix(x0, 360, k), mix(y0, 900, k), a, [M.nao1], 18);
+  // arranque SUAVE em "entrar" (10 quadros, ease-out) e zoom pequeno: casa e golpe continuam em x ≤ 850 (faixa dos botões livre)
+  const k = arr(a, M.entrar + 0.02, 0.34);
+  const z = mix(z0, 1.1 + 0.02 * c01((a - M.entrar) / 1.1), k);
+  // x pra DIREITA (590): a casa encosta pra esquerda e fica em x ≤ ~870; a Sombra continua inteira na esquerda
+  return camT(z, mix(x0, 590, k), mix(y0, 950, k), a, [M.nao1], 18);
 };
 
 const cenaH1 = (a: number) => {
@@ -85,23 +87,55 @@ const cenaH1 = (a: number) => {
   );
 };
 
-// ================================================================== g2/g3 · PORTA por dentro
+// ================================================================== g2/g3 · PORTA por dentro (Carneiro de costas abrindo)
 const camH2 = (a: number): Cam => {
-  const k = arr(a, M.abra - 0.02);
-  const z = mix(1.26 + 0.06 * c01((a - S2) / 0.9), 1.55, k);
-  return [z, mix(700, 740, k), mix(900, 860, k)];
+  const k = arr(a, M.abra - 0.02, 0.32);
+  const z = mix(1.12 + 0.05 * c01((a - S2) / 0.85), 1.36, k);
+  return [z, mix(600, 690, k), mix(960, 900, k)];
 };
-const maoH2 = (a: number) => ir(a, S2 + 0.12, S2 + 0.62, 0, 1, sai);
 const macanetaH2 = (a: number) => ir(a, M.abra, M.abra + 0.22, 0, 1, sai);
-const cenaH2 = (a: number) => (
-  <PortaClose a={a} abre={ir(a, M.abra + 0.24, M.porta, 0, 0.05)} macaneta={macanetaH2(a)} mao={maoH2(a)} fumacaFresta={ir(a, M.abra + 0.24, M.porta, 0, 0.25)} id="g9pc" />
-);
+/** onde o casco segura: na alavanca da maçaneta (ela desce 38° ao girar) */
+const maoNaMacaneta = (abre: number, mac: number): Pt => {
+  const K = pontoPorta(abre, PORTA.macaneta[0], PORTA.macaneta[1]);
+  return [K[0] - 34 + 6 * mac, K[1] + 12 + 22 * mac];
+};
+/** Carneiro: pés em (470, 1560), escala 2,9 — over-the-shoulder, a cabeça fofa embaixo à esquerda do vão */
+const CARN = { x: 470, y: 1560, S: 2.9 };
+/** o braço sobe até a maçaneta entre S2+.1 e S2+.6 */
+const alvoH2 = (a: number, abre: number, mac: number): Pt => {
+  const e = ir(a, S2 + 0.1, S2 + 0.6, 0, 1, sai);
+  const m = maoNaMacaneta(abre, mac);
+  const desc: Pt = [CARN.x + 150, CARN.y - 250];
+  return [mix(desc[0], m[0], e), mix(desc[1], m[1], e)];
+};
+const cenaH2 = (a: number) => {
+  const abre = ir(a, M.abra + 0.24, M.porta, 0, 0.05), mac = macanetaH2(a);
+  return (
+    <g>
+      <PortaClose a={a} abre={abre} macaneta={mac} mao={0} fumacaFresta={ir(a, M.abra + 0.24, M.porta, 0, 0.25)} id="g9pc" />
+      <CarneiroPorta a={a} base={[CARN.x, CARN.y]} S={CARN.S} alvo={alvoH2(a, abre, mac)} incl={ir(a, M.abra, M.abra + 0.3, 0, 3)} id="g9cn" />
+    </g>
+  );
+};
 const abreH3 = (a: number) => ir(a, M.porta, M.porta + 0.32, 0.05, 0.82, sai);
 const camH3 = (a: number): Cam => camT(ir(a, M.porta, S4, 1.0, 1.08, lin), 560, ir(a, M.porta, S4, 920, 880, lin), a, [M.porta], 20);
-const cenaH3 = (a: number) => (
-  <PortaClose a={a} abre={abreH3(a)} macaneta={1 - ir(a, M.porta + 0.3, M.porta + 0.6, 0, 1)} mao={1 - ir(a, M.porta + 0.1, M.porta + 0.4, 0, 1, sai)}
-    luzDentro={ir(a, M.porta, M.porta + 0.5, 1, 0.7)} fumacaFresta={ir(a, M.porta, M.porta + 0.6, 0.3, 1)} olhosFora={ir(a, M.porta + 0.1, M.porta + 0.5, 0, 1)} id="g9pd" />
-);
+const cenaH3 = (a: number) => {
+  const abre = abreH3(a);
+  // no HIT ele pula pra trás (esquerda/baixo), solta a maçaneta e fica tremendo — o vão fica livre pros olhos lá fora
+  const pula = ir(a, M.porta + 0.04, M.porta + 0.34, 0, 1, sai);
+  const solta = ir(a, M.porta + 0.04, M.porta + 0.24, 0, 1, sai);
+  const m = maoNaMacaneta(abre, 1);
+  const bx = mix(CARN.x, 140, pula), by = mix(CARN.y, 1700, pula);
+  const desc: Pt = [bx + 170, by - 420];
+  return (
+    <g>
+      <PortaClose a={a} abre={abre} macaneta={1 - ir(a, M.porta + 0.3, M.porta + 0.6, 0, 1)} mao={0}
+        luzDentro={ir(a, M.porta, M.porta + 0.5, 1, 0.7)} fumacaFresta={ir(a, M.porta, M.porta + 0.6, 0.3, 1)} olhosFora={ir(a, M.porta + 0.1, M.porta + 0.5, 0, 1)} id="g9pd" />
+      <CarneiroPorta a={a} base={[bx, by]} S={CARN.S} alvo={[mix(m[0], desc[0], solta), mix(m[1], desc[1], solta)]}
+        incl={mix(3, -9, pula)} treme={pula > 0.9 ? 2.5 : 0} id="g9cm" />
+    </g>
+  );
+};
 
 // ================================================================== g4 · EXTERIOR: buraco-porta e o pé no vão
 const SB4 = { x: 150, s: 1.0 };
@@ -180,15 +214,19 @@ export const PLANOS_GANCHO: Plano[] = [
   },
   {
     de: S2, xfade: 0.23, flash: false, cam: (a) => camH2(a), cena: cenaH2,
-    hud: (a) => <Letreiro9 a={a} de={S2} ate={M.porta + 0.02} linhas={["A NÃO SER QUE", "VOCÊ ABRA"]} destaque="ABRA" y={420} id="g9l2" />,
+    hud: (a) => (
+      <g opacity={1 - ir(a, M.porta - 0.12, M.porta - 0.02, 0, 1, lin)}>
+        <Letreiro9 a={a} de={S2} linhas={["A NÃO SER QUE", "VOCÊ ABRA"]} destaque="ABRA" y={420} id="g9l2" />
+      </g>
+    ),
   },
   { de: S3, cam: (a) => camH3(a), cena: cenaH3 },
   {
     de: S4, xfade: 0.23, flash: false, cam: (a) => camH4(a), cena: cenaH4,
     hud: (a) => (
       <g>
-        <CarimboRef a={a} de={M.efesios} ate={M.nao3 - 0.05} txt="EF 4:27" x={560} y={430} rot={-7} id="g9cr" />
-        <Letreiro9 a={a} de={M.nao3 - 0.04} linhas={["NÃO DEEM LUGAR", "AO DIABO"]} destaque="DIABO" y={390} tam={86} id="g9l4" />
+        <Letreiro9 a={a} de={S4} linhas={["NÃO DEEM LUGAR", "AO DIABO"]} destaque="DIABO" y={380} tam={86} id="g9l4" />
+        <CarimboRef a={a} de={M.efesios + 0.12} ate={M.nao3 + 0.12} txt="EF 4:27" x={640} y={590} rot={-7} s={0.9} id="g9cr" />
         <FlashHit a={a} t={M.lugar} op={0.3} />
       </g>
     ),
