@@ -33,11 +33,14 @@ const TRECHOS: Trecho[] = (() => {
 const SEM_LEGENDA = (a: number) => a >= T.Q1 - 0.1 && a < T.F2 - 0.1;
 const LegendaCorrida: React.FC<{ a: number }> = ({ a }) => {
   if (SEM_LEGENDA(a)) return null;
-  const x = TRECHOS.find((t) => t.bloco !== "Q1" && a >= t.de - 0.05 && a < t.ate);
+  // LOOP: nos últimos 0,3 s volta a 1ª frase ("O DIABO NÃO PODE"), igual ao quadro 0, para a legenda não piscar na volta
+  const fimLoop = a >= DURACAO - 0.3;
+  const x = fimLoop ? TRECHOS[0] : TRECHOS.find((t) => t.bloco !== "Q1" && a >= t.de - 0.05 && a < t.ate);
   if (!x) return null;
   const txt = x.txt.replace(/[.,:;]$/g, "").toUpperCase();
   const tam = Math.min(76, 1300 / Math.max(10, txt.length));
-  const k = Math.min(1, (a - x.de + 0.05) / 0.12);
+  // a 1ª frase já entra 100% no quadro 0 (capa/loop)
+  const k = fimLoop || x === TRECHOS[0] ? 1 : Math.min(1, (a - x.de + 0.05) / 0.12);
   return (
     <text x={500} y={SEGURA.legendaY} textAnchor="middle" fontFamily={FONTE.titulo} fontSize={tam} fill="#ffffff" stroke={TINTA} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round"
       letterSpacing={1} opacity={k} transform={`translate(0 ${8 * (1 - k)})`}>{txt}</text>
