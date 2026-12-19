@@ -16,12 +16,14 @@
 //       correndo e BATE na cúpula (faíscas), queima a mão e recua; em "não" a placa O DIABO NÃO PODE ENTRAR volta.
 //   f5  últimos 0,6 s = QUADRO 0 (CenaQuadro0 + PlacaQuadro0 + câmera do quadro 0) com o tempo deslocado: o último quadro é o
 //       quadro anterior ao 0 do vídeo (a Sombra avança e a garra encosta na cúpula), então o loop volta liso.
+import React from "react";
+import { staticFile } from "remotion";
 import { Easing, T, w, ir, tremor, FPS, INICIO, DURACAO, QUADROS_CURTO9 } from "./comum";
 import type { Plano, Cam } from "./comum";
 import { ExteriorCasa9, Sombra, Letreiro9, CASA9 } from "./elenco";
 import { Rastreador9 } from "./rastreador";
 import { CenaQuadro0, PlacaQuadro0 } from "./quadro0";
-import { CasaCorteF9, CelularF9, BolhaDMF9, FundoCTAF9, BatidaF9, SOMBRINHAS_F9 } from "./elenco_final";
+import { CasaCorteF9, CelularF9, FundoCTAF9, BatidaF9, SOMBRINHAS_F9 } from "./elenco_final";
 import type { PoseSombra } from "./elenco";
 
 // ------------------------------------------------------------------ utilidades
@@ -42,7 +44,7 @@ const camT = (z: number, x: number, y: number, a: number, hits: number[], amp = 
 const M = {
   fechar: w("F1", "Fechar"), porta: w("F1", "porta"), nao: w("F1", "não"), basta: w("F1", "basta."), casa: w("F1", "casa"),
   cheia: w("F1", "cheia"), deus: w("F1", "Deus."),
-  comenta: w("Q1", "Comenta"), eu: w("Q1", "eu", 1), quero: w("Q1", "quero,"), mando: w("Q1", "mando"), explicada: w("Q1", "explicada."),
+  comenta: w("Q1", "Comenta"), eu: w("Q1", "eu", 1), quero: w("Q1", "quero,"), mando: w("Q1", "mando"), biblia: w("Q1", "Bíblia"), inteira: w("Q1", "inteira"), explicada: w("Q1", "explicada."),
   casa2: w("F2", "Casa"), cheia2: w("F2", "cheia?"), diabo: w("F2", "diabo"), nao2: w("F2", "não"), entra2: w("F2", "entra."),
 };
 // inícios dos planos
@@ -122,12 +124,44 @@ const hudF2 = (a: number) => {
 };
 
 // ================================================================== f3 · CTA
-const POP = M.quero + 0.27;
+/** prints REAIS do app (sem preço). Sem animação de comentário: o celular já entra com o app aberto e passa as telas
+ *  de Gênesis ao Apocalipse no ritmo da fala; dois celulares menores (biblioteca e "como você está hoje?") atrás. */
+const TELAS_APP = [
+  { src: "home", de: S3 - 1 },
+  { src: "criacao", de: M.quero - 0.05 },
+  { src: "exodo_mar", de: M.mando - 0.05 },
+  { src: "conversa_jose", de: M.biblia + 0.1 },
+  { src: "mateus_sermao", de: M.inteira - 0.03 },
+  { src: "apoc_nova", de: M.explicada - 0.03 },
+];
+/** celular pequeno com print real, atrás do principal (entra deslizando do lado e flutua) */
+const CelLado: React.FC<{ a: number; src: string; x: number; y: number; w: number; rot: number; de: number; lado: number; id: string }> = ({ a, src, x, y, w, rot, de, lado, id }) => {
+  const k = Easing.out(Easing.back(1.2))(Math.min(1, Math.max(0, (a - de) / 0.45)));
+  if (k <= 0.001) return null;
+  const h = w * 2.08, b = w * 0.05, r = w * 0.17, iw = w - 2 * b;
+  const xx = x + lado * (1 - k) * 420, yy = y + 10 * Math.sin(a * 1.7 + lado);
+  return (
+    <g transform={`translate(${xx.toFixed(1)} ${yy.toFixed(1)}) rotate(${(rot + 1.5 * Math.sin(a * 1.2 + lado)).toFixed(2)})`}>
+      <rect x={-w / 2 + 12} y={-h / 2 + 18} width={w} height={h} rx={r} fill="#5a3a1e" opacity={0.28} />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={r} fill="#2e2230" stroke="#3b2416" strokeWidth={5} />
+      <clipPath id={`${id}cp`}><rect x={-w / 2 + b} y={-h / 2 + b} width={iw} height={h - 2 * b} rx={r - b} /></clipPath>
+      <g clipPath={`url(#${id}cp)`}>
+        <rect x={-w / 2 + b} y={-h / 2 + b} width={iw} height={h - 2 * b} fill="#fff" />
+        <image href={staticFile(`curtos/09-portas/app/${src}.png`)} x={-w / 2 + b} y={-h / 2 + b + 18} width={iw} height={(iw * 2532) / 1170} />
+      </g>
+      <rect x={-w * 0.12} y={-h / 2 + b + 6} width={w * 0.24} height={w * 0.06} rx={w * 0.03} fill="#2e2230" />
+    </g>
+  );
+};
 const cenaF3 = (a: number) => (
   <g>
     <FundoCTAF9 a={a} />
-    <CelularF9 a={a} digita={ir(a, M.eu - 0.03, POP - 0.04, 0, 8.4, lin)} pop={POP} entra={ir(a, S3, S3 + 0.42, 0, 1, lin)} />
-    <BolhaDMF9 a={a} k={ir(a, M.mando - 0.06, M.mando + 0.44, 0, 1, lin)} x={452} y={800} y0={1180} />
+    <CelLado a={a} src="biblioteca" x={150} y={930} w={330} rot={-13} de={S3 + 0.12} lado={-1} id="f9cl1" />
+    <CelLado a={a} src="sentir" x={800} y={1010} w={330} rot={12} de={S3 + 0.24} lado={1} id="f9cl2" />
+    {/* celular principal maior (do letreiro até a base da área segura) */}
+    <g transform="translate(450 430) scale(1.22) translate(-450 -452)">
+      <CelularF9 a={a} digita={0} pop={1e9} entra={ir(a, S3, S3 + 0.42, 0, 1, lin)} telas={TELAS_APP} />
+    </g>
   </g>
 );
 const hudF3 = (a: number) => (

@@ -7,6 +7,7 @@
 //   BolhaDMF9     bolha de direct com o LIVRO DOURADO "A BÍBLIA INTEIRA EXPLICADA".
 // Coordenadas de TELA 1080×1920. `a` = tempo (s): tudo que respira, pisca e brilha anda com ele.
 import React from "react";
+import { staticFile } from "remotion";
 import { FONTE, COR, PELE, JESUS2 } from "./comum";
 import type { Pt } from "./comum";
 import {
@@ -521,11 +522,65 @@ export type CelularF9Props = {
   pop: number;
   /** 0..1 o celular entra (sobe de baixo) */
   entra?: number;
+  /** notificação do direct cai do topo da tela neste tempo */
+  notif?: number;
+  /** prints REAIS do app (public/curtos/09-portas/app/<src>.png): cada um entra no seu tempo */
+  telas?: TelaApp[];
   id?: string;
+};
+export type TelaApp = { src: string; de: number };
+
+/** print real do app, 1170×2532: largura da tela do celular, rola devagar pra cima enquanto está na tela */
+const PRINT_H = 2532 / 1170;
+const TelasApp: React.FC<{ a: number; telas: TelaApp[]; x0: number; y0: number; w: number; h: number }> = ({ a, telas, x0, y0, w, h }) => {
+  if (a < telas[0].de) return null;
+  let i = 0;
+  for (let j = 0; j < telas.length; j++) if (a >= telas[j].de) i = j;
+  const tr = (j: number) => eo((a - telas[j].de) / 0.24);
+  const img = (j: number, dx: number, dy: number) => {
+    const rola = -Math.min(70, Math.max(0, a - telas[j].de - 0.1) * 110);
+    return (
+      <g key={j} transform={`translate(${f1(dx)} ${f1(dy)})`}>
+        <rect x={x0} y={y0} width={w} height={h} fill="#ffffff" />
+        <image href={staticFile(`curtos/09-portas/app/${telas[j].src}.png`)} x={x0} y={y0 + 46 + rola} width={w} height={w * PRINT_H} />
+        <rect x={x0} y={y0} width={w} height={46} fill="#ffffff" />
+        {/* sombra na borda de quem entra por cima */}
+        {j > 0 && dx > 0.5 && <rect x={x0 - 18} y={y0} width={18} height={h} fill="#000" opacity={0.12} />}
+      </g>
+    );
+  };
+  // 1ª tela sobe de baixo (o app abre); as outras deslizam da direita (arrastando o dedo)
+  if (i === 0) return img(0, 0, (1 - tr(0)) * h);
+  return (
+    <g>
+      {img(i - 1, -tr(i) * w * 0.3, 0)}
+      {img(i, (1 - tr(i)) * w, 0)}
+      {tr(i) < 1 && <rect x={x0} y={y0} width={w} height={h} fill="#000" opacity={0.08 * tr(i)} pointerEvents="none" transform={`translate(${f1(-tr(i) * w * 0.3)} 0)`} />}
+    </g>
+  );
+};
+
+/** notificação do direct (estilo iOS) caindo do topo da tela */
+const NotifDM: React.FC<{ a: number; de: number; x0: number; y0: number; w: number }> = ({ a, de, x0, y0, w }) => {
+  const k = eo((a - de) / 0.26);
+  if (k <= 0.001) return null;
+  const y = y0 + 52 - (1 - k) * 170;
+  return (
+    <g transform={`translate(0 ${f1(y)})`}>
+      <rect x={x0 + 16} y={6} width={w - 32} height={118} rx={28} fill="#000" opacity={0.16} />
+      <rect x={x0 + 14} y={0} width={w - 28} height={118} rx={28} fill="#f7f4ef" stroke="#d9cdb8" strokeWidth={2.4} />
+      {/* ícone: livro do app */}
+      <rect x={x0 + 34} y={22} width={74} height={74} rx={18} fill="#1d1d1f" />
+      <path d={`M${x0 + 47} 44 q12 -6 24 0 v32 q-12 -6 -24 0 Z M${x0 + 71} 44 q12 -6 24 0 v32 q-12 -6 -24 0 Z`} fill="none" stroke="#fff" strokeWidth={3.4} strokeLinejoin="round" />
+      <text x={x0 + 126} y={48} fontFamily="Liberation Sans, Arial, sans-serif" fontWeight={800} fontSize={27} fill="#1d1d1f">Bíblia Contada</text>
+      <text x={x0 + 126} y={86} fontFamily="Liberation Sans, Arial, sans-serif" fontWeight={500} fontSize={25} fill="#3b3b40">A Bíblia inteira explicada</text>
+      <text x={x0 + w - 40} y={48} textAnchor="end" fontFamily="Liberation Sans, Arial, sans-serif" fontSize={21} fill="#8a8a90">agora</text>
+    </g>
+  );
 };
 
 /** Celular grande desenhado (estilo do canal): post com a casa dourada + comentários; "EU QUERO" sendo digitado, pop com coração. */
-export const CelularF9: React.FC<CelularF9Props> = ({ a, digita, pop, entra = 1, id = "f9cel" }) => {
+export const CelularF9: React.FC<CelularF9Props> = ({ a, digita, pop, entra = 1, notif, telas, id = "f9cel" }) => {
   const P = CEL9, S = P.tela;
   const W = S.x1 - S.x0;
   const txt = "EU QUERO";
@@ -604,6 +659,8 @@ export const CelularF9: React.FC<CelularF9Props> = ({ a, digita, pop, entra = 1,
           {/* coraçãozinho do comentário */}
           <g transform={`translate(${S.x1 - 52} ${yC}) scale(${f1(kp >= 1 ? 1 + 0.16 * Math.abs(Math.sin(a * 4.4)) : 1)})`}><CoracaoIcone s={1.2} cheio={kp} /></g>
         </g>
+        {telas && telas.length > 0 && <TelasApp a={a} telas={telas} x0={S.x0} y0={S.y0} w={W} h={S.y1 - S.y0} />}
+        {notif !== undefined && (!telas || a < telas[0].de + 0.12) && <NotifDM a={a} de={notif} x0={S.x0} y0={S.y0} w={W} />}
       </g>
       {/* corações subindo do comentário (fora do recorte: escapam do celular) */}
       {kp > 0 && [0, 1, 2, 3].map((i) => {
