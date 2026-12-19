@@ -1,0 +1,415 @@
+{
+ "total": 25.157,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 2.928,
+   "speechStart": 0.0,
+   "speechEnd": 2.929
+  },
+  {
+   "id": "H2",
+   "start": 3.128,
+   "end": 4.633,
+   "speechStart": 3.128,
+   "speechEnd": 4.628
+  },
+  {
+   "id": "P1",
+   "start": 4.883,
+   "end": 11.955,
+   "speechStart": 4.883,
+   "speechEnd": 12.026
+  },
+  {
+   "id": "P2",
+   "start": 12.155,
+   "end": 17.16,
+   "speechStart": 12.155,
+   "speechEnd": 17.226
+  },
+  {
+   "id": "O1",
+   "start": 17.41,
+   "end": 23.054,
+   "speechStart": 17.41,
+   "speechEnd": 23.053
+  },
+  {
+   "id": "CTA",
+   "start": 23.254,
+   "end": 24.757,
+   "speechStart": 23.254,
+   "speechEnd": 24.825
+  }
+ ],
+ "words": [
+  {
+   "text": "Jesus",
+   "start": 0.0,
+   "end": 0.357,
+   "block": "H1"
+  },
+  {
+   "text": "falou",
+   "start": 0.429,
+   "end": 0.571,
+   "block": "H1"
+  },
+  {
+   "text": "de",
+   "start": 0.643,
+   "end": 0.714,
+   "block": "H1"
+  },
+  {
+   "text": "ansiedade",
+   "start": 0.821,
+   "end": 1.429,
+   "block": "H1"
+  },
+  {
+   "text": "olhando",
+   "start": 1.5,
+   "end": 1.857,
+   "block": "H1"
+  },
+  {
+   "text": "pros",
+   "start": 1.929,
+   "end": 2.071,
+   "block": "H1"
+  },
+  {
+   "text": "passarinhos.",
+   "start": 2.179,
+   "end": 2.929,
+   "block": "H1"
+  },
+  {
+   "text": "Tá",
+   "start": 3.128,
+   "end": 3.199,
+   "block": "H2"
+  },
+  {
+   "text": "em",
+   "start": 3.235,
+   "end": 3.271,
+   "block": "H2"
+  },
+  {
+   "text": "Mateus",
+   "start": 3.342,
+   "end": 3.771,
+   "block": "H2"
+  },
+  {
+   "text": "seis.",
+   "start": 3.842,
+   "end": 4.628,
+   "block": "H2"
+  },
+  {
+   "text": "No",
+   "start": 4.883,
+   "end": 5.026,
+   "block": "P1"
+  },
+  {
+   "text": "Bíblia",
+   "start": 5.097,
+   "end": 5.311,
+   "block": "P1"
+  },
+  {
+   "text": "Contada,",
+   "start": 5.49,
+   "end": 6.097,
+   "block": "P1"
+  },
+  {
+   "text": "você",
+   "start": 6.193,
+   "end": 6.383,
+   "block": "P1"
+  },
+  {
+   "text": "toca",
+   "start": 6.454,
+   "end": 6.74,
+   "block": "P1"
+  },
+  {
+   "text": "no",
+   "start": 6.811,
+   "end": 6.883,
+   "block": "P1"
+  },
+  {
+   "text": "que",
+   "start": 6.918,
+   "end": 6.954,
+   "block": "P1"
+  },
+  {
+   "text": "tá",
+   "start": 7.026,
+   "end": 7.097,
+   "block": "P1"
+  },
+  {
+   "text": "sentindo",
+   "start": 7.168,
+   "end": 7.883,
+   "block": "P1"
+  },
+  {
+   "text": "e",
+   "start": 7.954,
+   "end": 8.026,
+   "block": "P1"
+  },
+  {
+   "text": "lê",
+   "start": 8.097,
+   "end": 8.168,
+   "block": "P1"
+  },
+  {
+   "text": "as",
+   "start": 8.24,
+   "end": 8.383,
+   "block": "P1"
+  },
+  {
+   "text": "passagens",
+   "start": 8.49,
+   "end": 8.954,
+   "block": "P1"
+  },
+  {
+   "text": "certas,",
+   "start": 9.097,
+   "end": 9.74,
+   "block": "P1"
+  },
+  {
+   "text": "explicadas",
+   "start": 9.811,
+   "end": 10.311,
+   "block": "P1"
+  },
+  {
+   "text": "em",
+   "start": 10.383,
+   "end": 10.454,
+   "block": "P1"
+  },
+  {
+   "text": "português",
+   "start": 10.561,
+   "end": 10.954,
+   "block": "P1"
+  },
+  {
+   "text": "simples.",
+   "start": 11.026,
+   "end": 12.026,
+   "block": "P1"
+  },
+  {
+   "text": "São",
+   "start": 12.155,
+   "end": 12.441,
+   "block": "P2"
+  },
+  {
+   "text": "doze",
+   "start": 12.512,
+   "end": 12.798,
+   "block": "P2"
+  },
+  {
+   "text": "sentimentos,",
+   "start": 12.905,
+   "end": 13.762,
+   "block": "P2"
+  },
+  {
+   "text": "junto",
+   "start": 13.798,
+   "end": 14.084,
+   "block": "P2"
+  },
+  {
+   "text": "com",
+   "start": 14.155,
+   "end": 14.226,
+   "block": "P2"
+  },
+  {
+   "text": "os",
+   "start": 14.298,
+   "end": 14.369,
+   "block": "P2"
+  },
+  {
+   "text": "sessenta",
+   "start": 14.512,
+   "end": 14.798,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 14.869,
+   "end": 14.941,
+   "block": "P2"
+  },
+  {
+   "text": "seis",
+   "start": 14.976,
+   "end": 15.155,
+   "block": "P2"
+  },
+  {
+   "text": "livros",
+   "start": 15.226,
+   "end": 15.584,
+   "block": "P2"
+  },
+  {
+   "text": "contados",
+   "start": 15.726,
+   "end": 16.084,
+   "block": "P2"
+  },
+  {
+   "text": "em",
+   "start": 16.155,
+   "end": 16.226,
+   "block": "P2"
+  },
+  {
+   "text": "cenas.",
+   "start": 16.298,
+   "end": 17.226,
+   "block": "P2"
+  },
+  {
+   "text": "Vinte",
+   "start": 17.41,
+   "end": 17.624,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 17.696,
+   "end": 17.767,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 17.874,
+   "end": 18.053,
+   "block": "O1"
+  },
+  {
+   "text": "reais,",
+   "start": 18.124,
+   "end": 18.696,
+   "block": "O1"
+  },
+  {
+   "text": "uma",
+   "start": 18.767,
+   "end": 18.839,
+   "block": "O1"
+  },
+  {
+   "text": "vez",
+   "start": 18.91,
+   "end": 19.124,
+   "block": "O1"
+  },
+  {
+   "text": "só.",
+   "start": 19.16,
+   "end": 19.767,
+   "block": "O1"
+  },
+  {
+   "text": "Sem",
+   "start": 19.839,
+   "end": 19.981,
+   "block": "O1"
+  },
+  {
+   "text": "mensalidade,",
+   "start": 20.089,
+   "end": 20.91,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 20.946,
+   "end": 20.981,
+   "block": "O1"
+  },
+  {
+   "text": "com",
+   "start": 21.053,
+   "end": 21.267,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 21.339,
+   "end": 21.624,
+   "block": "O1"
+  },
+  {
+   "text": "dias",
+   "start": 21.696,
+   "end": 21.91,
+   "block": "O1"
+  },
+  {
+   "text": "de",
+   "start": 21.981,
+   "end": 22.017,
+   "block": "O1"
+  },
+  {
+   "text": "garantia.",
+   "start": 22.053,
+   "end": 23.053,
+   "block": "O1"
+  },
+  {
+   "text": "Toca",
+   "start": 23.254,
+   "end": 23.611,
+   "block": "CTA"
+  },
+  {
+   "text": "em",
+   "start": 23.718,
+   "end": 23.825,
+   "block": "CTA"
+  },
+  {
+   "text": "saiba",
+   "start": 23.896,
+   "end": 24.182,
+   "block": "CTA"
+  },
+  {
+   "text": "mais.",
+   "start": 24.254,
+   "end": 24.825,
+   "block": "CTA"
+  }
+ ]
+}

@@ -11,3 +11,6 @@ video/entrega/**/*.mp4
 video/entrega/stories/*.mp4
 video/public/stories/**/*.mp4
 video/public/curtos/**/*.mp4
+
+# Gravações do site usadas nos anúncios (refazer com episodios/anuncio-*/grava*.cjs)
+video/public/anuncios/**/*.mp4

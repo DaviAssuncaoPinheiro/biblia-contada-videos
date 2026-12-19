@@ -1,0 +1,218 @@
+{
+ "musica": {
+  "origem": "colagem de trilhas já geradas (sem crédito novo): ep. 03 Davi e Golias (trailer épico/tenso, 0 s) no gancho; ep. 09 'Pause - light invitation' (66 s) abre no produto/oferta",
+  "secoes": [
+   {
+    "nome": "Gancho - trailer épico de Davi e Golias",
+    "ms": 6800
+   },
+   {
+    "nome": "Produto, oferta e CTA - leve, abre",
+    "ms": 24230
+   }
+  ],
+  "colagem": [
+   {
+    "t": 0,
+    "de": "03-davi-golias",
+    "ini": 0.0
+   },
+   {
+    "t": 6.8,
+    "de": "09-nao-tenha-medo",
+    "ini": 66.0,
+    "g": 0.85
+   }
+  ],
+  "xfade": 0.5
+ },
+ "mix": {
+  "origem": "efeitos reaproveitados (copiados para audio/sfx): ep03 armadura/slam_grande/sub_drop/tambor_hit; ep17 whoosh/pop/pagina/moedas/carimbo_forte/selo_cera/sinos_alegria",
+  "dur": 30.93,
+  "musica_fala_db": -15,
+  "musica_silencio_db": -9,
+  "fade_final_s": 1.2,
+  "musica_secoes": [
+   {
+    "de": 0.0,
+    "fala_db": -17.5,
+    "silencio_db": -11
+   },
+   {
+    "de": 6.8,
+    "fala_db": -15.5,
+    "silencio_db": -9.5
+   }
+  ],
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "armadura",
+    "t": 0.0,
+    "pico": -22,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 2.714,
+    "pico": -12,
+    "alinha": true,
+    "palavra": "H1:quilos.",
+    "duck": -4
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 2.714,
+    "pico": -15,
+    "alinha": false,
+    "palavra": "H1:quilos.",
+    "duck": -4
+   },
+   {
+    "sfx": "pagina",
+    "t": 4.083,
+    "pico": -23,
+    "alinha": false,
+    "palavra": "H2:Bíblia:",
+    "duck": -10
+   },
+   {
+    "sfx": "moedas",
+    "t": 4.918,
+    "pico": -23,
+    "alinha": false,
+    "palavra": "H2:cinco",
+    "duck": -10
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 6.133,
+    "pico": -12,
+    "alinha": true,
+    "palavra": "H2:bronze.",
+    "duck": -4
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 6.133,
+    "pico": -16,
+    "alinha": false,
+    "palavra": "H2:bronze.",
+    "duck": -4
+   },
+   {
+    "sfx": "whoosh",
+    "t": 6.857,
+    "pico": -21,
+    "alinha": true,
+    "palavra": "P1:No",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 7.171,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P1:Bíblia",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 8.314,
+    "pico": -22,
+    "alinha": false,
+    "palavra": "P1:sessenta",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 9.921,
+    "pico": -22,
+    "alinha": false,
+    "palavra": "P1:cenas",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 14.518,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P2:mapa,",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 15.196,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P2:linha",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 16.303,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P2:quiz",
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 18.241,
+    "pico": -21,
+    "alinha": true,
+    "palavra": "O1:Tudo",
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 18.912,
+    "pico": -18,
+    "alinha": false,
+    "palavra": "O1:vinte",
+    "duck": -8
+   },
+   {
+    "sfx": "moedas",
+    "t": 21.412,
+    "pico": -23,
+    "alinha": false,
+    "palavra": "O1:quarenta",
+    "duck": -10
+   },
+   {
+    "sfx": "selo_cera",
+    "t": 25.078,
+    "pico": -18,
+    "alinha": false,
+    "palavra": "O2:sete",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 27.6,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "CTA:Toca",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 28.029,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "CTA:saiba",
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 30.077,
+    "pico": -24,
+    "alinha": false,
+    "palavra": "CTA:dentro.",
+    "duck": -10
+   }
+  ]
+ }
+}

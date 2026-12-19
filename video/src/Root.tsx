@@ -62,6 +62,8 @@ import { Curto5, CapaCurto5, QUADROS_CURTO5 } from "./curtos/05-celular-na-cama"
 import { Curto6, CapaCurto6, QUADROS_CURTO6 } from "./curtos/06-anjo-na-casa";
 import { Curto7, CapaCurto7, QUADROS_CURTO7 } from "./curtos/07-castigo";
 import { Curto8, Curto8B, CapaCurto8, CapaCurto8B, QUADROS_CURTO8 } from "./curtos/08-oracao-rapida";
+import { AnuncioV1, CapaAnuncioV1, QUADROS_ANUNCIO_V1 } from "./anuncios/v1-57-quilos";
+import { AnuncioV2, CapaAnuncioV2, QUADROS_ANUNCIO_V2 } from "./anuncios/v2-sentimentos";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -178,6 +180,14 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OracaoRapidaB" component={Curto8B} durationInFrames={QUADROS_CURTO8} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
     <Composition id="OracaoRapidaBMudo" component={Curto8B} durationInFrames={QUADROS_CURTO8} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
     <Composition id="CapaOracaoRapidaB" component={CapaCurto8B} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AnuncioV1" component={AnuncioV1} durationInFrames={QUADROS_ANUNCIO_V1} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false, formato: "9x16" }} />
+    <Composition id="AnuncioV1Mudo" component={AnuncioV1} durationInFrames={QUADROS_ANUNCIO_V1} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true, formato: "9x16" }} />
+    <Composition id="AnuncioV1Feed" component={AnuncioV1} durationInFrames={QUADROS_ANUNCIO_V1} fps={30} width={1080} height={1350} defaultProps={{ semAudio: false, formato: "4x5" }} />
+    <Composition id="CapaAnuncioV1" component={CapaAnuncioV1} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AnuncioV2" component={AnuncioV2} durationInFrames={QUADROS_ANUNCIO_V2} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false, formato: "9x16" }} />
+    <Composition id="AnuncioV2Mudo" component={AnuncioV2} durationInFrames={QUADROS_ANUNCIO_V2} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true, formato: "9x16" }} />
+    <Composition id="AnuncioV2Feed" component={AnuncioV2} durationInFrames={QUADROS_ANUNCIO_V2} fps={30} width={1080} height={1350} defaultProps={{ semAudio: false, formato: "4x5" }} />
+    <Composition id="CapaAnuncioV2" component={CapaAnuncioV2} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySite1" component={Story1} durationInFrames={quadrosStory("S1")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite2" component={Story2} durationInFrames={quadrosStory("S2")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite3" component={Story3} durationInFrames={quadrosStory("S3")} fps={30} width={1080} height={1920} />
