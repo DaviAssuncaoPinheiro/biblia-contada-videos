@@ -139,3 +139,111 @@ Salmo 91:11-12 · Gênesis 48:16 · Números 22:21-33 · Atos 12:1-15 · Mateus 
 1. **2:25 é longo para Reels.** É a mesma faixa do ep. 19, e na conta vídeo longo funciona. Se quiser ~2:05, corta-se a vinheta de Jacó (I1) para 1 frase.
 2. **O quase acidente promete proteção.** A objeção O1 (Tiago morreu, "anjo não é amuleto") evita a leitura de "nada de ruim acontece".
 3. **Balaão é história pouco conhecida.** A jumenta falando é o momento mais "compartilhável"; vale animar com capricho.
+
+---
+
+# PRODUÇÃO — lições, roteiro de cor e decupagem com tempo real da voz
+
+Voz gerada e conferida (Scribe: 27/27 blocos OK). Fala 0–144,6 s; vídeo 146,0 s (4380 quadros).
+
+## Lições aplicadas (o que deu certo e o que não deu na conta)
+| Dado real | Lição → aplicação no ep. 21 |
+|---|---|
+| Ep. 10 "Deus ouve toda oração? Não." 4,6 mi; ep. 17 "vencer a tentação" 75 mil | Dúvida que todo cristão tem + "Não" seco → "Quase acidente? **Não** foi sorte." O "Não" chega em **1,31 s** (no ep. 20 chegava em 2,5 s). |
+| Ep. 20 (maldição) 54–59% de pulo nas DUAS aberturas, com sala à noite e depois sala aconchegante | Tema de nicho + quadro 0 parado e "desenho infantil". → Quadro 0 com AÇÃO de verdade (carro freando, fumaça, mãos de luz), de dia, alto contraste, sem roxo. |
+| Ep. 19 (12 mil): ~45% saíram nos 3 s; CTA de 12 s tirou ~7 pontos | Payoff visual no quadro 0 (as mãos já estão lá) + CTA de 7,8 s logo depois do item 1. |
+| Envios do ep. 19 (3,7%) vieram do "manda pra aquela pessoa…" | Final: "Manda pra quem escapou por um triz e acha que foi sorte" (pessoa concreta) + comentário fixado pedindo livramento. |
+| Loop funciona (views ÷ pessoas 1,4–1,6) | Última fala "…acha que foi sorte" emenda em "Quase acidente? Não foi sorte"; últimos 0,6 s voltam ao quadro 0. |
+| O dono vetou noite | Nenhuma cena de noite: rua com sol, deserto de dia, estrada entre vinhas, cela inundada pela luz do anjo, Calvário de manhã. |
+| Ritmo frenético do curto 19 incomodou | Plano médio 2,3–2,6 s; tremor só nos golpes (freada/"Não", "obstáculo", luz na cela, "72.000", "pra Deus livrar você"). |
+
+## Roteiro de cor
+1. Gancho: rua de manhã (céu `CEU_DIA`, asfalto quente, faixa branca, casinhas pastel); mãos e anjo em creme + dourado (`TUNICA_ANJO`, `LUZ_ANJO`); H2 céu dourado com Jesus à direita.
+2. Item 1 (Jacó): deserto ocre de dia (`DESERTO`), tenda de tarde clara; as lembranças em molduras de papel.
+3. CTA: creme (pronto).
+4. Item 2 (Balaão): estrada entre vinhas e muros de pedra (`VINHA`, `MURO`), sol forte; espada de fogo laranja. Final do item: rua de hoje (semáforo).
+5. Item 3 (Pedro): palácio de Herodes ocre; cela de pedra clara (`PEDRA_CELA`) que vira ouro (`LUZ_CELA`) quando o anjo entra; rua de Jerusalém quente; casa com porta azul.
+6. Objeção: página da Bíblia (papel claro) + amuletos riscados de vermelho.
+7. Item 4: Calvário de manhã (`CEU_MANHA`, `CALVARIO`), céu cheio de anjos dourados em formação; prisão de Jesus como vinheta em papel ocre (sem noite).
+8. M1: gramado da Galileia, depois o céu com luz enorme. F1: a rua do quadro 0.
+
+## Decupagem (tempos reais em s; âncoras com w("BLOCO","palavra"))
+### GANCHO (0 → T.I1a − 0,12 = 23,31) — `cenasGancho.tsx` + `quadro0.tsx`
+| s | Fala | Imagem |
+|---|---|---|
+| **0,00** | "Quase acidente?" | **QUADRO 0 (= capa = loop):** rua com sol, faixa de pedestre. A ovelha ("você", camiseta verde-água) no meio da faixa, celular na mão, congelada no meio do passo, olhos arregalados, gotinhas de suor. Pela ESQUERDA um carrinho fofo (amarelo-mostarda) FREANDO: rodas travadas, marcas de pneu, fumacinha, carro inclinado pra frente (squash); o para-choque a um palmo dela. Entre o para-choque e a ovelha, **duas mãos grandes de luz dourada** espalmadas segurando o carro (só as mãos + antebraço com manga creme saindo de um brilho; o anjo inteiro ainda não aparece). O motorista (carneiro) de boca aberta atrás do vidro. Placa do topo "QUASE / ACIDENTE?". Movimento desde o 1º quadro: carro ainda deslizando os últimos cm, fumaça subindo, celular escorregando da mão, câmera empurrando. |
+| 1,31 | "Não" | **GOLPE 1:** o carro para de vez (amassa contra as mãos, tremor curto, clarão dourado). CarimboRef **"NÃO FOI SORTE"** (vermelho, girado) entra em 1,4. |
+| 2,54 | "Teu anjo da guarda já tava lá." | Câmera abre e sobe (xfade 0,25): o ANJO inteiro aparece (alto, ~1,6× a ovelha, asas abertas, sorrindo), as mãos no capô; a ovelha NÃO vê o anjo: pega o celular, enxuga o suor e segue andando. Etiqueta "TEU ANJO DA GUARDA" com seta. |
+| 4,34 | "Tá escrito, Salmo noventa e um:" | Céu dourado; **Jesus à DIREITA** sobre as nuvens (Jesus aparece antes dos 5 s). CarimboRef "SL 91:11" no "Salmo". |
+| 7,03 | "Deus manda os anjos dele te guardarem." | Jesus estende a mão; 3–5 anjos saem voando em arco para baixo, rumo à cidade (no "anjos" 7,90). |
+| 9,79 | "Te levam nas mãos, pra você não tropeçar." | Close na calçada: a ovelha andando distraída no celular; uma pedra no caminho; mãos de luz levantam o pezinho dela por cima da pedra (11,35 "não tropeçar"). CarimboRef "SL 91:12". |
+| 12,75 | "A Bíblia mostra quatro vezes…" | Bíblia aberta; no "quatro" (13,77) saltam 4 cartinhas (Jacó, Balaão, Pedro, "?") que voam e viram o HUD (`Hud21` entra sozinho em 13,72). |
+| 15,30 | "…em que um anjo agiu e a pessoa só percebeu depois." | 3 mini-vinhetas lado a lado (Jacó, Balaão, Pedro), cada uma com um anjo atrás; em "só percebeu depois" (16,61) os três viram a cabeça pra trás com um "!" em cima. |
+| 18,48 | "E na quarta, os anjos ficaram parados." | A cartinha "?" cresce e vira cena: céu claro cheio de anjos IMÓVEIS em formação, dourados, silêncio (sem movimento das asas = estranho). |
+| 21,53 | "E foi por você." | Empurra até o centro: a ovelha ("você") olhando pra cima, pequena. Etiqueta vermelha "POR VOCÊ". |
+
+### ITEM 1 — Jacó (23,31 → T.Q1 − 0,17 = 42,33) — `cenasItem1.tsx`
+| s | Fala | Imagem |
+|---|---|---|
+| 23,43 | "Um: o anjo da vida inteira." | Cartinha 1 acende. Letreiro9 "O ANJO DA / VIDA INTEIRA" (y ≥ 450). Jacó jovem andando no deserto de dia, cajado; atrás dele um anjo em contorno tracejado dourado (só o público vê). |
+| 26,46 | "Jacó fugiu do irmão," | Esaú ruivo e peludo, furioso, ao fundo; Jacó correndo com a trouxa; o anjo tracejado entre os dois. Etiqueta "ESAÚ". |
+| 28,21 | "foi enganado pelo sogro," | Tenda de casamento de dia: Labão levanta o véu e é Lia, não Raquel; Jacó de queixo caído (cômico). Etiqueta "LABÃO". |
+| 30,10 | "achou que tinha perdido o filho." | Jacó segurando a túnica colorida de José, rasgada e suja (sem sangue), chorando; a mão do anjo tracejado no ombro dele. |
+| 32,47 | "Já velho, abençoando os netos," | Jacó velho (barba branca), sentado na cama na tenda clara de tarde, mãos CRUZADAS sobre a cabeça de dois meninos (Gn 48:14). |
+| 35,89 | "o anjo que me livrou de todo mal abençoe esses meninos." | Atrás dele as 3 cenas (Esaú, Labão, túnica) aparecem como lembranças em molduras de papel, agora com o anjo DOURADO e nítido em cada uma. CarimboRef "GN 48:16" no "livrou" (36,62). |
+| 39,65 | "Ele só entendeu olhando pra trás." | Jacó olha por cima do ombro: um caminho longo no deserto com DOIS pares de pegadas (as dele e as do anjo, douradas). Corta para a ovelha na rua do quadro 0 olhando pra trás (o carro parado lá atrás). |
+
+### CTA (42,33 → 50,46) — pronto (`cenasCTA.tsx`)
+
+### ITEM 2 — Balaão (T.I2a − 0,12 = 50,46 → T.I3a − 0,12 = 75,25) — `cenasItem2.tsx`
+| s | Fala | Imagem |
+|---|---|---|
+| 50,58 | "Dois: o anjo no meio do caminho." | Cartinha 2. Letreiro9 "O ANJO NO MEIO / DO CAMINHO". Estrada entre vinhas com muro de pedra dos dois lados (Nm 22:24), sol forte. |
+| 54,05 | "Balaão ia pelo caminho errado." | Balaão (velho, turbante, manto, carrancudo, contando moedas) montado na jumenta (cílios, orelhas grandes). Placa de estrada "CAMINHO ERRADO" (Etiqueta). |
+| 56,52 | "A jumenta viu um anjo com espada" | POV da jumenta: no meio da estrada, o anjo com espada de fogo. Olhos da jumenta arregalados; Balaão não vê (olhando as moedas). |
+| 58,77 | "e saiu da estrada três vezes." | Contador 1-2-3 (Nota): 1 pula pro campo; 2 espreme o pé de Balaão no muro (cômico); 3 deita no chão. |
+| 61,15 | "Ele bateu nela." | Balaão ergue o cajado; linhas de movimento, "ai" da jumenta (sem violência gráfica). |
+| 62,68 | "Até que a jumenta falou." | **GOLPE cômico:** a jumenta vira a cabeça e fala: balão "O QUE EU TE FIZ?" (Nm 22:28). Queixo de Balaão cai até o chão. |
+| 64,55 | "E o anjo disse:" | Os olhos de Balaão se abrem (Nm 22:31): ele vê o anjo e cai de cara no chão. |
+| 66,07 | "se ela não tivesse desviado, você tinha morrido." | Anjo grande, firme (não assustador), espada abaixada. CarimboRef "NM 22:33". |
+| 69,68 | "Às vezes o anjo não tira o obstáculo." | HOJE: a ovelha no carro/bicicleta, presa no sinal vermelho, bufando, olhando o relógio. |
+| 72,81 | "Ele é o obstáculo." | **GOLPE:** câmera abre: quem segura a placa "PARE" na esquina é o anjo, sorrindo. CarimboRef grande "ELE É O OBSTÁCULO" (sem mostrar acidente nenhum). |
+
+### ITEM 3 — Pedro + objeção (75,25 → T.I4a − 0,12 = 113,77) — `cenasItem3.tsx`
+| s | Fala | Imagem |
+|---|---|---|
+| 75,37 | "Três: o anjo que parecia sonho." | Cartinha 3. Letreiro9 "O ANJO QUE / PARECIA SONHO" com nuvenzinhas de sonho em volta. |
+| 78,62 | "Herodes já tinha matado Tiago." | Palácio ocre de dia: Herodes (coroa, sorriso torto) num trono; um rolo com o nome "TIAGO" riscado (sem violência). |
+| 81,20 | "Pedro era o próximo," | Herodes aponta o próximo nome da lista: "PEDRO". |
+| 82,69 | "acorrentado entre dois soldados." | Cela de pedra CLARA (luz do dia entrando pela grade alta, nada de breu): Pedro dormindo e roncando (Zzz) entre dois soldados, as duas correntes nos pulsos. |
+| 84,99 | "Uma luz encheu a cela." | **GOLPE:** clarão dourado; o anjo aparece e toca o lado de Pedro (At 12:7). |
+| 86,95 | "As correntes caíram." | As correntes caem dos pulsos (tlim). |
+| 88,63 | "O portão de ferro abriu sozinho." | Portão grande de ferro abre sozinho; o anjo vai na frente, Pedro atrás meio sonâmbulo. |
+| 91,22 | "Pedro achou que era sonho." | Pedro com nuvens de sonho em volta, se belisca. |
+| 93,18 | "Só caiu a ficha na rua:" | Rua de Jerusalém quente; o anjo some; uma FICHA (moedinha de orelhão) cai "plim" na cabeça de Pedro (piada visual da expressão). |
+| 95,07 | "agora eu sei que o Senhor mandou o anjo dele." | Pedro de braços erguidos, sorrindo. CarimboRef "AT 12:11". |
+| 98,18 | "Bateu na casa da igreja," | Porta azul de uma casa; Pedro batendo; Rode espia pela janelinha e sai correndo de alegria SEM abrir (cômico). |
+| 99,89 | "e disseram: é o anjo dele." | Dentro, o pessoal orando; balão "É O ANJO DELE!". Lá fora Pedro bate de novo, impaciente. CarimboRef "AT 12:15". |
+| 102,70 | "Então com quem tem anjo nada de ruim acontece?" | A ovelha ("você") com cara de dúvida, segurando uma ferradura e um trevo de 4 folhas. |
+| 106,04 | "Não." | **GOLPE:** CarimboRef "NÃO". |
+| 106,84 | "No mesmo capítulo, Tiago morreu." | Página da Bíblia "ATOS 12" com duas linhas marcadas: v.2 "Tiago" (com um lírio) e v.7 "Pedro". CarimboRef "AT 12:2". |
+| 109,59 | "Anjo não é amuleto." | Ferradura, trevo e figa no papel, riscados com um X vermelho feito à mão. |
+| 111,44 | "Quem manda é Deus." | O anjo curvado diante de um trono de luz à DIREITA, recebendo ordem. Etiqueta "QUEM MANDA É DEUS". |
+
+### FINAL (T.I4a − 0,12 = 113,77 → fim 146,0) — `cenasFinal.tsx`
+| s | Fala | Imagem |
+|---|---|---|
+| 113,89 | "Quatro: o dia em que os anjos ficaram parados." | Cartinha 4 acende e revela "VOCÊ". Letreiro9 "OS ANJOS / PARADOS". Céu claro cheio de anjos imóveis. |
+| 118,01 | "Quando prenderam Jesus," | Vinheta em papel ocre (sem noite): Jesus calmo, pulsos amarrados com corda, lanças dos soldados em volta. |
+| 119,57 | "ele disse: eu podia pedir ao meu Pai" | Jesus olha pra cima; o céu se abre em luz. |
+| 122,15 | "mais de doze legiões de anjos." | 12 blocos de anjos em formação aparecem no céu; Nota "12 LEGIÕES". CarimboRef "MT 26:53". |
+| 124,48 | "Mais de setenta mil." | **GOLPE:** contador rola até **72.000**. |
+| 126,56 | "No dia seguinte, pregado na cruz," | Calvário de manhã: a cruz pequena, longe, no alto do morro (silhueta simples, sem sangue, sem close). O céu acima cheio de anjos com espadas, o comandante com a mão no punho da espada, olhando, esperando o sinal. |
+| 129,00 | "ele não chamou nenhum." | Os anjos abaixam as espadas e se ajoelham; silêncio. |
+| 130,90 | "Ninguém livrou Jesus." | Céu parado; Etiqueta "NINGUÉM LIVROU JESUS". |
+| 132,84 | "Pra Deus poder livrar você." | **GOLPE da tese:** a luz da cruz vira a rua do quadro 0 (xfade): a ovelha atravessando em paz com o anjo ao lado. Letreiro grande "PRA DEUS / LIVRAR VOCÊ". |
+| 135,21 | "E foi ele quem disse:" | Jesus vivo, de dia, num gramado da Galileia, com uma criança no meio dos discípulos. |
+| 136,88 | "os anjos dos pequenos veem sempre a face do meu Pai." | A câmera sobe ao céu: anjos diante de uma luz enorme (o rosto do Pai NÃO aparece, só a luz). CarimboRef "MT 18:10". |
+| 140,78 | "Manda esse vídeo pra quem escapou por um triz" | A ovelha manda o vídeo no celular para um amigo (ovelha de capacete de moto com um band-aid). |
+| 143,22 | "e acha que foi sorte." | O amigo recebe, abre, olha pra cima desconfiado. |
+| últimos ~0,6 s | (silêncio) | **LOOP:** volta ao quadro 0 com `estadoQ0(t)`, t de −0,6 a 0 (o carro chegando e as mãos acendendo), para emendar liso no 1º quadro. |
