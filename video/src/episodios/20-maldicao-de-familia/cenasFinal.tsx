@@ -635,9 +635,8 @@ const hudSofaB = (a: number) => {
 const cenaLoop = (a: number) => {
   const t = a - FIM;
   const prende = t < -0.1 ? ir(t, -0.5, -0.1, 0.6, prendeQuadro0(-0.1), io) : prendeQuadro0(t);
-  const assombra = ir(t, -0.5, -0.22, 0.45, 1, lin);
   const susto = ir(t, -0.3, -0.16, 0, 1, lin);
-  return <CenaQuadro0 a={t} prende={prende} assombra={assombra} susto={susto} pulo={puloQuadro0(t)} id="fnq0L" />;
+  return <CenaQuadro0 a={t} prende={prende} susto={susto} pulo={puloQuadro0(t)} id="fnq0L" />;
 };
 const hudLoop = (a: number) => <PlacaQuadro0 a={a - FIM} de={-0.46} />;
 const camLoop = (): Cam => [Q0.cam.z0, Q0.cam.x, Q0.cam.y];

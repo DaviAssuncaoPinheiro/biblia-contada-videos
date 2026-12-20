@@ -24,10 +24,13 @@ export const Q0 = {
     { papel: "pai" as Papel, x: 672, y: 640, w: 196, h: 244, torto: -2, oval: false },
   ],
   sofa: { x: 560, y: 1330, w: 760 },
-  placa: [520, 330] as Pt,
+  placa: [530, 330] as Pt,
   cam: { z0: 1.0, z1: 1.05, x: 540, y: 960 },
 } as const;
-export const TITULO_PLACA: [string, string] = ["TUA FAMÍLIA É", "AMALDIÇOADA?"];
+/** v2 (repost): abertura clara e afirmativa — "Não, a tua família não é amaldiçoada." (hookscore 100) */
+export const TITULO_PLACA: string[] = ["NÃO, TUA FAMÍLIA", "NÃO É AMALDIÇOADA"];
+/** hora do quadro 0: fim de tarde quente (v1 era noite roxa e assombrada, afastava no feed) */
+export const HORA_Q0 = 0.42;
 
 /** câmera do quadro 0: empurra de 1,00 a 1,05 em volta de (540, 960) ao longo do plano */
 export const CAM_QUADRO0: Plano["cam"] = (a, de, ate) => [ir(a, de, ate, Q0.cam.z0, Q0.cam.z1), Q0.cam.x, Q0.cam.y];
@@ -51,7 +54,7 @@ export const caminhoCorrente = (i: number): Pt[] => {
  * O quadro 0 de verdade = prende ≈ 0,92 (fechando), assombra 1, pulo ≈ 0,6, susto 1.
  */
 export const CenaQuadro0: React.FC<{ a: number; prende?: number; assombra?: number; pulo?: number; estoura?: number; susto?: number; hora?: number; id?: string }> = ({
-  a, prende = 1, assombra = 1, pulo = 0, estoura = 0, susto = 1, hora = 0, id = "q0",
+  a, prende = 1, assombra = 0, pulo = 0, estoura = 0, susto = 1, hora = HORA_Q0, id = "q0",
 }) => {
   const O = Q0.ovelha;
   const sus = c01(susto);
@@ -94,7 +97,7 @@ export const CenaQuadro0: React.FC<{ a: number; prende?: number; assombra?: numb
 
 /** placa do topo (HUD, fora da câmera): "TUA FAMÍLIA É / AMALDIÇOADA?" — já está na tela no quadro 0 (sem pop) */
 export const PlacaQuadro0: React.FC<{ a: number; de?: number; ate?: number }> = ({ a, de = -10, ate }) => (
-  <Letreiro9 a={a} de={de} ate={ate} linhas={TITULO_PLACA} destaque="AMALDIÇOADA?" x={Q0.placa[0]} y={Q0.placa[1]} tam={90} id="q0Pl" />
+  <Letreiro9 a={a} de={de} ate={ate} linhas={TITULO_PLACA} destaque="NÃO É AMALDIÇOADA" x={Q0.placa[0]} y={Q0.placa[1]} tam={84} id="q0Pl" />
 );
 
 /** curva das correntes do quadro 0 em diante (a = tempo absoluto): já começam quase presas e fecham o grilhão em ~0,35 s */

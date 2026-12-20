@@ -25,7 +25,7 @@ import { Easing } from "remotion";
 import type { Plano, Cam } from "./comum";
 import { T, w, ir, tremor, balanco, amassa } from "./comum";
 import { congela, QuadroImpacto } from "../../estilo/dinamica";
-import { CenaQuadro0, PlacaQuadro0, CAM_QUADRO0, prendeQuadro0, puloQuadro0, Q0 } from "./quadro0";
+import { CenaQuadro0, PlacaQuadro0, CAM_QUADRO0, prendeQuadro0, puloQuadro0, Q0, HORA_Q0 } from "./quadro0";
 import { Hud20, RASTRO, HUD_POS, Cadeado20 } from "./elenco20";
 import type { OvelhaFamProps } from "./elenco20";
 import { CarimboRef } from "../../curtos/09-portas/elenco_portas";
@@ -65,14 +65,16 @@ const lerpPt = (p: Pt, q: Pt, k: number): Pt => [lerp(p[0], q[0], k), lerp(p[1],
 
 // ------------------------------------------------------------------ marcas na fala
 const M = {
-  familia: w("H1", "família"), amald: w("H1", "amaldiçoada?"), nao: w("H1", "Não."),
-  deus: w("H2", "Deus"), proibiu: w("H2", "proibiu"), ditado: w("H2", "ditado."), ta: w("H2", "Tá"), escrito: w("H2", "escrito:"), ezequiel: w("H2", "Ezequiel"), dezoito: w("H2", "dezoito."),
+  // v2: H1 "Não, a tua família não é amaldiçoada. Deus proibiu esse ditado." · H2 "Tá escrito: Ezequiel dezoito."
+  familia: w("H1", "família"), nao: w("H1", "não", 2), amald: w("H1", "amaldiçoada."),
+  deus: w("H1", "Deus"), proibiu: w("H1", "proibiu"), ditado: w("H1", "ditado."), ta: w("H2", "Tá"), escrito: w("H2", "escrito:"), ezequiel: w("H2", "Ezequiel"), dezoito: w("H2", "dezoito."),
   jesus: w("H3", "Jesus"), confirmou: w("H3", "confirmou."), perguntaram: w("H3", "Perguntaram"), cego: w("H3", "cego"), culpa: w("H3", "culpa"), pais1: w("H3", "pais.", 1),
   ele1: w("H3", "Ele", 1), disse: w("H3", "disse:"), nem1: w("H3", "nem", 1), ele2: w("H3", "ele,", 2), nem2: w("H3", "nem", 2), pais2: w("H3", "pais.", 2),
   so: w("H4", "Só"), tres: w("H4", "três"), voce: w("H4", "você"), saber: w("H4", "saber."), e4: w("H4", "E"), uma: w("H4", "uma"), passa: w("H4", "passa,"), sim: w("H4", "sim,"),
   de: w("H4", "de"), pai: w("H4", "pai"), filho: w("H4", "filho."),
   no: w("H5", "No"), final: w("H5", "final,"), mostro: w("H5", "mostro"), onde: w("H5", "onde"), essa: w("H5", "essa"), corrente: w("H5", "corrente"), para: w("H5", "para."),
 };
+/** GOLPE 1 = o 2º "não" ("…família NÃO é amaldiçoada"): as correntes estouram */
 const NAO = M.nao;
 /** hit-stop do "Não." (4 quadros) */
 const HS = 4 / 30;
@@ -89,7 +91,7 @@ const P = {
 // ================================================================== g1 · QUADRO 0
 /** até aqui é o CenaQuadro0 de verdade (capa = 0,3 s); depois a cópia parametrizável (idêntica com os padrões) */
 const SOLTA_Q0 = 1.0;
-const PUXAO = M.amald - 0.03;
+const PUXAO = M.familia - 0.03;
 const atuaQ0 = (a: number): Partial<OvelhaFamProps> => {
   const p2 = 0.32 * bump(a, PUXAO, 0.42);
   // antecipação do "Não.": espreme os olhos 4 quadros antes
@@ -104,7 +106,7 @@ const atuaQ0 = (a: number): Partial<OvelhaFamProps> => {
 const cenaQ0 = (a: number) => {
   if (a < SOLTA_Q0) return <CenaQuadro0 a={a} prende={prendeQuadro0(a)} pulo={puloQuadro0(a)} />;
   const p2 = 0.32 * bump(a, PUXAO, 0.42);
-  return <SalaQ0G a={a} pulo={p2} ov={atuaQ0(a)} />;
+  return <SalaQ0G a={a} pulo={p2} ov={atuaQ0(a)} assombra={0} hora={HORA_Q0} />;
 };
 
 // ================================================================== g2 · "Não." (GOLPE 1)
@@ -129,10 +131,10 @@ const cenaNao = (a: number) => {
   const al = congela(a, [NAO], 4);
   const est = estouraK(a);
   const fogo = a < HS_FIM;
-  const ass = 1 - sai(c01((a - HS_FIM) / 0.3));
+  const ass = 0;
   const [tx, ty] = Q0.tornozelo;
   return (
-    <SalaQ0G a={al} estoura={est} assombra={ass} hora={0.42 * sai(c01((a - HS_FIM - 0.05) / 0.5))} luz={sai(c01((a - HS_FIM) / 0.5))}
+    <SalaQ0G a={al} estoura={est} assombra={ass} hora={HORA_Q0} luz={sai(c01((a - HS_FIM) / 0.5))}
       pulo={0.42 * bump(a, HS_FIM, 0.5)} ov={atuaNao(a)} correnteCor={fogo ? "#fff4d6" : undefined} grilhao={fogo ? 1 : 0}
       retExpr={ass < 0.5 ? "ri" : "feliz"}
       extra={<g>
@@ -148,7 +150,6 @@ const camNao = (a: number): Cam => {
 const hudNao = (a: number) => (
   <g>
     <PlacaQuadro0 a={a} />
-    <CarimboRef a={a} de={HS_FIM + 0.12} txt="NÃO" x={770} y={400} rot={-12} s={1.6} id="g20nao" />
   </g>
 );
 
@@ -469,9 +470,9 @@ export const PLANOS_GANCHO: Plano[] = [
   { de: P.q0, cam: CAM_QUADRO0, cena: cenaQ0, hud: (a) => <PlacaQuadro0 a={a} /> },
   // g2 · "Não." — GOLPE 1: hit-stop, correntes estouram, tremor, flash; carimbo NÃO na placa; luz quente
   { de: P.nao, cam: (a) => camNao(a), cena: cenaNao, hud: hudNao },
+  // g4 · "Tá escrito: Ezequiel dezoito" — arranque pro rolo; EZ 18
   // g3 · "Deus proibiu esse ditado" — exílio; balão do ditado; PROIBIDO
   { de: P.exilio, xfade: 0.25, cam: (a) => camExilio(a), cena: cenaExilio },
-  // g4 · "Tá escrito: Ezequiel dezoito" — arranque pro rolo; EZ 18
   { de: P.rolo, flash: false, cam: (a) => camRolo(a), cena: cenaExilio },
   // g5 · "E Jesus confirmou" — Jerusalém; Jesus à direita, na luz
   { de: P.jesus, xfade: 0.25, cam: (a) => camJesus(a), cena: cenaJerusalem },
@@ -499,14 +500,13 @@ export const PLANOS_GANCHO: Plano[] = [
 
 // ================================================================== som
 export const SFX_GANCHO: { t: number; sfx: string; forca?: number }[] = [
-  { t: 0.04, sfx: "moedas", forca: 0.45 },            // correntes chacoalhando
-  { t: 0.3, sfx: "baque", forca: 0.55 },              // grilhão fecha
-  { t: PUXAO, sfx: "tum", forca: 0.4 },               // 2º puxão em "amaldiçoada?"
-  { t: NAO, sfx: "baque", forca: 1 },                 // GOLPE 1: "Não."
-  { t: HS_FIM + 0.02, sfx: "moedas", forca: 0.9 },    // elos voando
-  { t: HS_FIM + 0.14, sfx: "carimbo", forca: 0.75 },  // NÃO na placa
+  { t: 0.04, sfx: "corrente", forca: 0.5 },           // correntes chacoalhando
+  { t: PUXAO, sfx: "tum", forca: 0.4 },               // puxão da corrente em "família"
+  { t: NAO, sfx: "baque", forca: 1 },                 // GOLPE 1: "não é amaldiçoada"
+  { t: HS_FIM + 0.08, sfx: "corrente", forca: 0.9 },  // elos voando
+  { t: HS_FIM + 0.1, sfx: "impacto_luz", forca: 0.6 },// luz quente entra
   { t: M.deus + 0.04, sfx: "pop", forca: 0.4 },       // balão do ditado
-  { t: M.ditado, sfx: "carimbo", forca: 1 },          // PROIBIDO (golpe do H2)
+  { t: M.ditado, sfx: "carimbo", forca: 1 },          // PROIBIDO
   { t: M.escrito, sfx: "papel", forca: 0.6 },         // o rolo abre
   { t: M.dezoito - 0.04, sfx: "carimbo", forca: 0.7 },// EZ 18
   { t: JES_IN, sfx: "coral", forca: 0.5 },            // Jesus aparece

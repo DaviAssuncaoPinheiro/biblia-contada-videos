@@ -4,7 +4,7 @@
  "slug": "20-maldicao-de-familia",
  "formato": "vertical 1080x1920, 30 fps, ~2:05",
  "estilo": "Tinta e Papel + Estilo Mascote v2",
- "titulo": "Acha que tua família é amaldiçoada? Não. (Ezequiel 18; João 9; Josias quebrou a corrente)",
+ "titulo": "Não, a tua família não é amaldiçoada (Ezequiel 18; João 9; Josias quebrou a corrente)",
  "decupagem": "claude/roteiro-20-maldicao-de-familia.md",
  "voz": {
   "nome": "Victor Power",
@@ -22,31 +22,115 @@
  "silencio_inicial": 0,
  "silencio_final": 1.0,
  "blocos": [
-  {"id": "H1", "texto": "Acha que tua família é amaldiçoada? Não."},
-  {"id": "H2", "texto": "Deus proibiu esse ditado. Tá escrito: Ezequiel dezoito."},
-  {"id": "H3", "texto": "E Jesus confirmou. Perguntaram se um cego nasceu assim por culpa dos pais. Ele disse: nem ele, nem os pais."},
-  {"id": "H4", "texto": "Só que tem três coisas que você precisa saber. E uma delas passa, sim, de pai pra filho."},
-  {"id": "H5", "texto": "No final, eu te mostro onde essa corrente para."},
-  {"id": "I1a", "texto": "Um: o versículo que assusta.", "silencio_antes": 0.3},
-  {"id": "I1b", "texto": "Na tua família todo mundo bebe? Todo mundo se separa? Aí alguém joga Êxodo vinte na tua cara: até a terceira e quarta geração."},
-  {"id": "I1c", "texto": "Só que ninguém lê inteiro. É dos que odeiam a Deus. E logo depois: misericórdia até mil gerações dos que amam ele."},
-  {"id": "I1d", "texto": "Quatro contra mil."},
-  {"id": "Q1", "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira contada de um jeito fácil, com mapas e linha do tempo.", "silencio_antes": 0.3},
-  {"id": "I2a", "texto": "Dois: o que passa de verdade.", "silencio_antes": 0.3},
-  {"id": "I2b", "texto": "O ditado era esse: os pais comeram uva verde, e quem ficou com o dente azedo foram os filhos."},
-  {"id": "I2c", "texto": "Deus mandou parar. O filho não leva a culpa do pai."},
-  {"id": "I2d", "texto": "Mas olha o rei Manassés, o pior rei de Judá. O filho dele, Amom, fez igualzinho."},
-  {"id": "I2e", "texto": "Não é maldição. É exemplo. Ninguém herda o pecado. Mas todo mundo aprende em casa."},
-  {"id": "I3a", "texto": "Três: quem quebrou.", "silencio_antes": 0.3},
-  {"id": "I3b", "texto": "O filho de Amom, Josias, virou rei com oito anos."},
-  {"id": "I3c", "texto": "Acharam um livro esquecido no templo. Leram pra ele. Ele rasgou a roupa."},
-  {"id": "I3d", "texto": "E derrubou os altares que o avô tinha construído."},
-  {"id": "I3e", "texto": "A Bíblia diz: nenhum rei antes dele foi igual."},
-  {"id": "M1", "texto": "Agora repara onde a corrente parou.", "silencio_antes": 0.3},
-  {"id": "M2", "texto": "Não foi sorte. Foi um livro aberto."},
-  {"id": "M3", "texto": "E você tem mais que Josias: Gálatas três diz que Cristo se fez maldição por nós, na cruz."},
-  {"id": "M4", "texto": "A corrente da tua família pode parar em você."},
-  {"id": "O1", "texto": "Família influencia? Influencia. Mas influência não é sentença.", "silencio_antes": 0.3},
-  {"id": "F1", "texto": "Manda esse vídeo pra quem vive dizendo: na minha família é tudo assim."}
+  {
+   "id": "H1",
+   "texto": "Não, a tua família não é amaldiçoada. Deus proibiu esse ditado."
+  },
+  {
+   "id": "H2",
+   "texto": "Tá escrito: Ezequiel dezoito."
+  },
+  {
+   "id": "H3",
+   "texto": "E Jesus confirmou. Perguntaram se um cego nasceu assim por culpa dos pais. Ele disse: nem ele, nem os pais."
+  },
+  {
+   "id": "H4",
+   "texto": "Só que tem três coisas que você precisa saber. E uma delas passa, sim, de pai pra filho."
+  },
+  {
+   "id": "H5",
+   "texto": "No final, eu te mostro onde essa corrente para."
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: o versículo que assusta.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1b",
+   "texto": "Na tua família todo mundo bebe? Todo mundo se separa? Aí alguém joga Êxodo vinte na tua cara: até a terceira e quarta geração."
+  },
+  {
+   "id": "I1c",
+   "texto": "Só que ninguém lê inteiro. É dos que odeiam a Deus. E logo depois: misericórdia até mil gerações dos que amam ele."
+  },
+  {
+   "id": "I1d",
+   "texto": "Quatro contra mil."
+  },
+  {
+   "id": "Q1",
+   "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira contada de um jeito fácil, com mapas e linha do tempo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: o que passa de verdade.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2b",
+   "texto": "O ditado era esse: os pais comeram uva verde, e quem ficou com o dente azedo foram os filhos."
+  },
+  {
+   "id": "I2c",
+   "texto": "Deus mandou parar. O filho não leva a culpa do pai."
+  },
+  {
+   "id": "I2d",
+   "texto": "Mas olha o rei Manassés, o pior rei de Judá. O filho dele, Amom, fez igualzinho."
+  },
+  {
+   "id": "I2e",
+   "texto": "Não é maldição. É exemplo. Ninguém herda o pecado. Mas todo mundo aprende em casa."
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: quem quebrou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3b",
+   "texto": "O filho de Amom, Josias, virou rei com oito anos."
+  },
+  {
+   "id": "I3c",
+   "texto": "Acharam um livro esquecido no templo. Leram pra ele. Ele rasgou a roupa."
+  },
+  {
+   "id": "I3d",
+   "texto": "E derrubou os altares que o avô tinha construído."
+  },
+  {
+   "id": "I3e",
+   "texto": "A Bíblia diz: nenhum rei antes dele foi igual."
+  },
+  {
+   "id": "M1",
+   "texto": "Agora repara onde a corrente parou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "M2",
+   "texto": "Não foi sorte. Foi um livro aberto."
+  },
+  {
+   "id": "M3",
+   "texto": "E você tem mais que Josias: Gálatas três diz que Cristo se fez maldição por nós, na cruz."
+  },
+  {
+   "id": "M4",
+   "texto": "A corrente da tua família pode parar em você."
+  },
+  {
+   "id": "O1",
+   "texto": "Família influencia? Influencia. Mas influência não é sentença.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F1",
+   "texto": "Manda esse vídeo pra quem vive dizendo: na minha família é tudo assim."
+  }
  ]
 }
