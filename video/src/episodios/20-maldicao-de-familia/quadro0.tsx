@@ -27,8 +27,8 @@ export const Q0 = {
   placa: [530, 330] as Pt,
   cam: { z0: 1.0, z1: 1.05, x: 540, y: 960 },
 } as const;
-/** v2 (repost): abertura clara e afirmativa — "Não, a tua família não é amaldiçoada." (hookscore 100) */
-export const TITULO_PLACA: string[] = ["NÃO, TUA FAMÍLIA", "NÃO É AMALDIÇOADA"];
+/** v2B (repost): pergunta de identificação, sem rotular a família — "Tua família repete os mesmos erros? Não é maldição." (hookscore 100) */
+export const TITULO_PLACA: string[] = ["TUA FAMÍLIA REPETE", "OS MESMOS ERROS?"];
 /** hora do quadro 0: fim de tarde quente (v1 era noite roxa e assombrada, afastava no feed) */
 export const HORA_Q0 = 0.42;
 
@@ -97,7 +97,7 @@ export const CenaQuadro0: React.FC<{ a: number; prende?: number; assombra?: numb
 
 /** placa do topo (HUD, fora da câmera): "TUA FAMÍLIA É / AMALDIÇOADA?" — já está na tela no quadro 0 (sem pop) */
 export const PlacaQuadro0: React.FC<{ a: number; de?: number; ate?: number }> = ({ a, de = -10, ate }) => (
-  <Letreiro9 a={a} de={de} ate={ate} linhas={TITULO_PLACA} destaque="NÃO É AMALDIÇOADA" x={Q0.placa[0]} y={Q0.placa[1]} tam={84} id="q0Pl" />
+  <Letreiro9 a={a} de={de} ate={ate} linhas={TITULO_PLACA} destaque="OS MESMOS ERROS?" x={Q0.placa[0]} y={Q0.placa[1]} tam={84} id="q0Pl" />
 );
 
 /** curva das correntes do quadro 0 em diante (a = tempo absoluto): já começam quase presas e fecham o grilhão em ~0,35 s */

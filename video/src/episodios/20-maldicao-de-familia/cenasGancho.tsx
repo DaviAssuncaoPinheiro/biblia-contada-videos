@@ -65,8 +65,8 @@ const lerpPt = (p: Pt, q: Pt, k: number): Pt => [lerp(p[0], q[0], k), lerp(p[1],
 
 // ------------------------------------------------------------------ marcas na fala
 const M = {
-  // v2: H1 "Não, a tua família não é amaldiçoada. Deus proibiu esse ditado." · H2 "Tá escrito: Ezequiel dezoito."
-  familia: w("H1", "família"), nao: w("H1", "não", 2), amald: w("H1", "amaldiçoada."),
+  // v2B: H1 "Tua família repete os mesmos erros? Não é maldição. Deus proibiu esse ditado." · H2 "Tá escrito: Ezequiel dezoito."
+  familia: w("H1", "família"), erros: w("H1", "erros?"), nao: w("H1", "Não"), maldicao: w("H1", "maldição."),
   deus: w("H1", "Deus"), proibiu: w("H1", "proibiu"), ditado: w("H1", "ditado."), ta: w("H2", "Tá"), escrito: w("H2", "escrito:"), ezequiel: w("H2", "Ezequiel"), dezoito: w("H2", "dezoito."),
   jesus: w("H3", "Jesus"), confirmou: w("H3", "confirmou."), perguntaram: w("H3", "Perguntaram"), cego: w("H3", "cego"), culpa: w("H3", "culpa"), pais1: w("H3", "pais.", 1),
   ele1: w("H3", "Ele", 1), disse: w("H3", "disse:"), nem1: w("H3", "nem", 1), ele2: w("H3", "ele,", 2), nem2: w("H3", "nem", 2), pais2: w("H3", "pais.", 2),
@@ -74,7 +74,7 @@ const M = {
   de: w("H4", "de"), pai: w("H4", "pai"), filho: w("H4", "filho."),
   no: w("H5", "No"), final: w("H5", "final,"), mostro: w("H5", "mostro"), onde: w("H5", "onde"), essa: w("H5", "essa"), corrente: w("H5", "corrente"), para: w("H5", "para."),
 };
-/** GOLPE 1 = o 2º "não" ("…família NÃO é amaldiçoada"): as correntes estouram */
+/** GOLPE 1 = "Não é maldição": as correntes estouram; carimbo "NÃO É MALDIÇÃO" na placa */
 const NAO = M.nao;
 /** hit-stop do "Não." (4 quadros) */
 const HS = 4 / 30;
@@ -91,7 +91,7 @@ const P = {
 // ================================================================== g1 · QUADRO 0
 /** até aqui é o CenaQuadro0 de verdade (capa = 0,3 s); depois a cópia parametrizável (idêntica com os padrões) */
 const SOLTA_Q0 = 1.0;
-const PUXAO = M.familia - 0.03;
+const PUXAO = M.erros - 0.03;
 const atuaQ0 = (a: number): Partial<OvelhaFamProps> => {
   const p2 = 0.32 * bump(a, PUXAO, 0.42);
   // antecipação do "Não.": espreme os olhos 4 quadros antes
@@ -150,6 +150,7 @@ const camNao = (a: number): Cam => {
 const hudNao = (a: number) => (
   <g>
     <PlacaQuadro0 a={a} />
+    <CarimboRef a={a} de={HS_FIM + 0.12} txt="NÃO É MALDIÇÃO" x={560} y={482} rot={-7} s={1.25} id="g20nao" />
   </g>
 );
 
@@ -505,6 +506,7 @@ export const SFX_GANCHO: { t: number; sfx: string; forca?: number }[] = [
   { t: NAO, sfx: "baque", forca: 1 },                 // GOLPE 1: "não é amaldiçoada"
   { t: HS_FIM + 0.08, sfx: "corrente", forca: 0.9 },  // elos voando
   { t: HS_FIM + 0.1, sfx: "impacto_luz", forca: 0.6 },// luz quente entra
+  { t: HS_FIM + 0.16, sfx: "carimbo", forca: 0.75 },  // NÃO É MALDIÇÃO na placa
   { t: M.deus + 0.04, sfx: "pop", forca: 0.4 },       // balão do ditado
   { t: M.ditado, sfx: "carimbo", forca: 1 },          // PROIBIDO
   { t: M.escrito, sfx: "papel", forca: 0.6 },         // o rolo abre
