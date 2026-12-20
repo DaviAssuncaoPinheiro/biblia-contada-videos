@@ -64,6 +64,7 @@ import { Curto7, CapaCurto7, QUADROS_CURTO7 } from "./curtos/07-castigo";
 import { Curto8, Curto8B, CapaCurto8, CapaCurto8B, QUADROS_CURTO8 } from "./curtos/08-oracao-rapida";
 import { Curto9, CapaCurto9, QUADROS_CURTO9 } from "./curtos/09-portas";
 import { Sonhos19, CapaSonhos19, QUADROS_EP19 } from "./episodios/19-deus-fala-por-sonho";
+import { Maldicao20, CapaMaldicao20, QUADROS_EP20 } from "./episodios/20-maldicao-de-familia";
 import { FolhaTerno18 } from "./episodios/18-nunca-te-conheci/dev";
 import { Ep18, QUADROS_EP18 } from "./episodios/18-nunca-te-conheci";
 import { Capa18 } from "./episodios/18-nunca-te-conheci/capa";
@@ -189,6 +190,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Sonhos19" component={Sonhos19} durationInFrames={QUADROS_EP19} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
     <Composition id="Sonhos19Mudo" component={Sonhos19} durationInFrames={QUADROS_EP19} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
     <Composition id="CapaSonhos19" component={CapaSonhos19} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="Maldicao20" component={Maldicao20} durationInFrames={QUADROS_EP20} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="Maldicao20Mudo" component={Maldicao20} durationInFrames={QUADROS_EP20} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaMaldicao20" component={CapaMaldicao20} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="StorySite1" component={Story1} durationInFrames={quadrosStory("S1")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite2" component={Story2} durationInFrames={quadrosStory("S2")} fps={30} width={1080} height={1920} />
     <Composition id="StorySite3" component={Story3} durationInFrames={quadrosStory("S3")} fps={30} width={1080} height={1920} />
