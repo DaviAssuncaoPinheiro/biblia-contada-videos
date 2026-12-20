@@ -226,16 +226,16 @@
     ]
   ],
   "loudnorm": {
-    "input_i": "-14.02",
+    "input_i": "-14.01",
     "input_tp": "-1.53",
-    "input_lra": "2.80",
-    "input_thresh": "-24.62"
+    "input_lra": "2.90",
+    "input_thresh": "-24.83"
   },
-  "voz_rms_fala_dBFS": -15.9,
-  "musica_rms_sob_fala_dBFS": -33.8,
-  "musica_rms_silencios_dBFS": -29.1,
-  "musica_vs_voz_na_fala_dB": -17.9,
-  "musica_vs_voz_nos_silencios_dB": -13.2,
+  "voz_rms_fala_dBFS": -16.0,
+  "musica_rms_sob_fala_dBFS": -39.9,
+  "musica_rms_silencios_dBFS": -35.2,
+  "musica_vs_voz_na_fala_dB": -23.9,
+  "musica_vs_voz_nos_silencios_dB": -19.2,
   "sfx_picos_dBFS": [
     {
       "tipo": "batida",
@@ -304,7 +304,7 @@
       "tipo": "batida",
       "sfx": "pagina",
       "t": 5.18,
-      "pico": -20.7,
+      "pico": -20.8,
       "alvo": -19.4
     },
     {
@@ -444,7 +444,7 @@
       "tipo": "batida",
       "sfx": "rasgo",
       "t": 31.75,
-      "pico": -18.4,
+      "pico": -18.5,
       "alvo": -17.8
     },
     {
@@ -486,7 +486,7 @@
       "tipo": "batida",
       "sfx": "pagina",
       "t": 40.89,
-      "pico": -29.4,
+      "pico": -29.2,
       "alvo": -20.5
     },
     {
@@ -528,7 +528,7 @@
       "tipo": "batida",
       "sfx": "pop",
       "t": 50.5,
-      "pico": -29.2,
+      "pico": -29.0,
       "alvo": -19.4
     },
     {
@@ -589,6 +589,20 @@
     },
     {
       "tipo": "batida",
+      "sfx": "pagina",
+      "t": 56.12,
+      "pico": -22.0,
+      "alvo": -22.1
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 56.18,
+      "pico": -29.5,
+      "alvo": -21.6
+    },
+    {
+      "tipo": "batida",
       "sfx": "luz",
       "t": 57.31,
       "pico": -20.4,
@@ -640,7 +654,7 @@
       "tipo": "batida",
       "sfx": "carimbo_forte",
       "t": 67.6,
-      "pico": -24.9,
+      "pico": -24.6,
       "alvo": -15
     },
     {
@@ -850,21 +864,21 @@
       "tipo": "batida",
       "sfx": "tum",
       "t": 98.36,
-      "pico": -29.5,
+      "pico": -29.3,
       "alvo": -20.5
     },
     {
       "tipo": "batida",
       "sfx": "quadro_cai",
       "t": 98.53,
-      "pico": -29.2,
+      "pico": -29.1,
       "alvo": -21.1
     },
     {
       "tipo": "batida",
       "sfx": "tum",
       "t": 98.8,
-      "pico": -30.9,
+      "pico": -30.8,
       "alvo": -22.7
     },
     {
@@ -1025,7 +1039,7 @@
       "tipo": "batida",
       "sfx": "notificacao",
       "t": 127.34,
-      "pico": -28.4,
+      "pico": -28.3,
       "alvo": -20
     },
     {
@@ -1092,7 +1106,7 @@
     {
       "sfx": "pagina",
       "t": 5.18,
-      "pico_sob_fala_dBFS": -40.3
+      "pico_sob_fala_dBFS": -40.4
     },
     {
       "sfx": "carimbo",
@@ -1132,7 +1146,7 @@
     {
       "sfx": "carimbo",
       "t": 15.04,
-      "pico_sob_fala_dBFS": -48.2
+      "pico_sob_fala_dBFS": -48.3
     },
     {
       "sfx": "luz",
@@ -1192,7 +1206,7 @@
     {
       "sfx": "rasgo",
       "t": 31.75,
-      "pico_sob_fala_dBFS": -24.7
+      "pico_sob_fala_dBFS": -24.8
     },
     {
       "sfx": "whoosh",
@@ -1222,7 +1236,7 @@
     {
       "sfx": "pagina",
       "t": 40.89,
-      "pico_sob_fala_dBFS": -29.4
+      "pico_sob_fala_dBFS": -29.2
     },
     {
       "sfx": "carimbo",
@@ -1252,7 +1266,7 @@
     {
       "sfx": "pop",
       "t": 50.5,
-      "pico_sob_fala_dBFS": -29.2
+      "pico_sob_fala_dBFS": -29.0
     },
     {
       "sfx": "carimbo",
@@ -1295,6 +1309,16 @@
       "pico_sob_fala_dBFS": -29.5
     },
     {
+      "sfx": "pagina",
+      "t": 56.12,
+      "pico_sob_fala_dBFS": -46.8
+    },
+    {
+      "sfx": "pop",
+      "t": 56.18,
+      "pico_sob_fala_dBFS": -29.5
+    },
+    {
       "sfx": "luz",
       "t": 57.31,
       "pico_sob_fala_dBFS": -28.2
@@ -1332,7 +1356,7 @@
     {
       "sfx": "carimbo_forte",
       "t": 67.6,
-      "pico_sob_fala_dBFS": -24.9
+      "pico_sob_fala_dBFS": -24.6
     },
     {
       "sfx": "whoosh",
@@ -1372,7 +1396,7 @@
     {
       "sfx": "vento_seco",
       "t": 78.33,
-      "pico_sob_fala_dBFS": -32.3
+      "pico_sob_fala_dBFS": -32.4
     },
     {
       "sfx": "luz",
@@ -1482,17 +1506,17 @@
     {
       "sfx": "tum",
       "t": 98.36,
-      "pico_sob_fala_dBFS": -29.5
+      "pico_sob_fala_dBFS": -29.3
     },
     {
       "sfx": "quadro_cai",
       "t": 98.53,
-      "pico_sob_fala_dBFS": -29.2
+      "pico_sob_fala_dBFS": -29.1
     },
     {
       "sfx": "tum",
       "t": 98.8,
-      "pico_sob_fala_dBFS": -30.9
+      "pico_sob_fala_dBFS": -30.8
     },
     {
       "sfx": "pop",
@@ -1607,7 +1631,7 @@
     {
       "sfx": "notificacao",
       "t": 127.34,
-      "pico_sob_fala_dBFS": -28.4
+      "pico_sob_fala_dBFS": -28.3
     },
     {
       "sfx": "pop",

@@ -1,5 +1,5 @@
 // Ep. 20 — CTA (Q1) na vertical, CURTO (7,5 s; o de 12 s do ep. 19 tirou ~7 pontos da curva): demonstração do produto com prints REAIS do app (mesma solução do ep. 18, sem preço,
-// sem animação de comentário). Cada benefício dito na voz = 1 tela real + 1 faixa embaixo do celular (uma coisa nova por vez).
+// sem animação de comentário). Telas: home → criação → diálogos dos personagens → home (mapas/linha) → "Como você está hoje?". Cada benefício dito na voz = 1 tela real + 1 faixa embaixo do celular (uma coisa nova por vez).
 // De T.Q1 − 0,17 até T.I2a − 0,12. Sem legenda corrida aqui (a montagem desliga).
 import React from "react";
 import { Easing } from "remotion";
@@ -20,13 +20,16 @@ const M = {
   contada: w("Q1", "contada"), jeito: w("Q1", "jeito"), comQ: w("Q1", "com"), mapas: w("Q1", "mapas"), linha: w("Q1", "linha"),
 };
 export const P_CTA = T.Q1 - 0.17;
+/** tela "Como você está hoje?" (sentimentos): entra no "tempo" esticado do fim da fala */
+const SENTE = w("Q1", "linha") + 0.42;
 const FIM = T.I2a - 0.12;
 
 const TELAS: TelaApp18[] = [
   { src: "home", de: P_CTA },
   { src: "criacao", de: M.contada - 0.03 },
-  { src: "exodo_mar", de: M.jeito - 0.03 },
+  { src: "conversa_jose", de: M.jeito - 0.03 },
   { src: "home", de: M.comQ - 0.03 },
+  { src: "sentir", de: SENTE },
 ];
 const ZOOM = M.mapas - 0.1;
 const CEL = { x: 560, y: 880, w: 440, h: 880 };
@@ -64,7 +67,9 @@ const cenaCTA = (a: number) => {
       <g transform={`translate(${CEL.x} ${f1(CEL.y + (1 - entra) * 1300 + 8 * Math.sin(a * 1.9) + 30 * zk)}) rotate(${f1((-1.5 + Math.sin(a * 1.3)) * (1 - zk))}) scale(${f1(1 + 0.12 * zk)})`}>
         <Celular18 a={a} w={CEL.w} h={CEL.h} telas={TELAS} id="c20" pulsa={troca} />
         <Marca a={a} de={M.biblia - 0.05} ate={M.contada - 0.1} cx={0} cy={50} rx={196} ry={62} />
-        <Marca a={a} de={M.mapas - 0.05} ate={FIM} cx={0} cy={137} rx={196} ry={40} />
+        <Marca a={a} de={M.jeito + 0.12} ate={M.comQ - 0.1} cx={0} cy={245} rx={192} ry={158} />
+        <Marca a={a} de={M.mapas - 0.05} ate={SENTE - 0.08} cx={0} cy={137} rx={196} ry={40} />
+        <Marca a={a} de={SENTE + 0.1} ate={FIM} cx={-20} cy={-206} rx={190} ry={46} />
       </g>
       {ovk > 0.001 && (
         <g transform={`translate(150 ${f1(lerp(1560, 1330, ovk) - Math.abs(Math.sin(a * 4.2)) * 6)}) scale(0.78)`}>
@@ -78,23 +83,25 @@ const cenaCTA = (a: number) => {
 /** faixa do benefício falado agora, embaixo do celular (troca com carimbo a cada benefício) */
 const BENEF: { de: number; txt: string; cor?: string }[] = [
   { de: M.biblia - 0.05, txt: "A BÍBLIA INTEIRA" },
-  { de: M.jeito - 0.05, txt: "JEITO FÁCIL" },
+  { de: M.jeito - 0.05, txt: "DIÁLOGOS DOS PERSONAGENS" },
   { de: M.mapas - 0.05, txt: "MAPAS" },
   { de: M.linha - 0.05, txt: "LINHA DO TEMPO" },
+  { de: SENTE, txt: "PRO QUE VOCÊ SENTE" },
 ];
 const hudCTA = (a: number) => {
   let i = -1;
   BENEF.forEach((b, j) => { if (a >= b.de) i = j; });
   const b = i >= 0 ? BENEF[i] : null;
+  const tamB = b && b.txt.length > 20 ? 44 : 56;
   return (
     <g>
       <g transform="translate(300 300)"><TiraCTA18 texto="COMENTA" k={c01((a - M.comenta + 0.05) / 0.25)} tam={74} /></g>
       <g transform="translate(650 318)"><TiraCTA18 texto="EU QUERO" k={c01((a - M.eu + 0.05) / 0.25)} tam={74} cor="#c8392b" rot={2} /></g>
       {b && (
         <g transform="translate(560 1392)" key={i}>
-          <TiraCTA18 texto={b.txt} k={c01((a - b.de) / 0.22)} tam={56} rot={i % 2 ? 1.5 : -1.5} />
+          <TiraCTA18 texto={b.txt} k={c01((a - b.de) / 0.22)} tam={tamB} rot={i % 2 ? 1.5 : -1.5} />
           {/* ✓ desenhado na frente da faixa */}
-          <g transform={`translate(${-(b.txt.length * 14 + 60)} -6)`} opacity={c01((a - b.de - 0.1) / 0.15)}>
+          <g transform={`translate(${f1(-(b.txt.length * tamB * 0.25 + tamB * 0.45 + 32))} -6)`} opacity={c01((a - b.de - 0.1) / 0.15)}>
             <circle r={30} fill="#3f7a3a" stroke={L} strokeWidth={4} />
             <path d="M-13 1 L-3 12 L15 -12" fill="none" stroke="#fffaf0" strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" strokeDasharray="50" strokeDashoffset={f1(50 * (1 - eoc((a - b.de - 0.1) / 0.2)))} />
           </g>
@@ -102,7 +109,7 @@ const hudCTA = (a: number) => {
       )}
       {/* contador de benefícios (bolinhas) */}
       <g transform="translate(560 1468)" opacity={i >= 0 ? 1 : 0}>
-        {BENEF.map((_, j) => <circle key={j} cx={(j - 1.5) * 30} cy={0} r={9} fill={j <= i ? "#3f7a3a" : "#e7d9bb"} stroke={L} strokeWidth={3} />)}
+        {BENEF.map((_, j) => <circle key={j} cx={(j - (BENEF.length - 1) / 2) * 30} cy={0} r={9} fill={j <= i ? "#3f7a3a" : "#e7d9bb"} stroke={L} strokeWidth={3} />)}
       </g>
       <text x={-999} y={-999} fontFamily={FONTE.titulo}>.</text>
     </g>

@@ -151,8 +151,8 @@
  },
  "sfx": {},
  "mix": {
-  "musica_fala_db": -19,
-  "musica_silencio_db": -11,
+  "musica_fala_db": -25,
+  "musica_silencio_db": -17,
   "fade_final_s": 0.5,
   "camas": [],
   "batidas": [
@@ -502,6 +502,20 @@
    {
     "sfx": "pop",
     "t": 55.755,
+    "pico": -21.6,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 56.125,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 56.225,
     "pico": -21.6,
     "alinha": true,
     "duck": -8
