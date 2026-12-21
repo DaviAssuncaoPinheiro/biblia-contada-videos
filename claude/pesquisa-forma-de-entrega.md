@@ -146,3 +146,35 @@ O maior viral deles no Instagram ("Como vencer a tentação") também tem 3:24 (
 **O que flopou:**
 - "Tatuagem manda pro inferno?": 262 views (**tatuagem descartada**).
 - Natal, música do mundo, brinco: perto de 200 views.
+
+## 7. Como abrir e como falar: o que os dados e as skills dizem
+
+**Como os vídeos abrem, comparando acertos e erros (tua conta + Traços + amostra):**
+
+| Abertura | Exemplos | Resultado |
+|---|---|---|
+| Pergunta íntima + resposta óbvia corrigida ("esquece") | "Deus ouve toda oração? Não." · "Como vencer a tentação? Se pensou em força de vontade, esquece" · "Pintar cabelo é pecado? …a avó: luxúria. Luxúria é outra coisa" · "Bebê que morre vai pro céu?" | **4,6 mi · 5,96 mi · 76x · 7,9x** |
+| Cena concreta de ameaça | "Sonhou com cobra" | 54,8 mil, melhor retenção aos 3 s da tua conta (~60%) |
+| Pergunta solta, sem cena nem correção | "Igreja te salva?" · "Papai Noel é pecado?" | flop · 0,1x |
+| Afirmação ou tese | "O diabo não pode entrar" · "Tua família repete os mesmos erros" | 11 mil · flop |
+
+Conclusão: a pergunta sozinha não segura ninguém. O que segura é o **pacote dos primeiros 12 s**:
+1. pergunta íntima em até 6 palavras;
+2. cena do dia a dia com a resposta que todo mundo dá;
+3. "esquece" (correção);
+4. promessa com número e gancho aberto pro final.
+
+**O que as skills mandam (ig-reel, playbook, yt-script/yt-retention):**
+- Sem introdução. A fala começa em 0,0 s, na frase que normalmente viria no segundo 6.
+- Gancho falado ≠ texto na tela. O texto tem até 6 palavras e já está lá no quadro 1. Movimento no quadro 1.
+- Falar o número ("cabe em 3 pontos").
+- Uma pergunta por vídeo. Entregar parte da promessa antes da metade.
+- Trocar de imagem a cada batida (no máximo 4 s parado).
+- Reganchos: um gancho aberto que "fecha o vídeo" e um "Agora, …" depois da pausa de venda.
+- Objeção dita em voz alta antes do fim (gera comentário).
+- Última frase volta à cena da abertura e manda o vídeo pra alguém concreto (loop + envio).
+- Fórmulas da skill que encaixam: #16 Pergunta literal, #7 Jeito errado/jeito certo, #20 Permissão ("a Bíblia não proíbe"), #11 Lista com um favorito ("e o último é pra quem…").
+
+**Jeito de falar ("lúdico" sem virar esquete):** segunda pessoa ("você"), frases curtas e imagens engraçadas de observação ("na caixa, loiro pérola; na sua cabeça, cenoura"). O humor é de reconhecimento, pequeno, dentro da explicação. O tom é sério na resposta e consola no final.
+
+**Duração e formato:** o vídeo do Traços (3:23) e o teu ep. 10 (4:09) são horizontais e longos. O Instagram conta segundos assistidos, não só a porcentagem. Com essa estrutura de reganchos, 3:00–3:30 é o alvo. O formato (horizontal ou vertical) não foi o que decidiu: tem flop nos dois. Quem decide é o tema mais a abertura.
