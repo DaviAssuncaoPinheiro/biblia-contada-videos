@@ -116,3 +116,33 @@ Ressalva:
 3. Medir em 48 h: retenção aos 3 s (meta ≥55%), retenção aos 10 s (meta ≥40%), compartilhamentos por mil views e comentários por mil views.
 4. Publicar no feed a versão que ganhar. Se B ganhar com folga, abrir uma série de esquetes "Crente vendo X:" (sem numerar episódio).
 5. Repetir com um tema de medo (céu e inferno, morte) na forma vencedora.
+
+## 6. Anatomia do Traços da Bíblia (vídeo longo, transcrito)
+
+Vídeo: "Pintar o cabelo é pecado?". YouTube, **1920x1080 (horizontal), 3:23**, 24,5 mil views, 76x a mediana dos vídeos longos do canal (315).
+O maior viral deles no Instagram ("Como vencer a tentação") também tem 3:24 (5,96 mi).
+
+| Tempo | Bloco | Como fazem |
+|---|---|---|
+| 0–3 s | Pergunta | "Pintar o cabelo é pecado?" |
+| 3–8 s | Cena doméstica com a resposta errada | "Na caixa, loiro pérola. Na sua cabeça, cenoura. E na porta do banheiro, a sua avó: isso é luxúria." |
+| 8–12 s | Corrige a resposta óbvia (o "esquece") | "Luxúria é outra coisa. E tinta, a Bíblia não proíbe." |
+| 12–23 s | Dois ganchos abertos | "Jesus falou do seu cabelo no mesmo sermão…" + "o cabelo mais branco da Bíblia é de alguém que ninguém imagina grisalho. **Ele fecha o vídeo.**" |
+| 23–28 s | Mapa com número + destinatário | "Cabe em quatro pontos. E o último é pra quem arranca fio branco escondido no espelho." |
+| 28–95 s | Pontos 1–3 | número + versículo + imagem concreta (hena, Calebe com 85 anos) |
+| 95–102 s (~47%) | Pausa de venda de 5 s + gancho de volta | "Pausa rápida… link na bio. Agora, a frase de Jesus sobre o seu cabelo…" |
+| 102–137 s | Ponto 4 | — |
+| 137–166 s | Objeção | "Tá, mas e se eu pinto pra esconder a idade?" |
+| 166–190 s | Resposta seca + fecha o gancho aberto | "Então, é pecado? Não." + Jesus com cabelo branco (Ap 1:14) |
+| 190–202 s | Volta à cena da abertura + envio | "Lembrou da vó que falou em luxúria? … Manda esse vídeo pra ela." |
+
+**Os longos do Traços que mais renderam (YouTube, mediana 315):**
+- "É pecado ou não? 15 perguntas" (9 min): 83 mil, **263x**.
+- "Pintar o cabelo é pecado?": 24 mil, 76x.
+- "Reencarnação existe?": 15 mil.
+- "É pecado não querer filhos?": 8,1 mil.
+- "Arrebatamento": 6,9 mil.
+
+**O que flopou:**
+- "Tatuagem manda pro inferno?": 262 views (**tatuagem descartada**).
+- Natal, música do mundo, brinco: perto de 200 views.
