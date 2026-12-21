@@ -152,7 +152,7 @@ export const GanchoG: React.FC<{ a: number; arr?: ArranjoQ0; bg?: boolean; vit?:
           maoD={maoD(p.aL)} maoE={maoE(a)} fecha={aposNao && p.aL < NAO + 0.12 ? true : undefined} />
       </g>
       {voando && <LinhasMov p={e.pos} v={v} comp={1} esp={40 * e.s} />}
-      <g transform={`translate(${e.pos[0]} ${e.pos[1]})`} filter="url(#t2)">
+      <g transform={`translate(${e.pos[0]} ${e.pos[1]})`}>
         <EnvelopeOferta a={a} s={e.s} rot={e.rot} amassa={e.am} selo={aposNao ? "NÃO" : undefined} seloK={seloK} />
       </g>
       {aposNao && a < NAO + 0.62 && (
@@ -162,6 +162,8 @@ export const GanchoG: React.FC<{ a: number; arr?: ArranjoQ0; bg?: boolean; vit?:
       )}
       {!aposNao && a > NAO - 0.12 && <g transform={`translate(${e.pos[0] + 40} ${e.pos[1] - 10})`}><CarimboBate texto="NÃO" a={a} t={NAO} x={0} y={0} rot={-12} s={0.72} /></g>}
       <QuadroImpacto a={a} t={NAO} x={e.pos[0]} y={e.pos[1]} r={300} />
+      {/* força a camada inteira a repintar a cada quadro (o Chrome às vezes deixava o envelope de fora) */}
+      <rect x={0} y={0} width={1920} height={1080} fill="#000" opacity={0.001 + 0.0005 * (Math.round(a * 30) % 2)} pointerEvents="none" />
     </g>
   );
 };

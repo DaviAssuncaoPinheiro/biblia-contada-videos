@@ -245,7 +245,7 @@ const cenaUrna = (a: number) => {
       <Igreja22 a={a} vit={[380, 1560]} />
       {/* o envelope fica atrás da caixa: entra pela fenda */}
       {env.vis && a < SP && (
-        <g transform={`translate(${env.p[0]} ${env.p[1]})`} filter="url(#t2)"><EnvelopeOferta a={a} s={env.s} rot={env.rot} amassa={env.am} selo="NÃO" /></g>
+        <g transform={`translate(${env.p[0]} ${env.p[1]})`}><EnvelopeOferta a={a} s={env.s} rot={env.rot} amassa={env.am} selo="NÃO" /></g>
       )}
       <g transform={`translate(${UX} ${UY})`} filter="url(#t2)"><Urna22 a={a} {...u} /></g>
       {a > PUXA0 && a < PUXA1 + 0.15 && <LinhasMov p={[FENDA[0] - 140, FENDA[1]]} v={[3000, 0]} n={3} esp={40} comp={0.8} />}
@@ -257,7 +257,7 @@ const cenaUrna = (a: number) => {
       {a >= SP && env.vis && a < CAI1 + 0.6 && (
         <>
           {aL < E && <Rastro a={a} pos={(t) => envUrna(t).p} larg={70} cor="#eadcbf" min={40} />}
-          <g transform={`translate(${env.p[0]} ${env.p[1]})`} filter="url(#t2)"><EnvelopeOferta a={a} s={env.s} rot={env.rot} amassa={env.am} selo="NÃO" /></g>
+          <g transform={`translate(${env.p[0]} ${env.p[1]})`}><EnvelopeOferta a={a} s={env.s} rot={env.rot} amassa={env.am} selo="NÃO" /></g>
         </>
       )}
       {a > CAI1 && a < CAI1 + 0.5 && <Poeira a={a} de={CAI1} x={p.x + 160} y={RY - 6} s={0.9} />}
@@ -308,7 +308,7 @@ const cenaLeque = (a: number) => {
           orelha={a > M.recusa ? ir(a, M.recusa, M.recusa + 0.4, 0, 0.6) : 0} reacao={(a > M.recusa && a < M.recusa + 0.5) || (a > VOO1 && a < VOO1 + 0.6)} />
       </g>
       <NoCorpo x={LX} y={LY} s={LS} ss={[sx, sy * (1 + 0.012 * Math.sin(a * 3))]}>
-        <Bolso22 dentro={noBolso ? <g transform={`translate(${BOLSO[0]} ${BOLSO[1] - 8})`} filter="url(#t2)"><EnvelopeOferta a={a} s={0.17} rot={-12} n={1} brilho={0.9} sombra={false} /></g> : null} />
+        <Bolso22 dentro={noBolso ? <g transform={`translate(${BOLSO[0]} ${BOLSO[1] - 8})`}><EnvelopeOferta a={a} s={0.17} rot={-12} n={1} brilho={0.9} sombra={false} /></g> : null} />
       </NoCorpo>
       {/* leque: do 1 (atrás) ao 4 (na frente), para os números aparecerem */}
       <g filter="url(#t2)" transform={`translate(${PIV[0]} ${PIV[1]}) scale(${0.6 + 0.4 * entra}) translate(${-PIV[0]} ${-PIV[1]})`}>
@@ -326,7 +326,7 @@ const cenaLeque = (a: number) => {
       {a > VOO0 && a < VOO1 && (() => { const v = env1Voo(a); return (
         <>
           <Rastro a={a} pos={(t) => env1Voo(Math.min(t, VOO1)).p} larg={36} cor="#f2e3b5" min={30} />
-          <g transform={`translate(${v.p[0]} ${v.p[1]})`} filter="url(#t2)"><EnvelopeOferta a={a} s={v.s} rot={v.rot} n={1} brilho={0.9} /></g>
+          <g transform={`translate(${v.p[0]} ${v.p[1]})`}><EnvelopeOferta a={a} s={v.s} rot={v.rot} n={1} brilho={0.9} /></g>
         </>
       ); })()}
       {a > VOO1 && a < VOO1 + 0.5 && <Impacto a={a} de={VOO1} x={BOLSO_G[0]} y={BOLSO_G[1]} r={60} n={8} />}
@@ -353,7 +353,7 @@ const cenaBolso = (a: number) => {
           maoE={assusta ? lerpP([-74, -84], [-40, -150], Easing.out(Easing.back(2))(k01(a, olha + 0.05, olha + 0.3))) : [-74, -84]} maoD={[86, -60]} />
       </g>
       <NoCorpo x={BX} y={BY} s={BS} ss={ss}>
-        <Bolso22 dentro={<g transform={`translate(${BOLSO[0]} ${BOLSO[1] - 8 - hop})`} filter="url(#t2)"><EnvelopeOferta a={a} s={0.17 * (1 + 0.08 * pul)} rot={-12 + 3 * Math.sin(a * 4)} n={1} brilho={Math.min(1, 0.6 + 0.4 * pul + flare)} sombra={false} /></g>} />
+        <Bolso22 dentro={<g transform={`translate(${BOLSO[0]} ${BOLSO[1] - 8 - hop})`}><EnvelopeOferta a={a} s={0.17 * (1 + 0.08 * pul)} rot={-12 + 3 * Math.sin(a * 4)} n={1} brilho={Math.min(1, 0.6 + 0.4 * pul + flare)} sombra={false} /></g>} />
       </NoCorpo>
       {flare > 0 && <ellipse cx={BX + BOLSO[0] * BS} cy={BY + (BOLSO[1] - 10) * BS} rx={200 + 1400 * flare} ry={160 + 1100 * flare} fill="#fffbe8" opacity={0.95 * flare} filter="url(#bri2)" />}
     </V>

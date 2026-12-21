@@ -12,20 +12,21 @@ import React from "react";
 import { Easing } from "remotion";
 import type { Ap } from "../../estilo/apoio";
 import { Carimbo, COR, FONTE } from "../../estilo/tintaPapel";
-import { acao, amassa, arco, congela, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
+import { amassa, arco, congela, QuadroImpacto, Rastro, tremor } from "../../estilo/dinamica";
 import { JESUS2 } from "../../estilo/v2/pessoa2";
-import { Brilhos, Cam3, camEntre, CarimboGrande, Em, Impacto, ir, linear, mola, Poeira } from "../04-como-vai-ser-o-ceu/kit";
+import { Brilhos, Cam3, camEntre, CarimboGrande, Impacto, ir, linear, mola, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { Brilho } from "../04-como-vai-ser-o-ceu/cenas";
 import { k01 } from "../07-juizo-final/fx";
-import { Aviao, Pausa } from "../08-o-que-deus-nao-pode/elenco";
+import { Pausa } from "../08-o-que-deus-nao-pode/elenco";
 import { Pensa } from "../14-trombetas-nao-sao-o-fim/elenco";
-import { BalaoDigita, BarraPlayer, CelularGrande, Coracoes, SH, SW, TelaComentarios } from "../17-como-vencer-a-tentacao/extra2";
+import { BarraPlayer, CelularGrande, Coracoes, SH, SW, TelaComentarios } from "../17-como-vencer-a-tentacao/extra2";
 import { OT } from "../18-nunca-te-conheci/elenco1";
 import { IgrejaFundo18 } from "../18-nunca-te-conheci/elenco2";
-import { boca, DURACAO, ET, H, INICIO_PARTE, Ov, Plano, Ps, pulso, T, T_VOLTA, w, wf } from "./comum";
+import { cenaCta2, cenaVolta2, hudAmanhecer2, hudCta2, SFX_CTA2 } from "./cta22";
+import { boca, DURACAO, H, INICIO_PARTE, Ov, Plano, Ps, pulso, T, T_VOLTA, w, wf } from "./comum";
 import {
-  ALTAR_TOPO, Altar2, Amanhecer, Ampulheta2, Camiseta, CasaFundo, CelularMini, TelaChat, EnvelopeOferta2, EnvelopeVivo, FolhaPorta, FumacaBrava, NuvemBriga, PORTA,
-  PRINTS, ptPrint, RaioBriga, TagEsperando, TelaPrint22,
+  ALTAR_TOPO, Altar2, Ampulheta2, Camiseta, CasaFundo, CelularMini, TelaChat, EnvelopeOferta2, EnvelopeVivo, FolhaPorta, FumacaBrava, NuvemBriga, PORTA,
+  RaioBriga, TagEsperando, TelaPrint22,
 } from "./elenco2";
 
 type Pt = [number, number];
@@ -523,13 +524,6 @@ const TelaApp: React.FC<{ a: number }> = ({ a }) => {
     </g>
   );
 };
-/** centro da prova da tela n, em coordenadas da cena (celular sem giro) */
-const provaCena = (n: string): Pt => {
-  const c = PRINTS[n].c!;
-  const [sx, sy] = ptPrint(n, c[0], c[1]);
-  return [PCX + PS * (-200 + 16 + sx), PCY + PS * (-410 + 16 + sy)];
-};
-const PROVA_CAIM = provaCena("origens_caim");
 
 /** fundo do CTA: a mesma igreja, desfocada e quente (papel claro por cima) */
 const fundoCta = (a: number) => (
@@ -560,66 +554,6 @@ const cenaCta = (a: number, o: { ov?: Partial<React.ComponentProps<typeof OT>>; 
     </>
   );
 };
-/** ⏸ pequenino no canto (lembra que o vídeo tá pausado) — no CTA inteiro até o "Agora" */
-const PausaCanto: React.FC<{ a: number }> = ({ a }) => {
-  const k = mola(a, M.comenta - 0.3, { damping: 12, stiffness: 200 });
-  if (k <= 0.01 || a >= M.agora) return null;
-  return <g transform={`translate(150 150) scale(${0.3 * k * (1 + 0.04 * Math.sin(a * 5))})`}><Pausa /></g>;
-};
-
-// ================================================================================================ I2a — ⏸ vira ▶, AGORA VOLTA, mergulho no "Caim e Abel" → amanhecer
-const PZ: Pt = [640, 500]; // onde o ⏸ fica pra ela apertar
-const MERGULHO0 = M.porque - 0.1, MERGULHO1 = T_VOLTA - 0.06;
-const camVolta = (a: number): Cam3 => {
-  if (a < MERGULHO0) return camEntre(a, M.agora - 0.1, M.voltaB, [1.18, 920, 525], [1.08, 900, 540]);
-  return camEntre(a, MERGULHO0, MERGULHO1, [1.08, 900, 540], [5.2, PROVA_CAIM[0], PROVA_CAIM[1]], Easing.in(Easing.cubic));
-};
-const cenaAgora = (a: number) => {
-  const hit = M.voltaB;
-  const kk = acao(a, hit, 0, 1, { prep: 0.28, recuo: 0.3, sobra: 0.08 });
-  const flip = k01(a, hit, hit + 0.2);
-  const [sx, sy] = amassa(a, [hit], 0.25, 0.35);
-  const chega = ir(a, M.agora - 0.05, M.agora + 0.22, 0, 1, sai);
-  const pz: Pt = [lerp(150, PZ[0], chega), lerp(150, PZ[1], chega)];
-  const sP = lerp(0.3, 0.52, chega);
-  const alvo: Pt = [(PZ[0] - 70 - OXQ) / OSQ, (PZ[1] + 40 - OYQ) / OSQ];
-  return cenaCta(a, {
-    rotCel: ir(a, M.agora, MERGULHO0, -3, 0),
-    ov: {
-      expr: a > hit ? "ri" : "feliz", olho: [14, -12], maoD: [142, -128],
-      maoE: [lerp(-70, alvo[0], kk), lerp(-66, alvo[1], kk)], incl: a > hit ? -6 : 0,
-    },
-    jes: { olho: [-26, 4], expr: "sorri" },
-    extra: (
-      <>
-        <g filter="url(#tinta)">
-          {flip > 0.5 && <g opacity={1 - k01(a, MERGULHO0, MERGULHO0 + 0.3)}><Brilho cx={pz[0]} cy={pz[1]} rx={240} ry={240} cor="#fff1c4" op={0.7} /></g>}
-          <g transform={`translate(${pz[0]} ${pz[1]}) rotate(${(1 - chega) * -200}) scale(${Math.max(0.05, Math.abs(Math.cos(Math.PI * flip))) * sx * sP} ${sy * sP})`}><Pausa play={flip > 0.5} /></g>
-          <Impacto a={a} de={hit} x={pz[0]} y={pz[1]} r={150} n={12} />
-        </g>
-        <QuadroImpacto a={a} t={hit} x={pz[0]} y={pz[1]} r={170} />
-        <CarimboGrande texto="AGORA VOLTA" a={a} de={hit + 0.14} x={1330} y={810} s={0.46} rot={-6} />
-        {/* o "Caim e Abel" do celular acende dourado antes do mergulho */}
-        <g opacity={k01(a, MERGULHO0 + 0.1, MERGULHO0 + 0.5)}>
-          <ellipse cx={PROVA_CAIM[0]} cy={PROVA_CAIM[1]} rx={110} ry={44} fill="#ffe7a0" opacity={0.55} filter="url(#bri2)" />
-        </g>
-      </>
-    ),
-  });
-};
-/** amanhecer que se abre a partir do centro (onde a câmera mergulha) e cobre a tela; quadro final claro e dourado */
-const hudAmanhecer = (a: number) => {
-  const r = ir(a, MERGULHO1 - 0.5, MERGULHO1 - 0.05, 0, 1250, Easing.in(Easing.quad));
-  if (r <= 1) return null;
-  return (
-    <H>
-      <defs><clipPath id="aman2"><circle cx={960} cy={540} r={r} /></clipPath></defs>
-      <g clipPath="url(#aman2)"><Amanhecer id="am2" a={a} sol={ir(a, MERGULHO1 - 0.5, T_VOLTA + 0.4, 0.3, 1)} /></g>
-      <circle cx={960} cy={540} r={r} fill="none" stroke="#fff6d6" strokeWidth={40 * (1 - r / 1250)} opacity={0.8} filter="url(#bri2)" />
-    </H>
-  );
-};
-
 // ================================================================================================ I1d — a mensagem sem resposta
 // P11a "Sabe aquele irmão que você não fala faz tempo?" — no altar com o envelope, o celular vibra no bolso; ela tira e olha; murcha
 const cenaVibra = (a: number) => {
@@ -744,11 +678,11 @@ export const PLANOS_2: Plano[] = [
   // 15 · "Deus quer essa mensagem." — ela digita "me desculpa, mano 🙏" e ENVIA; Jesus sorri e acena com a cabeça (acende o item 1)
   { de: M.deusD - 0.1, cam: camEnvia, cena: (a) => cenaEnvia(a) },
 
-  // ================================================================ CTA (Q1) como cena
+  // ================================================================ CTA (Q1) — v2: só telas reais do app, câmera parada (sem zoom)
   // 12 · "Rapidinho:" — o quadro CONGELA em cinza, o ⏸ cai com impacto, PAUSA RÁPIDA, barra de player
   {
     de: T_CONG,
-    cam: (a) => { const c = camCong(); return camEntre(a, M.rapidinho, M.comenta, c, [c[0] * 1.03, c[1], c[2]]); },
+    cam: () => camCong(),
     filtro: (a) => `grayscale(${ir(a, M.rapidinho, M.rapidinho + 0.2, 0, 0.9)}) brightness(${ir(a, M.rapidinho, M.rapidinho + 0.2, 1, 0.82)})`,
     cena: () => cenaEnvia(T_CONG),
     tremor: (a) => tremor(a, [M.rapidinho + 0.2], 12, 0.3),
@@ -770,82 +704,10 @@ export const PLANOS_2: Plano[] = [
       );
     },
   },
-  // 13 · "comenta eu quero," — na igreja (desfocada, quente): o celular sobe; ela olha pra câmera; EU QUERO digitado e enviado com coração; Jesus sorri
-  {
-    de: M.comenta - 0.08,
-    cam: (a) => camEntre(a, M.comenta - 0.08, M.que + 0.2, [1.0, 960, 540], [1.06, 1000, 530]),
-    tremor: (a) => tremor(a, [M.que], 6, 0.22),
-    cena: (a) => {
-      const n = digita(a);
-      const kb = mola(a, M.comenta + 0.05, { damping: 11, stiffness: 220 });
-      const env = a >= M.que;
-      const pulo = env ? Math.abs(Math.sin((a - M.que) * 7)) * 30 * Math.exp(-(a - M.que) * 1.4) : 0;
-      return cenaCta(a, {
-        ov: { expr: env ? "ri" : "feliz", olho: [0, -2], y: OYQ - pulo, maoE: env ? [-110, -190] : [-70, -66] },
-        jes: { olho: [-28, 8], expr: env ? "sorri" : "calmo", incl: env ? -10 : -5 },
-        extra: (
-          <>
-            {kb > 0 && <Em x={1330} y={330}><g transform={`scale(${(0.55 + 0.45 * Math.min(kb, 1.1)) * 0.78}) rotate(-3)`}><BalaoDigita txt="EU QUERO" n={n} tam={100} a={a} enviado={env} /></g></Em>}
-            <Impacto a={a} de={M.que} x={1330} y={330} r={240} n={14} />
-            <Coracoes a={a} t0={M.que} x={1350} y={300} n={9} alt={300} s={0.55} />
-          </>
-        ),
-      });
-    },
-    hud: (a) => <H><PausaCanto a={a} />{ET("COMENTA", M.comenta - 0.06, 1330, 112, 92, -3, COR.verm)}</H>,
-  },
-  // 14 · "…que eu te mando a Bíblia inteira" — o aviãozinho de papel entra em arco e ABRE o celular na tela inicial do app
-  {
-    de: M.mando - 0.3,
-    cam: (a) => camEntre(a, T_HOME - 0.05, M.contada, [1.06, 1000, 530], [1.16, 900, 520]),
-    tremor: (a) => tremor(a, [T_HOME], 6, 0.22),
-    cena: (a) => {
-      const [ax, ay, ang] = arco(a, M.mando - 0.3, T_HOME, [2000, 80], [PCX + 30, PCY - 330], 140, Easing.inOut(Easing.quad));
-      const sai2 = ir(a, M.mando - 0.3, M.mando, 1, 0);
-      return cenaCta(a, {
-        ov: { expr: a > T_HOME ? "ri" : "feliz", olho: a > T_HOME ? [20, -10] : [24, -20] },
-        jes: { olho: [-28, 4], incl: -9 },
-        extra: (
-          <>
-            {sai2 > 0 && <Em x={1330} y={330}><g transform={`scale(${0.78 * sai2}) rotate(-3)`}><BalaoDigita txt="EU QUERO" n={9} tam={100} a={a} enviado /></g></Em>}
-            {a < T_HOME && <Em x={ax} y={ay} rot={ang}><Aviao s={0.5} /></Em>}
-            <Impacto a={a} de={T_HOME} x={PCX + 30} y={PCY - 330} r={110} n={12} />
-            <Brilhos a={a} pts={a > T_HOME ? [[PCX - 240, PCY - 300, 20], [PCX + 250, PCY - 200, 16], [PCX + 230, PCY + 300, 13]] : []} />
-          </>
-        ),
-      });
-    },
-    hud: (a) => <H><PausaCanto a={a} /></H>,
-  },
-  // 15–18 · uma tela REAL por palavra, com círculo vermelho na prova: contada → criação · fácil → conversa de José · mapas → mapa de Gênesis ·
-  //         linha do tempo → "Caim e Abel" (a ponte pro item 2). A câmera é CONTÍNUA (cada troca puxa/solta o zoom, sem corte); Jesus e ela reagem.
-  ...([
-    [T_CRIA, [1.16, 900, 520], [1.27, 870, 510], "criacao"],
-    [T_FACIL, [1.27, 870, 510], [1.17, 960, 545], "conversa_jose"],
-    [T_MAPA, [1.17, 960, 545], [1.27, 900, 535], "mapa_gn"],
-    [T_LINHA, [1.27, 900, 535], [1.18, 920, 525], "origens_caim"],
-  ] as [number, Cam3, Cam3, string][]).map(([t, c0, c1, n], i): Plano => ({
-    de: t - 0.04,
-    cam: (a, de, ate) => camEntre(a, de, ate, c0, c1, Easing.inOut(Easing.cubic)),
-    cena: (a) => {
-      const nod = Math.sin(Math.min(1, Math.max(0, (a - t) / 0.45)) * Math.PI);
-      const caim = n === "origens_caim";
-      const aponta = caim ? ir(a, M.tempo - 0.15, M.tempo + 0.15, 0, 1, sai) : 0;
-      return cenaCta(a, {
-        ov: { expr: i % 2 ? "ri" : "feliz", olho: [22, -14 + 6 * nod], incl: -5 * nod, maoE: i === 2 ? [-104, -150] : [-70, -66] },
-        jes: { olho: [-28, 6], incl: -8 - 4 * nod - 6 * aponta, maoE: caim ? [lerp(-70, -120, aponta), lerp(-130, -232, aponta)] : [-70, -130] },
-        extra: <Brilhos a={a} pts={[[PCX - 230 + i * 30, PCY - 290, 16], [PCX + 240, PCY + 180 - i * 40, 13]]} />,
-      });
-    },
-    hud: (a) => <H><PausaCanto a={a} /></H>,
-  })),
-  // 19 · I2a "Agora volta, porque a segunda…" — o ⏸ voa do canto, ela aperta, ele GIRA e vira ▶; AGORA VOLTA;
-  //      a câmera mergulha no "Caim e Abel" do celular, que se abre num amanhecer dourado (a parte 3 assume em T_VOLTA)
-  {
-    de: M.agora - 0.1, cam: camVolta, cena: (a) => cenaAgora(a),
-    tremor: (a) => tremor(a, [M.voltaB], 10, 0.3),
-    hud: (a) => hudAmanhecer(a),
-  },
+  // 13–18 · "comenta eu quero, que eu te mando a Bíblia inteira contada de um jeito fácil, com mapas e linha do tempo" — 3 celulares, telas reais
+  { de: M.comenta - 0.08, cam: () => [1, 960, 540], cena: (a) => cenaCta2(a), hud: (a) => hudCta2(a) },
+  // 19 · I2a "Agora volta, porque a segunda…" — laterais saem, ⏸ vira ▶, AGORA VOLTA; o amanhecer abre do "Caim e Abel" (parte 3 assume em T_VOLTA)
+  { de: M.agora - 0.1, cam: () => [1, 960, 540], cena: (a) => cenaVolta2(a), tremor: (a) => tremor(a, [M.voltaB], 8, 0.25), hud: (a) => hudAmanhecer2(a) },
 ];
 
 // ================================================================================================ faixa de apoio, rastreador, som
@@ -913,20 +775,11 @@ export const SFX_2: { t: number; sfx: string; forca?: number }[] = [
   { t: ENVIA + 0.15, sfx: "plim", forca: 0.55 },
   { t: M.rapidinho + 0.2, sfx: "baque", forca: 0.9 },
   { t: M.rapidinho + 0.36, sfx: "carimbo", forca: 0.5 },
-  { t: M.comenta - 0.05, sfx: "whoosh", forca: 0.35 },
-  { t: M.eu, sfx: "pop", forca: 0.15 },
-  { t: M.eu + 0.3, sfx: "pop", forca: 0.15 },
-  { t: M.que, sfx: "plim", forca: 0.6 },
-  { t: M.mando - 0.3, sfx: "whoosh", forca: 0.45 },
-  { t: T_HOME, sfx: "pop", forca: 0.5 },
-  { t: T_CRIA, sfx: "papel", forca: 0.3 },
-  { t: T_FACIL, sfx: "papel", forca: 0.3 },
-  { t: T_MAPA, sfx: "papel", forca: 0.3 },
-  { t: T_LINHA, sfx: "papel", forca: 0.3 },
+  ...SFX_CTA2,
   { t: M.agora, sfx: "pop", forca: 0.4 },
   { t: M.voltaB, sfx: "baque", forca: 0.8 },
   { t: M.voltaB + 0.14, sfx: "carimbo", forca: 0.5 },
-  { t: MERGULHO0, sfx: "whoosh", forca: 0.7 },
-  { t: MERGULHO1 - 0.4, sfx: "brilho", forca: 0.5 },
+  { t: T_VOLTA - 0.55, sfx: "whoosh", forca: 0.6 },
+  { t: T_VOLTA - 0.4, sfx: "brilho", forca: 0.5 },
 ];
 

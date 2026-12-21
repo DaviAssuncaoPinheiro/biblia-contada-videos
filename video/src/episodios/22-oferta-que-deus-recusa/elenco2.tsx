@@ -25,7 +25,7 @@ export const EnvelopeOferta2: React.FC<{ a?: number; amassa?: number; brilho?: n
   const sk = amassa * 7 * Math.sin(a * 9);
   const aba = 1 - 2 * c01(aberto);
   return (
-    <g transform={`scale(${s})`} strokeLinejoin="round">
+    <g key={`q${Math.round(a * 30)}`} transform={`scale(${s})`} strokeLinejoin="round">
       {brilho > 0.01 && (
         <g>
           <ellipse cx={0} cy={0} rx={150} ry={118} fill="#fff3c4" opacity={0.85 * brilho} filter="url(#bri2)" />
@@ -370,6 +370,14 @@ export const PRINTS: Record<string, { h: number; c?: [number, number, number, nu
   conversa_jose: { h: 2532, c: [0.52, 0.72, 0.47, 0.17] },
   mapa_gn: { h: 1992, c: [0.56, 0.645, 0.42, 0.19] },
   origens_caim: { h: 1992, c: [0.255, 0.415, 0.2, 0.055] },
+  quiz: { h: 1992 },
+  quiz_ok: { h: 1992 },
+  familia: { h: 1992 },
+  personagens_gn: { h: 1992 },
+  sentimentos: { h: 1992 },
+  livro_gn2: { h: 1992 },
+  queda2: { h: 1992 },
+  biblia_gn4: { h: 1992 },
 };
 /** geometria do print dentro da tela do celular (SW × SH, barra de status de 40 px): escala "preenche" e corta as bordas */
 export const geoPrint = (n: string) => {

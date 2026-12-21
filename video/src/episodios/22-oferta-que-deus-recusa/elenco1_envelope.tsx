@@ -35,7 +35,7 @@ export const EnvelopeOferta: React.FC<EnvelopeOfertaProps> = ({ a = 0, amassa = 
   const tipTras = -82 - 118 * Math.max(0, ab * 2 - 1); // aba aberta, atrás: sobe até y −200
   const ruga = Math.max(0, Math.abs(m) - 0.25);
   return (
-    <g transform={`rotate(${rot}) scale(${s})`}>
+    <g key={`q${Math.round(a * 30)}`} transform={`rotate(${rot}) scale(${s})`}>
       {brilho > 0.01 && (
         <g>
           <ellipse cx={0} cy={0} rx={200} ry={150} fill={ENV.ouro} opacity={0.75 * brilho} filter="url(#bri2)" />

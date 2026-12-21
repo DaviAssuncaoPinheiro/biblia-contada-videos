@@ -198,7 +198,7 @@ export const VarreEnvelope: React.FC<{ a: number; tc: number; dur?: number; n?: 
       <g stroke={T_} strokeWidth={22} strokeLinecap="round" opacity={0.5}>
         {[-300, 0, 300].map((o) => <line key={o} x1={x + 1050} y1={y + o} x2={x + 1050 + 700} y2={y + o + 40} />)}
       </g>
-      <g transform={`translate(${x} ${y})`} filter="url(#t2)"><EnvelopeOferta s={9.2} rot={-6 + 10 * p} amassa={-0.25} n={n} sombra={false} /></g>
+      <g transform={`translate(${x} ${y})`}><EnvelopeOferta s={9.2} rot={-6 + 10 * p} amassa={-0.25} n={n} sombra={false} /></g>
     </g>
   );
 };
