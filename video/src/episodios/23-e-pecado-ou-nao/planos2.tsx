@@ -15,7 +15,7 @@ import type { ExprP2 } from "../../estilo/v2/pessoa2";
 import { PELE } from "../../estilo/v2/pessoa2";
 import type { Expr2 } from "../../estilo/v2/ovelha2";
 import { Brilhos, camEntre, ir, mola } from "../04-como-vai-ser-o-ceu/kit";
-import { boca, ET, H, INICIO_PARTE, Ov, Plano, Ps, push, T, T_VER, w, wf } from "./comum";
+import { boca, DT1, ET, H, INICIO_PARTE, Ov, Plano, Ps, push, T, T_VER, w, wf } from "./comum";
 import { CartaoPergunta, CarimboVeredito, MarcaPecado, Plaquinha, SalaTia, Tia } from "./quiz";
 import { BalaoXingo, BocaZip, Caixote, Caneca, c01, CascoInchado, Coleira, CopoGigante, DedoEnfaixado, Estrelinhas, Garrafa, lerp, Martelo, Selo } from "./elenco2_objetos";
 import { CanaCena, RuaFundo } from "./elenco2_cana";
@@ -41,7 +41,7 @@ const Z = {
   nem: w("R2", "Nem"), omartelo: w("R2", "martelo.", 2),
 };
 const INI = INICIO_PARTE[2], FIM = INICIO_PARTE[3];
-const Q1_PALP = 25.0, Q2_PALP = 42.27; // começo do palpite (HUD "E AÍ?")
+const Q1_PALP = 25.0, Q2_PALP = (42.27 + DT1); // começo do palpite (HUD "E AÍ?")
 
 // ================================================================================================ personagens fixos da sala
 const TX = 1010, TY = 1010, TS = 1.5; // a tia (espelhada: olha pra esquerda, a mão do carimbo fica do lado da mesinha)
@@ -334,12 +334,12 @@ const cenaMartelada = (a: number) => {
     </V>
   );
 };
-const T_CONG0 = 45.62, T_CONG1 = 46.1; // a tela congela (hit-stop cômico) no "aquele..."
+const T_CONG0 = (45.62 + DT1), T_CONG1 = (46.1 + DT1); // a tela congela (hit-stop cômico) no "aquele..."
 const cenaDedo = (a: number) => {
   const af = a < T_CONG0 ? a : a < T_CONG1 ? T_CONG0 : a - (T_CONG1 - T_CONG0);
-  const inch = ir(af, 44.95, 45.45, 0, 1, Easing.out(Easing.back(1.8)));
+  const inch = ir(af, (44.95 + DT1), (45.45 + DT1), 0, 1, Easing.out(Easing.back(1.8)));
   const dor = c01(inch) * (a < T_CONG0 ? 1 : a < T_CONG1 ? 0.45 : 0.7);
-  const k = ir(af, 45.0, 45.5, 0, 0.5);
+  const k = ir(af, (45.0 + DT1), (45.5 + DT1), 0, 0.5);
   return (
     <V>
       <rect x={-200} y={-200} width={2320} height={1480} fill="#f1ddb7" />
@@ -464,8 +464,8 @@ const LISTA: Plano[] = [
   { de: Z.q2 - 0.12, cam: camSala(1.1, 860, 600), cena: cenaQ2, hud: hudQ2 },
   { de: Q2_PALP, cam: push(1.05, 1.2, 720, 640, 660, 740), cena: cenaPalpiteQ2, hud: hudQ2 },
   { de: Z.r2 - 0.0, cam: push(1.15, 1.25, 800, 680, 780, 700), cena: cenaMartelada },
-  { de: 44.9, cam: push(1.0, 1.1, 900, 600, 900, 600), cena: cenaDedo },
-  { de: 46.2, cam: push(1.08, 1.15, 880, 600, 900, 580), tremor: (a) => tremor(a, [TV2], 14, 0.4), cena: cenaVer2 },
+  { de: (44.9 + DT1), cam: push(1.0, 1.1, 900, 600, 900, 600), cena: cenaDedo },
+  { de: (46.2 + DT1), cam: push(1.08, 1.15, 880, 600, 900, 580), tremor: (a) => tremor(a, [TV2], 14, 0.4), cena: cenaVer2 },
   { de: Z.ef2 - 0.1, cam: push(1.0, 1.12, 960, 560, 940, 560), cena: cenaBoca1, hud: (a) => hudEF(a, "EF 4:29", Z.ef2, 1500, 170) },
   { de: Z.nenhuma - 0.1, cam: push(1.1, 1.0, 940, 560, 960, 540), cena: cenaBoca2, hud: (a) => hudEF(a, "EF 4:29", Z.ef2, 1500, 170) },
   { de: Z.nem - 0.1, cam: push(1.0, 1.1, 900, 600, 880, 620), cena: cenaNem },
@@ -510,7 +510,7 @@ export const SFX_2: { t: number; sfx: string; forca?: number }[] = [
   { t: Z.pecado2 - 0.05, sfx: "carimbo", forca: 0.5 },
   { t: Z.dedo, sfx: "martelo", forca: 0.6 },
   { t: Z.dedo + 0.12, sfx: "baque", forca: 0.4 },
-  { t: 45.0, sfx: "esticar", forca: 0.3 },
+  { t: (45.0 + DT1), sfx: "esticar", forca: 0.3 },
   { t: TV2, sfx: "carimbo_forte", forca: 1 },
   { t: Z.nenhuma + 0.05, sfx: "esticar", forca: 0.4 },
   { t: Z.nenhuma + 0.9, sfx: "cadeado", forca: 0.45 },

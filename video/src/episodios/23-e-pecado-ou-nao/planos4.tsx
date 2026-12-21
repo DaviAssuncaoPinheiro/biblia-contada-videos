@@ -15,7 +15,7 @@ import type { Ap } from "../../estilo/apoio";
 import { acao, amassa, arco, balanco, congela, tremor } from "../../estilo/dinamica";
 import { JESUS2, PELE } from "../../estilo/v2/pessoa2";
 import { Brilhos, Cam3, camEntre, Impacto, ir, mola, Poeira } from "../04-como-vai-ser-o-ceu/kit";
-import { boca, ET, INICIO_PARTE, Ov, Plano, Ps, T_VER, w } from "./comum";
+import { boca, DT1, ET, INICIO_PARTE, Ov, Plano, Ps, T_VER, w } from "./comum";
 import { CarimboMao, CarimboVeredito, CartaoPergunta, MarcaPecado, Plaquinha, SalaTia, Tia } from "./quiz";
 import {
   BibliaFechada4, CaixaRemedio4, Cobertor4, FaixaCabeca4, Maleta4, Muleta4, PatioDoentes4, Pena4, PergaminhoEscrito4, Prateleira4,
@@ -43,8 +43,8 @@ const M = {
   remedio2: w("R5b", "Remédio"), nao2: w("R5b", "não"), compete: w("R5b", "compete"), com: w("R5b", "com"), deus: w("R5b", "Deus."),
 };
 const P1 = INICIO_PARTE[4];
-const T_P = 90.43; // o HUD do palpite abre em fimFala(Q5)-0.25
-const T_P2 = 89.3, T_P3 = M.jesus - 0.0, T_P4 = 95.3, T_P5 = M.e2 - 0.0, T_P6 = M.remedio2 - 0.08;
+const T_P = (90.43 + DT1); // o HUD do palpite abre em fimFala(Q5)-0.25
+const T_P2 = (89.3 + DT1), T_P3 = M.jesus - 0.0, T_P4 = (95.3 + DT1), T_P5 = M.e2 - 0.0, T_P6 = M.remedio2 - 0.08;
 
 // ================================================================== a sala da tia (p1/p2/p6)
 const FEET = 930;
@@ -54,7 +54,7 @@ const BX = 690, BY = 664, BS = 0.85; // caixinha na mesinha (x, base, escala)
 const BIB_TOPO: Pt = [BX, BY - 104 * BS - 2]; // Bíblia em cima da caixinha
 const BIB_LADO: Pt = [800, 660]; // Bíblia na mesa, ao lado da caixinha
 const HIT = M.remedio; // golpe pequeno da tia
-const T_WIND = 89.04, T_THROW = 89.3, T_LAND = 89.66; // arremesso da Bíblia
+const T_WIND = (89.04 + DT1), T_THROW = (89.3 + DT1), T_LAND = (89.66 + DT1); // arremesso da Bíblia
 
 /** posição global de um ponto local da tia (espelhada) */
 const tiaG = (p: Pt): Pt => [TX - TS * p[0], FEET + TS * p[1]];
@@ -70,8 +70,8 @@ const tiaMaoD = (a: number, aL: number): Pt => {
     return [lerp(rais[0], bate[0], kx) + 2 * Math.sin(a * 2.3), y + 3 * Math.sin(a * 3.1)];
   }
   if (a < HIT + 0.5) return bate;
-  if (a < 89.62) return lerpP(bate, [112, -262], Easing.out(Easing.cubic)(k01(a, HIT + 0.5, HIT + 0.95)));
-  if (aL < TV) return lerpP([112, -262], [26, -172], Easing.inOut(Easing.cubic)(k01(a, 89.62, 90.05)));
+  if (a < (89.62 + DT1)) return lerpP(bate, [112, -262], Easing.out(Easing.cubic)(k01(a, HIT + 0.5, HIT + 0.95)));
+  if (aL < TV) return lerpP([112, -262], [26, -172], Easing.inOut(Easing.cubic)(k01(a, (89.62 + DT1), (90.05 + DT1))));
   // veredito: o braço despenca, o carimbo fica mole
   return lerpP([26, -172], [96, -150], Easing.out(Easing.back(1.6))(k01(aL, TV, TV + 0.3)));
 };
@@ -113,20 +113,20 @@ const cenaSala = (a: number) => {
   // ---------------- tia
   const hitD = tiaMaoD(a, aL);
   const [tsx, tsy] = amassa(aL, [HIT, TV], 0.05, 0.3);
-  const exprT = aL >= TV ? "espanto" : a >= 89.7 ? "olhos-fechados" : a >= HIT - 0.05 ? "sorri" : "firme";
-  const viraT = a < 89.7 ? 0.5 : aL < TV ? 0.35 : 0.1;
+  const exprT = aL >= TV ? "espanto" : a >= (89.7 + DT1) ? "olhos-fechados" : a >= HIT - 0.05 ? "sorri" : "firme";
+  const viraT = a < (89.7 + DT1) ? 0.5 : aL < TV ? 0.35 : 0.1;
   const inclT = aL < TV ? 3 * Math.sin(a * 1.5) : -5 * Math.exp(-3 * (aL - TV));
   // ---------------- ovelha
   const zFim = aL >= TV;
   const medo = a >= M.tomar + 0.0 && a < HIT - 0.02;
   const susto = a >= HIT - 0.02 && a < HIT + 0.45;
   const ansia = a >= M.ansiedade - 0.12 && a < T_THROW;
-  const plac = a >= 89.96 && !zFim;
-  const exprO = zFim ? (aL < TV + 0.9 ? "medo" : "surpresa") : plac ? (a < 91.2 ? "firme" : "feliz") : ansia ? "triste" : susto ? "surpresa" : medo ? "medo" : a >= T_THROW ? "surpresa" : "feliz";
+  const plac = a >= (89.96 + DT1) && !zFim;
+  const exprO = zFim ? (aL < TV + 0.9 ? "medo" : "surpresa") : plac ? (a < (91.2 + DT1) ? "firme" : "feliz") : ansia ? "triste" : susto ? "surpresa" : medo ? "medo" : a >= T_THROW ? "surpresa" : "feliz";
   const trem = ansia ? 2.2 * Math.sin(a * 62) : 0;
   const hesita = (t: number) => {
     // esquerda sobe em 90,55–90,78 (NÃO É), direita em 90,8–91,0 (PECADO), esquerda de novo 91,02–91,18, e crava a direita
-    const e = [90.52, 90.78], d = [90.78, 91.0], e2 = [91.0, 91.2];
+    const e = [(90.52 + DT1), (90.78 + DT1)], d = [(90.78 + DT1), (91.0 + DT1)], e2 = [(91.0 + DT1), (91.2 + DT1)];
     if (t < e[0]) return 0;
     if (t < e[1]) return -1;
     if (t < d[1]) return 1;
@@ -146,7 +146,7 @@ const cenaSala = (a: number) => {
   const objE = plac ? <g transform="translate(0 0)"><Plaquinha tipo="NAO" s={0.75} on={alvo === -1} rot={-4} /></g> : undefined;
   const objD = plac ? <g><Plaquinha tipo="PECADO" s={0.75} on={alvo === 1} rot={4} /></g> : undefined;
   const [osx, osy] = amassa(aL, [HIT + 0.02, TV], 0.06, 0.3);
-  const inclO = zFim ? 6 * Math.exp(-2 * (aL - TV)) : ansia ? 5 + 2 * Math.sin(a * 40) : plac ? -6 * Math.sin(Math.PI * c01((a - 90.4) / 0.7)) : 0;
+  const inclO = zFim ? 6 * Math.exp(-2 * (aL - TV)) : ansia ? 5 + 2 * Math.sin(a * 40) : plac ? -6 * Math.sin(Math.PI * c01((a - (90.4 + DT1)) / 0.7)) : 0;
   const olhoO: Pt = a < M.tomar ? [24, -10] : plac ? [26, -4] : [28, -6];
   // placas caindo (veredito)
   const caindo = (lado: -1 | 1) => {

@@ -12,7 +12,7 @@ import { Ceu2, Estrelas2, Lua2, Morro2, Nuvem2, Tenda2, Tufos } from "../../esti
 import { ExprP2, JESUS2, PELE, PROFETA2 } from "../../estilo/v2/pessoa2";
 import { Brilhos, Cam3, camEntre, Impacto, ir, mola, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { Pomba4 } from "../22-oferta-que-deus-recusa/elenco4";
-import { ET, H, INICIO_PARTE, Ov, PALPITE, Plano, Ps, T, T_VER, w } from "./comum";
+import { DT1, ET, H, INICIO_PARTE, Ov, PALPITE, Plano, Ps, T, T_VER, w } from "./comum";
 import {
   ADIV3, ASTRO3, BibliaGrande3, BolaCristal3, CartaSigno3, CLIENTE3, Corvo3, EstrelasHaHa3, Jornal3, LuzBiblia3, Luneta3, MesaAdiv3, PlacaProibido3,
 } from "./elenco3_horo";
@@ -97,8 +97,8 @@ const ZeRaiva: React.FC<{ a: number; k: number; x?: number; y?: number; s?: numb
   );
 };
 const ZE_MARCA: Pt = [800, 805];
-const TB3 = { s0: 54.15, s1: 54.62, bat: A.pecado, alvo: ZE_MARCA, v0: TV3 + 0.15, v1: TV3 + 0.7 };
-const raivaK = (a: number) => ir(a, 54.72, 55.5, 0, 1);
+const TB3 = { s0: (54.15 + DT1), s1: (54.62 + DT1), bat: A.pecado, alvo: ZE_MARCA, v0: TV3 + 0.15, v1: TV3 + 0.7 };
+const raivaK = (a: number) => ir(a, (54.72 + DT1), (55.5 + DT1), 0, 1);
 const cartao3 = (a: number) => <H><CartaoPergunta n={3} a={a} de={T.Q3 + 0.04} sai={TV3 + 0.85} x={1290} /></H>;
 
 // ================================================================== planos 1–3: Q3 na sala da tia
@@ -107,7 +107,7 @@ const Q3_PLANO1: Plano = {
   cena: (a) => (
     <V>
       <SalaTia a={a} />
-      <ZeRaiva a={a} k={raivaK(a)} expr={a < 54.72 ? "calmo" : "firme"} />
+      <ZeRaiva a={a} k={raivaK(a)} expr={a < (54.72 + DT1) ? "calmo" : "firme"} />
       <TiaP a={a} maoD={tiaBate(a, TB3)} ss={amassa(a, [A.pecado], 0.05)} />
     </V>
   ),

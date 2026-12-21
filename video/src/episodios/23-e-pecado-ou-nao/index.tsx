@@ -1,7 +1,7 @@
 // Ep. 23 — "É pecado ou não? 10 perguntas que crente tem vergonha de fazer" · horizontal 1920x1080, 30 fps, Estilo Mascote v2.
 // Formato QUIZ: a tia carimba PECADO em tudo; a Bíblia dá o veredito (carimbo grande); o espectador palpita (HUD "E AÍ?").
 // Planos: planos1 (gancho H1–H4 + quadro 0), planos2 (Q1 cerveja, Q2 palavrão), planos3 (Q3 raiva, Q4 horóscopo),
-// planos4 (Q5 remédio) + CTA tela única (cta23.tsx, do diretor), planos5 ("Agora" + Q6 morar junto, Q7 dúvida),
+// planos4 (Q5 remédio), CTA depois da pergunta 1 (cta23.tsx: a ovelha mostra o app no celular), planos5 ("Agora" + Q6 morar junto, Q7 dúvida),
 // planos6 (Q8 culto, Q9 dívida), planos7 (objeção + Q10 bet + final + loop).
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame } from "remotion";
@@ -9,7 +9,7 @@ import { COR, FONTE, Letreiro, TintaDefs } from "../../estilo/tintaPapel";
 import { Ap, FaixaApoio, montaApoio } from "../../estilo/apoio";
 import { Defs2 } from "../../estilo/v2/base";
 import { AbaPagina, Cam3, camCss, FPS, ir, mola, q } from "../04-como-vai-ser-o-ceu/kit";
-import { F, H, noItem, noPalpite, PALPITE, Plano, T_CTA, T_VER } from "./comum";
+import { F, H, noItem, noPalpite, PALPITE, Plano, T_CTA, T_FIM_CTA, T_VER } from "./comum";
 import { cenaCta23 } from "./cta23";
 import { PERGUNTAS, VER } from "./quiz";
 import { APOIO_1, PLANOS_1 } from "./planos1";
@@ -92,7 +92,7 @@ const Hud: React.FC<{ a: number }> = ({ a }) => {
   const P = n ? PERGUNTAS[n - 1] : undefined;
   return (
     <H>
-      {!noPalpite(a) && !(a >= T_CTA && a < T.P2 - 0.1) && <FaixaApoio a={a} lista={APOIO23} />}
+      {!noPalpite(a) && !(a >= T_CTA && a < T_FIM_CTA) && <FaixaApoio a={a} lista={APOIO23} />}
       <Palpite a={a} />
       {noItem(a) && P && <Letreiro key={P.curto} n={P.n} texto={P.curto} de={q(T[`Q${n}`] - 0.1)} />}
       {noItem(a) && <Placar a={a} />}

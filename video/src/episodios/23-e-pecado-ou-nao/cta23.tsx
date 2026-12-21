@@ -1,126 +1,130 @@
-// CTA do ep. 23 — "Pausa rápida: esse quiz tem no app da Bíblia Contada, um pra cada livro. Comenta EU QUERO, que eu te mando o link."
-// Pedido do dono: UM celular só, GRANDE, SEM zoom, câmera parada — mas a tela dentro dele navega por várias partes do app
-// (prints REAIS): personagens contando (José) → quiz (toque, fica verde) → "Como estou" (toque em "Com ansiedade") → mapa de Gênesis.
-// À esquerda: o nome de cada parte. À direita: caixa de comentário digitando "EU QUERO" + link.
+// CTA do ep. 23 — entre a pergunta 1 e a 2 (~0:40). Fala (P1): "No app da Bíblia Contada tem a história de cada livro,
+// esse quiz, e leitura pra cada sentimento. Comenta EU QUERO."
+// Pedido do dono: nada de cara de anúncio. A cena continua na sala do quiz: a ovelhinha tira o celular da lã e mostra
+// o app como se fosse dela (prints REAIS), um celular só, grande, câmera parada:
+//   1) o texto da história com a fala dos personagens (José) rolando  2) o quiz: o casco toca e a resposta fica verde
+//   3) "Como você está hoje?": toque em "Com ansiedade". No "Comenta", um balãozinho de comentário digita EU QUERO.
 import React from "react";
 import { Img, interpolate, staticFile } from "remotion";
 import { COR, FONTE } from "../../estilo/tintaPapel";
 import { mola } from "../04-como-vai-ser-o-ceu/kit";
-import { T, w } from "./comum";
+import { boca, ET, Ov, T, w } from "./comum";
+import { SalaTia } from "./quiz";
 
+type Pt = [number, number];
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const k01 = (a: number, t0: number, t1: number) => c01((a - t0) / (t1 - t0));
 const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+const lerp = (x: number, y: number, k: number) => x + (y - x) * k;
 
 export const C = {
   ini: T.P1 - 0.12,
-  pausa: w("P1", "Pausa"),
-  rapida: w("P1", "rápida:"),
-  quiz: w("P1", "quiz"),
-  app: w("P1", "app"),
-  contada: w("P1", "Contada,"),
-  um: w("P1", "um"),
-  livro: w("P1", "livro."),
+  no: w("P1", "No"),
+  biblia: w("P1", "Bíblia"),
+  historia: w("P1", "história"),
+  livro: w("P1", "livro,"),
+  esse: w("P1", "esse"),
+  quiz: w("P1", "quiz,"),
+  leitura: w("P1", "leitura"),
+  cada2: w("P1", "cada", 2),
+  sentimento: w("P1", "sentimento."),
   comenta: w("P1", "Comenta"),
   eu: w("P1", "EU"),
-  quero: w("P1", "QUERO,"),
-  link: w("P1", "link."),
+  quero: w("P1", "QUERO."),
+  fim: T.Q2 - 0.12,
 };
-/** instante do toque na 1ª alternativa do quiz */
-export const T_TOQUE = C.contada + 0.05;
-/** trocas de tela (swipe dentro do celular) */
-const TROCA = [C.quiz - 0.2, C.comenta - 0.45, C.quero + 0.1];
-/** toque em "Com ansiedade" na tela Como estou */
-const T_TOQUE2 = TROCA[1] + 0.6;
-type Tela = { img: string[]; alto: number; rola: number; g: string; p: string; pDe?: number };
+/** trocas de tela (swipe dentro do celular): história → quiz → sentimento */
+const TROCA = [C.esse - 0.3, C.cada2 - 0.1];
+/** toques do casco: alternativa do quiz e "Com ansiedade" */
+const T_TOQUE = C.quiz + 0.1;
+const T_TOQUE2 = TROCA[1] + 0.75;
+
+type Tela = { img: string[]; alto: number; rola: number; tag: string; tagDe: number };
 const TELAS: Tela[] = [
-  { img: ["conversa_jose"], alto: 2532, rola: 260, g: "PERSONAGENS", p: "contam a história" },
-  { img: ["quiz", "quiz_ok"], alto: 1992, rola: 0, g: "QUIZ", p: "de cada livro", pDe: C.um - 0.05 },
-  { img: ["sentir"], alto: 2532, rola: 120, g: "COMO ESTOU", p: "pra cada sentimento" },
-  { img: ["mapa_gn"], alto: 1992, rola: 0, g: "MAPAS", p: "e linha do tempo" },
+  { img: ["conversa_jose"], alto: 2532, rola: 330, tag: "a história", tagDe: C.historia },
+  { img: ["quiz", "quiz_ok"], alto: 1992, rola: 0, tag: "o quiz", tagDe: TROCA[0] + 0.2 },
+  { img: ["sentir"], alto: 2532, rola: 120, tag: "pra cada sentimento", tagDe: TROCA[1] + 0.2 },
 ];
-const iniTela = (i: number) => (i === 0 ? C.ini : TROCA[i - 1]);
-const fimTela = (i: number) => (i < TROCA.length ? TROCA[i] : C.ini + 8);
+const iniTela = (i: number) => (i === 0 ? C.ini + 0.4 : TROCA[i - 1]);
+const fimTela = (i: number) => (i < TROCA.length ? TROCA[i] : C.fim);
 
-// geometria do celular (print 1170x1992)
-const ESC = 0.468;
-const SW = 1170 * ESC, SH = 1992 * ESC; // ≈ 548 x 932
-const SX = 960 - SW / 2, SY = 88;
-const PAD = 20;
-/** centro da 1ª alternativa no print (px do print) → tela */
-const OPC: [number, number] = [SX + 580 * ESC, SY + 1440 * ESC];
-/** chip "Com ansiedade" no print sentir (px do print, com a rolagem da tela já aplicada no fim) */
-const CHIP: [number, number] = [SX + 360 * ESC, SY + (890 - 120) * ESC];
+// geometria do celular na posição final (print 1170 px de largura)
+const ESC = 0.425;
+const SW = 1170 * ESC, SH = 1992 * ESC; // ≈ 497 x 847
+const SX = 890, SY = 112;
+const PAD = 18;
+/** 1ª alternativa do quiz e chip "Com ansiedade" (px do print → tela, com a rolagem do fim já aplicada) */
+const OPC: Pt = [SX + 580 * ESC, SY + 1440 * ESC];
+const CHIP: Pt = [SX + 360 * ESC, SY + (890 - 120) * ESC];
 
-const Dedo: React.FC<{ x: number; y: number; ap: number }> = ({ x, y, ap }) => (
-  <g transform={`translate(${x} ${y}) rotate(-24) scale(${1 - 0.08 * ap})`} filter="url(#t2)">
-    <path d="M-26 0 C-28 -40 -24 -70 0 -72 C24 -70 28 -40 26 0 L30 150 L-30 150 Z" fill="#e9b58d" stroke="#3b2416" strokeWidth={5} strokeLinejoin="round" />
-    <path d="M-14 -52 Q0 -62 14 -52 L12 -30 Q0 -24 -12 -30 Z" fill="#f6d9c4" stroke="#3b2416" strokeWidth={3} />
-    <path d="M-30 150 L-40 260 L60 260 L52 140 Z" fill="#e9b58d" stroke="#3b2416" strokeWidth={5} strokeLinejoin="round" />
+// ovelha (narradora da pausa), olhando para o celular
+const OX = 560, OY = 1032, OS = 2.05;
+const loc = (p: Pt): Pt => [(p[0] - OX) / OS, (p[1] - OY) / OS];
+
+/** casquinho que toca a tela (a outra pata da ovelha, com punho de lã) */
+const Casco: React.FC<{ x: number; y: number; ap: number }> = ({ x, y, ap }) => (
+  <g transform={`translate(${x} ${y}) rotate(-28) scale(${1 - 0.1 * ap})`} filter="url(#t2)">
+    <path d="M-40 34 Q-46 200 -44 340 L44 340 Q46 200 40 34 Z" fill="#fff7ea" stroke="#3b2416" strokeWidth={5} strokeLinejoin="round" />
+    <path d="M-34 32 Q-36 -30 0 -34 Q36 -30 34 32 Z" fill="#8a5631" stroke="#3b2416" strokeWidth={5} strokeLinejoin="round" />
+    <path d="M0 -32 L0 26" stroke="#3b2416" strokeWidth={4.5} strokeLinecap="round" />
+    {[-30, -10, 10, 30].map((dx, i) => <circle key={i} cx={dx} cy={42 + (i % 2) * 6} r={19} fill="#fff7ea" stroke="#3b2416" strokeWidth={4.5} />)}
   </g>
 );
 
-export const cenaCta23 = (a: number) => {
-  const kIn = mola(a, C.ini, { damping: 15, stiffness: 170 });
-  const ok = a >= T_TOQUE + 0.08;
-  // dedo: entra por baixo-direita, toca, sai
-  const kD = easeOut(k01(a, T_TOQUE - 0.55, T_TOQUE - 0.05));
-  const kSai = easeOut(k01(a, T_TOQUE + 0.35, T_TOQUE + 0.8));
-  const ap = a >= T_TOQUE - 0.05 && a < T_TOQUE + 0.2 ? 1 : 0;
-  const dx = interpolate(kD, [0, 1], [460, 0]) + kSai * 520, dy = interpolate(kD, [0, 1], [520, 0]) + kSai * 560;
-  const rip = a - T_TOQUE;
-  const raio = (a - C.ini) * 6;
-  return (
-    <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0 }}>
-      {/* fundo: papel quente + raios lentos */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#efe2c6" />
-      <g transform={`translate(960 540) rotate(${raio})`} opacity={0.5}>
-        {Array.from({ length: 16 }, (_, i) => (
-          <path key={i} d="M0 0 L-90 -1300 L90 -1300 Z" fill="#f7e7b4" transform={`rotate(${i * 22.5})`} />
-        ))}
-      </g>
-      <ellipse cx={960} cy={560} rx={520} ry={560} fill="#fff6dc" opacity={0.75} filter="url(#bri2)" />
+const Toque: React.FC<{ a: number; t: number; p: Pt; cor: string }> = ({ a, t, p, cor }) => {
+  const r = a - t;
+  if (r <= 0 || r >= 0.7) return null;
+  return <circle cx={p[0]} cy={p[1]} r={26 + r * 240} fill="none" stroke={cor} strokeWidth={9 * (1 - r / 0.7)} opacity={1 - r / 0.7} />;
+};
 
-      {/* esquerda: nome de cada parte do app (troca junto com a tela) */}
-      {TELAS.map((tl, i) => {
-        const t0 = i === 0 ? C.rapida + 0.1 : TROCA[i - 1] + 0.05;
-        const t1 = fimTela(i);
-        if (a < t0 || a >= t1 + 0.2) return null;
-        const k = mola(a, t0, { damping: 12, stiffness: 210 });
-        const sai = c01((a - t1) / 0.2);
-        const tam = Math.min(190, 520 / (tl.g.length * 0.62));
-        const pDe = tl.pDe ?? t0 + 0.25;
-        const k2 = mola(a, pDe, { damping: 12, stiffness: 200 });
-        const tamP = Math.min(74, 500 / (tl.p.length * 0.46));
-        return (
-          <g key={i} filter="url(#tinta)" opacity={1 - sai} transform={`translate(${-sai * 120} 0)`}>
-            <g transform={`translate(370 ${470}) rotate(-5) scale(${interpolate(k, [0, 1], [0.4, 1])})`} opacity={c01(k * 2)}>
-              <text x={0} y={0} fontFamily={FONTE.titulo} fontSize={tam} fill={COR.verm} textAnchor="middle" letterSpacing={4}>{tl.g}</text>
-            </g>
-            {a >= pDe && (
-              <g transform={`translate(370 580) rotate(-3) scale(${interpolate(k2, [0, 1], [0.5, 1])})`} opacity={c01(k2 * 2)}>
-                <text x={0} y={0} fontFamily={FONTE.mao} fontSize={tamP} fill={COR.tinta} textAnchor="middle">{tl.p}</text>
-                <path d={`M${-tl.p.length * tamP * 0.24} 26 Q0 44 ${tl.p.length * tamP * 0.24} 20`} stroke={COR.verm} strokeWidth={7} fill="none" strokeLinecap="round" />
-              </g>
-            )}
-          </g>
-        );
+export const cenaCta23 = (a: number) => {
+  // o celular sai da lã (do peito da ovelha) e sobe até a posição final
+  const kS = mola(a, C.ini + 0.05, { damping: 14, stiffness: 150 });
+  const peito: Pt = [OX + 60, OY - 300];
+  const sc = interpolate(kS, [0, 1], [0.16, 1]);
+  const cx = lerp(peito[0], SX + SW / 2, kS), cy = lerp(peito[1], SY + SH / 2, kS);
+  const rotC = interpolate(kS, [0, 1], [-18, 2]) + 0.8 * Math.sin(a * 1.7);
+  // ponto da borda esquerda do celular (onde fica a pata que segura), já transformado
+  const rad = (rotC * Math.PI) / 180;
+  const bx = -SW / 2 - PAD + 2, by = 110;
+  const segura: Pt = [cx + sc * (bx * Math.cos(rad) - by * Math.sin(rad)), cy + sc * (bx * Math.sin(rad) + by * Math.cos(rad))];
+
+  // casco que toca (entra por baixo-direita, toca, sai) — dois toques
+  const casco = (t: number, alvo: Pt) => {
+    const kD = easeOut(k01(a, t - 0.5, t - 0.05));
+    const kSai = easeOut(k01(a, t + 0.35, t + 0.8));
+    if (kD <= 0 || kSai >= 1) return null;
+    const ap = a >= t - 0.05 && a < t + 0.2 ? 1 : 0;
+    return <Casco x={alvo[0] + 30 + interpolate(kD, [0, 1], [380, 0]) + kSai * 420} y={alvo[1] + 26 + interpolate(kD, [0, 1], [520, 0]) + kSai * 560} ap={ap} />;
+  };
+
+  const okQuiz = a >= T_TOQUE + 0.08;
+  const fala = boca(a, "P1");
+  const expr = a >= T_TOQUE + 0.08 && a < T_TOQUE + 0.9 ? "ri" : fala > 0.05 ? "fala" : "feliz";
+
+  return (
+    <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+      <SalaTia a={a} />
+      {/* fiapos de lã soltando quando o celular sai */}
+      {a < C.ini + 0.8 && [0, 1, 2, 3, 4].map((i) => {
+        const r = k01(a, C.ini + 0.05, C.ini + 0.75);
+        const ang = -2.4 + i * 0.45;
+        return <circle key={i} cx={peito[0] + Math.cos(ang) * 160 * r} cy={peito[1] + Math.sin(ang) * 140 * r} r={16 * (1 - r)} fill="#fff7ea" stroke="#3b2416" strokeWidth={3.5 * (1 - r)} />;
       })}
 
-      {/* celular grande, fixo (só sobe na entrada; nunca dá zoom) */}
-      <g transform={`translate(0 ${interpolate(kIn, [0, 1], [1100, 0])})`}>
-        <rect x={SX - PAD + 10} y={SY - PAD + 16} width={SW + 2 * PAD} height={SH + 2 * PAD} rx={64} fill="#000" opacity={0.18} />
-        <rect x={SX - PAD} y={SY - PAD} width={SW + 2 * PAD} height={SH + 2 * PAD} rx={64} fill="#2b1d17" stroke="#3b2416" strokeWidth={5} />
+      {/* celular */}
+      <g transform={`translate(${cx} ${cy}) rotate(${rotC}) scale(${sc}) translate(${-SX - SW / 2} ${-SY - SH / 2})`}>
+        <rect x={SX - PAD + 10} y={SY - PAD + 16} width={SW + 2 * PAD} height={SH + 2 * PAD} rx={58} fill="#000" opacity={0.16} />
+        <rect x={SX - PAD} y={SY - PAD} width={SW + 2 * PAD} height={SH + 2 * PAD} rx={58} fill="#2b1d17" stroke="#3b2416" strokeWidth={5} />
         <foreignObject x={SX} y={SY} width={SW} height={SH}>
-          <div style={{ width: SW, height: SH, borderRadius: 44, overflow: "hidden", position: "relative", background: "#fff" }}>
+          <div style={{ width: SW, height: SH, borderRadius: 40, overflow: "hidden", position: "relative", background: "#fff" }}>
             {TELAS.map((tl, i) => {
-              // posição horizontal: swipe de 0,28 s em cada troca
-              const pos = TROCA.reduce((acc, t0) => acc + easeOut(k01(a, t0, t0 + 0.28)), 0);
+              const pos = TROCA.reduce((acc, t0) => acc + easeOut(k01(a, t0, t0 + 0.32)), 0);
               const off = (i - pos) * SW;
               if (Math.abs(off) >= SW) return null;
               const h = tl.alto * ESC;
-              const ky = tl.rola ? -tl.rola * ESC * easeOut(k01(a, iniTela(i) + 0.3, fimTela(i) - 0.1)) : 0;
-              const src = tl.img.length > 1 && a >= T_TOQUE + 0.08 ? tl.img[1] : tl.img[0];
+              const ky = tl.rola ? -tl.rola * ESC * easeOut(k01(a, iniTela(i) + 0.5, fimTela(i) - 0.15)) : 0;
+              const src = tl.img.length > 1 && okQuiz ? tl.img[1] : tl.img[0];
               return (
                 <div key={i} style={{ position: "absolute", left: off, top: 0, width: SW, height: SH, overflow: "hidden" }}>
                   <Img src={staticFile(`episodios/23-e-pecado-ou-nao/app/${src}.png`)} style={{ position: "absolute", left: 0, top: ky, width: SW, height: h }} />
@@ -129,72 +133,50 @@ export const cenaCta23 = (a: number) => {
             })}
           </div>
         </foreignObject>
-        <rect x={960 - 70} y={SY - PAD + 8} width={140} height={20} rx={10} fill="#2b1d17" />
-        {/* toque: onda */}
-        {rip > 0 && rip < 0.7 && (
-          <circle cx={OPC[0]} cy={OPC[1]} r={30 + rip * 260} fill="none" stroke="#3f7d4c" strokeWidth={10 * (1 - rip / 0.7)} opacity={1 - rip / 0.7} />
-        )}
-        {a - T_TOQUE2 > 0 && a - T_TOQUE2 < 0.7 && (
-          <circle cx={CHIP[0]} cy={CHIP[1]} r={24 + (a - T_TOQUE2) * 220} fill="none" stroke="#7a5bd0" strokeWidth={9 * (1 - (a - T_TOQUE2) / 0.7)} opacity={1 - (a - T_TOQUE2) / 0.7} />
-        )}
-        {ok && a < Math.min(T_TOQUE + 1.4, TROCA[1]) && (() => {
-          const k = mola(a, T_TOQUE + 0.08, { damping: 10, stiffness: 260 });
-          return (
-            <g transform={`translate(${SX + SW + 8} ${OPC[1] - 10}) rotate(8) scale(${k})`} filter="url(#tinta)">
-              <circle cx={0} cy={0} r={46} fill="#3f7d4c" stroke="#2b1d17" strokeWidth={5} />
-              <path d="M-20 0 L-5 16 L22 -16" stroke="#fff" strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            </g>
-          );
-        })()}
+        <rect x={SX + SW / 2 - 64} y={SY - PAD + 7} width={128} height={18} rx={9} fill="#2b1d17" />
+        <Toque a={a} t={T_TOQUE} p={OPC} cor="#3f7d4c" />
+        <Toque a={a} t={T_TOQUE2} p={CHIP} cor="#7a5bd0" />
       </g>
-      {kD > 0 && kSai < 1 && <Dedo x={OPC[0] + 40 + dx} y={OPC[1] + 34 + dy} ap={ap} />}
-      {(() => {
-        const kD2 = easeOut(k01(a, T_TOQUE2 - 0.45, T_TOQUE2 - 0.05));
-        const kS2 = easeOut(k01(a, T_TOQUE2 + 0.3, T_TOQUE2 + 0.7));
-        if (kD2 <= 0 || kS2 >= 1) return null;
-        const ap2 = a >= T_TOQUE2 - 0.05 && a < T_TOQUE2 + 0.2 ? 1 : 0;
-        return <Dedo x={CHIP[0] + 40 + interpolate(kD2, [0, 1], [420, 0]) + kS2 * 480} y={CHIP[1] + 34 + interpolate(kD2, [0, 1], [560, 0]) + kS2 * 560} ap={ap2} />;
-      })()}
 
-      {/* direita: caixa de comentário digitando EU QUERO */}
-      {a >= C.comenta - 0.08 && (() => {
-        const k = mola(a, C.comenta - 0.08, { damping: 13, stiffness: 200 });
-        const txt = "EU QUERO";
-        const n = Math.floor(c01((a - C.eu + 0.05) / Math.max(0.3, C.quero + 0.45 - C.eu)) * txt.length);
-        const cursor = Math.floor(a * 3) % 2 === 0;
-        const kLink = mola(a, C.link - 0.1, { damping: 11, stiffness: 240 });
+      {/* check verde quando acerta o quiz */}
+      {okQuiz && a < TROCA[1] + 0.1 && (() => {
+        const k = mola(a, T_TOQUE + 0.08, { damping: 10, stiffness: 260 });
         return (
-          <g transform={`translate(1530 ${470 + interpolate(k, [0, 1], [80, 0])}) rotate(2)`} opacity={c01(k * 2)} filter="url(#tinta)">
-            <text x={0} y={-150} fontFamily={FONTE.titulo} fontSize={92} fill={COR.tinta} textAnchor="middle" letterSpacing={3}>COMENTA</text>
-            <rect x={-250} y={-100} width={500} height={150} rx={75} fill="#fffaf0" stroke={COR.tinta} strokeWidth={6} />
-            <text x={-200} y={2} fontFamily={FONTE.titulo} fontSize={80} fill={COR.verm} letterSpacing={2}>{txt.slice(0, n)}{cursor && n < txt.length ? "|" : ""}</text>
-            <circle cx={180} cy={-25} r={44} fill={n >= txt.length ? COR.verm : "#cdbb9a"} stroke={COR.tinta} strokeWidth={5} />
-            <path d="M162 -25 L198 -25 M184 -40 L199 -25 L184 -10" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            {a >= C.link - 0.1 && (
-              <g transform={`translate(0 160) scale(${kLink})`}>
-                <rect x={-210} y={-50} width={420} height={100} rx={22} fill={COR.tinta} />
-                <g transform="translate(-140 0)" stroke="#fffaf0" strokeWidth={9} fill="none" strokeLinecap="round">
-                  <path d="M-12 10 L12 -10" />
-                  <path d="M-4 -22 l10 -10 a18 18 0 0 1 26 26 l-10 10" />
-                  <path d="M4 22 l-10 10 a18 18 0 0 1 -26 -26 l10 -10" />
-                </g>
-                <text x={30} y={20} fontFamily={FONTE.titulo} fontSize={58} fill="#fffaf0" textAnchor="middle">o link</text>
-              </g>
-            )}
+          <g transform={`translate(${SX + SW + 22} ${OPC[1] - 14}) rotate(8) scale(${k})`} filter="url(#t2)">
+            <circle cx={0} cy={0} r={42} fill="#3f7d4c" stroke="#2b1d17" strokeWidth={5} />
+            <path d="M-18 0 L-4 15 L20 -15" stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           </g>
         );
       })()}
 
-      {/* "PAUSA RÁPIDA" no começo */}
-      {a < C.quiz + 0.2 && (() => {
-        const k = mola(a, C.pausa - 0.05, { damping: 12, stiffness: 240 });
-        const sai = c01((a - C.quiz + 0.15) / 0.3);
+      {/* a ovelhinha segura o celular pela borda e conta */}
+      <g filter="url(#t2)">
+        <Ov id="ov23" a={a} k={1} x={OX} y={OY} s={OS} expr={expr} boca={fala}
+          maoD={loc(segura)} maoE={[-62, -120 + 6 * Math.sin(a * 5)]} olho={[30, -10]} incl={-4 + 2 * Math.sin(a * 1.9)}
+          ss={[1, 1 + 0.014 * Math.sin(a * 2.7 + 1)]} />
+      </g>
+
+      {casco(T_TOQUE, OPC)}
+      {casco(T_TOQUE2, CHIP)}
+
+      {/* etiqueta de cada tela (no estilo das etiquetas do vídeo, pequena, ao lado do celular) */}
+      {TELAS.map((tl, i) => (a >= tl.tagDe && a < fimTela(i) + 0.05 ? <g key={i}>{ET(tl.tag, tl.tagDe, 1640, 250 + i * 6, 50, i % 2 ? 3 : -3)}</g> : null))}
+
+      {/* "Comenta EU QUERO": balãozinho de comentário */}
+      {a >= C.comenta - 0.08 && (() => {
+        const k = mola(a, C.comenta - 0.08, { damping: 13, stiffness: 200 });
+        const txt = "EU QUERO";
+        const n = Math.floor(c01((a - C.eu + 0.05) / Math.max(0.3, C.quero + 0.4 - C.eu)) * txt.length);
+        const cursor = Math.floor(a * 3) % 2 === 0;
         return (
-          <g transform={`translate(400 250) rotate(-6) scale(${interpolate(k, [0, 1], [1.8, 1]) * (1 - sai)})`} opacity={c01(k * 3)} filter="url(#tinta)">
-            <rect x={-250} y={-70} width={500} height={140} rx={20} fill={COR.tinta} />
-            <rect x={-205} y={-36} width={22} height={72} rx={6} fill="#fffaf0" />
-            <rect x={-170} y={-36} width={22} height={72} rx={6} fill="#fffaf0" />
-            <text x={40} y={24} fontFamily={FONTE.titulo} fontSize={64} fill="#fffaf0" textAnchor="middle">PAUSA RÁPIDA</text>
+          <g transform={`translate(1640 ${640 + interpolate(k, [0, 1], [70, 0])}) rotate(2) scale(${interpolate(k, [0, 1], [0.6, 0.8])})`} opacity={c01(k * 2)} filter="url(#tinta)">
+            <text x={0} y={-130} fontFamily={FONTE.mao} fontSize={70} fill={COR.tinta} textAnchor="middle">comenta</text>
+            <rect x={-250} y={-90} width={500} height={140} rx={70} fill="#fffaf0" stroke={COR.tinta} strokeWidth={6} />
+            <path d="M-150 46 L-190 110 L-100 50 Z" fill="#fffaf0" stroke={COR.tinta} strokeWidth={6} strokeLinejoin="round" />
+            <rect x={-152} y={36} width={60} height={14} fill="#fffaf0" />
+            <text x={-205} y={8} fontFamily={FONTE.titulo} fontSize={76} fill={COR.verm} letterSpacing={2}>{txt.slice(0, n)}{cursor && n < txt.length ? "|" : ""}</text>
+            <circle cx={182} cy={-20} r={42} fill={n >= txt.length ? COR.verm : "#cdbb9a"} stroke={COR.tinta} strokeWidth={5} />
+            <path d="M164 -20 L200 -20 M186 -35 L201 -20 L186 -5" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           </g>
         );
       })()}
@@ -203,15 +185,13 @@ export const cenaCta23 = (a: number) => {
 };
 
 export const SFX_CTA23: { t: number; sfx: string; forca?: number }[] = [
-  { t: C.ini, sfx: "whoosh", forca: 0.6 },
-  { t: C.pausa, sfx: "tum", forca: 0.5 },
-  { t: C.quiz, sfx: "pop", forca: 0.5 },
-  { t: T_TOQUE, sfx: "pop", forca: 0.6 },
-  { t: T_TOQUE + 0.1, sfx: "plim", forca: 0.6 },
-  { t: TROCA[0], sfx: "whoosh", forca: 0.35 },
-  { t: TROCA[1], sfx: "whoosh", forca: 0.35 },
-  { t: T_TOQUE2, sfx: "pop", forca: 0.5 },
-  { t: TROCA[2], sfx: "whoosh", forca: 0.35 },
-  { t: C.quero + 0.3, sfx: "tum", forca: 0.6 },
-  { t: C.link, sfx: "pop", forca: 0.5 },
+  { t: C.ini + 0.05, sfx: "whoosh", forca: 0.45 },
+  { t: C.ini + 0.35, sfx: "pop", forca: 0.45 },
+  { t: TROCA[0], sfx: "whoosh", forca: 0.3 },
+  { t: T_TOQUE, sfx: "pop", forca: 0.5 },
+  { t: T_TOQUE + 0.1, sfx: "plim", forca: 0.5 },
+  { t: TROCA[1], sfx: "whoosh", forca: 0.3 },
+  { t: T_TOQUE2, sfx: "pop", forca: 0.45 },
+  { t: C.comenta, sfx: "pop", forca: 0.4 },
+  { t: C.quero + 0.3, sfx: "tum", forca: 0.5 },
 ];

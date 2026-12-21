@@ -10,7 +10,7 @@ import { arco, balanco, congela, tremor, Velocidade } from "../../estilo/dinamic
 import { PELE } from "../../estilo/v2/pessoa2";
 import { Brilhos, Cam3, camEntre, ir, mola } from "../04-como-vai-ser-o-ceu/kit";
 import { Cachecol6 } from "../22-oferta-que-deus-recusa/elenco6";
-import { ET, INICIO_PARTE, Ov, PALPITE, Plano, Ps, push, T, T_VER, w, wf } from "./comum";
+import { DT2, ET, INICIO_PARTE, Ov, PALPITE, Plano, Ps, push, T, T_VER, w, wf } from "./comum";
 import { CarimboMao, CartaoPergunta, MarcaPecado, SalaTia, Tia } from "./quiz";
 import { CenaQuiz, c01, eo, Estrelinhas, Gotas, kf, lerp, Nota, Pt, resp, Selo, V, win } from "./elenco6_base";
 import { Banco, Cadeira8, CamaFrente, CamaTras, Calendario, Fiel, IgrejaCasca, QuartoFundo, Termometro } from "./elenco6_igreja";
@@ -25,8 +25,8 @@ const lin = (x: number) => x;
 const BATE8 = w("Q8", "faltar") + 0.12; // a tia bate na cadeira
 const BATE9 = w("Q9", "dívida") - 0.02; // a tia bate no boleto
 const C = {
-  q8b: 144.45, r8a: w("R8", "Hebreus") - 0.1, r8b: w("R8", "congregar,") - 0.05, r8c: w("R8", "Um") - 0.1, r8d: w("R8", "Virar") - 0.08,
-  q9a: T.Q9 - 0.12, q9b: 158.85, r9a: w("R9", "Romanos") - 0.1, r9b: w("R9", "devendo") - 0.06, r9c: w("R9", "a", 2) - 0.03, r9d: w("R9", "E") - 0.07,
+  q8b: (144.45 + DT2), r8a: w("R8", "Hebreus") - 0.1, r8b: w("R8", "congregar,") - 0.05, r8c: w("R8", "Um") - 0.1, r8d: w("R8", "Virar") - 0.08,
+  q9a: T.Q9 - 0.12, q9b: (158.85 + DT2), r9a: w("R9", "Romanos") - 0.1, r9b: w("R9", "devendo") - 0.06, r9c: w("R9", "a", 2) - 0.03, r9d: w("R9", "E") - 0.07,
   r9e: w("R9", "pega") - 0.07, r9f: w("R9", "Parcela,") - 0.07,
 };
 
@@ -60,7 +60,7 @@ const cenaQ8 = (a: number) => {
   );
   return (
     <CenaQuiz a={a} n={8} fundo={fundo} objeto={objeto} tBate={BATE8} tVer={TV8} tPal={PAL8} alvo={[900, 752]} marcaS={0.75}
-      mao={[130, -268]} tiaX={[1340, 1200]} ovX={470} ovEntra={143.75} chute="hesita" />
+      mao={[130, -268]} tiaX={[1340, 1200]} ovX={470} ovEntra={(143.75 + DT2)} chute="hesita" />
   );
 };
 
@@ -99,7 +99,7 @@ const cenaIgreja = (a: number) => {
         <Banco x={1510} y={FY} w={1020 / FS} s={FS} />
       </g>
       <g transform={`translate(${CAD_X} ${FY + 4})`}><Cadeira8 s={0.95} a={a} /></g>
-      {[[147.3, 520], [147.7, 1280], [148.1, 720], [148.4, 1480]].map(([t, x], i) => <Nota key={i} a={a} t0={t} x={x} y={640} s={0.9} cor={i % 2 ? "#3f7d4c" : "#c2513a"} />)}
+      {[[(147.3 + DT2), 520], [(147.7 + DT2), 1280], [(148.1 + DT2), 720], [(148.4 + DT2), 1480]].map(([t, x], i) => <Nota key={i} a={a} t0={t} x={x} y={640} s={0.9} cor={i % 2 ? "#3f7d4c" : "#c2513a"} />)}
     </g>
   );
 };
@@ -326,7 +326,7 @@ export const APOIO_6: Ap[] = [
 export const SFX_6: { t: number; sfx: string; forca?: number }[] = [
   { t: I6 + 0.05, sfx: "pop", forca: 0.5 },
   { t: BATE8, sfx: "carimbo", forca: 0.5 },
-  { t: 143.75, sfx: "passos_corrida", forca: 0.2 },
+  { t: (143.75 + DT2), sfx: "passos_corrida", forca: 0.2 },
   { t: PAL8 + 0.02, sfx: "pop", forca: 0.3 },
   { t: TV8, sfx: "carimbo_forte", forca: 1 },
   { t: TV8 + 0.35, sfx: "boing", forca: 0.4 },

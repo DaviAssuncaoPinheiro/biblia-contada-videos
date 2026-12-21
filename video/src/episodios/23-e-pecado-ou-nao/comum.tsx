@@ -20,9 +20,15 @@ export const wf = (bloco: string, txt: string, n = 1) => {
 /** fim da fala de um bloco */
 export const fimFala = (id: string) => WORDS.blocks.find((x) => x.id === id)!.speechEnd;
 
-/** CTA (tela única do app): de "Pausa rápida" até o "Agora," — a parte 5 começa no "Agora" */
+/** CTA (ovelha mostra o app no celular): entre a pergunta 1 e a 2 — de P1 até o "Dois:" */
 export const T_CTA = T.P1 - 0.12;
+export const T_FIM_CTA = T.Q2 - 0.12;
+/** re-gancho "Agora, a que mais divide a igreja" — a parte 5 começa nele */
 export const T_VOLTA = T.P2 - 0.1;
+/** deslocamento dos tempos fixos (em segundos) que as cenas tinham antes de o CTA ir para depois da pergunta 1:
+ *  de Q2 até R5b (DT1) e de P2 em diante (DT2) */
+export const DT1 = T.Q2 - 39.833;
+export const DT2 = T.P2 - 110.016;
 
 /** início de cada parte (1..7) — fronteiras fixas entre os agentes. Índice 0 não usado. */
 export const INICIO_PARTE = [0, 0, T.Q1 - 0.12, T.Q3 - 0.12, T.Q5 - 0.12, T_VOLTA, T.Q8 - 0.12, T.O1 - 0.12];
@@ -38,7 +44,7 @@ export const PALPITE = [0, ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => [fimFal
 export const noPalpite = (t: number) => PALPITE.slice(1).some((p) => Array.isArray(p) && t >= p[0] && t < p[1]);
 
 /** trechos com letreiro + placar (x < 820, y < 300): das perguntas até o fim da 10ª, menos o CTA */
-export const noItem = (t: number) => t >= T.Q1 - 0.2 && t < T.F1 - 0.1 && !(t >= T_CTA && t < T.Q6 - 0.2) && !(t >= T.O1 - 0.12 && t < T.Q10 - 0.2);
+export const noItem = (t: number) => t >= T.Q1 - 0.2 && t < T.F1 - 0.1 && !(t >= T_CTA && t < T_FIM_CTA) && !(t >= T_VOLTA && t < T.Q6 - 0.2) && !(t >= T.O1 - 0.12 && t < T.Q10 - 0.2);
 
 /** etiqueta; no topo durante os itens, desvia do letreiro/placar */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {
