@@ -284,3 +284,22 @@ Fontes no relatório do agente: documento interno do MrBeast, eMarketer, Univers
 6. **Logo depois do CTA**, a cena mais bonita do vídeo: o amanhecer da primeira família e o feixe de luz em Abel.
 7. **Texto na tela:** só a palavra-chave e a referência; a faixa de apoio fica curta (≤ 38 caracteres).
 8. **Som:** discreto e no golpe (regra do canal).
+
+### 8.4 Instagram (pesquisa de 21/12)
+
+Base: 15 Reels cristãos virais com mais de 80 mil curtidas, medidos na página pública de incorporação do Instagram. Os perfis e os visualizadores de terceiros bloquearam o acesso.
+
+- **Gancho que viraliza:** inverte o que o público acha certo, em forma de ordem. Exemplos: "Para de orar por ele… ore por você" (1,24 mi de curtidas) e "Try reading the red words" (1,26 mi). É o mesmo mecanismo do nosso "Não.". Ninguém abre com apresentação.
+- **Capa e primeiro quadro:** 10 de 11 têm uma pessoa ou personagem grande, num quadro tirado do meio da ação. Quando há texto, é curto e em tarja.
+  - O único viral horizontal da amostra (@vlog.biblico) usa uma faixa de título acima do quadro 16:9.
+- **CTA:** nenhum viral põe venda na capa ou no começo. Os pedidos são pequenos e coerentes com o conteúdo.
+  - Mosseri (dez/2026): promoção "incisiva ou pouco criativa" derruba o engajamento.
+  - **Aplicado aqui:**
+    - o CTA não tem envelope, dinheiro nem moeda (num vídeo de oferta, soaria "pastor pedindo");
+    - o CTA é uma cena com a ovelha e Jesus;
+    - um único pedido de comentário.
+- **Diálogo personagem × Deus** funciona (esquete "pessoa × GOD", 234 mil curtidas).
+  - **Aplicado aqui:** no H2 a ovelha pensa "MAS EU DEI!" e Jesus responde.
+  - **Aplicado aqui:** em O1, a objeção entra como figurinha de comentário ("Então Deus quer meu dinheiro?") e leva o carimbo NÃO.
+- **Tema:** não há viral de oferta no Instagram com número público. O que circulou em 2026 foi polêmica com pastor.
+  - **Aplicado aqui:** o gancho não diz "dízimo" nem "dinheiro". A tese é "Deus olha o coração antes da oferta".
