@@ -146,8 +146,8 @@ export const CartaoPergunta: React.FC<{ n: number; a: number; de: number; sai?: 
   return (
     <g transform={`translate(${x} ${yy}) rotate(${rot + (1 - k) * 6}) scale(${s})`} filter="url(#tinta)">
       <path d={`M${-w / 2} -78 L${w / 2} -86 L${w / 2 + 8} 74 L${-w / 2 - 6} 82 Z`} fill={COR.papelClaro} stroke={COR.tinta} strokeWidth={6} strokeLinejoin="round" />
-      <path d={`M${-w / 2 + 30} -82 L${-w / 2 + 210} -88 L${-w / 2 + 214} -128 L${-w / 2 + 26} -124 Z`} fill={COR.tinta} />
-      <text x={-w / 2 + 120} y={-96} fontFamily={FONTE.titulo} fontSize={38} fill={COR.papel} textAnchor="middle" letterSpacing={2}>{`PERGUNTA ${n}/10`}</text>
+      <path d={`M${-w / 2 + 30} -82 L${-w / 2 + 290} -88 L${-w / 2 + 294} -130 L${-w / 2 + 26} -126 Z`} fill={COR.tinta} />
+      <text x={-w / 2 + 160} y={-97} fontFamily={FONTE.titulo} fontSize={34} fill={COR.papel} textAnchor="middle" letterSpacing={2}>{`PERGUNTA ${n}/10`}</text>
       <TextoDestaque txt={t} x={0} y={tam * 0.36} tam={tam} />
     </g>
   );

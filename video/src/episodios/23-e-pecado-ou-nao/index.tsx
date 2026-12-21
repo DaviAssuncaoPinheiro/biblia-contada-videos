@@ -92,7 +92,7 @@ const Hud: React.FC<{ a: number }> = ({ a }) => {
   const P = n ? PERGUNTAS[n - 1] : undefined;
   return (
     <H>
-      {!noPalpite(a) && <FaixaApoio a={a} lista={APOIO23} />}
+      {!noPalpite(a) && !(a >= T_CTA && a < T.P2 - 0.1) && <FaixaApoio a={a} lista={APOIO23} />}
       <Palpite a={a} />
       {noItem(a) && P && <Letreiro key={P.curto} n={P.n} texto={P.curto} de={q(T[`Q${n}`] - 0.1)} />}
       {noItem(a) && <Placar a={a} />}

@@ -30,15 +30,15 @@ export const INICIO_PARTE = [0, 0, T.Q1 - 0.12, T.Q3 - 0.12, T.Q5 - 0.12, T_VOLT
 /** instante do VEREDITO (carimbo grande) de cada pergunta 1..10 (índice 0 não usado) */
 export const T_VER = [
   0,
-  w("R1", "Depende"), w("R2", "É."), w("R3", "Não."), w("R4", "É."), w("R5", "Não."),
-  w("R6", "É."), w("R7", "Não."), w("R8", "Depende."), w("R9", "Depende."), w("R10", "É"),
+  w("R1", "Depende"), w("R2", "É.", 2), w("R3", "Não."), w("R4", "É."), w("R5", "Não."),
+  w("R6", "É."), w("R7", "Não."), w("R8", "Depende."), w("R9", "Depende."), w("R10", "É", 2),
 ];
 /** janela do PALPITE (HUD "E AÍ?"): do fim da pergunta até o começo da resposta */
 export const PALPITE = [0, ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => [fimFala(`Q${n}`) - 0.25, T[`R${n}`] + 0.1] as [number, number])];
 export const noPalpite = (t: number) => PALPITE.slice(1).some((p) => Array.isArray(p) && t >= p[0] && t < p[1]);
 
 /** trechos com letreiro + placar (x < 820, y < 300): das perguntas até o fim da 10ª, menos o CTA */
-export const noItem = (t: number) => t >= T.Q1 - 0.2 && t < T.F1 - 0.1 && !(t >= T_CTA && t < T_VOLTA);
+export const noItem = (t: number) => t >= T.Q1 - 0.2 && t < T.F1 - 0.1 && !(t >= T_CTA && t < T.Q6 - 0.2) && !(t >= T.O1 - 0.12 && t < T.Q10 - 0.2);
 
 /** etiqueta; no topo durante os itens, desvia do letreiro/placar */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {
