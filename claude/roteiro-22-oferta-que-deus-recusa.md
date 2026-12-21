@@ -1,7 +1,7 @@
 # Ep. 22: "Deus aceita qualquer oferta? Não." (4 ofertas que Deus recusa, Ml 1:10)
 
 Formato **horizontal 1920x1080**, o mesmo dos hits (ep. 10, 17 e 18).
-Duração: 3:03 (182,9 s, 5.488 quadros).
+Duração: **2:59,6** (179,65 s, 5.390 quadros). Fica abaixo de 3:00 porque Reels acima disso não são recomendados para quem não segue (ver seção 8).
 Composição: `Oferta22` / `Oferta22Mudo`.
 
 ## 1. Pesquisa e decisão: oferta × parar de orar
@@ -142,11 +142,14 @@ Nada repete: o ep. 11 usou Caim pelo assassinato e Ananias pela mentira; o ep. 1
 - **42,0 I1c:** carimbo "MT 5:24".
   - "Deus deixa a oferta esperando": o envelope sentado no altar, de pernas cruzadas, olhando o relógio (piada leve).
   - "A briga, não." (46,5): close na ampulheta; o rastreador acende o item 1 com o envelope riscado.
-- **48,3 Q1 CTA:** use o CTA horizontal do ep. 18 (`src/episodios/18-nunca-te-conheci/planos2.tsx` → `cenaCTA`/`hudCTA` e `elenco2_cta.tsx`):
-  - celular grande com os prints reais do app, sem preço;
-  - letreiros COMENTA / EU QUERO;
-  - lista ancorada nas palavras do Q1 deste episódio: A BÍBLIA INTEIRA ("Bíblia") · DE UM JEITO FÁCIL ("fácil") · MAPAS ("mapas") · LINHA DO TEMPO ("linha");
-  - incluir a tela "sentir" ("Pro que você sente") no celular inclinado.
+- **47,8 Q1 CTA, como CENA (molde dos hits ep. 10 e ep. 17, não o quadro de celulares do ep. 18):** ver a seção 8.
+  - "Rapidinho": o último quadro congela em cinza, o botão ⏸ cai com impacto e entra o carimbo PAUSA RÁPIDA.
+  - "comenta eu quero": a ovelha de terno, na igreja vazia ou na biblioteca, puxa o celular. O comentário "EU QUERO" é digitado letra por letra e enviado, com um coraçãozinho.
+  - "te mando a Bíblia inteira": aviãozinho de papel com o envelope; o celular mostra a tela inicial do app.
+  - "jeito fácil", "mapas", "linha do tempo": uma tela real por palavra, com troca a cada ~2,5 s e círculo vermelho.
+  - Jesus fica em cena, à direita, reagindo com um sorriso ou olhando o celular.
+- **55,8 I2a "Agora volta, porque a segunda aconteceu na primeira família da Terra":** o ⏸ gira e vira ▶, carimbo AGORA VOLTA, e a câmera mergulha na tela.
+  - A parte 3 começa em "aconteceu": amanhecer, a primeira família (Adão e Eva ao fundo, Caim e Abel na frente).
 
 ### PARTE 3: Item 2 "A DE CAIM" (56,3 a 84,3 s)
 - **56,4 I2a:** virada. Campo ao amanhecer, dois irmãos, dois altares de pedra. Etiquetas CAIM e ABEL.
@@ -161,7 +164,7 @@ Nada repete: o ep. 11 usou Caim pelo assassinato e Ananias pela mentira; o ep. 1
 - **72,1 I2d "Hebreus explica":** carimbo "HB 11:4".
   - "Não era o que tava na mão": as mãos dos dois com as ofertas (iguais em tamanho).
   - "Era o que tava no coração" (78,9): raio-X no peito. O coração de Abel brilha; o de Caim está fechado com corrente, sem gore.
-- **81,0 I2e "escreve aqui: coração":** balão de comentário de rede social com "coração" sendo digitado e o cursor piscando. O rastreador acende o item 2.
+- **Fim do item 2 em "no coração":** o rastreador acende o item 2. (O antigo bloco I2e "escreve aqui: coração" saiu: era um segundo pedido de comentário, o que o Instagram trata como isca de engajamento.)
 
 ### PARTE 4: Item 3 "A QUE SOBRA" (84,3 a 109,0 s)
 - **84,4 I3a:** virada. Pátio do templo de pedra ao meio-dia. Fila de gente com animais (sem ovelha: bode, boi, pombas).
@@ -234,3 +237,50 @@ Malaquias 1:8-10 · Mateus 5:23-24 · Gênesis 4:4-5 · Hebreus 11:4 · Isaías 
 - **Polêmica do dízimo:** o vídeo não ataca igreja nem pastor. O foco é o coração, e a objeção responde "Deus quer teu dinheiro? Não".
 - **Hook com pausa de 1 s entre "oferta?" e "Não.":** a pausa vem da voz. O envelope pulando preenche, e o golpe bate exatamente no "Não."
 - **Mascote ovelha e sacrifício:** nenhum cordeiro é sacrificado em cena.
+
+## 8. Pesquisa visual (21/12) — vale por cima das seções anteriores
+
+### 8.1 Medição dos seus vídeos
+
+Método: cada vídeo amostrado a 10 quadros/s. "Movimento" é a diferença média entre quadros; "parado" é o % do tempo sem mudança visível; "plano" é o tempo médio entre cortes.
+
+| Vídeo | Resultado | Movimento total | Parado | Plano médio | Movimento 3–30 s | Parado 3–30 s | CTA |
+|---|---|---|---|---|---|---|---|
+| Ep. 17 tentação | 75 mil | **11,2** | **9%** | 2,75 s | 12,7 | 15% | CENA: pausa + comentário digitado + "agora volta"; cortes a cada 3,1 s; movimento 18,2 |
+| Ep. 18 igreja | 60 mil+ | **8,5** | **9%** | 2,86 s | **13,3** | **4%** | painel de celulares, 1 plano de 11,9 s; movimento 5,8 |
+| Ep. 10 oração | 4,6 mi | 5,0 | 26% | 5,1 s | 8,8 | 14% | CENA: pausa + "agora volta, porque a segunda…"; cortes a cada 3,5 s |
+| Ep. 19 sonho | 11,8 mil | 5,0 | 23% | 5,9 s | 6,5 | 15% | painel; 29% parado |
+| Ep. 20 maldição | 2,9 mil | 6,2 | 17% | 3,8 s | 7,2 | 7% | painel; 27% parado |
+| Ep. 21 anjo | flop | 7,6 | 18% | 3,7 s | 9,5 | 19% | painel; 29% parado |
+
+**Leitura:**
+- **Movimento:** os hits recentes (17 e 18) se mexem bem mais e quase nunca ficam parados; os flops ficam de 17% a 23% do tempo parados. O ep. 10 é mais calmo, mas teve tema de medo e um gancho fortíssimo. Regra: menos de 8% do tempo parado e um acontecimento dentro de cada plano.
+- **CTA:** nos 2 maiores (10 e 17), o CTA era uma cena da história. Havia pausa no vídeo, a ovelha falando com você, o comentário sendo digitado e, no fim, um **laço de volta**: "Agora volta, porque a segunda é a que mais gente precisa ouvir" / "a segunda salvou um escravo". Do ep. 18 em diante virou um painel de celulares com checklist, num plano parado de 8 a 12 s: cara de anúncio, e sem o laço de volta.
+
+### 8.2 Pesquisa externa
+
+Fontes no relatório do agente: documento interno do MrBeast, eMarketer, Universidade de Twente, Meta/Toluna, TikTok Marketing Science, Emplifi, Buffer, Fanpage Karma e política do Instagram.
+
+- **Reels acima de 3:00 não vão para quem não segue** (alerta do próprio Instagram). Buffer, com 2,7 milhões de Reels: −49% de alcance acima de 180 s. Por isso este vídeo ficou em 2:59,6.
+- **MrBeast:** patrocínio lido como roteiro cria uma "cratera" na retenção; integrado como conteúdo, a queda fica pequena. Ele também manda pôr um momento forte logo depois.
+- **eMarketer:** marca/produto exposto "cedo e com cara de venda" derrubou em 44% a visualização até 25%. Eye-tracking (Twente, 2025): quando o público percebe que é anúncio, desvia o olhar.
+- **System1:** personagem fixo da marca (a nossa ovelha) aumenta a atenção em até 50%.
+- **Emplifi (Reels):**
+  - fala nos 3 primeiros segundos: +11,7% de retenção aos 3 s e +24,7% aos 10 s;
+  - texto demais em vídeo narrado: −6% aos 10 s;
+  - ritmo mais calmo: +7,8% aos 30 s.
+  - Conclusão: movimento constante, sim; frenesi, não.
+- **TikTok:** 50% da recordação acontece nos 2 primeiros segundos. Personagem grande, olhando pra câmera e já em ação no quadro 0.
+- **Diálogo ensina mais que monólogo** (Chi et al.): Jesus e a ovelha precisam reagir um ao outro.
+- **Instagram:** pedir "comente a palavra X" é citado como isca de engajamento; ferramenta de direct automático é permitida. Fanpage Karma: pedido de comentário +43% de alcance, mas "marca alguém" ou "segue" −60%. Regra: **um único pedido de comentário (EU QUERO)**. O "escreve coração" saiu.
+- **Envios (sends) são o sinal nº 1 para alcançar quem não segue** (Mosseri). O fim "manda pra alguém antes da próxima oferta" sai natural da mensagem.
+
+### 8.3 Regras de imagem do ep. 22 (derivadas acima)
+1. **Quadro 0:** ovelha grande, de frente, já em ação (envelope voando de volta), título de 3 palavras gigante, voz em 0,0 s.
+2. **Nunca parado:** em todo plano há algo acontecendo (gesto, reação, objeto entrando); piscar e respirar sempre. Meta: menos de 8% de quadros parados e nenhum trecho de 1,5 s sem movimento.
+3. **Ritmo:** plano médio de 2,3–2,8 s; nos 30 s iniciais, ~2,1 s. Variar: mais curto na tensão, mais longo na emoção (J1, J2, final).
+4. **Interação:** em cada item, pelo menos um momento de Jesus e a ovelha (ou dois personagens) reagindo um ao outro: olhar, entregar, recusar, abraçar, apontar.
+5. **CTA = cena** (seção 5, parte 2): pausa → ovelha → comentário digitado → telas reais trocando a cada ~2,5 s → ▶ AGORA VOLTA. Jesus continua em cena. Sem preço.
+6. **Logo depois do CTA**, a cena mais bonita do vídeo: o amanhecer da primeira família e o feixe de luz em Abel.
+7. **Texto na tela:** só a palavra-chave e a referência; a faixa de apoio fica curta (≤ 38 caracteres).
+8. **Som:** discreto e no golpe (regra do canal).

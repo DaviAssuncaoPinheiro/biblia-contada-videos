@@ -23,9 +23,9 @@
    "tempo": 1.0
   }
  },
- "silencio_padrao": 0.12,
+ "silencio_padrao": 0.07,
  "silencio_inicial": 0,
- "silencio_final": 0.6,
+ "silencio_final": 0.35,
  "blocos": [
   {
    "id": "H1",
@@ -46,7 +46,7 @@
   {
    "id": "I1a",
    "texto": "Um: a oferta de quem tá brigado.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "I1b",
@@ -66,12 +66,12 @@
   {
    "id": "Q1",
    "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira contada de um jeito fácil, com mapas e linha do tempo.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "I2a",
-   "texto": "Dois: a oferta de Caim.",
-   "silencio_antes": 0.3
+   "texto": "Agora volta, porque a segunda aconteceu na primeira família da Terra.",
+   "silencio_antes": 0.18
   },
   {
    "id": "I2b",
@@ -86,13 +86,9 @@
    "texto": "Hebreus explica: foi pela fé que Abel ofereceu um sacrifício melhor. Não era o que tava na mão. Era o que tava no coração."
   },
   {
-   "id": "I2e",
-   "texto": "Se essa te pegou, escreve aqui: coração."
-  },
-  {
    "id": "I3a",
    "texto": "Três: a oferta que sobra.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "I3b",
@@ -109,7 +105,7 @@
   {
    "id": "I4a",
    "texto": "E a quarta. A mais bonita da igreja.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "I4b",
@@ -130,7 +126,7 @@
   {
    "id": "O1",
    "texto": "Então Deus quer o teu dinheiro? Não.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "O2",
@@ -150,7 +146,7 @@
   {
    "id": "F1",
    "texto": "E tem uma oferta que Deus nunca recusa. Salmo cinquenta e um: um coração quebrantado tu não desprezarás.",
-   "silencio_antes": 0.3
+   "silencio_antes": 0.18
   },
   {
    "id": "F2",

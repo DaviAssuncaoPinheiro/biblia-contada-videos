@@ -19,7 +19,11 @@ export const wf = (bloco: string, txt: string, n = 1) => {
 };
 
 /** trechos com letreiro do item + rastreador (x < 800, y < 300): do item 1 até o fim da objeção, menos o CTA */
-export const noItem = (t: number) => t >= T.I1a - 0.2 && t < T.O1 - 0.2 && !(t >= T.Q1 - 0.2 && t < T.I2a - 0.2);
+/** volta pra história depois do CTA: "Agora volta, porque a segunda | aconteceu na primeira família da Terra" — a parte 3 começa no "aconteceu" */
+export const T_VOLTA = w("I2a", "aconteceu") - 0.1;
+/** início de cada parte (1..6) — fronteiras fixas entre os agentes */
+export const INICIO_PARTE = [0, 0, T.I1a - 0.12, T_VOLTA, T.I3a - 0.12, T.I4a - 0.12, T.O1 - 0.12];
+export const noItem = (t: number) => t >= T.I1a - 0.2 && t < T.O1 - 0.2 && !(t >= T.Q1 - 0.2 && t < T_VOLTA);
 
 /** etiqueta; no topo durante os itens, desvia do letreiro/rastreador */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {

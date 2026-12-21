@@ -1,0 +1,146 @@
+{
+ "musica": {
+  "global": [
+   "emotional cinematic orchestral film score",
+   "instrumental",
+   "storybook"
+  ],
+  "negativo": [
+   "lyrics",
+   "vocals"
+  ],
+  "xfade": 0.5,
+  "secoes": [
+   {
+    "nome": "gancho (trilha do ep. 10)",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 27230
+   },
+   {
+    "nome": "item 1: quem tá brigado",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 20610
+   },
+   {
+    "nome": "CTA-cena (pausa do ep. 10)",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 7970
+   },
+   {
+    "nome": "agora volta",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 4650
+   },
+   {
+    "nome": "item 2: Caim, amanhecer",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 21780
+   },
+   {
+    "nome": "item 3: a sobra (cômico)",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 24400
+   },
+   {
+    "nome": "item 4: a mais bonita",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 29780
+   },
+   {
+    "nome": "objeção: a viúva",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 20990
+   },
+   {
+    "nome": "final: coração quebrantado",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 18760
+   },
+   {
+    "nome": "envio + loop",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 3480
+   }
+  ],
+  "colagem": [
+   {
+    "t": 0.0,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 0.0
+   },
+   {
+    "t": 27.23,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 28.2
+   },
+   {
+    "t": 47.84,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 60.7
+   },
+   {
+    "t": 55.81,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 82.6
+   },
+   {
+    "t": 60.46,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 91.0
+   },
+   {
+    "t": 82.24,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 132.4
+   },
+   {
+    "t": 106.64,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 168.7
+   },
+   {
+    "t": 136.42,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 195.7
+   },
+   {
+    "t": 157.41,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 211.7
+   },
+   {
+    "t": 176.17,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 236.0
+   }
+  ]
+ },
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -25,
+  "musica_silencio_db": -17,
+  "fade_final_s": 0.5,
+  "camas": [],
+  "batidas": []
+ }
+}

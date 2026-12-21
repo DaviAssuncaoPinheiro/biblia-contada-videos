@@ -7,7 +7,7 @@ import { COR, Letreiro, Rastreador, TintaDefs } from "../../estilo/tintaPapel";
 import { FaixaApoio, montaApoio } from "../../estilo/apoio";
 import { Defs2 } from "../../estilo/v2/base";
 import { AbaPagina, Cam3, camCss, FPS, ir, q } from "../04-como-vai-ser-o-ceu/kit";
-import { F, H, noItem, Plano } from "./comum";
+import { F, H, noItem, Plano, T_VOLTA } from "./comum";
 import { ACENDE_1, APOIO_1, PLANOS_1 } from "./planos1";
 import { ACENDE_2, APOIO_2, PLANOS_2 } from "./planos2";
 import { ACENDE_3, APOIO_3, PLANOS_3 } from "./planos3";
@@ -28,7 +28,7 @@ if (APOIO22.length) APOIO22[APOIO22.length - 1].ate = DURACAO + 1;
 
 const ITENS = [
   { n: "1", txt: "QUEM TÁ BRIGADO", de: T.I1a, ate: T.Q1 - 0.15 },
-  { n: "2", txt: "A DE CAIM", de: T.I2a, ate: T.I3a - 0.15 },
+  { n: "2", txt: "A DE CAIM", de: T_VOLTA, ate: T.I3a - 0.15 },
   { n: "3", txt: "A QUE SOBRA", de: T.I3a, ate: T.I4a - 0.15 },
   { n: "4", txt: "A MAIS BONITA", de: T.I4a, ate: T.O1 - 0.2 },
 ];
