@@ -1,0 +1,185 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 23,
+ "slug": "23-e-pecado-ou-nao",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "É pecado ou não? 10 perguntas que crente tem vergonha de fazer",
+ "decupagem": "claude/roteiro-23-e-pecado-ou-nao.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tomar uma cerveja é pecado? Rir quando o ex se dá mal? Morar junto antes de casar?"
+  },
+  {
+   "id": "H2",
+   "texto": "Na casa da tua tia, a resposta é uma só: é pecado, menino! Esquece."
+  },
+  {
+   "id": "H3",
+   "texto": "Tem coisa que ela condena e a Bíblia libera. E tem o contrário também."
+  },
+  {
+   "id": "H4",
+   "texto": "São dez perguntas. Vai contando quantas você acerta. E a décima tá no teu celular agora."
+  },
+  {
+   "id": "Q1",
+   "texto": "Um: tomar uma cerveja é pecado?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "R1",
+   "texto": "Beber, a Bíblia não proíbe. O primeiro milagre de Jesus foi vinho, numa festa de casamento. Ficar bêbado, é: Efésios cinco, dezoito. Depende de quem manda: você, ou o copo.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q2",
+   "texto": "Dois: rir quando o ex se dá mal é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R2",
+   "texto": "Ele te largou, e agora perdeu o emprego. E escapa aquela risadinha... É. Provérbios vinte e quatro: quando o teu inimigo cair, não te alegres. Deus vê, e não gosta.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q3",
+   "texto": "Três: desabafar com Deus, perguntar até quando, é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R3",
+   "texto": "Não. Davi perguntou isso no Salmo treze: até quando, Senhor? E Jó reclamou o livro inteiro. No fim, Deus disse que Jó falou o que era certo.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q4",
+   "texto": "Quatro: pedir um sinal pra Deus é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R4",
+   "texto": "Depende. Gideão pediu, com um pedaço de lã, e Deus respondeu duas vezes. Mas Jesus chamou de geração má quem pedia sinal pra testar Deus. Pra confirmar, pode. Pra desafiar, não.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q5",
+   "texto": "Cinco: dormir no culto é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R5",
+   "texto": "Não. Paulo pregou até a meia-noite, um rapaz dormiu e caiu da janela. E Paulo ressuscitou ele. Jesus achou os discípulos dormindo e disse:",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "texto": "O espírito está pronto, mas a carne é fraca."
+  },
+  {
+   "id": "R5b",
+   "texto": "Só não senta na janela."
+  },
+  {
+   "id": "P1",
+   "texto": "Pausa rápida: esse quiz tem no app da Bíblia Contada, um pra cada livro. Comenta EU QUERO, que eu te mando o link.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "Agora, a que mais divide a igreja."
+  },
+  {
+   "id": "Q6",
+   "texto": "Seis: morar junto antes de casar é pecado?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "R6",
+   "texto": "É. Hebreus treze, quatro: o casamento seja honrado, e o leito sem mácula. Deus não é contra o amor de vocês. Ele quer esse amor com aliança.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q7",
+   "texto": "Sete: trabalhar no domingo é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R7",
+   "texto": "Não. Jesus curou no sábado e disse: o sábado foi feito pro homem. E Paulo: um separa um dia, outro acha todos iguais. Só não deixa o trabalho virar o teu deus.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q8",
+   "texto": "Oito: postar que tá jejuando é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R8",
+   "texto": "Depende. Jesus disse: quando jejuar, lava o rosto, pra ninguém perceber. Quem jejua pra ser visto já recebeu a recompensa: as curtidas.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "Q9",
+   "texto": "Nove: sonegar imposto é pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R9",
+   "texto": "É. Jesus pegou uma moeda e disse: deem a César o que é de César. E Romanos treze: a quem imposto, imposto. Jeitinho com a Receita também conta.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "O1",
+   "texto": "Tá, mas e quando a Bíblia nem fala do assunto?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "Q10",
+   "texto": "Dez. A que tá no teu celular: apostar na bet é pecado?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "R10",
+   "texto": "A palavra bet não tá na Bíblia. Mas Paulo escreveu: tudo me é permitido, mas eu não vou me deixar dominar por nada. Se você não consegue parar, já te dominou. É pecado.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "F1",
+   "texto": "E Jesus resumiu a lista toda em duas frases:",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "J2",
+   "voz": "jesus",
+   "texto": "Ame a Deus de todo o coração. E ame o próximo como a si mesmo."
+  },
+  {
+   "id": "F2",
+   "texto": "Quantas você acertou? Comenta o número. E manda esse vídeo pra tua tia, que acha que tudo é pecado.",
+   "silencio_antes": 0.2
+  }
+ ]
+}
