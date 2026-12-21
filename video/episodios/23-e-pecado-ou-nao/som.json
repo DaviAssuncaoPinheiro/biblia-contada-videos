@@ -984,6 +984,13 @@
     "duck": -8
    },
    {
+    "sfx": "whoosh",
+    "t": 104.054,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
     "sfx": "pop",
     "t": 104.254,
     "pico": -20.5,
@@ -1006,8 +1013,22 @@
    },
    {
     "sfx": "whoosh",
-    "t": 107.672,
-    "pico": -21.6,
+    "t": 107.222,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 107.822,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 108.499,
+    "pico": -22.1,
     "alinha": false,
     "duck": -8
    },

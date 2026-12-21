@@ -1,7 +1,7 @@
 // CTA do ep. 23 — "Pausa rápida: esse quiz tem no app da Bíblia Contada, um pra cada livro. Comenta EU QUERO, que eu te mando o link."
-// Pedido do dono: UMA tela só, GRANDE, SEM zoom, sem personagem comentando. Câmera parada.
-// Celular grande no centro com o print REAL do quiz de Gênesis; o dedo toca a 1ª alternativa e ela fica verde (print quiz_ok).
-// À esquerda: "QUIZ / de cada livro". À direita: caixa de comentário digitando "EU QUERO" + link.
+// Pedido do dono: UM celular só, GRANDE, SEM zoom, câmera parada — mas a tela dentro dele navega por várias partes do app
+// (prints REAIS): personagens contando (José) → quiz (toque, fica verde) → "Como estou" (toque em "Com ansiedade") → mapa de Gênesis.
+// À esquerda: o nome de cada parte. À direita: caixa de comentário digitando "EU QUERO" + link.
 import React from "react";
 import { Img, interpolate, staticFile } from "remotion";
 import { COR, FONTE } from "../../estilo/tintaPapel";
@@ -15,6 +15,7 @@ const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
 export const C = {
   ini: T.P1 - 0.12,
   pausa: w("P1", "Pausa"),
+  rapida: w("P1", "rápida:"),
   quiz: w("P1", "quiz"),
   app: w("P1", "app"),
   contada: w("P1", "Contada,"),
@@ -25,8 +26,21 @@ export const C = {
   quero: w("P1", "QUERO,"),
   link: w("P1", "link."),
 };
-/** instante do toque na 1ª alternativa */
+/** instante do toque na 1ª alternativa do quiz */
 export const T_TOQUE = C.contada + 0.05;
+/** trocas de tela (swipe dentro do celular) */
+const TROCA = [C.quiz - 0.2, C.comenta - 0.45, C.quero + 0.1];
+/** toque em "Com ansiedade" na tela Como estou */
+const T_TOQUE2 = TROCA[1] + 0.6;
+type Tela = { img: string[]; alto: number; rola: number; g: string; p: string; pDe?: number };
+const TELAS: Tela[] = [
+  { img: ["conversa_jose"], alto: 2532, rola: 260, g: "PERSONAGENS", p: "contam a história" },
+  { img: ["quiz", "quiz_ok"], alto: 1992, rola: 0, g: "QUIZ", p: "de cada livro", pDe: C.um - 0.05 },
+  { img: ["sentir"], alto: 2532, rola: 120, g: "COMO ESTOU", p: "pra cada sentimento" },
+  { img: ["mapa_gn"], alto: 1992, rola: 0, g: "MAPAS", p: "e linha do tempo" },
+];
+const iniTela = (i: number) => (i === 0 ? C.ini : TROCA[i - 1]);
+const fimTela = (i: number) => (i < TROCA.length ? TROCA[i] : C.ini + 8);
 
 // geometria do celular (print 1170x1992)
 const ESC = 0.468;
@@ -35,6 +49,8 @@ const SX = 960 - SW / 2, SY = 88;
 const PAD = 20;
 /** centro da 1ª alternativa no print (px do print) → tela */
 const OPC: [number, number] = [SX + 580 * ESC, SY + 1440 * ESC];
+/** chip "Com ansiedade" no print sentir (px do print, com a rolagem da tela já aplicada no fim) */
+const CHIP: [number, number] = [SX + 360 * ESC, SY + (890 - 120) * ESC];
 
 const Dedo: React.FC<{ x: number; y: number; ap: number }> = ({ x, y, ap }) => (
   <g transform={`translate(${x} ${y}) rotate(-24) scale(${1 - 0.08 * ap})`} filter="url(#t2)">
@@ -65,24 +81,31 @@ export const cenaCta23 = (a: number) => {
       </g>
       <ellipse cx={960} cy={560} rx={520} ry={560} fill="#fff6dc" opacity={0.75} filter="url(#bri2)" />
 
-      {/* esquerda: QUIZ de cada livro */}
-      {a >= C.quiz - 0.05 && (() => {
-        const k = mola(a, C.quiz - 0.05, { damping: 12, stiffness: 200 });
-        const k2 = mola(a, C.um - 0.05, { damping: 12, stiffness: 200 });
+      {/* esquerda: nome de cada parte do app (troca junto com a tela) */}
+      {TELAS.map((tl, i) => {
+        const t0 = i === 0 ? C.rapida + 0.1 : TROCA[i - 1] + 0.05;
+        const t1 = fimTela(i);
+        if (a < t0 || a >= t1 + 0.2) return null;
+        const k = mola(a, t0, { damping: 12, stiffness: 210 });
+        const sai = c01((a - t1) / 0.2);
+        const tam = Math.min(190, 520 / (tl.g.length * 0.62));
+        const pDe = tl.pDe ?? t0 + 0.25;
+        const k2 = mola(a, pDe, { damping: 12, stiffness: 200 });
+        const tamP = Math.min(74, 500 / (tl.p.length * 0.46));
         return (
-          <g filter="url(#tinta)">
-            <g transform={`translate(${390} ${430}) rotate(-5) scale(${interpolate(k, [0, 1], [0.4, 1])})`} opacity={c01(k * 2)}>
-              <text x={0} y={0} fontFamily={FONTE.titulo} fontSize={190} fill={COR.verm} textAnchor="middle" letterSpacing={6}>QUIZ</text>
+          <g key={i} filter="url(#tinta)" opacity={1 - sai} transform={`translate(${-sai * 120} 0)`}>
+            <g transform={`translate(370 ${470}) rotate(-5) scale(${interpolate(k, [0, 1], [0.4, 1])})`} opacity={c01(k * 2)}>
+              <text x={0} y={0} fontFamily={FONTE.titulo} fontSize={tam} fill={COR.verm} textAnchor="middle" letterSpacing={4}>{tl.g}</text>
             </g>
-            {a >= C.um - 0.05 && (
-              <g transform={`translate(390 560) rotate(-3) scale(${interpolate(k2, [0, 1], [0.5, 1])})`} opacity={c01(k2 * 2)}>
-                <text x={0} y={0} fontFamily={FONTE.mao} fontSize={78} fill={COR.tinta} textAnchor="middle">de cada livro</text>
-                <path d="M-190 26 Q0 44 190 20" stroke={COR.verm} strokeWidth={7} fill="none" strokeLinecap="round" />
+            {a >= pDe && (
+              <g transform={`translate(370 580) rotate(-3) scale(${interpolate(k2, [0, 1], [0.5, 1])})`} opacity={c01(k2 * 2)}>
+                <text x={0} y={0} fontFamily={FONTE.mao} fontSize={tamP} fill={COR.tinta} textAnchor="middle">{tl.p}</text>
+                <path d={`M${-tl.p.length * tamP * 0.24} 26 Q0 44 ${tl.p.length * tamP * 0.24} 20`} stroke={COR.verm} strokeWidth={7} fill="none" strokeLinecap="round" />
               </g>
             )}
           </g>
         );
-      })()}
+      })}
 
       {/* celular grande, fixo (só sobe na entrada; nunca dá zoom) */}
       <g transform={`translate(0 ${interpolate(kIn, [0, 1], [1100, 0])})`}>
@@ -90,8 +113,20 @@ export const cenaCta23 = (a: number) => {
         <rect x={SX - PAD} y={SY - PAD} width={SW + 2 * PAD} height={SH + 2 * PAD} rx={64} fill="#2b1d17" stroke="#3b2416" strokeWidth={5} />
         <foreignObject x={SX} y={SY} width={SW} height={SH}>
           <div style={{ width: SW, height: SH, borderRadius: 44, overflow: "hidden", position: "relative", background: "#fff" }}>
-            <Img src={staticFile("episodios/23-e-pecado-ou-nao/app/quiz.png")} style={{ position: "absolute", left: 0, top: 0, width: SW, height: SH, opacity: ok ? 0 : 1 }} />
-            <Img src={staticFile("episodios/23-e-pecado-ou-nao/app/quiz_ok.png")} style={{ position: "absolute", left: 0, top: 0, width: SW, height: SH, opacity: ok ? 1 : 0 }} />
+            {TELAS.map((tl, i) => {
+              // posição horizontal: swipe de 0,28 s em cada troca
+              const pos = TROCA.reduce((acc, t0) => acc + easeOut(k01(a, t0, t0 + 0.28)), 0);
+              const off = (i - pos) * SW;
+              if (Math.abs(off) >= SW) return null;
+              const h = tl.alto * ESC;
+              const ky = tl.rola ? -tl.rola * ESC * easeOut(k01(a, iniTela(i) + 0.3, fimTela(i) - 0.1)) : 0;
+              const src = tl.img.length > 1 && a >= T_TOQUE + 0.08 ? tl.img[1] : tl.img[0];
+              return (
+                <div key={i} style={{ position: "absolute", left: off, top: 0, width: SW, height: SH, overflow: "hidden" }}>
+                  <Img src={staticFile(`episodios/23-e-pecado-ou-nao/app/${src}.png`)} style={{ position: "absolute", left: 0, top: ky, width: SW, height: h }} />
+                </div>
+              );
+            })}
           </div>
         </foreignObject>
         <rect x={960 - 70} y={SY - PAD + 8} width={140} height={20} rx={10} fill="#2b1d17" />
@@ -99,7 +134,10 @@ export const cenaCta23 = (a: number) => {
         {rip > 0 && rip < 0.7 && (
           <circle cx={OPC[0]} cy={OPC[1]} r={30 + rip * 260} fill="none" stroke="#3f7d4c" strokeWidth={10 * (1 - rip / 0.7)} opacity={1 - rip / 0.7} />
         )}
-        {ok && a < T_TOQUE + 1.4 && (() => {
+        {a - T_TOQUE2 > 0 && a - T_TOQUE2 < 0.7 && (
+          <circle cx={CHIP[0]} cy={CHIP[1]} r={24 + (a - T_TOQUE2) * 220} fill="none" stroke="#7a5bd0" strokeWidth={9 * (1 - (a - T_TOQUE2) / 0.7)} opacity={1 - (a - T_TOQUE2) / 0.7} />
+        )}
+        {ok && a < Math.min(T_TOQUE + 1.4, TROCA[1]) && (() => {
           const k = mola(a, T_TOQUE + 0.08, { damping: 10, stiffness: 260 });
           return (
             <g transform={`translate(${SX + SW + 8} ${OPC[1] - 10}) rotate(8) scale(${k})`} filter="url(#tinta)">
@@ -110,6 +148,13 @@ export const cenaCta23 = (a: number) => {
         })()}
       </g>
       {kD > 0 && kSai < 1 && <Dedo x={OPC[0] + 40 + dx} y={OPC[1] + 34 + dy} ap={ap} />}
+      {(() => {
+        const kD2 = easeOut(k01(a, T_TOQUE2 - 0.45, T_TOQUE2 - 0.05));
+        const kS2 = easeOut(k01(a, T_TOQUE2 + 0.3, T_TOQUE2 + 0.7));
+        if (kD2 <= 0 || kS2 >= 1) return null;
+        const ap2 = a >= T_TOQUE2 - 0.05 && a < T_TOQUE2 + 0.2 ? 1 : 0;
+        return <Dedo x={CHIP[0] + 40 + interpolate(kD2, [0, 1], [420, 0]) + kS2 * 480} y={CHIP[1] + 34 + interpolate(kD2, [0, 1], [560, 0]) + kS2 * 560} ap={ap2} />;
+      })()}
 
       {/* direita: caixa de comentário digitando EU QUERO */}
       {a >= C.comenta - 0.08 && (() => {
@@ -145,7 +190,7 @@ export const cenaCta23 = (a: number) => {
         const k = mola(a, C.pausa - 0.05, { damping: 12, stiffness: 240 });
         const sai = c01((a - C.quiz + 0.15) / 0.3);
         return (
-          <g transform={`translate(400 300) rotate(-6) scale(${interpolate(k, [0, 1], [1.8, 1]) * (1 - sai)})`} opacity={c01(k * 3)} filter="url(#tinta)">
+          <g transform={`translate(400 250) rotate(-6) scale(${interpolate(k, [0, 1], [1.8, 1]) * (1 - sai)})`} opacity={c01(k * 3)} filter="url(#tinta)">
             <rect x={-250} y={-70} width={500} height={140} rx={20} fill={COR.tinta} />
             <rect x={-205} y={-36} width={22} height={72} rx={6} fill="#fffaf0" />
             <rect x={-170} y={-36} width={22} height={72} rx={6} fill="#fffaf0" />
@@ -163,7 +208,10 @@ export const SFX_CTA23: { t: number; sfx: string; forca?: number }[] = [
   { t: C.quiz, sfx: "pop", forca: 0.5 },
   { t: T_TOQUE, sfx: "pop", forca: 0.6 },
   { t: T_TOQUE + 0.1, sfx: "plim", forca: 0.6 },
-  { t: C.comenta, sfx: "whoosh", forca: 0.4 },
+  { t: TROCA[0], sfx: "whoosh", forca: 0.35 },
+  { t: TROCA[1], sfx: "whoosh", forca: 0.35 },
+  { t: T_TOQUE2, sfx: "pop", forca: 0.5 },
+  { t: TROCA[2], sfx: "whoosh", forca: 0.35 },
   { t: C.quero + 0.3, sfx: "tum", forca: 0.6 },
   { t: C.link, sfx: "pop", forca: 0.5 },
 ];
