@@ -30,8 +30,8 @@ export const INICIO_PARTE = [0, 0, T.Q1 - 0.12, T.Q3 - 0.12, T.Q5 - 0.12, T_VOLT
 /** instante do VEREDITO (carimbo grande) de cada pergunta 1..10 (índice 0 não usado) */
 export const T_VER = [
   0,
-  w("R1", "Depende"), w("R2", "É."), w("R3", "Não."), w("R4", "Depende."), w("R5", "Não."),
-  w("R6", "É."), w("R7", "Não."), w("R8", "Depende."), w("R9", "É."), w("R10", "É"),
+  w("R1", "Depende"), w("R2", "É."), w("R3", "Não."), w("R4", "É."), w("R5", "Não."),
+  w("R6", "É."), w("R7", "Não."), w("R8", "Depende."), w("R9", "Depende."), w("R10", "É"),
 ];
 /** janela do PALPITE (HUD "E AÍ?"): do fim da pergunta até o começo da resposta */
 export const PALPITE = [0, ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => [fimFala(`Q${n}`) - 0.25, T[`R${n}`] + 0.1] as [number, number])];

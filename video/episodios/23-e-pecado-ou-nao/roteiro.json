@@ -29,7 +29,7 @@
  "blocos": [
   {
    "id": "H1",
-   "texto": "Tomar uma cerveja é pecado? Rir quando o ex se dá mal? Morar junto antes de casar?"
+   "texto": "Tomar uma cerveja é pecado? Falar palavrão? Morar junto antes de casar?"
   },
   {
    "id": "H2",
@@ -55,52 +55,52 @@
   },
   {
    "id": "Q2",
-   "texto": "Dois: rir quando o ex se dá mal é pecado?",
+   "texto": "Dois: palavrão é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R2",
-   "texto": "Ele te largou, e agora perdeu o emprego. E escapa aquela risadinha... É. Provérbios vinte e quatro: quando o teu inimigo cair, não te alegres. Deus vê, e não gosta.",
+   "texto": "Martelo no dedo, e escapa aquele... É. Efésios quatro, vinte e nove: nenhuma palavra torpe saia da sua boca. Nem a do martelo.",
    "silencio_antes": 0.85
   },
   {
    "id": "Q3",
-   "texto": "Três: desabafar com Deus, perguntar até quando, é pecado?",
+   "texto": "Três: ficar com raiva é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R3",
-   "texto": "Não. Davi perguntou isso no Salmo treze: até quando, Senhor? E Jó reclamou o livro inteiro. No fim, Deus disse que Jó falou o que era certo.",
+   "texto": "Não. Jesus virou as mesas do templo. Efésios quatro: irai-vos, e não pequeis. A raiva não é pecado. Dormir com ela, é.",
    "silencio_antes": 0.85
   },
   {
    "id": "Q4",
-   "texto": "Quatro: pedir um sinal pra Deus é pecado?",
+   "texto": "Quatro: ler o horóscopo, só por curiosidade, é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R4",
-   "texto": "Depende. Gideão pediu, com um pedaço de lã, e Deus respondeu duas vezes. Mas Jesus chamou de geração má quem pedia sinal pra testar Deus. Pra confirmar, pode. Pra desafiar, não.",
+   "texto": "É. Deuteronômio dezoito proíbe consultar adivinho e agoureiro. E Isaías zomba de quem olha as estrelas pra prever o futuro. Teu futuro não tá no signo.",
    "silencio_antes": 0.85
   },
   {
    "id": "Q5",
-   "texto": "Cinco: dormir no culto é pecado?",
+   "texto": "Cinco: tomar remédio pra ansiedade é falta de fé?",
    "silencio_antes": 0.2
   },
   {
    "id": "R5",
-   "texto": "Não. Paulo pregou até a meia-noite, um rapaz dormiu e caiu da janela. E Paulo ressuscitou ele. Jesus achou os discípulos dormindo e disse:",
+   "texto": "Não. Jesus disse:",
    "silencio_antes": 0.85
   },
   {
    "id": "J1",
    "voz": "jesus",
-   "texto": "O espírito está pronto, mas a carne é fraca."
+   "texto": "Não são os sãos que precisam de médico, mas os doentes."
   },
   {
    "id": "R5b",
-   "texto": "Só não senta na janela."
+   "texto": "E Lucas, o do evangelho, era médico. Remédio não compete com Deus."
   },
   {
    "id": "P1",
@@ -123,32 +123,32 @@
   },
   {
    "id": "Q7",
-   "texto": "Sete: trabalhar no domingo é pecado?",
+   "texto": "Sete: ter dúvida de Deus é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R7",
-   "texto": "Não. Jesus curou no sábado e disse: o sábado foi feito pro homem. E Paulo: um separa um dia, outro acha todos iguais. Só não deixa o trabalho virar o teu deus.",
+   "texto": "Não. Um pai disse a Jesus: eu creio, ajuda a minha falta de fé. E Jesus curou o filho dele.",
    "silencio_antes": 0.85
   },
   {
    "id": "Q8",
-   "texto": "Oito: postar que tá jejuando é pecado?",
+   "texto": "Oito: faltar no culto é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R8",
-   "texto": "Depende. Jesus disse: quando jejuar, lava o rosto, pra ninguém perceber. Quem jejua pra ser visto já recebeu a recompensa: as curtidas.",
+   "texto": "Depende. Hebreus dez: não deixemos de congregar, como é costume de alguns. Um domingo de gripe, não. Virar costume, sim.",
    "silencio_antes": 0.85
   },
   {
    "id": "Q9",
-   "texto": "Nove: sonegar imposto é pecado?",
+   "texto": "Nove: ter dívida é pecado?",
    "silencio_antes": 0.2
   },
   {
    "id": "R9",
-   "texto": "É. Jesus pegou uma moeda e disse: deem a César o que é de César. E Romanos treze: a quem imposto, imposto. Jeitinho com a Receita também conta.",
+   "texto": "Depende. Romanos treze: não fiquem devendo nada a ninguém, a não ser amor. E o Salmo trinta e sete chama de ímpio quem pega emprestado e não paga. Parcela, não. Calote, sim.",
    "silencio_antes": 0.85
   },
   {

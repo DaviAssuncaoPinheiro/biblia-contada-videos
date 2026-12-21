@@ -25,14 +25,14 @@ export const VER: Record<Vered, { cor: string; escuro: string; l1: string; l2?: 
 };
 export const PERGUNTAS: { n: number; curto: string; txt: string; v: Vered }[] = [
   { n: 1, curto: "CERVEJA", txt: "Tomar uma *cerveja* é pecado?", v: "DEPENDE" },
-  { n: 2, curto: "RIR DO EX", txt: "Rir quando o *ex* se dá mal é pecado?", v: "PECADO" },
-  { n: 3, curto: "DESABAFAR", txt: "*Desabafar* com Deus é pecado?", v: "NAO" },
-  { n: 4, curto: "PEDIR SINAL", txt: "Pedir um *sinal* pra Deus é pecado?", v: "DEPENDE" },
-  { n: 5, curto: "DORMIR NO CULTO", txt: "*Dormir* no culto é pecado?", v: "NAO" },
+  { n: 2, curto: "PALAVRÃO", txt: "*Palavrão* é pecado?", v: "PECADO" },
+  { n: 3, curto: "RAIVA", txt: "Ficar com *raiva* é pecado?", v: "NAO" },
+  { n: 4, curto: "HORÓSCOPO", txt: "Ler o *horóscopo* é pecado?", v: "PECADO" },
+  { n: 5, curto: "REMÉDIO", txt: "*Remédio* pra ansiedade é falta de fé?", v: "NAO" },
   { n: 6, curto: "MORAR JUNTO", txt: "*Morar junto* antes de casar é pecado?", v: "PECADO" },
-  { n: 7, curto: "TRABALHAR DOMINGO", txt: "Trabalhar no *domingo* é pecado?", v: "NAO" },
-  { n: 8, curto: "POSTAR JEJUM", txt: "Postar que tá *jejuando* é pecado?", v: "DEPENDE" },
-  { n: 9, curto: "SONEGAR", txt: "*Sonegar* imposto é pecado?", v: "PECADO" },
+  { n: 7, curto: "DÚVIDA", txt: "Ter *dúvida* de Deus é pecado?", v: "NAO" },
+  { n: 8, curto: "FALTAR NO CULTO", txt: "*Faltar* no culto é pecado?", v: "DEPENDE" },
+  { n: 9, curto: "DÍVIDA", txt: "Ter *dívida* é pecado?", v: "DEPENDE" },
   { n: 10, curto: "BET", txt: "Apostar na *bet* é pecado?", v: "PECADO" },
 ];
 
