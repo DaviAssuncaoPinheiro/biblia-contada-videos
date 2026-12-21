@@ -69,6 +69,8 @@ import { Anjo21, CapaAnjo21, QUADROS_EP21 } from "./episodios/21-anjo-da-guarda"
 import { FolhaTerno18 } from "./episodios/18-nunca-te-conheci/dev";
 import { Ep18, QUADROS_EP18 } from "./episodios/18-nunca-te-conheci";
 import { Capa18 } from "./episodios/18-nunca-te-conheci/capa";
+import { Ep22, QUADROS_EP22 } from "./episodios/22-oferta-que-deus-recusa";
+import { Capa22 } from "./episodios/22-oferta-que-deus-recusa/capa";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -209,6 +211,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Nunca18Mudo" component={Ep18} durationInFrames={QUADROS_EP18} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaNunca18" component={Capa18} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaNunca18Vertical" component={Capa18} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Oferta22" component={Ep22} durationInFrames={QUADROS_EP22} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Oferta22Mudo" component={Ep22} durationInFrames={QUADROS_EP22} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaOferta22" component={Capa22} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaOferta22Vertical" component={Capa22} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="FolhaTerno18" component={FolhaTerno18} durationInFrames={2} fps={30} width={1920} height={1080} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />

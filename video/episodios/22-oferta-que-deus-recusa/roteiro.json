@@ -1,0 +1,164 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 22,
+ "slug": "22-oferta-que-deus-recusa",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Deus aceita qualquer oferta? Não. (4 ofertas que Deus recusa, Ml 1:10)",
+ "decupagem": "claude/roteiro-22-oferta-que-deus-recusa.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.6,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus aceita qualquer oferta? Não. Tá escrito, Malaquias um, dez: eu não aceito a oferta de vocês."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que toda oferta agrada a Deus. É só pôr no envelope. Esquece."
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro ofertas que Deus recusa. E a primeira pode estar no teu bolso agora."
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é a mais bonita da igreja. Muita música, muita mão levantada. E Deus fecha os olhos."
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: a oferta de quem tá brigado.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus disse: se você tá levando a tua oferta pro altar e lembra que teu irmão tem alguma coisa contra você,"
+  },
+  {
+   "id": "J1",
+   "texto": "deixa ali a tua oferta. Vai primeiro fazer as pazes. Depois volta.",
+   "voz": "jesus",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I1c",
+   "texto": "Mateus cinco, vinte e quatro. Deus deixa a oferta esperando. A briga, não.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "Q1",
+   "texto": "Rapidinho: comenta eu quero, que eu te mando a Bíblia inteira contada de um jeito fácil, com mapas e linha do tempo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: a oferta de Caim.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I2b",
+   "texto": "Caim e Abel levaram oferta pra Deus. Repara na ordem do texto: Deus olhou pra Abel, e pra oferta dele. Gênesis quatro, quatro."
+  },
+  {
+   "id": "I2c",
+   "texto": "Primeiro a pessoa. Depois o presente."
+  },
+  {
+   "id": "I2d",
+   "texto": "Hebreus explica: foi pela fé que Abel ofereceu um sacrifício melhor. Não era o que tava na mão. Era o que tava no coração."
+  },
+  {
+   "id": "I2e",
+   "texto": "Se essa te pegou, escreve aqui: coração."
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: a oferta que sobra.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I3b",
+   "texto": "No tempo de Malaquias, o povo levava pro templo o animal cego, o manco, o doente. O que ninguém queria."
+  },
+  {
+   "id": "I3c",
+   "texto": "E Deus respondeu com ironia: oferece isso pro teu governador. Vê se ele te recebe. Malaquias um, oito."
+  },
+  {
+   "id": "I3d",
+   "texto": "Deus não é a lixeira da sobra. Nem do dinheiro, nem do tempo."
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A mais bonita da igreja.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Em Isaías, o templo vivia cheio. Muita festa, muito sacrifício, muita oração."
+  },
+  {
+   "id": "I4c",
+   "texto": "E Deus disse: quando vocês levantam as mãos, eu escondo os meus olhos. Isaías um, quinze."
+  },
+  {
+   "id": "I4d",
+   "texto": "Porque de segunda a sábado eles abandonavam o órfão e a viúva. Aprendam a fazer o bem, Deus disse."
+  },
+  {
+   "id": "I4e",
+   "texto": "Mão levantada no domingo não apaga mão fechada na semana."
+  },
+  {
+   "id": "O1",
+   "texto": "Então Deus quer o teu dinheiro? Não.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "O2",
+   "texto": "Jesus sentou na frente do cofre do templo. Os ricos davam muito. Aí chegou uma viúva com duas moedinhas. E ele disse:"
+  },
+  {
+   "id": "J2",
+   "texto": "Essa viúva pobre deu mais do que todos.",
+   "voz": "jesus",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "O3",
+   "texto": "Marcos doze, quarenta e três. Ele não conta o valor. Conta o coração.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "E tem uma oferta que Deus nunca recusa. Salmo cinquenta e um: um coração quebrantado tu não desprezarás.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Você não precisa chegar com a oferta perfeita. Ela já foi entregue por você. Jesus se deu como oferta a Deus. Efésios cinco, dois."
+  },
+  {
+   "id": "F3",
+   "texto": "Manda esse vídeo pra alguém antes da próxima oferta."
+  }
+ ]
+}
