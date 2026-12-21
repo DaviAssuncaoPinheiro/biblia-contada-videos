@@ -1,7 +1,8 @@
 # Ep. 22: "Deus aceita qualquer oferta? Não." (4 ofertas que Deus recusa, Ml 1:10)
 
 Formato **horizontal 1920x1080**, o mesmo dos hits (ep. 10, 17 e 18).
-Duração: **2:59,6** (179,65 s, 5.390 quadros). Fica abaixo de 3:00 porque Reels acima disso não são recomendados para quem não segue (ver seção 8).
+Duração: **4:07** (247,07 s, 7.413 quadros), a pedido do dono (faixa 4:00–4:10; o ep. 10, de 4:09, fez 4,6 mi).
+Blocos acrescentados para chegar a 4:07: I1d, I2c2, I3e, I4c2, J3, O4 e F2b. O texto de cada um está em `video/episodios/22-oferta-que-deus-recusa/BRIEF_AGENTES.md`.
 Composição: `Oferta22` / `Oferta22Mudo`.
 
 ## 1. Pesquisa e decisão: oferta × parar de orar

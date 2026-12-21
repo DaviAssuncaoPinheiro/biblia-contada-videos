@@ -1,6 +1,6 @@
 # Brief comum dos agentes de cena — Ep. 22 "Deus aceita qualquer oferta? Não." (Ml 1:10)
 
-Repositório: `/home/user/biblia-contada-videos`. Código: `video/src/episodios/22-oferta-que-deus-recusa/`. Composição: `Oferta22Mudo` (1920x1080, 30 fps, **179,65 s = 5.390 quadros**). A narração está pronta: não gere áudio e não gaste ElevenLabs.
+Repositório: `/home/user/biblia-contada-videos`. Código: `video/src/episodios/22-oferta-que-deus-recusa/`. Composição: `Oferta22Mudo` (1920x1080, 30 fps, **247,07 s = 7.413 quadros**; o dono pediu 4:00–4:10). A narração está pronta: não gere áudio e não gaste ElevenLabs.
 
 ## Leia antes de escrever qualquer linha
 1. `claude/roteiro-22-oferta-que-deus-recusa.md`, nesta ordem:
@@ -45,8 +45,17 @@ Repositório: `/home/user/biblia-contada-videos`. Código: `video/src/episodios/
 - O primeiro plano começa em `INICIO_PARTE[N]`. O último dura até o início da parte seguinte, onde o plano dela assume.
 - Não faça commit nem push. Não edite arquivos de outra parte nem os compartilhados.
 
-## Tempos (s) — ancore tudo em palavra com `w("BLOCO", "palavra", n)`
-H1 0,0 · H2 7,78 · H3 13,67 · H4 19,20 · I1a 27,23 · I1b 29,93 · **J1 36,94 (voz de Jesus)** · I1c 41,70 · **Q1 47,84 (CTA)** · **I2a 55,81 ("Agora volta, porque a segunda aconteceu na primeira família da Terra")** · T_VOLTA ≈ 57,6 ("aconteceu") · I2b 60,46 · I2c 70,06 · I2d 73,26 · I3a 82,24 · I3b 84,93 · I3c 92,71 · I3d 101,51 · I4a 106,64 · I4b 109,84 · I4c 116,82 · I4d 124,31 · I4e 132,02 · O1 136,42 · O2 139,62 · **J2 148,52 (voz de Jesus)** · O3 151,92 · F1 157,41 · F2 165,99 · F3 176,17 · fim 179,65.
+## Tempos (s) — ancore tudo em palavra com `w("BLOCO", "palavra", n)` (ATUALIZADO para 4:07)
+H1 0,00 · H2 7,80 · H3 13,71 · H4 19,26 · I1a 27,34 · I1b 30,05 · **J1 37,06 (voz de Jesus)** · I1c 41,82 · **I1d 47,87 (novo)** · **Q1 57,05 (CTA)** · I2a 65,05 ("Agora volta…") · T_VOLTA ≈ 66,8 · I2b 69,73 · I2c 79,35 · **I2c2 82,57 (novo)** · I2d 96,33 · I3a 105,36 · I3b 108,06 · I3c 115,87 · I3d 124,68 · **I3e 129,72 (novo)** · I4a 141,50 · I4b 144,72 · I4c 151,72 · **I4c2 159,23 (novo)** · I4d 167,25 · I4e 174,98 · O1 179,42 · O2 182,64 · **J2 191,55 · J3 194,94 (voz de Jesus; J3 é novo)** · O3 201,62 · **O4 207,01 (novo)** · F1 215,16 · F2 223,76 · **F2b 233,97 (novo)** · F3 243,44 · fim 247,07.
+
+Blocos novos:
+- I1d "Sabe aquele irmão que você não fala faz tempo? Aquela mensagem que você deixou sem resposta? Antes do envelope, Deus quer essa mensagem."
+- I2c2 "E repara no outro detalhe. De Abel, a Bíblia diz: ele trouxe as primeiras crias, as melhores. De Caim, só diz: do fruto da terra. Um deu o primeiro. O outro deu um pouco."
+- I3e "Sabe quando sobram cinco minutos antes de dormir, e você pensa: esse é de Deus? Provérbios três, nove: honra a Deus com o primeiro. Não com o resto."
+- I4c2 "E em Amós, Deus foi mais longe: tira de perto de mim o barulho das tuas músicas. Eu não vou ouvir."
+- J3 (Jesus) "Porque todos deram do que sobrava. Mas ela, da sua pobreza, deu tudo o que tinha."
+- O4 "Segunda Coríntios nove, sete: Deus ama quem dá com alegria. Não com culpa. Não com medo."
+- F2b "Por isso Paulo diz: agora a oferta é você inteiro. Romanos doze, um. Teu domingo, e também a tua segunda-feira."
 
 O texto exato e o tempo de cada palavra estão em `video/episodios/22-oferta-que-deus-recusa/audio/words.json` (`words[]` com `text`, `start`, `end`, `block`). O normalizador do `w()` tira acento e pontuação. Confira o índice `n` das palavras repetidas.
 O bloco "I2e" (escreve coração) **não existe mais**.
