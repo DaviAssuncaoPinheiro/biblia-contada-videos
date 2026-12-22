@@ -1,0 +1,135 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 25,
+ "slug": "25-quem-ja-morreu",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Quem já morreu tá te vendo agora?",
+ "decupagem": "claude/roteiro-25-quem-ja-morreu.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Quem já morreu tá te vendo agora?"
+  },
+  {
+   "id": "H2",
+   "texto": "Cuidado! Deus proibiu até perguntar pra eles. Tá escrito: Deuteronômio dezoito.",
+   "silencio_antes": 0.05
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia dá quatro respostas. E a última mostra quem tá te vendo agora.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1",
+   "texto": "Um. Tua mãe conversa com a foto da tua vó. É pecado?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1b",
+   "texto": "Saudade, não é. Na frente do túmulo do amigo, Jesus chorou.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I1c",
+   "texto": "O que Deus proíbe é pedir resposta: um sinal, um conselho, um recado. Isaías oito pergunta: vão consultar os mortos por causa dos vivos?",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1d",
+   "texto": "Chora abraçada com a foto. Mas a pergunta, faz pra Deus.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois. E eles, ainda lembram da gente?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Jesus contou de um rico que morreu. Do outro lado, ele ainda lembrava dos cinco irmãos. E implorou: manda alguém avisar a minha família!",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "A resposta, em Lucas dezesseis, foi não. Eles têm Moisés e os profetas. Que ouçam.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "O recado que ele queria mandar já tava escrito. E tá aí, fechado, na tua estante.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3",
+   "texto": "Três. Mas e a nuvem de testemunhas, de Hebreus doze? Não é o céu te assistindo?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "O texto não fala de plateia. Fala de quem já correu e deixou o exemplo: Abel, Noé, Abraão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3c",
+   "texto": "A Bíblia nunca diz que a tua vó vigia a tua geladeira. E o versículo seguinte diz pra onde olhar: pra Jesus.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I4",
+   "texto": "Quatro. Então quem tá te vendo agora?",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "I4b",
+   "texto": "Agar tava grávida, sozinha, fugindo pelo deserto. Ninguém foi atrás dela. Deus foi.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "E ela deu um nome pra ele: o Deus que me vê. Gênesis dezesseis. Ele viu Agar. E tá vendo você.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "F1",
+   "texto": "E aquela cadeira vazia na tua mesa? Paulo escreveu: não fiquem tristes como quem não tem esperança. Quem morreu em Cristo vai ressuscitar.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "E a gente vai estar junto, com o Senhor, pra sempre. Não te olhando de longe. Sentado do teu lado.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "F3",
+   "texto": "Manda pra quem ainda guarda um lugar na mesa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "C3",
+   "texto": "Quer ler a história de Agar? Comenta EU QUERO que eu te mando, de graça.",
+   "silencio_antes": 0.2
+  }
+ ]
+}
