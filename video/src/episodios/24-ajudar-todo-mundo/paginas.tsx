@@ -110,19 +110,22 @@ const P6: Pagina = { de: T.C1 - 0.1, tremor: [tVe, tSa + 0.05], cena: (a) => {
   </Cam>; } };
 
 /** pedido: a ovelhinha "fala" o comentário EU QUERO num balão, e o celular vai folheando o app */
-const Pedido: React.FC<{ a: number; id: string; t0: number; eu: number; gen: number; gra: number; telas: Parameters<typeof Celular>[0]["quadros"] }> = ({ a, id, t0, eu, gen, gra, telas }) => {
+const Pedido: React.FC<{ a: number; id: string; t0: number; eu: number; bib: number; quiz?: number; como?: number; gen: number; gra: number; telas: Parameters<typeof Celular>[0]["quadros"] }> = ({ a, id, t0, eu, bib, quiz, como, gen, gra, telas }) => {
   const n = Math.floor(k01(a, eu - 0.12, eu + 0.5) * 8.99), txt = "EU QUERO".slice(0, n), fim = eu + 0.55;
-  return <Cam a={a} k={[[t0, 1, 960, 540]]}>
+  return <g>
     <Quadro id={`${id}q`} p={[[34, 40], [1886, 40], [1886, 1040], [34, 1040]]}><Cor t="roxo" raio={[1500, 540]} g={a * 7} />
-      <O x={940} y={1070} s={2.3} id={`${id}o`} expr={a > gra ? "ri" : a > gen - 0.3 ? "doce" : "fala"} boca={a > eu - 0.15 && a < fim ? 0.3 + 0.6 * Math.abs(s(a * 14)) : 0} vira={a > gen - 0.4 ? 0.5 : -0.25} incl={3 * s(a * 3)} maoE={[-52, -96 + (a < fim ? 6 * s(a * 26) : 0)]} maoD={lp([52, -96], [124, -150], suave(a, gen - 0.5, gen - 0.2))} piscar={pisca(a, 1)} /></Quadro>
+      <O x={940} y={1070} s={2.3} id={`${id}o`} expr={a > gra ? "ri" : a > bib - 0.3 ? "doce" : "fala"} boca={a > eu - 0.15 && a < fim ? 0.3 + 0.6 * Math.abs(s(a * 14)) : 0} vira={a > bib - 0.4 ? 0.5 : -0.25} incl={3 * s(a * 3)} maoE={[-52, -96 + (a < fim ? 6 * s(a * 26) : 0)]} maoD={lp([52, -96], [124, -150], suave(a, bib - 0.5, bib - 0.2))} piscar={pisca(a, 1)} /></Quadro>
     <Celular a={a} id={`${id}t`} x={1500} y={540} s={1.08} rot={4 + s(a * 2) * 0.8} quadros={telas} toques={telas.slice(1).map(([t]) => [t - 0.2, 0.6, 0.55] as [number, number, number])} />
     <Balao x={450} y={330} w={710} h={300} txt={[n ? txt : "…"]} tam={156} ponta={[806, 610]} cor={R} s={pop(a, t0 + 0.05) * soco(a, fim, 0.12)} rot={s(a * 2) * 0.8} />
     <Narra a={a} t={t0 + 0.08} x={350} y={118} tam={72} txt="COMENTA AQUI:" rot={-3} />
-    <Narra a={a} t={gen} x={405} y={700} tam={78} fundo={CR} cd={AZ} txt="*GÊNESIS EXPLICADO*" rot={-1.5} /><Pam x={410} y={885} txt="DE GRAÇA" tam={122} s={pop(a, gra)} fundo={VD} rot={-5} />
-  </Cam>;
+    <Narra a={a} t={bib - 0.04} x={420} y={582} tam={82} fundo={CR} cd={AZ} txt="*BÍBLIA EXPLICADA*" rot={-1.5} />
+    {quiz && como && a < como - 0.12 && <Narra a={a} t={quiz - 0.08} x={420} y={790} tam={112} txt="COM *QUIZ*" rot={2} />}
+    {como && a < gen - 0.06 && <Narra a={a} t={como - 0.12} x={410} y={800} tam={84} txt={["LEITURA PRA", "*COMO VOCÊ TÁ*"]} rot={-2} />}
+    <Narra a={a} t={gen - 0.04} x={400} y={722} tam={80} txt="GÊNESIS É" rot={-2} /><Pam x={425} y={905} txt="DE GRAÇA" tam={108} s={pop(a, gra)} fundo={VD} rot={-5} />
+  </g>;
 };
-const g7 = w("C2", "Gênesis");
-const P7: Pagina = { de: T.C2 - 0.08, tremor: [w("C2", "de")], cena: (a) => <Pedido a={a} id="k1" t0={T.C2 - 0.08} eu={w("C2", "EU")} gen={g7} gra={w("C2", "de")} telas={[[0, "quiz_q"], [w("C2", "EU") + 0.05, "quiz_ok"], [g7 - 0.35, "mapa_jose"], [g7 + 0.55, "pers_jose"], [w("C2", "de") + 0.05, "jose_topo"]]} /> };
+const g7 = w("C2", "Gênesis"), b7 = w("C2", "Bíblia"), q7 = w("C2", "quiz"), c7 = w("C2", "como");
+const P7: Pagina = { de: T.C2 - 0.08, tremor: [w("C2", "de")], cena: (a) => <Pedido a={a} id="k1" t0={T.C2 - 0.08} eu={w("C2", "EU")} bib={b7} quiz={q7} como={c7} gen={g7} gra={w("C2", "de")} telas={[[0, "quiz_q"], [b7 - 0.35, "inicio"], [q7 - 0.25, "quiz_ok"], [w("C2", "leitura") + 0.1, "sentir"], [g7 - 0.25, "genesis"]]} /> };
 
 // ================================================================= 2. EXPLODE E VOCÊ CONSERTA
 const tEx = w("B1", "explode"), tCn = w("B1", "você"), tL2 = w("B2", "livrar", 2), tPg = w("B2", "Você");
@@ -238,8 +241,8 @@ const P22: Pagina = { de: T.C3 - 0.1, tremor: [w("C3", "José")], cena: (a) => <
     <path d="M1060 1060 L1110 930 H1560 L1610 1060 Z" fill="#f2bd3a" stroke={K} strokeWidth={9} /><P x={1330} y={960} s={2.1} esp id="m1g" {...JOSE_EG} nemes expr="firme" vira={0.5} maoD={[30, -238]} incl={2 * s(a * 3)} />
     {IRM.map((v, i) => <g key={i} transform={`translate(${190 + i * 260} ${1040 - (i % 2) * 16}) rotate(${44 + 2 * s(a * 3 + i)}) scale(1.4)`}><P x={0} y={0} s={1} id={`m1k${i}`} {...v} expr="triste" vira={0.6} maoD={[70, -190]} maoE={[-20, -180]} /></g>)}</Quadro>
     <Pam x={575} y={290} txt="E O QUE JOSÉ FEZ?" tam={124} s={pop(a, w("C3", "José") - 0.1, 11, 240)} rot={-4} /></Cam> };
-const g8 = w("C3", "Gênesis"), de8 = g8 + (w("C2", "de") - g7);
-const P23: Pagina = { de: w("C3", "Comenta") - 0.08, tremor: [de8], cena: (a) => <Pedido a={a} id="k2" t0={w("C3", "Comenta") - 0.08} eu={w("C3", "EU")} gen={g8} gra={de8} telas={[[0, "jose_topo"], [g8 - 0.45, "mapa_jose"], [g8 + 0.45, "pers_jose"], [de8 + 0.05, "quiz_ok"]]} /> };
+const g8 = w("C3", "Gênesis"), b8 = w("C3", "Bíblia"), de8 = w("C3", "de");
+const P23: Pagina = { de: w("C3", "Comenta") - 0.08, tremor: [de8], cena: (a) => <Pedido a={a} id="k2" t0={w("C3", "Comenta") - 0.08} eu={w("C3", "EU")} bib={b8} gen={g8} gra={de8} telas={[[0, "jose_topo"], [b8 - 0.35, "biblioteca"], [b8 + 0.5, "sentir"], [g8 - 0.25, "genesis"]]} /> };
 
 export const PAGINAS: Pagina[] = [P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23];
 export const ESQ = T.H3 - 0.04, RASGA = PAGINAS[1].de;

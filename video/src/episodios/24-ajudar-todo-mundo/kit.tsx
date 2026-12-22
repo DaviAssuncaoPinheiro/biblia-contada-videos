@@ -141,7 +141,7 @@ export const Cartao: React.FC<{ n: number; cor: string; ct?: string }> = ({ n, c
 export const Pena: React.FC = () => <g transform="rotate(24)" {...S}><path d="M0 6 L10 -60" strokeWidth={6} fill="none" /><path d="M10 -60 C30 -104 58 -112 70 -124 C68 -96 52 -58 16 -48 Z" fill={CR} /></g>;
 
 // ------------------------------------------------------------------ celular (um só) com telas reais do app
-export const TELAS = ["jose_topo", "jose_vinte", "jose_curvam", "quiz_q", "quiz_ok", "mapa_jose", "pers_jose"] as const;
+export const TELAS = ["jose_topo", "jose_vinte", "jose_curvam", "quiz_q", "quiz_ok", "mapa_jose", "pers_jose", "inicio", "sentir", "biblioteca", "genesis"] as const;
 export type Tela = (typeof TELAS)[number];
 /** centro em (x,y); tela 440x880. quadros: [t, tela] (a nova desliza por cima); toques: [t, x, y] em 0..1 */
 export const Celular: React.FC<{ a: number; id: string; x: number; y: number; s?: number; rot?: number; quadros: [number, Tela][]; toques?: [number, number, number][] }> = ({ a, id, x, y, s = 1, rot = 4, quadros, toques = [] }) => {

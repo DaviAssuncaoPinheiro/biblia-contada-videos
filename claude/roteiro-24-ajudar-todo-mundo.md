@@ -1,6 +1,6 @@
 # Ep. 24 — Você tem que ajudar todo mundo?
 
-Horizontal 1920x1080 · 1:40 · voz Victor Power · estilo **quadrinho** (escolha do dono; a versão em massinha 3D ficou em `video/src/teste/massinha24/`).
+Horizontal 1920x1080 · 1:45 · voz Victor Power · estilo **quadrinho** (escolha do dono; a versão em massinha 3D ficou em `video/src/teste/massinha24/`).
 
 ## Estrutura
 
@@ -8,12 +8,12 @@ Horizontal 1920x1080 · 1:40 · voz Victor Power · estilo **quadrinho** (escolh
 |---|---|---|
 | Gancho | 0:00 | Irmão pede 200, mãe aponta, ovelhinha com a carteira. ESQUECE rasga ao meio: Jesus com a Bíblia, 4 silhuetas |
 | 1. Não quer trabalhar | 0:15 | Rede, Paulo escreve (2 Ts 3:10), NÃO CONSEGUE × NÃO QUER |
-| **CTA 1** | 0:30 | História de José em quadros + app no celular. O balão da ovelha é o comentário: EU QUERO |
-| 2. Explode e você conserta | 0:40 | Vaso quebra e volta colado, de novo (Pv 19:19); conta da raiva |
-| 3. Joga um contra o outro | 0:52 | Fofoca, 1 aviso, 2 avisos, se afasta (Tt 3:10) |
-| 4. Não caiu em si | 1:02 | Filho pródigo: gastou, porcos, fome, caiu em si, abraço do pai (Lc 15:14-20) |
-| Objeção e fecho | 1:19 | Gl 6:2 × 6:5; abraça e fecha a carteira |
-| **CTA 2** | 1:34 | E o que José fez? EU QUERO, Gênesis explicado, de graça |
+| **CTA 1** | 0:30 | História de José em quadros + app no celular. O balão da ovelha é o comentário: EU QUERO. Bíblia explicada, quiz, "como você tá", Gênesis de graça |
+| 2. Explode e você conserta | 0:43 | Vaso quebra e volta colado, de novo (Pv 19:19); conta da raiva |
+| 3. Joga um contra o outro | 0:55 | Fofoca, 1 aviso, 2 avisos, se afasta (Tt 3:10) |
+| 4. Não caiu em si | 1:05 | Filho pródigo: gastou, porcos, fome, caiu em si, abraço do pai (Lc 15:14-20) |
+| Objeção e fecho | 1:22 | Gl 6:2 × 6:5; abraça e fecha a carteira |
+| **CTA 2** | 1:38 | E o que José fez? EU QUERO, Bíblia explicada, Gênesis de graça |
 
 ## CTA (por que assim)
 
@@ -27,7 +27,7 @@ Molde do reel com mais EU QUERO por mil visualizações ("3 orações", 6,81; me
 - **A1** Primeira: quem pode trabalhar, e não quer.
 - **A2** Paulo escreveu: se alguém não quiser trabalhar, também não coma. Repara: não quiser. Quem não consegue, você ajuda. Quem não quer, você acostuma.
 - **C1** Os irmãos de José venderam ele, e voltaram pedindo comida. Sabe o que ele fez?
-- **C2** Comenta EU QUERO que eu te mando Gênesis explicado, de graça.
+- **C2** Comenta EU QUERO que eu te mando a Bíblia explicada. Tem quiz, tem leitura pra como você tá hoje, e Gênesis é de graça.
 - **B1** Segunda: quem explode, e você sempre conserta.
 - **B2** Provérbios dezenove: se livrar esse homem hoje, vai ter que livrar de novo. Você tá pagando a conta da raiva dele.
 - **D1** Terceira: quem joga um contra o outro.
@@ -37,4 +37,4 @@ Molde do reel com mais EU QUERO por mil visualizações ("3 orações", 6,81; me
 - **E3** E quando ele voltou, o pai correu pra abraçar.
 - **F1** Mas não é pra carregar o peso do outro? É. Só que três versículos depois tá escrito: cada um leva a sua própria carga.
 - **F2** Parar de socorrer não é parar de amar. Quando teu irmão pedir de novo, abraça ele. E fecha a carteira.
-- **C3** E o que José fez com os irmãos? Comenta EU QUERO que eu te mando Gênesis explicado, de graça.
+- **C3** E o que José fez com os irmãos? Comenta EU QUERO que eu te mando a Bíblia explicada. E Gênesis é de graça.
