@@ -141,7 +141,7 @@ export const Cartao: React.FC<{ n: number; cor: string; ct?: string }> = ({ n, c
 export const Pena: React.FC = () => <g transform="rotate(24)" {...S}><path d="M0 6 L10 -60" strokeWidth={6} fill="none" /><path d="M10 -60 C30 -104 58 -112 70 -124 C68 -96 52 -58 16 -48 Z" fill={CR} /></g>;
 
 // ------------------------------------------------------------------ celular (um só) com telas reais do app
-export const TELAS = ["jose_topo", "jose_vinte", "jose_curvam", "quiz_q", "quiz_ok", "mapa_jose", "pers_jose", "inicio", "sentir", "biblioteca", "genesis"] as const;
+export const TELAS = ["jose_topo", "jose_vinte", "jose_curvam", "quiz_q", "quiz_ok", "mapa_jose", "pers_jose"] as const;
 export type Tela = (typeof TELAS)[number];
 /** centro em (x,y); tela 440x880. quadros: [t, tela] (a nova desliza por cima); toques: [t, x, y] em 0..1 */
 export const Celular: React.FC<{ a: number; id: string; x: number; y: number; s?: number; rot?: number; quadros: [number, Tela][]; toques?: [number, number, number][] }> = ({ a, id, x, y, s = 1, rot = 4, quadros, toques = [] }) => {
@@ -151,4 +151,17 @@ export const Celular: React.FC<{ a: number; id: string; x: number; y: number; s?
     <g clipPath={`url(#${id})`}><foreignObject x={-220} y={-440} width={440} height={880}><div style={{ position: "relative", width: 440, height: 880, overflow: "hidden", background: "#fff" }}>{TELAS.map((t) => <Img key={t} src={staticFile(`episodios/24-ajudar-todo-mundo/app/${t}.png`)} style={{ position: "absolute", width: 440, height: 880, left: 0, top: 0, opacity: t === at || (t === an && k < 1) ? 1 : 0, zIndex: t === at ? 2 : 1, transform: `translateX(${t === at ? 440 * (1 - k) : -150 * k}px)` }} />)}</div></foreignObject>
       {toques.map(([t, u, v], q) => { const e = k01(a, t, t + 0.4); return e > 0 && e < 1 ? <circle key={q} cx={-220 + u * 440} cy={-440 + v * 880} r={22 + 40 * e} fill="#5a3ca0" opacity={0.45 * (1 - e)} /> : null; })}</g>
     <rect x={-220} y={-440} width={440} height={880} rx={40} fill="none" stroke={K} strokeWidth={6} /></g>;
+};
+
+/** celular "por dentro": telas altas do app rolando sob o cabeçalho. rol(a) = px css do topo da imagem; fixa = tela inteira parada */
+export type Dentro = { t: number; img: string; alto: number; rol?: (a: number) => number; fixa?: boolean };
+export const CelularDentro: React.FC<{ a: number; id: string; x: number; y: number; s?: number; rot?: number; telas: Dentro[]; toques?: [number, number, number][] }> = ({ a, id, x, y, s = 1, rot = 0, telas, toques = [] }) => {
+  let i = 0; while (i < telas.length - 1 && a >= telas[i + 1].t) i++;
+  const k = i ? suave(a, telas[i].t, telas[i].t + 0.26) : 1, e = 440 / 390, img = (n: string) => staticFile(`episodios/24-ajudar-todo-mundo/app/${n}.png`);
+  return <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}><rect x={-242} y={-462} width={484} height={924} rx={58} fill={K} transform="translate(12 12)" /><rect x={-242} y={-462} width={484} height={924} rx={58} fill="#4a3a78" stroke={K} strokeWidth={8} /><clipPath id={id}><rect x={-220} y={-440} width={440} height={880} rx={40} /></clipPath>
+    <g clipPath={`url(#${id})`}><foreignObject x={-220} y={-440} width={440} height={880}><div style={{ position: "relative", width: 440, height: 880, overflow: "hidden", background: "#fff" }}>
+      {telas.map((q, j) => <div key={j} style={{ position: "absolute", left: 0, top: 0, width: 440, height: 880, overflow: "hidden", background: "#fff", opacity: j === i || (j === i - 1 && k < 1) ? 1 : 0, zIndex: j === i ? 2 : 1, transform: `translateX(${j === i ? 440 * (1 - k) : -150 * k}px)` }}>
+        <Img src={img(q.img)} style={{ position: "absolute", left: 0, width: 440, height: q.alto * e, top: q.fixa ? 0 : (64 - (q.rol?.(a) ?? 0)) * e }} />{!q.fixa && <Img src={img("cab")} style={{ position: "absolute", left: 0, top: 0, width: 440, height: 64 * e }} />}</div>)}</div></foreignObject>
+      {toques.map(([t, u, v], q) => { const z = k01(a, t, t + 0.45); return z > 0 && z < 1 ? <circle key={q} cx={-220 + u * 440} cy={-440 + v * 880} r={18 + 46 * z} fill="#5a3ca0" opacity={0.55 * (1 - z)} /> : null; })}</g>
+    <rect x={-220} y={-440} width={440} height={880} rx={40} fill="none" stroke={K} strokeWidth={5} /></g>;
 };
