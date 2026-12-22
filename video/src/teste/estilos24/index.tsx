@@ -1,0 +1,10 @@
+import React from "react";
+import { AbsoluteFill, Composition, registerRoot } from "remotion";
+import { Atual } from "./atual";
+import { Conversa } from "./conversa";
+import { Hq } from "./hq";
+import { Massinha } from "./massinha";
+import { Papel } from "./papel";
+import { TT } from "./comum";
+const L: [string, React.FC][] = [["Atual24", Atual], ["Papel24", Papel], ["Hq24", Hq], ["Conversa24", Conversa], ["Massinha24", Massinha]];
+registerRoot(() => <>{L.map(([id, C]) => <Composition key={id} id={id} component={() => <AbsoluteFill><C /></AbsoluteFill>} durationInFrames={Math.round(TT.FIM * 30)} fps={30} width={1920} height={1080} />)}</>);
