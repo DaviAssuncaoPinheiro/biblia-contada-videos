@@ -21,13 +21,13 @@ No canal: o Ep. 10 (4,6 mi) teve 3,6% de envios e 54,1% de pulo. Os últimos ver
 
 1. Publicar o vídeo como **Reel de teste**: só aparece para não seguidores.
 2. Ler os números depois de 24 h.
-3. Decidir:
+3. Decidir. O Reel de teste pode não mostrar a taxa de pulo (nota de 19/12 no playbook), então a leitura é pelo gráfico de retenção:
 
 | Resultado em 24 h | O que fazer |
 |---|---|
-| Pulo abaixo de 54% e envios perto de 3% | Publicar para todos |
-| Pulo acima de 57% | Trocar só os 3 primeiros segundos e testar de novo, uma vez |
-| Pulo bom, envio baixo | O gancho funciona; o próximo vídeo precisa de um motivo melhor para mandar a alguém |
+| Mais de 46% ainda assistindo aos 3 s e envios perto de 3% | Publicar para todos |
+| Menos de 43% aos 3 s | Trocar só a abertura e testar de novo, uma vez |
+| Boa retenção aos 3 s, envio baixo | O gancho funciona; o próximo vídeo precisa de um motivo melhor para mandar a alguém |
 
 As réguas são dos números do próprio canal, não do Instagram. Repostar o mesmo teste várias vezes não é permitido.
 
