@@ -1,0 +1,404 @@
+{
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -25,
+  "musica_silencio_db": -17,
+  "fade_final_s": 0.5,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "pop",
+    "t": 0.02,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "agua_derramar",
+    "t": 2.367,
+    "pico": -20.8,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 3.2,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 4.167,
+    "pico": -22.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "esticar",
+    "t": 6.02,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 7.772,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 8.733,
+    "pico": -22.8,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 10.4,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 12.2,
+    "pico": -22.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 12.6,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 14.636,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 18.652,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "caneta",
+    "t": 23.04,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "agua_derramar",
+    "t": 24.256,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 26.722,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "martelo",
+    "t": 28.933,
+    "pico": -22.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "martelo",
+    "t": 29.533,
+    "pico": -22.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "martelo",
+    "t": 30.133,
+    "pico": -23.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 33.93,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 35.658,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 36.867,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 38.244,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 39.012,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 39.78,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 40.548,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 42.567,
+    "pico": -20.8,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "esticar",
+    "t": 43.926,
+    "pico": -22.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 46.23,
+    "pico": -22.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 47.467,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tic_tac",
+    "t": 49.433,
+    "pico": -22.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 51.433,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 54.533,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 54.883,
+    "pico": -22.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 56.705,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 57.835,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 59.055,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 60.287,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 61.395,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 62.243,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   }
+  ]
+ },
+ "musica": {
+  "global": [
+   "orchestral film score",
+   "instrumental",
+   "storybook"
+  ],
+  "negativo": [
+   "lyrics",
+   "vocals"
+  ],
+  "xfade": 0.45,
+  "secoes": [
+   {
+    "nome": "gancho",
+    "estilo": [
+     "colagem de 05-o-que-o-diabo-nao-pode"
+    ],
+    "ms": 3810
+   },
+   {
+    "nome": "969 anos",
+    "estilo": [
+     "colagem de 08-o-que-deus-nao-pode"
+    ],
+    "ms": 8840
+   },
+   {
+    "nome": "a conta",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 16030
+   },
+   {
+    "nome": "a arca",
+    "estilo": [
+     "colagem de 13-quando-deus-nao-responde"
+    ],
+    "ms": 3810
+   },
+   {
+    "nome": "o pai",
+    "estilo": [
+     "colagem de 16-frases-que-nao-estao-na-biblia"
+    ],
+    "ms": 4420
+   },
+   {
+    "nome": "Gênesis 5",
+    "estilo": [
+     "colagem de 08-o-que-deus-nao-pode"
+    ],
+    "ms": 6890
+   },
+   {
+    "nome": "andou com Deus",
+    "estilo": [
+     "colagem de 04-como-vai-ser-o-ceu"
+    ],
+    "ms": 9220
+   },
+   {
+    "nome": "CTA",
+    "estilo": [
+     "colagem de 10-oracao-que-deus-nao-ouve"
+    ],
+    "ms": 10961
+   }
+  ],
+  "colagem": [
+   {
+    "t": 0,
+    "de": "05-o-que-o-diabo-nao-pode",
+    "ini": 13,
+    "g": 1
+   },
+   {
+    "t": 3.81,
+    "de": "08-o-que-deus-nao-pode",
+    "ini": 15.1,
+    "g": 1.5
+   },
+   {
+    "t": 12.65,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 66,
+    "g": 0.8
+   },
+   {
+    "t": 28.68,
+    "de": "13-quando-deus-nao-responde",
+    "ini": 15.4,
+    "g": 0.7
+   },
+   {
+    "t": 32.49,
+    "de": "16-frases-que-nao-estao-na-biblia",
+    "ini": 41.8,
+    "g": 1.1
+   },
+   {
+    "t": 36.91,
+    "de": "08-o-que-deus-nao-pode",
+    "ini": 182.8,
+    "g": 1.4
+   },
+   {
+    "t": 43.8,
+    "de": "04-como-vai-ser-o-ceu",
+    "ini": 210.2,
+    "g": 1
+   },
+   {
+    "t": 53.02,
+    "de": "10-oracao-que-deus-nao-ouve",
+    "ini": 66,
+    "g": 0.73
+   }
+  ]
+ }
+}

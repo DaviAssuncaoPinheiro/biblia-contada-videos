@@ -1,0 +1,86 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-10",
+ "slug": "curto-10-matusalem",
+ "formato": "vertical 1080x1920, 30 fps, ~63 s",
+ "estilo": "Tinta e Papel + Estilo Mascote (v2)",
+ "titulo": "O homem que mais viveu na Bíblia (Matusalém)",
+ "modelagem": "estrutura pedida pelo dono: 'Você sabia que…' + nome + número + conta + dilúvio (referência @tracosbiblia, 84 mil curtidas); texto e cenas próprios · Gn 5:21-31 · Gn 7:6 · Hb 11:5",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.1,
+ "silencio_inicial": 0,
+ "silencio_final": 0.25,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Você sabia que o homem que mais viveu na Bíblia morreu no ano do dilúvio?"
+  },
+  {
+   "id": "A1",
+   "texto": "O nome dele era Matusalém. Ele viveu novecentos e sessenta e nove anos."
+  },
+  {
+   "id": "A2",
+   "texto": "Se tivesse nascido no ano mil, teria visto o homem pisar na Lua."
+  },
+  {
+   "id": "B1",
+   "texto": "Agora faz a conta comigo. Com cento e oitenta e sete anos, ele teve um filho, Lameque."
+  },
+  {
+   "id": "B2",
+   "texto": "Cento e oitenta e dois anos depois, nasceu o neto: Noé."
+  },
+  {
+   "id": "B3",
+   "texto": "E quando Noé fez seiscentos anos, veio o dilúvio."
+  },
+  {
+   "id": "B4",
+   "texto": "Soma tudo. Novecentos e sessenta e nove."
+  },
+  {
+   "id": "C1",
+   "texto": "Enquanto o neto construía a arca, o avô ainda tava vivo."
+  },
+  {
+   "id": "D1",
+   "texto": "Mas o mais estranho é o pai dele, Enoque. Ele nunca morreu."
+  },
+  {
+   "id": "D2",
+   "texto": "Em Gênesis cinco, a história de cada um termina igual: e morreu. A de Enoque, não. Deus o levou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D3",
+   "texto": "O filho viveu quase mil anos. O pai, bem menos. Mas ele andou com Deus."
+  },
+  {
+   "id": "D4",
+   "texto": "Você não escolhe quanto tempo vive. Escolhe com quem anda."
+  },
+  {
+   "id": "P1",
+   "texto": "Quer começar a andar com Ele? Eu fiz isso aqui pra você.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.12
+  }
+ ],
+ "cta": "no FINAL (pedido do dono), puxado pela frase P1 que emenda no 'escolhe com quem anda'; depois o CTA aprovado dos eps. 24-26 com o app por dentro (áudio C2 do ep. 26, sem crédito novo) + comentário fixado"
+}
