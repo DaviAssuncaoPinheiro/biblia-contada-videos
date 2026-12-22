@@ -30,7 +30,7 @@
     "estilo": [
      "colagem de 10-oracao-que-deus-nao-ouve"
     ],
-    "ms": 18767
+    "ms": 13866
    },
    {
     "nome": "item 2",
@@ -65,7 +65,7 @@
     "estilo": [
      "colagem de 10-oracao-que-deus-nao-ouve"
     ],
-    "ms": 6603
+    "ms": 6604
    }
   ],
   "colagem": [
@@ -85,27 +85,27 @@
     "ini": 66.0
    },
    {
-    "t": 48.532,
+    "t": 43.631,
     "de": "16-frases-que-nao-estao-na-biblia",
     "ini": 81.5
    },
    {
-    "t": 60.298,
+    "t": 55.397,
     "de": "16-frases-que-nao-estao-na-biblia",
     "ini": 35.2
    },
    {
-    "t": 70.517,
+    "t": 65.616,
     "de": "10-oracao-que-deus-nao-ouve",
     "ini": 114.2
    },
    {
-    "t": 87.431,
+    "t": 82.53,
     "de": "10-oracao-que-deus-nao-ouve",
     "ini": 87.3
    },
    {
-    "t": 102.875,
+    "t": 97.974,
     "de": "10-oracao-que-deus-nao-ouve",
     "ini": 236.4
    }
@@ -378,617 +378,575 @@
     "duck": -8
    },
    {
-    "sfx": "carimbo",
-    "t": 36.36,
-    "pico": -19,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "whoosh",
-    "t": 36.978,
-    "pico": -25,
-    "alinha": false,
-    "duck": -8
-   },
-   {
     "sfx": "quadro_cai",
-    "t": 37.625,
+    "t": 35.705,
     "pico": -22,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 37.933,
-    "pico": -20,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "quadro_cai",
-    "t": 38.601,
-    "pico": -22,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 38.851,
-    "pico": -20,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "pagina",
-    "t": 40.582,
-    "pico": -22,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 41.659,
-    "pico": -20,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "whoosh",
-    "t": 41.964,
-    "pico": -25,
-    "alinha": false,
-    "duck": -8
-   },
-   {
-    "sfx": "ding",
-    "t": 42.548,
-    "pico": -24,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "pop",
-    "t": 42.598,
+    "t": 35.885,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "pagina",
-    "t": 44.582,
+    "sfx": "quadro_cai",
+    "t": 37.081,
     "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 37.261,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 38.924,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 39.471,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 40.155,
+    "pico": -21,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 41.197,
+    "pico": -24,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 44.782,
+    "t": 41.397,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "notificacao",
-    "t": 45.696,
+    "t": 42.246,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
-    "sfx": "pop",
-    "t": 46.719,
-    "pico": -22,
-    "alinha": true,
-    "duck": -8
-   },
-   {
     "sfx": "carimbo",
-    "t": 47.463,
-    "pico": -18,
-    "alinha": true,
-    "duck": -8
-   },
-   {
-    "sfx": "ding",
-    "t": 47.513,
-    "pico": -23,
+    "t": 42.757,
+    "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 48.432,
+    "t": 43.531,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo_forte",
-    "t": 48.682,
+    "t": 43.781,
     "pico": -17,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "vapor_raiva",
-    "t": 49.695,
+    "t": 44.794,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "quadro_cai",
-    "t": 49.875,
+    "t": 44.974,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 50.683,
+    "t": 45.782,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "boing",
-    "t": 51.436,
+    "t": 46.535,
     "pico": -23,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 52.383,
+    "t": 47.482,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "quadro_cai",
-    "t": 52.933,
+    "t": 48.032,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 55.711,
+    "t": 50.81,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "quadro_cai",
-    "t": 56.545,
+    "t": 51.644,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 56.567,
+    "t": 51.666,
     "pico": -23,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 56.754,
+    "t": 51.853,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 57.375,
+    "t": 52.474,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "moedas",
-    "t": 58.019,
+    "t": 53.118,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "rolo_papel",
-    "t": 58.063,
+    "t": 53.162,
     "pico": -23,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "vapor_raiva",
-    "t": 58.942,
+    "t": 54.041,
     "pico": -23,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 60.198,
+    "t": 55.297,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo_forte",
-    "t": 60.448,
+    "t": 55.547,
     "pico": -17,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "sussurros",
-    "t": 61.529,
+    "t": 56.628,
     "pico": -26,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "sting",
-    "t": 62.312,
+    "t": 57.411,
     "pico": -23,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 63.191,
+    "t": 58.29,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 64.348,
+    "t": 59.447,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 65.784,
+    "t": 60.883,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 66.505,
+    "t": 61.604,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "passos_corrida",
-    "t": 67.057,
+    "t": 62.156,
     "pico": -24,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 68.164,
+    "t": 63.263,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 68.588,
+    "t": 63.687,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 69.476,
+    "t": 64.575,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "risco",
-    "t": 69.647,
+    "t": 64.746,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 70.417,
+    "t": 65.516,
     "pico": -20,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo_forte",
-    "t": 70.667,
+    "t": 65.766,
     "pico": -17,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "porta",
-    "t": 72.019,
+    "t": 67.118,
     "pico": -22,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 72.839,
+    "t": 67.938,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 74.846,
+    "t": 69.945,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "multidao",
-    "t": 75.046,
+    "t": 70.145,
     "pico": -28,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "moedas",
-    "t": 75.901,
+    "t": 71.0,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 76.906,
+    "t": 72.005,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "splat",
-    "t": 77.818,
+    "t": 72.917,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 78.741,
+    "t": 73.84,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "tum",
-    "t": 79.696,
+    "t": 74.795,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "ding",
-    "t": 82.875,
+    "t": 77.974,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "tchan",
-    "t": 82.875,
+    "t": 77.974,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 84.073,
+    "t": 79.172,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "passos_corrida",
-    "t": 85.446,
+    "t": 80.545,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "abraco",
-    "t": 86.529,
+    "t": 81.628,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "coral_brilho",
-    "t": 86.529,
+    "t": 81.628,
     "pico": -24,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 87.331,
+    "t": 82.43,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 89.787,
+    "t": 84.886,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 90.493,
+    "t": 85.592,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 90.813,
+    "t": 85.912,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 91.033,
+    "t": 86.132,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 91.253,
+    "t": 86.352,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 93.069,
+    "t": 88.168,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 95.531,
+    "t": 90.63,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 96.893,
+    "t": 91.992,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 98.175,
+    "t": 93.274,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 98.863,
+    "t": 93.962,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 99.82,
+    "t": 94.919,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "abraco",
-    "t": 100.07,
+    "t": 95.169,
     "pico": -19,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "whoosh",
-    "t": 101.256,
+    "t": 96.355,
     "pico": -22,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "slam",
-    "t": 101.846,
+    "t": 96.945,
     "pico": -17,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "cadeado",
-    "t": 101.936,
+    "t": 97.035,
     "pico": -23,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 102.775,
+    "t": 97.874,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "fanfarra_egito",
-    "t": 102.975,
+    "t": 98.074,
     "pico": -26,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "tchan",
-    "t": 103.35,
+    "t": 98.449,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pagina",
-    "t": 104.875,
+    "t": 99.975,
     "pico": -21,
     "alinha": false,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 105.105,
+    "t": 100.205,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "notificacao",
-    "t": 106.464,
+    "t": 101.564,
     "pico": -20,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "pop",
-    "t": 107.077,
+    "t": 102.176,
     "pico": -21,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "carimbo",
-    "t": 108.436,
+    "t": 103.535,
     "pico": -18,
     "alinha": true,
     "duck": -8
    },
    {
     "sfx": "ding",
-    "t": 108.486,
+    "t": 103.585,
     "pico": -23,
     "alinha": true,
     "duck": -8

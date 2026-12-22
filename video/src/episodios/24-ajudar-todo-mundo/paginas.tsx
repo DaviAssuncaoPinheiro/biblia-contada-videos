@@ -121,37 +121,38 @@ const Pede: React.FC<{ a: number; id: string; t0: number; eu: number; oq: number
 };
 const TEL = { x: 1505, y: 742, s: 1.5 };
 const JUDA = { tunica: "#cf6a4a", cabeca: "turbante", cabecaCor: "#963a30", barba: "longa", barbaCor: "#241713", pele: "#b27a54" } as const;
-const c2 = (t: string, n = 1) => w("C2", t, n), tVr = c2("vira"), tFa = c2("e", 2) - 0.05, tTa = c2("Tá"), tTo = c2("Toca"), tLe = c2("leitura"), tCom = c2("Comenta"), g7 = c2("Gênesis");
-/** CTA: o app por dentro. A conversa do celular vira quadrinho (mesmas falas), depois "Com ansiedade" aberto, depois o pedido */
-const P7: Pagina = { de: T.C2 - 0.08, tremor: [tVr + 0.1, tFa + 0.1, c2("de")], cena: (a) => {
-  const calma = a > tLe - 0.1, sai = (t: number) => -1250 * suave(a, t - 0.16, t + 0.08), kB = suave(a, tTa - 0.14, tTa + 0.12), kC = suave(a, tCom - 0.14, tCom + 0.12);
+const c2 = (t: string, n = 1) => w("C2", t, n), tJu = T.C2 + 0.1, tJa = c2("tem") - 0.12, tQz = c2("quiz") - 0.1, tLe = c2("leitura") - 0.02, tTo = c2("como") - 0.02, tCom = c2("Comenta"), eu7 = c2("EU"), g7 = c2("mando") - 0.35;
+/** CTA de 8 s: Judá e Jacó conversam do começo ao fim; o celular mostra a conversa, o quiz e "Com ansiedade" aberto; o pedido entra por cima */
+const P7: Pagina = { de: T.C2 - 0.08, tremor: [tJu + 0.14, tJa + 0.14, eu7 + 0.45], cena: (a) => {
+  const kC = suave(a, tCom - 0.14, tCom + 0.2), n = Math.floor(k01(a, eu7 - 0.12, eu7 + 0.4) * 8.99), fim = eu7 + 0.45;
+  const turno = a < tJa ? 0 : a < tQz ? 1 : Math.floor((a - tQz) / 1.1) % 2, fala = (q: number) => (a > tJu && turno === q ? 0.25 + 0.55 * Math.abs(s(a * 13)) : 0);
   return <g>
-    <Quadro id="k1q" p={[[34, 40], [1886, 40], [1886, 1040], [34, 1040]]}><Cor t="roxo" raio={[1500, 540]} g={a * 7} />
-      {a < tFa + 0.4 && <O x={600} y={1075} s={2.1} id="k1a" expr="doce" vira={0.5} incl={3 * s(a * 3)} maoE={[-52, -96]} maoD={lp([52, -96], [118, -172], suave(a, T.C2 + 0.1, T.C2 + 0.4))} piscar={pisca(a, 1)} />}</Quadro>
-    {a < tFa + 0.4 && <Narra a={a} t={T.C2 + 0.02} x={590} y={215} tam={118} txt={["NÃO É UMA", "BÍBLIA *COMUM*"]} rot={-2} />}
-    {a < tTa + 0.1 && <g transform={`translate(${sai(tTa)} 0)`}>
-      <Quadro id="k1j" p={[[62, 72], [1118, 72], [1094, 540], [62, 556]]} k={pop(a, tVr - 0.12, 15, 220)}><Cor t="verm" raio={[260, 330]} g={a * 7} />
-        <P x={262} y={712} s={1.62} id="k1jp" {...JUDA} expr="clama" boca={a > tVr && a < tFa ? 0.25 + 0.6 * Math.abs(s(a * 13)) : 0} vira={0.5} incl={3 * s(a * 4)} maoD={[112, -196 + 8 * s(a * 7)]} maoE={[-50, -150]} /></Quadro>
-      <Balao x={762} y={300} w={620} h={330} txt={["VAMOS *VENDÊ-LO*", "AOS MERCADORES…"]} tam={76} ponta={[352, 292]} s={pop(a, tVr + 0.12)} rot={s(a * 2) * 0.6} />
-      <Narra a={a} t={tVr + 0.05} x={190} y={498} tam={60} txt="JUDÁ" rot={-3} />
-      <Quadro id="k1k" p={[[62, 588], [1092, 572], [1070, 1010], [62, 1010]]} k={pop(a, tFa - 0.08, 15, 220)} dy={900}><Cor t="azul" raio={[880, 800]} g={-a * 7} />
-        <P x={880} y={1160} s={1.62} esp id="k1kp" {...VELHO} cabeca="turbante" cabecaCor="#6f9cc0" expr="triste" boca={a > tFa ? 0.25 + 0.5 * Math.abs(s(a * 12)) : 0} vira={0.4} incl={4 * s(a * 5)} lagrima={k01(a, tFa + 0.3, tFa + 1.2)} maoE={[-26, -166]} maoD={[42, -166]}><g transform="translate(8 -150)"><path d="M-58 -26 L58 -26 L50 52 L22 40 L0 58 L-24 42 L-50 54 Z" fill="#e2694a" stroke={K} strokeWidth={5} strokeLinejoin="round" /><path d="M-56 -8 H56 M-52 26 H52" stroke="#f0c14a" strokeWidth={9} /><path d="M-54 10 H54" stroke="#4b9aa6" strokeWidth={9} /></g></P></Quadro>
-      <Balao x={400} y={790} w={610} h={310} txt={["É A *ROUPA*", "DO MEU FILHO!"]} tam={82} ponta={[778, 800]} s={pop(a, tFa + 0.16)} rot={-s(a * 2) * 0.6} />
-      <Narra a={a} t={tFa + 0.1} x={965} y={966} tam={60} txt="JACÓ" rot={2} />
+    <Quadro id="k1q" p={[[34, 40], [1886, 40], [1886, 1040], [34, 1040]]}><Cor t="roxo" raio={[1500, 540]} g={a * 7} /></Quadro>
+    {a > tCom - 0.1 && <g>
+      <O x={925} y={870 + 620 * (1 - suave(a, tCom - 0.02, tCom + 0.26))} s={1.9} id="k1o" expr={a > g7 ? "ri" : a > fim ? "doce" : "fala"} boca={a > eu7 - 0.15 && a < fim ? 0.3 + 0.6 * Math.abs(s(a * 14)) : 0} vira={a > fim ? 0.5 : -0.25} incl={3 * s(a * 3)} maoE={[-52, -96 + (a < fim ? 6 * s(a * 26) : 0)]} maoD={lp([52, -96], [112, -168], suave(a, fim - 0.1, fim + 0.2))} piscar={pisca(a, 1)} />
+      <Balao x={428} y={335} w={690} h={290} txt={[n ? "EU QUERO".slice(0, n) : "…"]} tam={152} ponta={[806, 470]} cor={R} s={pop(a, tCom + 0.02) * soco(a, fim, 0.1)} rot={s(a * 2) * 0.8} />
+      <Narra a={a} t={tCom + 0.03} x={330} y={122} tam={72} txt="COMENTA AQUI:" rot={-2} />
+      <Narra a={a} t={g7} x={432} y={650} tam={84} txt="GÊNESIS É *DE GRAÇA*" cd={VD} rot={-1.5} />
     </g>}
-    {a > tTa - 0.16 && a < tCom + 0.14 && <g transform={`translate(${-1250 * (1 - kB) + sai(tCom)} 0)`}>
-      <Quadro id="k1s" p={[[62, 72], [1118, 72], [1080, 1010], [62, 1010]]}><Cor t={calma ? "verde" : "verm"} raio={[560, 640]} g={a * 7} />
-        <O x={560 + (calma ? 0 : 5 * s(a * 34))} y={1080} s={2.25} id="k1so" expr={calma ? "doce" : "triste"} vira={calma || a > tTo - 0.2 ? 0.45 : 0} incl={3 * s(a * 3)} maoE={lp([-66, -168], [-40, -104], suave(a, tLe - 0.2, tLe + 0.1))} maoD={lp([66, -168], [122, -166], suave(a, tTo - 0.3, tTo - 0.05))} piscar={pisca(a, 1)} /></Quadro>
-      {!calma ? <Narra a={a} t={tTa} x={585} y={200} tam={150} txt="TÁ *ANSIOSO?*" rot={-2} /> : <Narra a={a} t={tLe - 0.1} x={585} y={215} tam={104} txt={["LEITURA PRA ISSO,", "*JÁ EXPLICADA*"]} cd={VD} rot={-1.5} />}
-    </g>}
-    {a > tCom - 0.16 && <g transform={`translate(${-1250 * (1 - kC)} 0)`}><Pede a={a} id="k1p" t0={tCom - 0.05} eu={c2("EU")} oq={g7} txt="*GÊNESIS* É" tam={96} gra={c2("de")} /></g>}
+    <g transform={`translate(${31 * kC} ${lerp(0, 697, kC)}) scale(${lerp(1, 0.5, kC)})`}>
+      <Quadro id="k1j" p={[[62, 206], [1114, 206], [1094, 602], [62, 612]]} k={pop(a, tJu, 15, 220)}><Cor t="verm" raio={[245, 420]} g={a * 7} />
+        <P x={245} y={786} s={1.45} id="k1jp" {...JUDA} expr="clama" boca={fala(0)} vira={0.5} incl={3 * s(a * 4)} maoD={[112, -196 + 8 * s(a * 7)]} maoE={[-50, -150]} /></Quadro>
+      <Balao x={752} y={398} w={630} h={300} txt={["VAMOS *VENDÊ-LO*", "AOS MERCADORES…"]} tam={78} ponta={[325, 408]} s={pop(a, tJu + 0.16)} rot={s(a * 2) * 0.6} />
+      <Narra a={a} t={tJu + 0.12} x={188} y={562} tam={56} txt="JUDÁ" rot={-3} />
+    </g>
+    <g transform={`translate(${565 * kC} ${lerp(0, 488, kC)}) scale(${lerp(1, 0.5, kC)})`}>
+      <Quadro id="k1k" p={[[62, 644], [1092, 634], [1072, 1010], [62, 1010]]} k={pop(a, tJa, 15, 220)} dy={900}><Cor t="azul" raio={[880, 830]} g={-a * 7} />
+        <P x={880} y={1172} s={1.45} esp id="k1kp" {...VELHO} cabeca="turbante" cabecaCor="#6f9cc0" expr="triste" boca={fala(1)} vira={0.4} incl={4 * s(a * 5)} lagrima={k01(a, tJa + 0.3, tJa + 1.2)} maoE={[-26, -166]} maoD={[42, -166]}><g transform="translate(8 -150)"><path d="M-58 -26 L58 -26 L50 52 L22 40 L0 58 L-24 42 L-50 54 Z" fill="#e2694a" stroke={K} strokeWidth={5} strokeLinejoin="round" /><path d="M-56 -8 H56 M-52 26 H52" stroke="#f0c14a" strokeWidth={9} /><path d="M-54 10 H54" stroke="#4b9aa6" strokeWidth={9} /></g></P></Quadro>
+      <Balao x={405} y={826} w={620} h={290} txt={["É A *ROUPA*", "DO MEU FILHO!"]} tam={82} ponta={[790, 850]} s={pop(a, tJa + 0.16)} rot={-s(a * 2) * 0.6} />
+      <Narra a={a} t={tJa + 0.12} x={968} y={966} tam={56} txt="JACÓ" rot={2} />
+    </g>
+    {a < tQz ? <Narra a={a} t={T.C2 - 0.04} x={588} y={122} tam={84} txt="NÃO É UMA BÍBLIA *COMUM*" rot={-1} /> : a < tLe ? <Narra a={a} t={tQz} x={588} y={122} tam={100} txt="TEM *QUIZ*" rot={1} /> : a < tCom - 0.05 ? <Narra a={a} t={tLe} x={588} y={122} tam={78} txt="LEITURA PRA *COMO VOCÊ TÁ*" rot={-1} /> : null}
     <CelularDentro a={a} id="k1t" {...TEL} rot={1.5 + s(a * 1.6) * 0.5} telas={[
-      { t: 0, img: "conversa", alto: 1806, rol: (q) => lerp(lerp(40, 428, suave(q, tVr - 0.75, tVr - 0.05)), 585, suave(q, tFa - 0.05, tFa + 0.45)) },
-      { t: tTa - 0.12, img: "sentir", alto: 780, fixa: true },
-      { t: tTo + 0.32, img: "ansiedade", alto: 1400, rol: (q) => lerp(64, 470, suave(q, tLe + 0.35, tLe + 0.95)) },
-      { t: tCom - 0.05, img: "conversa", alto: 1806, rol: (q) => lerp(428, 585, suave(q, tCom + 1.1, tCom + 1.8)) }]} toques={[[tTo + 0.02, 0.27, 0.367], [tCom - 0.3, 0.5, 0.62]]} />
+      { t: 0, img: "conversa", alto: 1806, rol: (q) => lerp(lerp(405, 428, suave(q, T.C2, T.C2 + 0.5)), 585, suave(q, tJa, tJa + 0.5)) },
+      { t: tQz - 0.06, img: "quiz_ok", alto: 780, fixa: true },
+      { t: tLe, img: "sentir", alto: 780, fixa: true },
+      { t: tTo + 0.38, img: "ansiedade", alto: 1400, rol: (q) => lerp(64, 470, suave(q, tCom + 0.35, tCom + 1.25)) }]} toques={[[tTo, 0.27, 0.367]]} />
   </g>; } };
-
 // ================================================================= 2. EXPLODE E VOCÊ CONSERTA
 const tEx = w("B1", "explode"), tCn = w("B1", "você"), tL2 = w("B2", "livrar", 2), tPg = w("B2", "Você");
 const Fera: React.FC<{ a: number; k: number; x: number; y: number; s: number; id: string; v?: number }> = ({ a, k, x, y, s: e, id, v = 0.4 }) => <P x={x + 6 * s(a * 55) * k} y={y} s={e} sy={1 + 0.05 * k} id={id} {...BRAVO} pele={k > 0.4 ? "#e2705a" : BRAVO.pele} expr="firme" bravo={k > 0.4 ? 0.9 + 0.2 * s(a * 20) : 0} vira={v} maoE={lp([-70, -130], [-104, -284], c01(k))} maoD={lp([70, -130], [108, -276], c01(k))} incl={4 * s(a * 18) * k}>{k > 0.4 && <Nuvinha a={a} x={0} y={-320} />}</P>;
