@@ -1,0 +1,160 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 26,
+ "slug": "26-como-e-o-inferno",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Como é o inferno segundo a Bíblia?",
+ "decupagem": "claude/roteiro-26-como-e-o-inferno.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Como é o inferno segundo a Bíblia?"
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina fogo, tridente, e o diabo no trono. Esquece! Lá, ele é o preso. Tá escrito: Apocalipse vinte.",
+   "silencio_antes": 0.06
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas. E a primeira é pra quem já ouviu: vai pro inferno!",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "A quarta tá escondida em João três, dezesseis. Você sabe de cor… e nunca reparou.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1",
+   "texto": "Um: quem manda lá.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Alguém já te mandou pro inferno? Na briga? Na família? Até na igreja?",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Tiago quatro responde: só existe um juiz, que pode salvar e destruir. E você, quem é pra julgar o próximo?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Essa caneta não tá na mão do diabo. Nem na do teu cunhado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: pra quem ele foi feito.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Jesus disse: fogo eterno, preparado pro diabo e os anjos dele. Não foi feito pra você.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Então por que alguém vai? Em Mateus vinte e cinco, Jesus não cita assassino, nem ladrão. Ele diz: eu tive fome, e vocês não me deram de comer.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2d",
+   "texto": "E eles perguntam: quando, Senhor? Nem tinham percebido.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Cada vez que você vira a cara pra quem precisa, é pra ele que você vira.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3",
+   "texto": "Três: como é lá.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Quem mais avisou foi Jesus. A palavra que ele usava era Geena: um vale de verdade, do lado de Jerusalém, marcado pelo pior que aquele povo já fez.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Ele fala de fogo. E fala de escuridão. É literal, ou é imagem? Os cristãos discordam.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Mas o pior, Paulo conta: é longe da presença do Senhor.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "Pensa no abraço, na risada, na paz. Tudo que é bom vem de Deus. Agora imagina um lugar sem nada disso.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que tá escondida em João três, dezesseis.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Você já falou isso mil vezes: Deus amou o mundo de tal maneira, que deu o seu Filho, pra que todo aquele que nele crê… não pereça.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I4c",
+   "texto": "Não pereça! O versículo mais famoso da Bíblia é Deus te tirando desse caminho.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "E a chave? Em Apocalipse um, Jesus diz: eu tenho as chaves da morte.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F1",
+   "texto": "Não tá com o diabo. Não tá com quem te xingou. Tá com quem morreu pra você não ir.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F2",
+   "texto": "Então, se você tem medo de ir pra lá, não corre de Deus. Corre pra ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "E quem já te mandou pro inferno? Responde com esse vídeo.",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "C3",
+   "texto": "Quer a Bíblia inteira explicada assim? Comenta EU QUERO. Gênesis é de graça.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

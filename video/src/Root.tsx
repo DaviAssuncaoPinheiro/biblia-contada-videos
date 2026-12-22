@@ -72,6 +72,8 @@ import { Capa18 } from "./episodios/18-nunca-te-conheci/capa";
 import { Ep22, QUADROS_EP22 } from "./episodios/22-oferta-que-deus-recusa";
 import { Capa25 } from "./episodios/25-quem-ja-morreu/capa";
 import { Ep25, QUADROS_EP25 } from "./episodios/25-quem-ja-morreu";
+import { Capa26 } from "./episodios/26-como-e-o-inferno/capa";
+import { Ep26, QUADROS_EP26 } from "./episodios/26-como-e-o-inferno";
 import { Ep23, QUADROS_EP23 } from "./episodios/23-e-pecado-ou-nao";
 import { Ep24, QUADROS_EP24 } from "./episodios/24-ajudar-todo-mundo";
 import { Capa24 } from "./episodios/24-ajudar-todo-mundo/capa";
@@ -225,6 +227,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Mortos25Mudo" component={Ep25} durationInFrames={QUADROS_EP25} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaMortos25" component={Capa25} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaMortos25Vertical" component={Capa25} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Inferno26" component={Ep26} durationInFrames={QUADROS_EP26} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Inferno26Mudo" component={Ep26} durationInFrames={QUADROS_EP26} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaInferno26" component={Capa26} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaInferno26Vertical" component={Capa26} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="Pecado23" component={Ep23} durationInFrames={QUADROS_EP23} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="Pecado23Mudo" component={Ep23} durationInFrames={QUADROS_EP23} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaPecado23" component={Capa23} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
