@@ -1,0 +1,110 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 24,
+ "slug": "24-ajudar-todo-mundo",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Quadrinho (HQ): páginas de papel com quadros, balões e onomatopeias; câmera viaja de quadro em quadro",
+ "titulo": "Você tem que ajudar todo mundo?",
+ "decupagem": "claude/roteiro-24-ajudar-todo-mundo.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.17
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.35,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Você tem que ajudar todo mundo?",
+   "silencio_antes": 0
+  },
+  {
+   "id": "H2",
+   "texto": "Teu irmão pediu duzentos de novo. E tua mãe fala: ajuda, crente tem que ajudar!"
+  },
+  {
+   "id": "H3",
+   "texto": "Esquece. A Bíblia mostra quatro pessoas que você tem que parar de socorrer. E a quarta pode morar na tua casa.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "A1",
+   "texto": "Primeira: quem pode trabalhar, e não quer.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "A2",
+   "texto": "Paulo escreveu: se alguém não quiser trabalhar, também não coma. Repara: não quiser. Quem não consegue, você ajuda. Quem não quer, você acostuma.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "C1",
+   "texto": "Os irmãos de José venderam ele, e voltaram pedindo comida. Sabe o que ele fez?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "C2",
+   "texto": "Comenta EU QUERO que eu te mando Gênesis explicado, de graça.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "B1",
+   "texto": "Segunda: quem explode, e você sempre conserta.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "B2",
+   "texto": "Provérbios dezenove: se livrar esse homem hoje, vai ter que livrar de novo. Você tá pagando a conta da raiva dele.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "D1",
+   "texto": "Terceira: quem joga um contra o outro.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "D2",
+   "texto": "Paulo mandou avisar uma vez. Avisar duas. Depois, se afastar. São duas chances, não vinte.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "E1",
+   "texto": "E a quarta, a da tua casa: quem ainda não caiu em si.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "E2",
+   "texto": "O filho pródigo gastou tudo, e foi parar com os porcos. Ninguém dava nada pra ele. Foi aí, com fome, que ele caiu em si.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "E3",
+   "texto": "E quando ele voltou, o pai correu pra abraçar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Mas não é pra carregar o peso do outro? É. Só que três versículos depois tá escrito: cada um leva a sua própria carga.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Parar de socorrer não é parar de amar. Quando teu irmão pedir de novo, abraça ele. E fecha a carteira.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C3",
+   "texto": "E o que José fez com os irmãos? Comenta EU QUERO que eu te mando Gênesis explicado, de graça.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

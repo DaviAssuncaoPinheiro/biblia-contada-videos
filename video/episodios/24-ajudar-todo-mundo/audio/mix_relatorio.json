@@ -1,0 +1,1587 @@
+{
+  "vaos_sem_fala_s": [
+    [
+      3.86,
+      4.24
+    ],
+    [
+      7.12,
+      7.48
+    ],
+    [
+      8.34,
+      8.61
+    ],
+    [
+      11.98,
+      12.3
+    ],
+    [
+      14.37,
+      15.11
+    ],
+    [
+      15.69,
+      16.08
+    ],
+    [
+      18.05,
+      18.58
+    ],
+    [
+      19.44,
+      19.82
+    ],
+    [
+      22.47,
+      22.89
+    ],
+    [
+      24.56,
+      25.07
+    ],
+    [
+      26.93,
+      27.28
+    ],
+    [
+      29.07,
+      29.83
+    ],
+    [
+      33.46,
+      33.95
+    ],
+    [
+      34.91,
+      35.47
+    ],
+    [
+      39.4,
+      39.95
+    ],
+    [
+      40.61,
+      40.93
+    ],
+    [
+      43.4,
+      43.92
+    ],
+    [
+      45.17,
+      45.56
+    ],
+    [
+      48.52,
+      48.9
+    ],
+    [
+      50.98,
+      51.74
+    ],
+    [
+      52.41,
+      52.72
+    ],
+    [
+      54.47,
+      54.69
+    ],
+    [
+      56.34,
+      56.59
+    ],
+    [
+      57.66,
+      57.88
+    ],
+    [
+      59.23,
+      59.54
+    ],
+    [
+      61.43,
+      61.94
+    ],
+    [
+      63.8,
+      64.16
+    ],
+    [
+      65.81,
+      66.36
+    ],
+    [
+      69.7,
+      70.08
+    ],
+    [
+      71.73,
+      72.28
+    ],
+    [
+      74.86,
+      75.59
+    ],
+    [
+      78.3,
+      78.85
+    ],
+    [
+      80.7,
+      81.0
+    ],
+    [
+      81.32,
+      81.69
+    ],
+    [
+      83.94,
+      84.35
+    ],
+    [
+      86.44,
+      87.03
+    ],
+    [
+      89.29,
+      89.67
+    ],
+    [
+      92.11,
+      92.48
+    ],
+    [
+      93.59,
+      94.29
+    ],
+    [
+      95.86,
+      96.3
+    ],
+    [
+      99.94,
+      100.47
+    ]
+  ],
+  "loudnorm": {
+    "input_i": "-14.02",
+    "input_tp": "-1.55",
+    "input_lra": "2.80",
+    "input_thresh": "-24.76"
+  },
+  "voz_rms_fala_dBFS": -16.0,
+  "musica_rms_sob_fala_dBFS": -39.8,
+  "musica_rms_silencios_dBFS": -36.0,
+  "musica_vs_voz_na_fala_dB": -23.8,
+  "musica_vs_voz_nos_silencios_dB": -20.0,
+  "sfx_picos_dBFS": [
+    {
+      "tipo": "batida",
+      "sfx": "whoosh_hit",
+      "t": 0.0,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 0.79,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 2.23,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "moedas",
+      "t": 2.35,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 4.25,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tum",
+      "t": 6.02,
+      "pico": -28.1,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "slam",
+      "t": 7.21,
+      "pico": -15.3,
+      "alvo": -15
+    },
+    {
+      "tipo": "batida",
+      "sfx": "rasgo",
+      "t": 8.49,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "coral_brilho",
+      "t": 8.64,
+      "pico": -32.9,
+      "alvo": -25
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 9.29,
+      "pico": -29.9,
+      "alvo": -22.0
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 9.41,
+      "pico": -30.9,
+      "alvo": -21.4
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 9.53,
+      "pico": -29.0,
+      "alvo": -20.8
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 9.65,
+      "pico": -28.1,
+      "alvo": -20.2
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 12.28,
+      "pico": -31.1,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tum",
+      "t": 13.63,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 14.93,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 14.79,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "ronco",
+      "t": 16.67,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 17.39,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 17.51,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 18.41,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "caneta",
+      "t": 19.01,
+      "pico": -28.5,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 21.41,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "boing",
+      "t": 22.48,
+      "pico": -20.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 22.88,
+      "pico": -29.2,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 23.7,
+      "pico": -23.9,
+      "alvo": -16
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 24.95,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "abraco",
+      "t": 26.27,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 26.25,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tilintar",
+      "t": 27.56,
+      "pico": -32.9,
+      "alvo": -25
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 28.13,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 29.66,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "moedas",
+      "t": 30.57,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 31.97,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "fanfarra_egito",
+      "t": 32.22,
+      "pico": -33.9,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tchan",
+      "t": 33.98,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 35.35,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 35.54,
+      "pico": -29.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "notificacao",
+      "t": 36.87,
+      "pico": -28.0,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 37.21,
+      "pico": -32.9,
+      "alvo": -25
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 37.52,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 38.06,
+      "pico": -33.9,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 38.7,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "ding",
+      "t": 38.95,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 39.8,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 39.66,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "vapor_raiva",
+      "t": 41.06,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "quadro_cai",
+      "t": 40.86,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 42.01,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "boing",
+      "t": 42.77,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 43.75,
+      "pico": -29.0,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "quadro_cai",
+      "t": 43.91,
+      "pico": -29.3,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 47.08,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "quadro_cai",
+      "t": 47.53,
+      "pico": -28.7,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 47.93,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 48.08,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 48.74,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "moedas",
+      "t": 48.91,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "rolo_papel",
+      "t": 49.43,
+      "pico": -31.7,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "vapor_raiva",
+      "t": 50.31,
+      "pico": -28.1,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 51.56,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 51.42,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "sussurros",
+      "t": 52.9,
+      "pico": -27.4,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "sting",
+      "t": 53.44,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 54.56,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 55.48,
+      "pico": -27.0,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 56.91,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 57.87,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "passos_corrida",
+      "t": 58.42,
+      "pico": -25.8,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 59.53,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 59.91,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 60.61,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "risco",
+      "t": 60.8,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 61.78,
+      "pico": -28.4,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 61.64,
+      "pico": -24.9,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "porta",
+      "t": 63.11,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 63.97,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 66.21,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "multidao",
+      "t": 66.41,
+      "pico": -35.9,
+      "alvo": -28
+    },
+    {
+      "tipo": "batida",
+      "sfx": "moedas",
+      "t": 66.79,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 68.27,
+      "pico": -30.1,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "splat",
+      "t": 69.15,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 70.11,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tum",
+      "t": 70.98,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "ding",
+      "t": 74.2,
+      "pico": -27.1,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tchan",
+      "t": 74.09,
+      "pico": -28.0,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 75.44,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "passos_corrida",
+      "t": 76.81,
+      "pico": -21.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "abraco",
+      "t": 77.7,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "coral_brilho",
+      "t": 77.89,
+      "pico": -24.9,
+      "alvo": -24
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 78.7,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 81.11,
+      "pico": -27.0,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 81.86,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 81.94,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 82.16,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 82.38,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 84.2,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 86.9,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 88.02,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 89.54,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 90.19,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 91.19,
+      "pico": -30.1,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "abraco",
+      "t": 91.24,
+      "pico": -26.9,
+      "alvo": -19
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 92.62,
+      "pico": -30.0,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "slam",
+      "t": 92.89,
+      "pico": -25.1,
+      "alvo": -17
+    },
+    {
+      "tipo": "batida",
+      "sfx": "cadeado",
+      "t": 93.26,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 94.14,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "fanfarra_egito",
+      "t": 94.34,
+      "pico": -33.9,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "tchan",
+      "t": 94.46,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 96.24,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 96.43,
+      "pico": -29.5,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "notificacao",
+      "t": 97.49,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 97.75,
+      "pico": -32.9,
+      "alvo": -25
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 98.06,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 98.6,
+      "pico": -33.9,
+      "alvo": -26
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo",
+      "t": 99.25,
+      "pico": -25.9,
+      "alvo": -18
+    },
+    {
+      "tipo": "batida",
+      "sfx": "ding",
+      "t": 99.49,
+      "pico": -31.5,
+      "alvo": -23
+    }
+  ],
+  "sfx_sobre_palavra": [
+    {
+      "sfx": "whoosh_hit",
+      "t": 0.0,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 0.79,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 2.23,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "moedas",
+      "t": 2.35,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 4.25,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "tum",
+      "t": 6.02,
+      "pico_sob_fala_dBFS": -28.1
+    },
+    {
+      "sfx": "slam",
+      "t": 7.21,
+      "pico_sob_fala_dBFS": -22.9
+    },
+    {
+      "sfx": "rasgo",
+      "t": 8.49,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "coral_brilho",
+      "t": 8.64,
+      "pico_sob_fala_dBFS": -32.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 9.29,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 9.41,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 9.53,
+      "pico_sob_fala_dBFS": -29.0
+    },
+    {
+      "sfx": "carimbo",
+      "t": 9.65,
+      "pico_sob_fala_dBFS": -28.1
+    },
+    {
+      "sfx": "whoosh",
+      "t": 12.28,
+      "pico_sob_fala_dBFS": -31.1
+    },
+    {
+      "sfx": "tum",
+      "t": 13.63,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 14.93,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 14.79,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "ronco",
+      "t": 16.67,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 17.39,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pop",
+      "t": 17.51,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 18.41,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "caneta",
+      "t": 19.01,
+      "pico_sob_fala_dBFS": -31.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 21.41,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "boing",
+      "t": 22.48,
+      "pico_sob_fala_dBFS": -53.5
+    },
+    {
+      "sfx": "whoosh",
+      "t": 22.88,
+      "pico_sob_fala_dBFS": -29.2
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 23.7,
+      "pico_sob_fala_dBFS": -23.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 24.95,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "abraco",
+      "t": 26.27,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 26.25,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "tilintar",
+      "t": 27.56,
+      "pico_sob_fala_dBFS": -32.9
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 28.13,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 29.66,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "moedas",
+      "t": 30.57,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 31.97,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "fanfarra_egito",
+      "t": 32.22,
+      "pico_sob_fala_dBFS": -33.9
+    },
+    {
+      "sfx": "tchan",
+      "t": 33.98,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 35.35,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 35.54,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "notificacao",
+      "t": 36.87,
+      "pico_sob_fala_dBFS": -28.0
+    },
+    {
+      "sfx": "whoosh",
+      "t": 37.21,
+      "pico_sob_fala_dBFS": -32.9
+    },
+    {
+      "sfx": "pop",
+      "t": 37.52,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 38.06,
+      "pico_sob_fala_dBFS": -33.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 38.7,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "ding",
+      "t": 38.95,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 39.8,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 39.66,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "vapor_raiva",
+      "t": 41.06,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "quadro_cai",
+      "t": 40.86,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "pop",
+      "t": 42.01,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "boing",
+      "t": 42.77,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 43.75,
+      "pico_sob_fala_dBFS": -29.0
+    },
+    {
+      "sfx": "quadro_cai",
+      "t": 43.91,
+      "pico_sob_fala_dBFS": -29.3
+    },
+    {
+      "sfx": "whoosh",
+      "t": 47.08,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "quadro_cai",
+      "t": 47.53,
+      "pico_sob_fala_dBFS": -28.7
+    },
+    {
+      "sfx": "whoosh",
+      "t": 47.93,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pop",
+      "t": 48.08,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 48.74,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "moedas",
+      "t": 48.91,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "rolo_papel",
+      "t": 49.43,
+      "pico_sob_fala_dBFS": -31.7
+    },
+    {
+      "sfx": "vapor_raiva",
+      "t": 50.31,
+      "pico_sob_fala_dBFS": -31.2
+    },
+    {
+      "sfx": "pagina",
+      "t": 51.56,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 51.42,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "sussurros",
+      "t": 52.9,
+      "pico_sob_fala_dBFS": -33.9
+    },
+    {
+      "sfx": "sting",
+      "t": 53.44,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 54.56,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 55.48,
+      "pico_sob_fala_dBFS": -27.0
+    },
+    {
+      "sfx": "carimbo",
+      "t": 56.91,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 57.87,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "passos_corrida",
+      "t": 58.42,
+      "pico_sob_fala_dBFS": -31.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 59.53,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 59.91,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 60.61,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "risco",
+      "t": 60.8,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 61.78,
+      "pico_sob_fala_dBFS": -28.4
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 61.64,
+      "pico_sob_fala_dBFS": -24.9
+    },
+    {
+      "sfx": "porta",
+      "t": 63.11,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 63.97,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 66.21,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "multidao",
+      "t": 66.41,
+      "pico_sob_fala_dBFS": -35.9
+    },
+    {
+      "sfx": "moedas",
+      "t": 66.79,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 68.27,
+      "pico_sob_fala_dBFS": -30.1
+    },
+    {
+      "sfx": "splat",
+      "t": 69.15,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 70.11,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "tum",
+      "t": 70.98,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "ding",
+      "t": 74.2,
+      "pico_sob_fala_dBFS": -27.1
+    },
+    {
+      "sfx": "tchan",
+      "t": 74.09,
+      "pico_sob_fala_dBFS": -28.0
+    },
+    {
+      "sfx": "pagina",
+      "t": 75.44,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "passos_corrida",
+      "t": 76.81,
+      "pico_sob_fala_dBFS": -30.1
+    },
+    {
+      "sfx": "abraco",
+      "t": 77.7,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "coral_brilho",
+      "t": 77.89,
+      "pico_sob_fala_dBFS": -31.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 78.7,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 81.11,
+      "pico_sob_fala_dBFS": -27.0
+    },
+    {
+      "sfx": "pagina",
+      "t": 81.86,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 81.94,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 82.16,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 82.38,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 84.2,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 86.9,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 88.02,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 89.54,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 90.19,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 91.19,
+      "pico_sob_fala_dBFS": -30.1
+    },
+    {
+      "sfx": "abraco",
+      "t": 91.24,
+      "pico_sob_fala_dBFS": -26.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 92.62,
+      "pico_sob_fala_dBFS": -30.0
+    },
+    {
+      "sfx": "slam",
+      "t": 92.89,
+      "pico_sob_fala_dBFS": -25.1
+    },
+    {
+      "sfx": "cadeado",
+      "t": 93.26,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 94.14,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "fanfarra_egito",
+      "t": 94.34,
+      "pico_sob_fala_dBFS": -33.9
+    },
+    {
+      "sfx": "tchan",
+      "t": 94.46,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 96.24,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 96.43,
+      "pico_sob_fala_dBFS": -29.5
+    },
+    {
+      "sfx": "notificacao",
+      "t": 97.49,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 97.75,
+      "pico_sob_fala_dBFS": -32.9
+    },
+    {
+      "sfx": "pop",
+      "t": 98.06,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 98.6,
+      "pico_sob_fala_dBFS": -33.9
+    },
+    {
+      "sfx": "carimbo",
+      "t": 99.25,
+      "pico_sob_fala_dBFS": -25.9
+    },
+    {
+      "sfx": "ding",
+      "t": 99.49,
+      "pico_sob_fala_dBFS": -31.5
+    }
+  ]
+}

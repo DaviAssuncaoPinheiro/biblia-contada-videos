@@ -71,6 +71,8 @@ import { Ep18, QUADROS_EP18 } from "./episodios/18-nunca-te-conheci";
 import { Capa18 } from "./episodios/18-nunca-te-conheci/capa";
 import { Ep22, QUADROS_EP22 } from "./episodios/22-oferta-que-deus-recusa";
 import { Ep23, QUADROS_EP23 } from "./episodios/23-e-pecado-ou-nao";
+import { Ep24, QUADROS_EP24 } from "./episodios/24-ajudar-todo-mundo";
+import { Capa24 } from "./episodios/24-ajudar-todo-mundo/capa";
 import { Capa23 } from "./episodios/23-e-pecado-ou-nao/capa";
 import { Capa22 } from "./episodios/22-oferta-que-deus-recusa/capa";
 import { Ep7, QUADROS_EP7 } from "./episodios/07-juizo-final";
@@ -221,6 +223,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Pecado23Mudo" component={Ep23} durationInFrames={QUADROS_EP23} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaPecado23" component={Capa23} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaPecado23Vertical" component={Capa23} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Ajudar24" component={Ep24} durationInFrames={QUADROS_EP24} fps={30} width={1920} height={1080} defaultProps={{ mudo: false }} />
+    <Composition id="CapaAjudar24" component={Capa24} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaAjudar24Vertical" component={Capa24} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="FolhaTerno18" component={FolhaTerno18} durationInFrames={2} fps={30} width={1920} height={1080} />
     <Composition id="TesteV2" component={TesteV2} durationInFrames={FOLHAS_V2} fps={30} width={1920} height={1080} />
     <Composition id="Elenco4" component={Elenco4} durationInFrames={1} fps={30} width={1920} height={1080} />
