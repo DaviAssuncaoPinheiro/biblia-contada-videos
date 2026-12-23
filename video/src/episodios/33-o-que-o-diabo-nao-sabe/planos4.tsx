@@ -35,14 +35,14 @@ const c1 = (a: number) => {
   return <V>
     <FundoRaios a={a} cx={1220} cy={560} />
     <g filter="url(#t2)">
-      <Diabo26 x={1180} y={1000} s={2.45} expr={q > 0.2 ? "susto" : "esforco"} olho={q > 0.2 ? [0, -12] : [12, 4]} maoE={q > 0.2 ? [-150, -230] : [-106, -86 + 6 * s_(a * 9)]} maoD={q > 0.2 ? [150, -230] : [108, -120 + 6 * s_(a * 9 + 2)]} fase={a * 7} suor={q > 0.2} />
-      <g transform="translate(1180 1000) scale(2.45)"><TurbanteVidente4 /></g>
+      <Diabo26 x={1080} y={1020} s={2.45} expr={q > 0.2 ? "susto" : "esforco"} olho={q > 0.2 ? [0, -12] : [12, 4]} maoE={q > 0.2 ? [-150, -230] : [-106, -86 + 6 * s_(a * 9)]} maoD={q > 0.2 ? [150, -230] : [108, -120 + 6 * s_(a * 9 + 2)]} fase={a * 7} suor={q > 0.2} />
+      <g transform="translate(1080 1020) scale(2.45)"><TurbanteVidente4 /></g>
       <Mesa x0={640} x1={1780} y0={800} alt={170} cor="#8a6bab" />
       <g transform="translate(1530 815)"><Bola4 a={a} s={1.05} /></g>
       {[0, 1, 2, 3, 4].map((i) => { const x = 850 + i * 108, vx = [-420, -130, 60, 300, 520][i], vy = [520, 760, 640, 800, 560][i]; return <g key={i} transform={`translate(${x + vx * q + (mexe && q === 0 ? 30 * s_(a * 16 + i * 2) : 0)} ${820 - vy * q + 560 * q * q})`}><Carta4 s={0.9} costas={i % 2 === 0} rot={(i - 2) * 7 + (i % 2 ? 1 : -1) * 400 * q} /></g>; })}
       <Ov id="p4a" a={a} k={1} x={440} y={1210} s={2.6} expr={q > 0 ? "ri" : mexe ? "firme" : "surpresa"} vira={0.7} olho={[22, -4]} pulo={q > 0 ? 18 * abs(s_(a * 9)) : 0} maoE={q > 0 ? [-80, -210] : [-30, -100]} maoD={q > 0 ? [110, -220] : mexe ? [150 + 26 * s_(a * 18), -130 + 14 * s_(a * 23)] : [96, -130]} />
     </g>
-    <Placa x={1400} y={170} w={780} rot={2} linhas={[["O QUE VOCÊ", 92], ["VAI *RESPONDER?*", 92]]} s={salta(a, M.que - 0.12, 0.3)} />
+    <Placa x={1555} y={180} w={660} rot={2} linhas={[["O QUE VOCÊ VAI", 78], ["*RESPONDER?*", 98]]} s={salta(a, M.que - 0.12, 0.3)} />
   </V>;
 };
 // ---------------------------------------------------------------- P2/P6 — a fazenda do Jó (rica, depois cai tudo)
@@ -68,11 +68,11 @@ const c3 = (a: number) => <V>
   <Fundo id="p4f3" />
   <Luz x={1900} y={0} rx={760} ry={640} o={0.95} /><Feixes x={1900} y={-60} a={a} o={0.75} />
   <g filter="url(#t2)">
-    <Diabo26 x={960} y={1170} s={2.6} rot={8 + 2 * s_(a * 2.4)} expr="sonso" olho={[12, -12]} boca={a > M.deus ? 0.25 + 0.5 * abs(s_(a * 11)) : 0.2} maoE={[-130, -80]} maoD={[66 + 4 * s_(a * 5), -132]} fase={a * 5} garraD />
+    <Diabo26 x={880} y={1170} s={2.6} rot={8 + 2 * s_(a * 2.4)} expr="sonso" olho={[12, -12]} boca={a > M.deus ? 0.25 + 0.5 * abs(s_(a * 11)) : 0.2} maoE={[-130, -80]} maoD={[66 + 4 * s_(a * 5), -132]} fase={a * 5} garraD />
     <Ov id="p4c" a={a} k={1} x={370} y={1220} s={2.3} expr={a > M.tira ? "surpresa" : "firme"} vira={0.8} olho={[22, -6]} incl={6} maoE={a > M.tira ? [-24, -176] : [-46, -96]} maoD={a > M.tira ? [30, -170] : [108, -150]} />
   </g>
   <Brilhos a={a} pts={[[1600, 160, 36], [1760, 380, 28], [1450, 90, 24]]} />
-  <Balao x={1390} y={400} w={720} h={260} tam={96} ponta={[1145, 800]} txt={["TIRA *TUDO*", "DELE!"]} s={salta(a, M.tira - 0.08, 0.3)} />
+  <Balao x={1500} y={390} w={700} h={260} tam={96} ponta={[1085, 815]} txt={["TIRA *TUDO*", "DELE!"]} s={salta(a, M.tira - 0.08, 0.3)} />
   <Ref26 x={1640} y={870} txt="JÓ 1:11" s={salta(a, M.tudo, 0.3)} />
 </V>;
 // ---------------------------------------------------------------- P4 — "e ele vai te xingar": o Diabinho ensaia um Jó furioso, de barba postiça
@@ -90,7 +90,7 @@ const c4 = (a: number) => { const g = a > M.xing - 0.08, sh = g ? 6 * s_(a * 40)
     </g>
     <Ov id="p4d" a={a} k={1} x={270} y={1240} s={2.1} expr="firme" vira={0.8} olho={[22, -10]} incl={-4} maoE={[-30, -108]} maoD={[30, -108]} />
   </g>
-  <Balao x={1500} y={330} w={560} h={240} tam={140} ponta={[1060, 770]} txt={["*#@%&!*"]} s={salta(a, M.xing - 0.06, 0.25)} rot={g ? 3 * s_(a * 30) : 0} />
+  <Balao x={1500} y={330} w={560} h={240} tam={140} ponta={[1140, 700]} txt={["*#@%&!*"]} s={salta(a, M.xing - 0.06, 0.25)} rot={g ? 3 * s_(a * 30) : 0} />
 </V>; };
 // ---------------------------------------------------------------- P5 — aposta ganha: empurra as fichas e põe o pé pra cima
 const c5 = (a: number) => {
@@ -104,8 +104,10 @@ const c5 = (a: number) => {
       <Mesa x0={620} x1={1520} y0={850} alt={150} cor="#3f7f6a" />
       {[[1010, 7, "#d8604a"], [1140, 9, "#6f93b8"], [1270, 6, "#f2c94c"]].map(([x, n, c], i) => <g key={i} transform={`translate(${(x as number) - 190 * suave(a, C.p5 + 0.05, C.p5 + 0.6)} ${870})`}><Pilha4 n={n as number} cor={c as string} /></g>)}
       <g transform={`translate(720 ${lerp(-300, 560, planta)}) rotate(${2 * s_(a * 3)})`}><Aposta4 w={470} pe={240} linhas={[["VAI", 100], ["*XINGAR*", 132]]} /></g>
+      {/* óculos escuros de quem já ganhou */}
+      {rel > 0 && <g transform={`translate(${lerp(1340, 1450, rel)} 1050) rotate(${lerp(0, 17, rel)}) scale(2.35) translate(0 ${lerp(-90, 0, salta(a, M.par, 0.35))})`} opacity={rel}>{[-34, 34].map((x) => <path key={x} d={`M${x - 26} -202 L${x + 26} -202 Q${x + 26} -168 ${x} -168 Q${x - 26} -168 ${x - 26} -202 Z`} fill="#2f2a3a" {...J27} strokeWidth={3} />)}<path d="M-8 -198 Q0 -206 8 -198 M-60 -200 L-80 -206 M60 -200 L80 -206" stroke={L} strokeWidth={4} fill="none" /><path d="M-52 -196 L-40 -180 M16 -196 L28 -180" stroke="#fffdf6" strokeWidth={4} strokeLinecap="round" /></g>}
       {/* pés pra cima na mesa */}
-      {rel > 0 && [0, 1].map((i) => <g key={i} opacity={rel} transform={`translate(${1370 + i * 92} ${822 - i * 22}) rotate(${-14 + 8 * s_(a * 6 + i)})`}><path d="M20 30 Q74 40 104 90" stroke={L} strokeWidth={44} fill="none" strokeLinecap="round" /><path d="M20 30 Q74 40 104 90" stroke="#6a5278" strokeWidth={28} fill="none" strokeLinecap="round" /><ellipse rx={42} ry={50} fill="#8d739b" {...J27} strokeWidth={7} /></g>)}
+      {rel > 0 && [0, 1].map((i) => <g key={i} opacity={rel} transform={`translate(${1270 + i * 120} ${778 - i * 14}) rotate(${-10 + 8 * s_(a * 6 + i)})`}><path d="M10 20 Q80 70 170 40" stroke={L} strokeWidth={48} fill="none" strokeLinecap="round" /><path d="M10 20 Q80 70 170 40" stroke="#6a5278" strokeWidth={33} fill="none" strokeLinecap="round" /><ellipse rx={46} ry={58} fill="#6a5278" {...J27} strokeWidth={7} /><ellipse cy={14} rx={24} ry={24} fill="#e88f9c" />{[-24, 0, 24].map((x) => <circle key={x} cx={x} cy={-30 + abs(x) * 0.3} r={11} fill="#e88f9c" />)}</g>)}
       <Ov id="p4e" a={a} k={1} x={330} y={1240} s={2.1} expr={rel > 0.5 ? "firme" : "surpresa"} vira={0.8} olho={[22, -4]} maoE={[-30, -104]} maoD={rel > 0.5 ? [30, -104] : [108, -170]} />
     </g>
     <Placa x={1380} y={180} w={760} rot={2} linhas={[["*APOSTA GANHA?*", 92]]} s={salta(a, M.apos - 0.1, 0.3)} />
@@ -127,7 +129,7 @@ const c6 = (a: number) => {
 };
 // ---------------------------------------------------------------- P7 — de joelhos, chorando; a ovelha encosta
 const Ajoelhado: React.FC<{ id: string; a: number; x: number; y: number; s: number; expr: "chora" | "triste" | "calmo" | "olhos-fechados"; desce?: number; incl?: number; maoE: [number, number]; maoD: [number, number]; lagrima?: number }> = ({ id, a, x, y, s, desce = 1, incl, maoE, maoD, lagrima, expr }) => <g>
-  <clipPath id={`${id}k`}><rect x={x - 600} y={-600} width={1200} height={y - 30 * s + 600} /></clipPath>
+  <clipPath id={`${id}k`}><rect x={x - 600} y={-600} width={1200} height={y - 30 * s * c01(desce * 2) + 100 * (1 - c01(desce * 2)) + 600} /></clipPath>
   <g clipPath={`url(#${id}k)`}><Ps id={id} a={a} {...JOPOBRE33} x={x} y={y + 58 * s * desce} s={s} expr={expr} incl={incl} maoE={maoE} maoD={maoD} lagrima={lagrima} /></g>
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={k01(desce, 0.5, 0.9)}><Joelhos4 cor="#d9c7a0" pele={PELE.media} /></g>
 </g>;
@@ -183,9 +185,9 @@ const c10 = (a: number) => { const q = k01(a, M.err, M.err + 0.8), vira = k01(a,
 const c11 = (a: number) => { const bate = M.novo - 0.05, h = Easing.in(Easing.quad)(k01(a, bate - 0.3, bate)); return <V>
   <Fundo id="p4f11" />
   <g filter="url(#t2)">
-    <Diabo26 x={1230} y={1060} s={2.55} expr={a > bate ? "sonso" : "bravo"} olho={[-10, 4]} maoE={[-150, lerp(-290, -92, h)]} maoD={[120, -110]} fase={a * 6} />
+    <Diabo26 x={1230} y={1060} s={2.55} expr={a > bate ? "sonso" : "bravo"} olho={[-10, 4]} maoE={[-150, lerp(-290, -180, h)]} maoD={[120, -110]} fase={a * 6} />
     <Mesa x0={560} x1={1700} y0={840} alt={150} cor="#3f7f6a" />
-    <g transform={`translate(848 ${lerp(1060 - 290 * 2.55, 828, h)})`}><Pilha4 n={8} cor="#6f93b8" s={1.25} /></g>
+    <g transform={`translate(848 ${lerp(1060 - 290 * 2.55 + 40, 828, h)})`}><Pilha4 n={8} cor="#6f93b8" s={1.25} /></g>
     <g transform={`translate(1520 ${620 + 4 * s_(a * 3)}) rotate(3)`}><Aposta4 w={380} pe={230} linhas={[["*2ª*", 150], ["APOSTA", 88]]} s={salta(a, bate, 0.3)} /></g>
     <Ov id="p4k" a={a} k={1} x={320} y={1230} s={2.1} expr={a > bate ? "surpresa" : "feliz"} vira={0.8} olho={[22, -4]} maoE={[-30, -104]} maoD={[108, -150]} />
   </g>
@@ -290,8 +292,8 @@ const RASGO = "M10 -430 L-30 -300 L26 -200 L-28 -90 L30 20 L-24 130 L22 240 L-20
 const c19 = (a: number) => { const r = suave(a, M.perde - 0.05, M.perde + 0.35), q = k01(a, M.aposta - 0.15, M.aposta + 0.75); return <V>
   <FundoRaios a={a} cx={1180} cy={520} />
   <g filter="url(#t2)">
-    <Diabo26 x={1150} y={1140} s={2.6} expr={r > 0.2 ? "susto" : "sonso"} boca={r > 0.2 ? 0.9 : 0.3} olho={[0, r > 0.2 ? 10 : 0]} maoE={[-112 - 60 * r, -120]} maoD={[112 + 60 * r, -120]} fase={a * 11} suor={r > 0.3} garraE garraD />
-    {[-1, 1].map((l) => <g key={l} transform={`translate(${1150 + l * 170 * r} ${790 + 40 * r * r}) rotate(${l * 15 * r})`}>
+    <Diabo26 x={1150} y={1140} s={2.6} expr={r > 0.2 ? "susto" : "sonso"} boca={r > 0.2 ? 0.9 : 0.3} olho={[0, r > 0.2 ? 10 : 0]} maoE={[-112 - 80 * r, -140]} maoD={[112 + 80 * r, -140]} fase={a * 11} suor={r > 0.3} garraE garraD />
+    {[-1, 1].map((l) => <g key={l} transform={`translate(${1150 + l * 250 * r} ${740 + 40 * r * r}) rotate(${l * 15 * r})`}>
       <clipPath id={`p4rz${l > 0 ? "d" : "e"}`}><path d={`${RASGO} L${l * 440} 430 L${l * 440} -430 Z`} /></clipPath>
       <g transform="scale(0.72)"><g clipPath={`url(#p4rz${l > 0 ? "d" : "e"})`}><Ficha33 v={["CAI", "VAI DESISTIR", "?", "?"]} k={4} /></g>{r > 0.02 && <path d={RASGO} fill="none" {...J27} strokeWidth={8} />}</g>
     </g>)}
@@ -316,8 +318,8 @@ export const PLANOS_4: Plano[] = [
   { de: C.p14, cam: push(1.0, 1.04, 960, 540, 1100, 500), cena: c14 },
   { de: C.p15, cam: push(1.0, 1.05, 960, 540, 1130, 700), cena: c15 },
   { de: C.p16, cam: push(1.0, 1.06, 960, 540, 1150, 620), cena: c16 },
-  { de: C.p17, cam: push(1.0, 1.05, 960, 540, 1000, 560), cena: c17 },
-  { de: C.p18, cam: push(1.02, 1.08, 960, 540, 1000, 500), cena: c18 },
+  { de: C.p17, cam: push(1.1, 1.15, 880, 580, 880, 570), cena: c17 },
+  { de: C.p18, cam: push(1.13, 1.2, 880, 570, 900, 540), cena: c18 },
   { de: C.p19, cam: push(1.0, 1.04, 960, 540, 1150, 620), cena: c19 },
 ];
 export const APOIO_4: Ap[] = [

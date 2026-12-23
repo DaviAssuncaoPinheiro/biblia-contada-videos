@@ -12,7 +12,7 @@ import { cena1, OlhoLupa } from "./planos1";
 const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
 const M = {
   pensa: w("F1", "pensa"), so: w("F1", "só"), ouve: w("F1", "ouve"), oq2: w("F1", "O", 2), resp: w("F1", "responder"), eh: w("F1", "é"), decide: w("F1", "decide"),
-  quem: w("F1", "Quem"), vai: w("F1", "vai", 2), deus: w("F1", "Deus", 2), viu: w("F1", "viu"), e: w("F1", "E"), perdao: w("F1", "perdão"), tem: w("F1", "tem"), festa: w("F1", "festa"),
+  quem: w("F1", "Quem"), vai: w("F1", "vai", 2), deus: w("F1", "Deus", 2), viu: w("F1", "viu"), e: w("F1", "E", 2), perdao: w("F1", "perdão"), tem: w("F1", "tem"), festa: w("F1", "festa"),
   manda: w("F2", "Manda"), pra: w("F2", "pra"), acha: w("F2", "acha"), que: w("F2", "que"), jeito: w("F2", "jeito"), esc: w("F2", "E"), isso: w("F2", "isso"), ele: w("F2", "ele"), final: w("F2", "final"),
 };
 const C = { p2: D(M.oq2 - 0.08), p3: D(M.quem - 0.06), p4: D(M.e - 0.06), p5: D(M.festa + 0.42), p6: D(M.que - 0.06), p7: D(M.esc - 0.06) };
@@ -38,7 +38,7 @@ const fa = (a: number) => { const luz = suave(a, M.so - 0.1, M.ouve + 0.2), ent 
       {/* o Diabinho com uma corneta no ouvido: não ouve nada */}
       <Diabo26 x={1560 - 40 * suave(a, INI.final, M.so)} y={1190} s={2.05} rot={-8} expr={a > M.so ? "tonto" : "esforco"} olho={[-10, -4]} maoE={[-132, -190]} maoD={[150, -110]} fase={a * 7} garraE />
       <g transform={`translate(${1290 - 40 * suave(a, INI.final, M.so)} ${800 + 6 * s_(a * 6)}) rotate(${-10 + 4 * s_(a * 5)})`}><path d="M-130 -96 Q-70 -30 20 -18 L120 -14 L120 16 L20 18 Q-70 30 -130 96 Q-170 0 -130 -96 Z" fill="#f2c94c" {...J27} strokeWidth={8} /><ellipse cx={-136} cy={0} rx={32} ry={94} fill="#a37450" {...J27} strokeWidth={7} /></g>
-      <Ov id="p7ao" a={a} k={1} x={250} y={1260} s={2.45} expr={a > M.so ? "doce" : "firme"} vira={0.6} olho={[20, -14]} maoE={[-46, -100]} maoD={[30, -186]} />
+      <Ov id="p7ao" a={a} k={1} x={250} y={1260} s={2.45} expr={a > M.so ? "doce" : "firme"} vira={0.6} olho={[20, -14]} maoE={[-46, -100]} maoD={[26, -130]} />
     </g>
     {a > M.so && <Brilhos a={a} pts={[[790, 190, 34], [1420, 130, 40], [1330, 420, 26]]} />}
   </V>; };
@@ -51,8 +51,8 @@ const fb = (a: number) => { const v = k01(a, M.eh - 0.04, M.eh + 0.26), sx = v <
     <g filter="url(#t2)">
       <Bia id="p7bb" a={a} k={2} x={680} y={1360} s={3.05} expr={novo ? "sorri" : a > M.resp ? "olhos-fechados" : "calmo"} vira={novo ? 0 : 0.6} incl={novo ? -3 : 3} maoE={[-52, -118]} maoD={[108, -196]} />
       <g transform={`translate(0 ${lerp(700, 0, sobe)})`}>
-        <path d="M1000 900 L1190 560" stroke={L} strokeWidth={46} strokeLinecap="round" /><path d="M1000 900 L1190 560" stroke="#b9793f" strokeWidth={30} strokeLinecap="round" />
-        <circle cx={1012} cy={878} r={40} fill="#e8b48c" {...J27} strokeWidth={7} />
+        <path d="M945 860 L1195 545" stroke={L} strokeWidth={46} strokeLinecap="round" /><path d="M945 860 L1195 545" stroke="#b9793f" strokeWidth={30} strokeLinecap="round" />
+        <circle cx={1018} cy={764} r={38} fill="#e8b48c" {...J27} strokeWidth={7} />
         <g transform={`translate(1290 420) rotate(${-3 + (novo ? 1.5 * s_(a * 5) : 5 * s_(a * 6))}) scale(${Math.max(0.03, sx)} 1)`}>
           <path d="M-350 -235 L346 -245 L356 232 L-344 240 Z" fill="#b9793f" {...J27} strokeWidth={9} /><path d="M-312 -198 L308 -206 L316 196 L-306 202 Z" fill={novo ? "#fffaf0" : "#d9cdb4"} {...J27} strokeWidth={6} />
           {novo ? <g textAnchor="middle" fontFamily={FONTE.titulo}><text y={-28} fontSize={170} fill={L}>AINDA</text><text y={160} fontSize={190} fill="#c8392b">CREIO</text></g>
@@ -67,7 +67,7 @@ const fb = (a: number) => { const v = k01(a, M.eh - 0.04, M.eh + 0.26), sx = v <
 
 // ---------------------------------------------------------------- F1c — quem você vai ser, Deus já viu
 const fc = (a: number) => { const tira = suave(a, M.deus - 0.12, M.viu - 0.05), viu = a > M.viu - 0.15, so = 2.5;
-  const hx = lerp(96, -40, tira), hy = lerp(-196, -96, tira), mx = 340 + so * hx, my = 1270 + so * hy;
+  const hx = lerp(114, -30, tira), hy = lerp(-196, -96, tira), mx = 340 + so * hx, my = 1270 + so * hy;
   return <V>
     <Sala33 janela={null} cor={["#d5e6e2", "#c3dad5"]} />
     <path d="M760 -200 L1160 -200 L1500 960 L420 960 Z" fill="#fff3bf" opacity={0.35 + 0.55 * tira} filter="url(#bri2)" />
@@ -132,7 +132,7 @@ const fg = (a: number) => { const card = salta(a, C.p6 + 0.08, 0.35, 1.3);
         <circle cy={-80} r={255} fill="none" {...J27} strokeWidth={10} />
         <text y={320} fontFamily={FONTE.titulo} fontSize={170} fill={L} textAnchor="middle">LÉO</text>
       </g>
-      <Rafa id="p7gr" a={a} k={2} x={620} y={1430} s={2.95} expr={a > M.jeito - 0.1 ? "firme" : "triste"} vira={0.6} incl={4} maoE={[-48, -110]} maoD={[74, -172]} objD={<g transform="rotate(-8)"><rect x={-22} y={-62} width={56} height={100} rx={11} fill="#2f2a3a" {...J27} /><rect x={-14} y={-52} width={40} height={76} rx={5} fill="#bfe0ec" /></g>} />
+      <Rafa id="p7gr" a={a} k={2} x={620} y={1430} s={2.95} expr={a > M.jeito - 0.1 ? "calmo" : "triste"} vira={0.6} incl={4} maoE={[-48, -110]} maoD={[74, -172]} objD={<g transform="rotate(-8)"><rect x={-22} y={-62} width={56} height={100} rx={11} fill="#2f2a3a" {...J27} /><rect x={-14} y={-52} width={40} height={76} rx={5} fill="#bfe0ec" /></g>} />
       <Ov id="p7go" a={a} k={1} x={220} y={1260} s={2.2} expr="triste" vira={0.6} olho={[22, -8]} incl={-4} maoE={[-46, -96]} maoD={[104, -176]} />
     </g>
   </V>; };
@@ -155,11 +155,11 @@ const Fone: React.FC<{ a: number; n: number; env: number; azul: boolean; aperto:
   <g transform={`translate(276 320) scale(${1 - 0.18 * aperto})`}><circle r={66} fill="#4f8a6c" {...J27} strokeWidth={6} /><path d="M-24 -30 L38 0 L-24 30 L-11 0 Z" fill="#fffaf0" {...J27} strokeWidth={4} /></g>
   {Array.from({ length: 9 }, (_, i) => <rect key={i} x={-312 + i * 70} y={440} width={58} height={56} rx={11} fill={!foi && n > 0 && n < 23 && i === (n * 4) % 9 ? "#f2c94c" : "#fffaf0"} stroke={L} strokeWidth={3} />)}
 </g>; };
-const T_ENV = M.ele + 0.5, DIGITA0 = M.isso - 0.35, DIGITA1 = M.ele + 0.3;
+const T_ENV = M.ele + 0.25, DIGITA0 = M.isso - 0.5, DIGITA1 = M.ele + 0.05, AZUL = M.ele + 0.75;
 const fh = (a: number) => {
   const t = a - FIM; // tempo do laço: termina em 0, igual ao quadro 0
   if (a >= LOOP + 0.52) return cena1(t);
-  const n = Math.floor(k01(a, DIGITA0, DIGITA1) * (MSG[0].length + MSG[1].length)), env = salta(a, T_ENV, 0.22, 1.2), foi = a >= T_ENV, azul = a >= M.final - 0.12;
+  const n = Math.floor(k01(a, DIGITA0, DIGITA1) * (MSG[0].length + MSG[1].length)), env = salta(a, T_ENV, 0.22, 1.2), foi = a >= T_ENV, azul = a >= AZUL;
   const sobe = Easing.out(Easing.back(1.2))(k01(a, LOOP, LOOP + 0.28)), iris = Easing.in(Easing.cubic)(k01(a, LOOP + 0.22, LOOP + 0.52));
   const z = Easing.out(Easing.quad)(k01(t, -0.2, 3)); // mesma conta da cena1 perto de t=0
   const lx = 1246 + 5 * s_(t * 2.2), ly = lerp(784, 742, z), dy = 900 * (1 - sobe);
@@ -170,7 +170,7 @@ const fh = (a: number) => {
       {azul && <ellipse cx={960} cy={480} rx={760} ry={620} fill="#d8f0ff" opacity={0.8} filter="url(#bri2)" />}
       <g filter="url(#t2)">
         <g transform={`translate(960 ${lerp(1500, 530, salta(a, C.p7, 0.35, 1.0))})`}><Fone a={a} n={n} env={env} azul={azul} aperto={pulso(a, [T_ENV - 0.02], 9)} /></g>
-        <Diabo26 x={1660} y={1220} s={1.75} espelha expr={azul ? "susto" : "sonso"} olho={[14, -8]} maoE={[-110, -90]} maoD={azul ? [70, -196] : [150, -170]} fase={a * 7} suor={azul} rot={azul ? 10 : -6} />
+        <Diabo26 x={1660 + 420 * suave(a, LOOP - 0.3, LOOP - 0.02)} y={1220 + 560 * suave(a, LOOP - 0.3, LOOP - 0.02)} s={1.75} espelha expr={azul ? "susto" : "sonso"} olho={[14, -8]} maoE={[-110, -90]} maoD={azul ? [70, -196] : [150, -170]} fase={a * 7} suor={azul} rot={azul ? 10 : -6} />
         <Ov id="p7ho" a={a} k={1} x={290} y={1270} s={2.4} expr={azul ? "ri" : foi ? "surpresa" : "doce"} vira={0.6} olho={[22, -6]} pulo={azul ? 18 * abs(s_(a * 9)) : 0} maoE={azul ? [-84, -200] : [-46, -96]} maoD={azul ? [100, -196] : [104, -150]} />
       </g>
       {azul && <Brilhos a={a} pts={[[430, 250, 40], [1490, 300, 44], [1470, 660, 30]]} />}
@@ -202,5 +202,5 @@ export const APOIO_7: Ap[] = [
 export const SFX_7: Sfx[] = [
   { t: M.so - 0.08, sfx: "luz", forca: 0.45 }, { t: C.p2 + 0.05, sfx: "whoosh", forca: 0.35 }, { t: M.eh, sfx: "whoosh", forca: 0.45 }, { t: M.eh + 0.13, sfx: "impacto_luz", forca: 0.5 },
   { t: M.deus - 0.1, sfx: "pano", forca: 0.45 }, { t: M.viu - 0.1, sfx: "coral_brilho", forca: 0.45 }, { t: M.tem, sfx: "sinos_alegria", forca: 0.5 }, { t: M.pra - 0.04, sfx: "papel_arranca", forca: 0.4 }, { t: M.pra + 0.1, sfx: "whoosh", forca: 0.4 },
-  { t: C.p6 + 0.1, sfx: "pop", forca: 0.35 }, { t: C.p7 + 0.05, sfx: "whoosh", forca: 0.35 }, { t: DIGITA0, sfx: "caneta", forca: 0.3 }, { t: T_ENV, sfx: "pop", forca: 0.45 }, { t: M.final - 0.12, sfx: "ding", forca: 0.5 }, { t: LOOP, sfx: "boing", forca: 0.45 },
+  { t: C.p6 + 0.1, sfx: "pop", forca: 0.35 }, { t: C.p7 + 0.05, sfx: "whoosh", forca: 0.35 }, { t: DIGITA0, sfx: "caneta", forca: 0.3 }, { t: T_ENV, sfx: "pop", forca: 0.45 }, { t: AZUL, sfx: "ding", forca: 0.5 }, { t: LOOP, sfx: "boing", forca: 0.45 },
 ];
