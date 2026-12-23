@@ -48,3 +48,4 @@ As regras descrevem os vencedores, mas ainda não separam os vídeos novos.
 | 34 O que você leva pro céu | 7/8 | 3:57 estimado |
 | 35 O que Jesus nunca fez | 7/8 | 4:03 estimado |
 | 36 O que Deus nunca prometeu | 8/8 | 4:01 estimado |
+| 37 Perguntas que Deus te faz | 6/8 | 3:56 estimado; o versículo (Gênesis 3) é citado aos 9 s, mas a régua não reconhece "Gênesis" |
