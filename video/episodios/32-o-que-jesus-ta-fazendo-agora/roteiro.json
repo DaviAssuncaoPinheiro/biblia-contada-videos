@@ -1,0 +1,223 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 32,
+ "slug": "32-o-que-jesus-ta-fazendo-agora",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "O que Jesus tá fazendo AGORA",
+ "decupagem": "claude/roteiro-32-o-que-jesus-ta-fazendo-agora.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Jesus voltou pro céu e foi descansar? Não. Tem quatro coisas que ele tá fazendo agora. Tá escrito: Hebreus sete, vinte e cinco."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina ele sentado num trono, só esperando o fim do mundo. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "A primeira tem o seu nome no meio, enquanto você vê esse vídeo.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é a única que ele aparece de pé. E o motivo é lindo.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: ele tá orando por você.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Hebreus sete, vinte e cinco: ele vive sempre pra pedir por quem chega em Deus através dele. Sempre.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Quer ver como é? Pedro jurou que nunca ia abandonar Jesus. E Jesus já sabia que ele ia cair. Sabe o que ele falou?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Eu orei por você, pra sua fé não acabar.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I1d",
+   "texto": "Repara: ele orou antes. Antes do erro, antes do choro, antes do Pedro pedir ajuda.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1d2",
+   "texto": "E Pedro caiu mesmo. Três vezes. Chorou. Só que, semanas depois, ele tava de pé, falando de Jesus pra três mil pessoas. A fé dele não acabou.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1e",
+   "texto": "Lembra daquele dia que você não conseguiu nem orar? Alguém orou por você. E foi ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: ele tá arrumando um lugar pra você.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J2",
+   "texto": "Na casa do meu Pai tem muito lugar. Eu vou preparar um pra vocês.",
+   "silencio_antes": 0.14,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2b",
+   "texto": "João catorze, dois. Os discípulos tavam com medo do futuro. E ele falou de uma casa.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I2c",
+   "texto": "E olha quem tá arrumando. Antes de tudo, ele trabalhava com madeira. Em Nazaré, o povo chamava ele de: o carpinteiro.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2c2",
+   "texto": "Não é quartinho dos fundos. Não é o que sobrou. É preparado.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2d",
+   "texto": "Você só arruma o quarto pra quem você quer que venha.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2e",
+   "texto": "Talvez você more de favor. Talvez você nunca sentiu que era o seu lugar. Lá tem um. E ele prometeu: eu volto pra buscar vocês.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: ele tá segurando tudo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Hebreus um, três: ele sustenta todas as coisas pela palavra dele. Todas.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3b2",
+   "texto": "O sol nasceu hoje, e ninguém precisou acordar ele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3c",
+   "texto": "O seu coração bateu umas cem mil vezes desde ontem. Você não precisou mandar em nenhuma.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Um dia, veio uma ventania no mar. Os discípulos gritando, tirando água do barco. E Jesus? Dormindo no travesseiro.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "Acordaram ele: o senhor não se importa? E ele falou com o vento:",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "J3",
+   "texto": "Silêncio. Fica quieto.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3f",
+   "texto": "E o mar ficou liso. Na mesma hora.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3g",
+   "texto": "Você acha que tá segurando a casa, as contas, os filhos? Você tá segurando uma pontinha. Ele tá segurando você.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que ele aparece de pé.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: ele tá esperando quem chega.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Quase sempre, a Bíblia mostra Jesus sentado do lado direito de Deus. Sentado, porque o que ele fez na cruz tá pronto.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I4d",
+   "texto": "Mas teve um dia diferente. Estêvão ficou sozinho, no meio de um monte de gente com raiva, só porque ele falou de Jesus.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4e",
+   "texto": "E ele olhou pra cima e falou: eu tô vendo o céu aberto, e Jesus de pé. Atos sete, cinquenta e seis.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4f",
+   "texto": "De pé. A Bíblia não explica por quê. Mas muita gente acredita que ele levantou… pra receber Estêvão.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4f2",
+   "texto": "E sabe a última coisa que Estêvão pediu? Que Deus perdoasse aquela gente. E, no meio deles, tinha um rapaz olhando tudo: Saulo. Que depois virou… Paulo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4g",
+   "texto": "E se tem alguém que você ama, e que já foi com Jesus… essa pessoa não chegou num lugar vazio.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "F1",
+   "texto": "Orando por você. Arrumando o seu lugar. Segurando o que você não consegue. Jesus não tá longe. Ele tá ocupado com você.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Manda pra quem acha que Deus esqueceu. E escreve só isso: ele tá orando por você.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

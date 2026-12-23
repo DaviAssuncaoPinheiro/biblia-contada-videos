@@ -30,8 +30,8 @@ export const cena1 = (a: number) => {
     <FundoRaios a={a} cx={1150} cy={560} />
     <g filter="url(#t2)">
       <g transform={`translate(1130 ${640 + 6 * s_(a * 3)})`}><Livro31 qual="vida" a={a} s={1.6} rot={-1.5} vira={lerp(0.7, 1, k01(a, -0.1, 0.55))} linhas={0} esq={<g>{[-190, -110, -30, 50, 130, 210].map((y, i) => <path key={i} d={`M-180 ${y} q45 -9 90 0 t90 0 t${60 + ((i * 53) % 80)} 0`} fill="none" stroke="#a48d6f" strokeWidth={9} strokeLinecap="round" />)}</g>}
-        dir={<g><TxtPag y={-96} linhas={[["TEM O", 104], ["*SEU NOME?*", 92]]} /><Linha y={150} /></g>} /></g>
-      <g transform={`translate(${lerp(1390, 1480, q)} ${lerp(690, 838, q) + 8 * s_(a * 9)}) rotate(6)`}><MaoDeus30 a={a} s={0.92} semLuz /></g>
+        dir={<g><TxtPag y={-96} linhas={[["TEM O", 112], ["*SEU NOME?*", 96]]} /><Linha y={118} /></g>} /></g>
+      <g transform={`translate(${lerp(1560, 1400, q) + 10 * s_(a * 9)} ${lerp(930, 902, q)}) rotate(80)`}><MaoDeus30 a={a} s={0.86} semLuz /></g>
       <Ov id="c1o" a={a} k={1} x={330} y={1320} s={2.85} expr="surpresa" vira={0.55} olho={[22, -10]} pulo={14 * abs(s_(a * 7))} maoE={[-78, -192 + 8 * s_(a * 13)]} maoD={[86, -204 + 8 * s_(a * 13 + 1)]} />
     </g>
     <Brilhos a={a} pts={[[700, 180, 34], [1800, 330, 36], [560, 420, 26]]} />
@@ -53,13 +53,13 @@ const cena3 = (a: number) => { const ent = Easing.out(Easing.back(1.1))(k01(a, C
 </V>; };
 // ---------------------------------------------------------------- P4 — os quatro se abrem na biblioteca do céu
 const cena4 = (a: number) => <V>
-  <Biblioteca31 a={a} />
-  <g filter="url(#t2)">{LIV.map((q, n) => { const k = Easing.out(Easing.back(1.3))(k01(a, M.foram - 0.16 + n * 0.13, M.foram + 0.2 + n * 0.13)); return <g key={q} transform={`translate(${[560, 1010, 1430, 990][n]} ${[430, 300, 470, 700][n] + 8 * s_(a * 2.4 + n)})`}><Livro31 qual={q} a={a} abre={Math.max(0.02, k)} s={[0.5, 0.46, 0.5, 0.72][n]} rot={[-8, 3, 9, 0][n]} linhas={7} luz={0.9 * k} /></g>; })}
+  <Biblioteca31 a={a} /><ellipse cx={1000} cy={520} rx={620} ry={420} fill="#fff3bf" opacity={0.8 * k01(a, M.foram - 0.1, M.ab)} filter="url(#bri2)" />
+  <g filter="url(#t2)">{LIV.map((q, n) => { const k = Easing.out(Easing.back(1.3))(k01(a, M.foram - 0.16 + n * 0.13, M.foram + 0.2 + n * 0.13)); return <g key={q} transform={`translate(${[560, 1010, 1430, 990][n]} ${[430, 300, 470, 700][n] + 8 * s_(a * 2.4 + n)})`}><Livro31 qual={q} a={a} abre={Math.max(0.02, k)} s={[0.5, 0.46, 0.5, 0.72][n]} rot={[-8, 3, 9, 0][n]} linhas={7} luz={0} /></g>; })}
     <Ov id="c4o" a={a} k={1} x={300} y={1230} s={2.2} expr={a > M.ab ? "ri" : "surpresa"} vira={0.6} olho={[20, -16]} pulo={16 * abs(s_(a * 7))} maoE={[-76, -196]} maoD={[86, -204]} /></g>
   <Brilhos a={a} pts={[[760, 160, 30], [1290, 200, 30], [1640, 720, 28]]} />
 </V>;
 // ---------------------------------------------------------------- P5/P6 — o caderninho dos erros (o que você imagina)
-const ERROS = ["MENTI", "GRITEI", "DORMI NA MISSA", "XINGUEI NO TRÂNSITO", "DE NOVO"];
+const ERROS = ["MENTI", "GRITEI", "FUREI A FILA", "XINGUEI NO TRÂNSITO", "DE NOVO"];
 const Caderno: React.FC<{ n: number }> = ({ n }) => <g><path d="M-250 -320 L250 -326 L256 330 L-246 336 Z" fill="#c8392b" {...J27} strokeWidth={7} /><path d="M-226 -290 L232 -296 L236 306 L-222 312 Z" fill="#fffaf0" {...J27} strokeWidth={5} />{Array.from({ length: 9 }, (_, i) => <g key={i}><circle cx={-200 + i * 50} cy={-306} r={9} fill={L} /><path d={`M${-200 + i * 50} -306 q-16 -44 4 -52 q16 6 -2 50`} fill="none" stroke="#8d8478" strokeWidth={7} /></g>)}
   <text y={-200} fontFamily={FONTE.titulo} fontSize={76} fill="#c8392b" textAnchor="middle">SEUS ERROS</text>{ERROS.map((e, i) => { const len = Math.max(0, Math.min(e.length, Math.floor(n * 5 * 12 - i * 12))); return <g key={i}><path d={`M-196 ${-88 + i * 88} L204 ${-92 + i * 88}`} stroke="#d9c9ae" strokeWidth={4} /><text x={-192} y={-102 + i * 88} fontFamily={FONTE.titulo} fontSize={Math.min(60, 820 / e.length)} fill={COR.tinta}>{e.slice(0, len === 12 && e.length > 12 ? e.length : len)}</text></g>; })}</g>;
 const cena5 = (a: number) => <V>
@@ -112,7 +112,7 @@ const cena11 = (a: number) => { const d = suave(a, C.p11, M.seu + 0.1), v = a > 
   <rect x={-200} y={-200} width={2400} height={1500} fill="#fffaf0" /><ellipse cx={1180} cy={820} rx={820} ry={420} fill="#fff0ae" opacity={0.9} filter="url(#bri2)" /><path d="M120 -200 L150 1300" stroke="#e0a53a" strokeWidth={90} /><path d="M66 -200 L96 1300 M176 -200 L206 1300" stroke={L} strokeWidth={6} />
   <g filter="url(#t2)"><g transform={`translate(0 ${-40 * d})`}>{["MARTA", "LUCAS"].map((n, i) => <g key={n}><text x={1180} y={270 + i * 250} fontFamily={FONTE.titulo} fontSize={170} fill={COR.tinta} textAnchor="middle">{n}</text><path d={`M700 ${310 + i * 250} L1660 ${304 + i * 250}`} stroke="#d9c49a" strokeWidth={7} /></g>)}
       <path d="M740 860 L1620 860" stroke="#c8392b" strokeWidth={14} strokeDasharray="44 26" strokeLinecap="round" />{a > M.seu - 0.05 && <g transform={`translate(1180 800) scale(${salta(a, M.seu - 0.05, 0.26)}) rotate(-2)`}><text y={24} fontFamily={FONTE.titulo} fontSize={220} fill="#c8392b" textAnchor="middle">VOCÊ?</text></g>}</g>
-    <g transform={`translate(${lerp(1180, 1560, suave(a, M.seu - 0.2, M.seu + 0.1))} ${my - 40}) scale(-1.5 1.5)`}><Lupa26 rot={v ? 4 * s_(a * 9) : -4} /></g>
+    <g transform={`translate(${lerp(1180, 2350, suave(a, M.seu - 0.2, M.seu + 0.14))} ${my - 40}) scale(-1.5 1.5)`}><Lupa26 rot={v ? 4 * s_(a * 9) : -4} /></g>
     <Ov id="cbo" a={a} k={1} x={400} y={1330} s={2.7} expr={v ? "fala" : "surpresa"} vira={v ? 0 : 0.6} olho={v ? [0, 0] : [22, 0]} maoE={[-56, -96]} maoD={[118, v ? -190 : -176]} /></g>
 </V>; };
 void LuzMao30; void pulso;

@@ -8,7 +8,8 @@ import { Pergaminho2 } from "../../estilo/v2/ovelha2";
 import { PELE } from "../../estilo/v2/pessoa2";
 import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, V, w } from "./comum";
-import { Camelo28, CasaBelem28, MAGOS, MARIA2, Menino28, MeninoSemLuz, Ouro, Pessoa2Mago, Placa, Presente28, Presepio28, Raios27, Ref26, SalaVo28 } from "./elenco2";
+import { Camelo28, CasaBelem28, MAGOS, MARIA2, Menino28, MeninoSemLuz, Ouro, Pessoa2Mago, Placa, Presente28, Presepio28, Ref26, SalaVo28 } from "./elenco2";
+import { FundoRaios } from "./kit28";
 
 const s_ = Math.sin, L = "#3b2416";
 const J = { stroke: L, strokeWidth: 4.5, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
@@ -100,7 +101,7 @@ const c4 = (a: number) => {
   const ts = [M.ouro, M.incenso, M.mirra], xs = [820, 1230, 1630], bate = ts.filter((t) => a >= t).length, peso = ts.reduce((z, t) => z + (a >= t ? Math.exp(-8 * (a - t)) * s_((a - t) * 34) : 0), 0);
   const espera = a < M.ouro - 0.15;
   return <V>
-    <Raios27 x={1220} y={560} a={a} cor="#f6d27a" fundo="#fbeccb" />
+    <FundoRaios a={a} cx={1220} cy={560} />
     <g filter="url(#t2)">
       <Ov id="p2o4" a={a} k={1} x={320} y={1000 - 50 * Math.abs(peso)} s={2.45} expr={bate === 3 ? "ri" : bate ? "surpresa" : "feliz"} vira={0.65} olho={[18, -4]} maoE={bate === 3 ? [-110, -200] : [-70, -80]} maoD={espera ? [88, -210 + 8 * s_(a * 9)] : [120, -150]} />
     </g>
