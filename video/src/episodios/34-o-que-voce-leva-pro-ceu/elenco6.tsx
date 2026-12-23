@@ -3,19 +3,31 @@ import React from "react";
 import { FONTE } from "../../estilo/tintaPapel";
 import { M } from "../../estilo/v2/ovelha2";
 import { Ps } from "./comum";
-import { CopoAgua34, J27, JESUS2 } from "./kit34";
+import { J27, JESUS2 } from "./kit34";
 
 const L = M.linha, s_ = Math.sin;
 const J = J27;
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 
 /** halo quente barato (sem filter): use <HaloDef/> uma vez no svg e <Halo/> à vontade */
-export const HaloDef: React.FC = () => <defs><radialGradient id="p6halo"><stop offset="0" stopColor="#fffdf0" stopOpacity="1" /><stop offset="0.45" stopColor="#ffe9a0" stopOpacity="0.7" /><stop offset="1" stopColor="#ffe9a0" stopOpacity="0" /></radialGradient></defs>;
+export const HaloDef: React.FC = () => <defs><radialGradient id="p6halo"><stop offset="0" stopColor="#ffffff" stopOpacity="1" /><stop offset="0.42" stopColor="#fff2a8" stopOpacity="0.85" /><stop offset="1" stopColor="#ffe070" stopOpacity="0" /></radialGradient></defs>;
 export const Halo: React.FC<{ x: number; y: number; r: number; o?: number }> = ({ x, y, r, o = 1 }) => <circle cx={x} cy={y} r={r} fill="url(#p6halo)" opacity={o} />;
+/** copinho de barro colorido com água, base (0,0), com um desenho opcional do que ele guarda */
+export const Copo: React.FC<{ s?: number; a?: number; cor?: string; icone?: string }> = ({ s = 1, a = 0, cor = "#c98a5a", icone }) => <g transform={`scale(${s})`}>
+  <path d="M-56 -140 L56 -140 L42 -8 Q0 8 -42 -8 Z" fill={cor} {...J} strokeWidth={6} /><ellipse cy={-140} rx={56} ry={17} fill="#fff3d6" {...J} strokeWidth={5} /><ellipse cy={-138} rx={44} ry={11} fill="#8fd0e6" stroke={L} strokeWidth={3} />
+  <path d={`M-24 ${-139 + 2 * s_(a * 5)} q12 -5 24 0`} stroke="#fffdf6" strokeWidth={4} fill="none" strokeLinecap="round" /><path d="M-41 -108 L-33 -34" stroke="#fffdf6" strokeWidth={9} strokeLinecap="round" opacity={0.55} />
+  {icone && <g transform="translate(4 -68)"><circle r={33} fill="#fffaf0" {...J} />
+    {icone === "cruz" && <path d="M-7 -21 L7 -21 L7 -7 L21 -7 L21 7 L7 7 L7 21 L-7 21 L-7 7 L-21 7 L-21 -7 L-7 -7 Z" fill="#e2483a" {...J} strokeWidth={3} />}
+    {icone === "pao" && <g><path d="M-23 10 Q-26 -18 0 -18 Q26 -18 23 10 Z" fill="#dba460" {...J} strokeWidth={3.5} /><path d="M-9 -10 l5 9 M6 -11 l5 9" stroke="#8a5631" strokeWidth={4} strokeLinecap="round" /></g>}
+    {icone === "carta" && <g><rect x={-22} y={-14} width={44} height={30} rx={4} fill="#f2c063" {...J} strokeWidth={3.5} /><path d="M-22 -13 L0 4 L22 -13" fill="none" {...J} strokeWidth={3.5} /></g>}
+    {icone === "coracao" && <path d="M0 20 C-30 0 -26 -22 -11 -22 C-4 -22 0 -14 0 -11 C0 -14 4 -22 11 -22 C26 -22 30 0 0 20 Z" fill="#e2483a" {...J} strokeWidth={3.5} />}
+    {icone === "folha" && <g><path d="M-18 18 Q-24 -22 22 -22 Q22 20 -18 18 Z" fill="#7fbf5a" {...J} strokeWidth={3.5} /><path d="M-18 18 L10 -10" {...J} strokeWidth={3.5} /></g>}
+  </g>}
+</g>;
 /** copinho guardado: halo + copo. base em (x,y) */
-export const Copinho: React.FC<{ x: number; y: number; s: number; a: number; f?: number; luz?: number }> = ({ x, y, s, a, f = 0, luz = 1 }) => <g>
-  <Halo x={x} y={y - 80 * s} r={(150 + 14 * s_(a * 2.6 + f)) * s} o={luz * (0.82 + 0.18 * s_(a * 3 + f))} />
-  <g transform={`translate(${x} ${y})`}><CopoAgua34 s={s} a={a + f} /></g>
+export const Copinho: React.FC<{ x: number; y: number; s: number; a: number; f?: number; luz?: number; cor?: string; icone?: string }> = ({ x, y, s, a, f = 0, luz = 1, cor, icone }) => <g>
+  <Halo x={x} y={y - 80 * s} r={(150 + 14 * s_(a * 2.6 + f)) * s} o={luz * (0.85 + 0.15 * s_(a * 3 + f))} />
+  <g transform={`translate(${x} ${y})`}><Copo s={s} a={a + f} cor={cor} icone={icone} /></g>
 </g>;
 /** etiqueta de papel pendurada por um barbante; (0,0) = prego na prateleira */
 export const Etiq: React.FC<{ txt: string; a: number; f?: number }> = ({ txt, a, f = 0 }) => { const w = txt.length * 35 + 62; return <g transform={`rotate(${1.6 * s_(a * 2 + f)})`}>

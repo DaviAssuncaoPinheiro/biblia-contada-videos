@@ -3,7 +3,7 @@ import React from "react";
 import { FONTE } from "../../estilo/tintaPapel";
 import { M as MASC } from "../../estilo/v2/ovelha2";
 import { Ps } from "./comum";
-import { J27 } from "./kit34";
+import { J27, Nome34 } from "./kit34";
 
 const L = MASC.linha, s_ = Math.sin, J = J27;
 type P = React.ComponentProps<typeof Ps>;
@@ -66,3 +66,5 @@ export const Corredor5: React.FC = () => <g>
   <rect x={-200} y={860} width={2400} height={440} fill="#e9d3a4" /><path d="M-200 860 L2200 860" stroke={L} strokeWidth={6} />
   {Array.from({ length: 13 }, (_, i) => <path key={i} d={`M${i * 180 - 120} 862 L${(i * 180 - 120 - 960) * 1.6 + 960} 1200`} stroke="#cdb484" strokeWidth={6} />)}
 </g>;
+/** o crachá "SEU NOME": dourado, com assinatura à mão e coração (sem nome de ninguém) */
+export const CrachaSeu5: React.FC<{ s?: number; rot?: number }> = ({ s = 1, rot = 0 }) => <g transform={`rotate(${rot}) scale(${s})`}><Nome34 ouro nome=" " /><path d="M-148 36 C-128 -34 -100 -30 -104 14 C-108 58 -70 56 -52 16 C-40 -12 -22 -6 -28 22 C-32 48 -4 48 12 20 C22 0 40 4 36 24 C34 44 62 42 84 16" fill="none" stroke="#a8641a" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /><path d="M140 50 C100 24 104 -8 124 -8 C134 -8 140 0 140 6 C140 0 146 -8 156 -8 C176 -8 180 24 140 50 Z" fill="#e2453a" {...J} /></g>;

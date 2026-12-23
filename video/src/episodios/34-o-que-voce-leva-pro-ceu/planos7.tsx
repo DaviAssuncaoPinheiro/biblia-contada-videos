@@ -32,22 +32,22 @@ const Dentro: React.FC<{ n: number; a: number; u: number }> = ({ n, a, u }) => {
   return <g transform={`translate(0 ${lerp(220, 0, u)})`}>{[[-122, -30, 0.78], [122, -34, 0.78], [-52, -110, 0.8], [62, -124, 0.8], [4, -18, 1.15]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y - 8 * s_(a * 4 + i)})`}><CopoAgua34 s={s} a={a + i} luz={u * 0.8} /></g>)}</g>;
 };
 const mala = (n: number, t0: number, hit: number) => (a: number) => {
-  const q = n === 3, sai = Easing.out(Easing.cubic)(k01(a, t0 - 0.25, t0 + 0.55)), x = lerp(640, q ? 1270 : 1400, sai), u = q ? suave(a, M.deus - 0.12, M.deus + 0.3) : salta(a, t0 + 0.36, 0.34, 1.4), ok = a >= hit, luz = ok ? 1 : 0;
-  const pulinho = ok ? 40 * abs(s_(Math.min(1, (a - hit) / 0.35) * Math.PI)) : 6 * abs(s_(a * 9)) * (1 - sai), jx = lerp(2180, 1700, suave(a, M.deus - 0.2, M.deus + 0.25));
+  const q = n === 3, sai = Easing.out(Easing.cubic)(k01(a, t0 - 0.25, t0 + 0.55)), x = lerp(640, q ? 1250 : 1385, sai), ms = lerp(0.95, 1.4, sai), u = q ? suave(a, M.deus - 0.12, M.deus + 0.3) : salta(a, t0 + 0.36, 0.34, 1.4), ok = a >= hit, luz = ok ? 1 : 0;
+  const pulinho = ok ? 40 * abs(s_(Math.min(1, (a - hit) / 0.35) * Math.PI)) : 6 * abs(s_(a * 9)) * (1 - sai) + (q ? 12 * abs(s_(a * 5)) : 0), jx = lerp(2200, 1740, suave(a, M.deus - 0.2, M.deus + 0.25));
   return <V>
     <Ceu32 a={a} /><g transform="translate(1600 920) scale(1.3)" filter="url(#t2)"><PortaCeu s={1} abre={1} a={a} /></g><ellipse cx={1600} cy={520} rx={480} ry={480} fill="#fff6cf" opacity={0.6} filter="url(#bri2)" /><ChaoNuvem y={830} a={a} />
     {q && <g opacity={u}><path d={`M${x - 90} -200 L${x + 90} -200 L${x + 330} 900 L${x - 330} 900 Z`} fill="#fff3bf" opacity={0.75} /><ellipse cx={x} cy={520} rx={430} ry={430} fill="#fff3bf" opacity={0.85} filter="url(#bri2)" /></g>}
     <g filter="url(#t2)">
       <g transform="translate(960 900)"><Esteira34 a={a} /></g>
       <g transform="translate(700 894) scale(1.25)"><RaioX34 parte="fundo" luz={luz} a={a} /></g>
-      {x < 1000 && <g transform={`translate(${x} ${890 - pulinho})`}><Mala34 s={q ? 1.12 : 1.05} cor={COR[n][0]} cor2={COR[n][1]} adesivo={String(n + 1)} /></g>}
+      {x < 1000 && <g transform={`translate(${x} ${890 - pulinho})`}><Mala34 s={ms} cor={COR[n][0]} cor2={COR[n][1]} adesivo={String(n + 1)} /></g>}
       <g transform="translate(700 894) scale(1.25)"><RaioX34 parte="frente" luz={luz} a={a} /></g>
-      {x >= 1000 && <g transform={`translate(${x} ${890 - pulinho})`}><Mala34 s={q ? 1.12 : 1.05} cor={COR[n][0]} cor2={COR[n][1]} adesivo={String(n + 1)} aberta={c01(u)}><Dentro n={n} a={a} u={u} /></Mala34></g>}
+      {x >= 1000 && <g transform={`translate(${x} ${890 - pulinho})`}><Mala34 s={ms} cor={COR[n][0]} cor2={COR[n][1]} adesivo={String(n + 1)} aberta={c01(u)}><Dentro n={n} a={a} u={u} /></Mala34></g>}
       {q && a > M.deus - 0.22 && <Ps id="f7j" a={a} k={2} x={jx} y={1180} s={2.15} {...JESUS2} expr="sorri" vira={-0.45} maoE={[-112, -168]} maoD={[34, -130]} />}
       <Ov id={`f7o${n}`} a={a} k={1} x={250} y={1250} s={2.35} expr={q ? (a > M.deus ? "doce" : "surpresa") : ok ? "ri" : "feliz"} vira={0.6} olho={[22, q && a > M.deus ? -10 : -4]} pulo={ok && !q ? 16 * abs(s_((a - hit) * 9)) : 0} maoE={q ? [-40, -122] : [-70, -110]} maoD={q ? (a > M.deus ? [42, -124] : [60, -100]) : ok ? [112, -212] : [118, -150]} />
     </g>
     {ok && <Impacto a={a} de={hit} x={700} y={160} r={190} n={11} />}
-    {(u > 0.5 || ok) && <Brilhos a={a} pts={[[x - 260, 420, 30], [x + 250, 360, 34], [x + 40, 250, 24]]} />}
+    {(u > 0.5 || ok) && <Brilhos a={a} pts={[[x - 320, 330, 30], [x + 320, 300, 34], [x + 40, 170, 24]]} />}
   </V>; };
 
 // ---------------------------------------------------------------- F2 — celular
@@ -60,7 +60,7 @@ const foto = (a: number) => { const ent = salta(a, C.foto, 0.34, 1.3); return <V
   <Sala33 janela={420} />
   <ellipse cx={1300} cy={560} rx={520} ry={520} fill="#fff3bf" opacity={0.7} filter="url(#bri2)" />
   <g filter="url(#t2)"><Rafa id="f7rf" a={a} x={770} y={1400} s={2.9} expr={a > M.fez - 0.5 ? "sorri" : "calmo"} vira={0.5} incl={4} olho={[20, -4]} maoE={[-46, -92]} maoD={[118, -178]} />
-    <g transform={`translate(1275 ${lerp(900, 578, ent)}) rotate(${3 + 1.5 * s_(a * 2.4)})`}><Fone id="f7fa" s={1.35}><Foto a={a} id="f7m1" /></Fone></g>
+    <g transform={`translate(1275 ${lerp(900, 578, ent)}) rotate(${3 + 1.5 * s_(a * 2.4)})`}><Fone id="f7fa" s={1.35}><Foto a={a} id="f7m1" /></Fone><g transform="translate(-196 292)"><path d="M-24 -6 Q-22 -34 8 -32 L40 -26 Q62 -18 52 -4 Q44 6 22 0 Q44 8 40 24 Q30 40 2 32 Q-26 24 -24 -6 Z" fill="#d8a077" {...J27} strokeWidth={5} /></g></g>
     <Ov id="f7of" a={a} k={1} x={280} y={1290} s={2.45} expr="doce" vira={0.6} olho={[22, -10]} incl={4 + 2 * s_(a * 3)} maoE={[-42, -122]} maoD={[60, -126]} /></g>
   {[0, 1, 2].map((i) => { const k = k01(a, C.foto + 0.45 + i * 0.3, C.foto + 1.5 + i * 0.3); return k > 0 && k < 1 ? <g key={i} transform={`translate(${1520 + i * 60 + 20 * s_(a * 5 + i)} ${600 - 320 * k})`} opacity={1 - k * k}><Coracao32 s={0.45 + 0.1 * i} bate={0.5} /></g> : null; })}
 </V>; };
@@ -86,7 +86,7 @@ const mae = (a: number) => { const leu = a > M.ning - 0.12, ri = a > M.ning + 0.
   <ellipse cx={1180} cy={520} rx={640} ry={560} fill="#fff3bf" opacity={0.55 + 0.3 * sob} filter="url(#bri2)" />
   <g filter="url(#t2)"><Ps id="f7ma" a={a} k={2} x={1180} y={1370} s={3.05} {...MAE30} expr={ri ? "sorri" : leu ? "espanto" : "calmo"} vira={-0.15} incl={ri ? -5 : 0} lagrima={ri ? 1 : 0} maoE={[-40, -140]} maoD={[40, -140]} />
     <g transform={`translate(1180 ${926 - 8 * sob}) rotate(-3)`}><rect x={-100} y={-140} width={200} height={300} rx={28} fill="#5f9aa8" {...J27} strokeWidth={6} /><circle cx={-54} cy={-98} r={16} fill="#2f2a3a" {...J27} /><path d="M0 66 C-44 36 -40 0 -16 0 C-4 0 0 10 0 16 C0 10 4 0 16 0 C40 0 44 36 0 66 Z" fill="#e2453a" {...J27} /></g>
-    {[-1, 1].map((l) => <circle key={l} cx={1180 + l * 108} cy={942 - 8 * sob} r={31} fill="#c99470" {...J27} />)}
+    {[-1, 1].map((l) => <circle key={l} cx={1180 + l * 108} cy={942 - 8 * sob} r={31} fill="#d8a077" {...J27} />)}
     <Ov id="f7om" a={a} k={1} x={470} y={1280} s={2.5} expr="doce" vira={0.7} olho={[24, -12]} incl={6} maoE={[-42, -122]} maoD={leu ? [120, -168] : [70, -130]} /></g>
   {leu && [0, 1, 2, 3].map((i) => { const k = k01(a, M.ning - 0.1 + i * 0.14, M.ning + 1.0 + i * 0.14); return k > 0 && k < 1 ? <g key={i} transform={`translate(${1180 + (i % 2 ? 1 : -1) * (270 + 70 * i)} ${780 - 420 * k})`} opacity={1 - k * k * k}><Coracao32 s={0.62} bate={0.5} /></g> : null; })}
 </V>; };

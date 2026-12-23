@@ -72,14 +72,14 @@ const c2 = (a: number) => { const e = salta(a, C.p2 - 0.05, 0.3, 1.1), k = k01(a
   <FundoRaios a={a} cx={1100} cy={540} />
   <g filter="url(#t2)"><g transform={`translate(1150 ${lerp(1500, 588, e)}) rotate(-1.5)`}><Foto a={a} />
     <ellipse cx={-540} cy={70} rx={118} ry={196} fill="none" stroke="#d8392b" strokeWidth={17} strokeLinecap="round" pathLength={100} strokeDasharray={`${100 * k} 100`} opacity={k > 0 ? 1 : 0} /></g>
-    <Ov id="p4o2" a={a} k={1} x={250} y={1260} s={2.1} expr={k > 0.5 ? "surpresa" : "feliz"} vira={0.6} olho={[22, -10]} maoD={[118, -176]} /></g>
+    <Ov id="p4o2" a={a} k={1} x={270} y={1170} s={2.1} expr={k > 0.5 ? "surpresa" : "feliz"} vira={0.6} olho={[22, -10]} maoD={[118, -176]} /></g>
 </V>; };
 const c3 = (a: number) => { const u = suave(a, C.p3, C.p3 + 0.35); return <V>
   <FundoRaios a={a} cx={960} cy={540} />
   <g filter="url(#t2)"><g transform={`translate(${lerp(1150, 2040, u)} ${lerp(588, 360, u)}) scale(${lerp(1, 2.25, u)}) rotate(-1.5)`}><Foto a={a} />
     <ellipse cx={-540} cy={70} rx={118} ry={196} fill="none" stroke="#d8392b" strokeWidth={12} /></g>
     <Ov id="p4o3" a={a} k={1} x={1620} y={1240} s={2.1} expr="surpresa" vira={-0.6} olho={[-22, -10]} maoE={[-110, -186]} maoD={[50, -196]} incl={8} /></g>
-  <Placa x={1290} y={330} w={940} rot={2.5} linhas={[["QUEM É *ESSE?*", 132]]} s={salta(a, P.quase + 0.35, 0.25)} />
+  <Placa x={1400} y={230} w={940} rot={2.5} linhas={[["QUEM É *ESSE?*", 132]]} s={salta(a, P.quase + 0.35, 0.25)} />
 </V>; };
 // ---------------------------------------------------------------- P4 — nenhuma pregação: púlpito vazio com teia
 const c4 = (a: number) => { const x = 560 + 90 * suave(a, C.p4, P.prega + 0.4); return <V>
@@ -87,7 +87,6 @@ const c4 = (a: number) => { const x = 560 + 90 * suave(a, C.p4, P.prega + 0.4); 
   <g filter="url(#t2)"><g transform="translate(1340 1000) scale(1.55)"><Pulpito4 /></g>
     {[0, 1, 2].map((i) => <g key={i} transform={`translate(${250 + i * 110} ${1010 - (i % 2) * 40})`}><path d="M-52 -46 L52 -46 L52 -20 L-52 -20 Z M-40 -20 L-46 40 M40 -20 L46 40" fill="#a86b3c" {...J27} strokeWidth={8} /></g>)}
     <Ov id="p4o4" a={a} k={1} x={x} y={1190} s={2.45} expr={a > P.prega ? "triste" : "surpresa"} vira={0.6} olho={[24, -6]} incl={7 + 3 * s_(a * 4)} maoE={[-60, -90]} maoD={[120, -176]} objD={<g transform="translate(70 -74)"><Lupa26 s={0.5} /></g>} /></g>
-  <g transform="translate(1340 210)"><text fontFamily={FONTE.titulo} fontSize={96} fill="#c8392b" stroke="#fffaf0" strokeWidth={16} paintOrder="stroke" textAnchor="middle" transform={`scale(${salta(a, P.prega - 0.1, 0.25)}) rotate(-3)`}>NENHUMA</text></g>
 </V>; };
 // ---------------------------------------------------------------- P5 — repara numa coisa: a lupa acha o André
 const c5 = (a: number) => { const e = salta(a, C.p5, 0.35, 1.3), m = suave(a, P.coisa - 0.2, P.coisa + 0.3); return <V>
@@ -111,7 +110,7 @@ const c6 = (a: number) => { const v = a > P.jesus - 0.1; return <V>
   <g filter="url(#t2)"><Ps id="p4j6" a={a} k={2} x={1470} y={1280} s={2.75} {...JESUS2} expr="sorri" vira={-0.5} maoE={[-104, -186]} maoD={[60, -130]} />
     <Ps id="p4a6" a={a} k={4} x={lerp(640, 760, suave(a, C.p6, P.jesus))} y={1270} s={2.6} {...ANDRE34} expr={v ? "sorri" : "espanto"} vira={0.6} maoE={v ? [-30, -150] : [-66, -130]} maoD={v ? [30, -160] : [66, -130]} />
     <Ov id="p4o6" a={a} k={1} x={250} y={1190} s={2.0} expr={v ? "ri" : "surpresa"} vira={0.6} olho={[24, -8]} pulo={v ? 26 * abs(s_(a * 7)) : 0} maoE={[-100, -180]} maoD={[104, -184]} /></g>
-  {v && [0, 1, 2].map((i) => { const u = (a - P.jesus) * 0.8 - i * 0.18; return u > 0 && <g key={i} transform={`translate(${900 + i * 90} ${430 - u * 180 - i * 20})`} opacity={1 - k01(u, 0.5, 0.9)}><Coracao32 s={0.45} /></g>; })}
+  {v && [0, 1, 2].map((i) => { const u = (a - P.jesus) * 0.8 - i * 0.18; return u > 0 && <g key={i} transform={`translate(${1010 + i * 80} ${430 - u * 180 - i * 20})`} opacity={1 - k01(u, 0.5, 0.9)}><Coracao32 s={0.45} /></g>; })}
 </V>; };
 // ---------------------------------------------------------------- P7 — e a primeira coisa: SAI CORRENDO
 const c7 = (a: number) => { const u = k01(a, C.p7 + 0.45, C.p8), corre = u > 0, x = lerp(1000, -150, Easing.in(Easing.quad)(u)); return <V>
@@ -119,7 +118,7 @@ const c7 = (a: number) => { const u = k01(a, C.p7 + 0.45, C.p8), corre = u > 0, 
   <g filter="url(#t2)"><Ps id="p4j7" a={a} k={2} x={1620} y={1280} s={2.6} {...JESUS2} expr="sorri" vira={-0.6} maoE={[-80, -150]} maoD={[60, -130]} />
     <g transform={`translate(${x} 1250) scale(${corre ? -1 : 1} 1)`}><Ps id="p4a7" a={a} k={4} x={0} y={corre ? -24 * abs(s_(a * 16)) : 0} s={2.6} rot={corre ? 13 : 0} {...ANDRE34} expr={corre ? "sorri" : "espanto"} vira={0.6} maoE={corre ? [-100, -150 + 50 * s_(a * 16)] : [-60, -130]} maoD={corre ? [100, -170 - 50 * s_(a * 16)] : [40, -268]} /></g>
     <Ov id="p4o7" a={a} k={1} x={330} y={1180} s={2.05} rot={corre ? -10 * s_(Math.PI * k01(a, C.p8 - 0.5, C.p8)) : 0} expr={corre ? "surpresa" : "feliz"} vira={x > 330 ? 0.6 : -0.6} olho={[x > 330 ? 22 : -22, -8]} maoE={[-114, -176]} maoD={[110, -180]} /></g>
-  {corre && <g transform={`translate(${x + 470} 0)`}><g transform="scale(-1 1)"><Vento a={a} x={0} y={520} /></g></g>}
+  {corre && <g transform={`translate(${x + 170} 0)`}><g transform="scale(-1 1)"><Vento a={a} x={0} y={640} n={3} /></g></g>}
   {corre && <Poeira a={a} de={C.p7 + 0.5} x={950} y={1010} s={2} />}
 </V>; };
 // ---------------------------------------------------------------- P8 — foi buscar o irmão (Pedro tropeçando com a rede)
@@ -148,16 +147,16 @@ const FoiAndre: React.FC<{ a: number; t: number }> = ({ a, t }) => <Placa x={133
 const c10 = (a: number) => { const x = lerp(820, 990, suave(a, C.p10, P.foi1 + 0.3)); return <V>
   <Campo27 id="p4c10" />
   <g filter="url(#t2)"><Ps id="p4j10" a={a} k={2} x={1620} y={1270} s={2.65} {...JESUS2} expr="sorri" vira={-0.5} maoE={[-100, -172]} maoD={[70, -130]} />
-    <Puxa id="p4x10" a={a} x={x + 90} y={1250} s={2.5} s2={1.8} gap={450} maoY={330} seg={{ ...MENINO, expr: "sorri", maoE: [-70, -130], objE: <g transform="translate(-30 66) scale(0.82)"><Cesta4 /></g> }} />
+    <Puxa id="p4x10" a={a} x={x + 90} y={1250} s={2.5} s2={1.8} gap={450} maoY={330} seg={{ ...MENINO, expr: "sorri", maoE: [-84, -196], objE: <g transform="translate(-22 62) scale(0.78)"><Cesta4 /></g> }} />
     <Ov id="p4o10" a={a} k={1} x={180} y={1200} s={1.6} expr="ri" vira={0.6} olho={[22, -4]} pulo={14 * abs(s_(a * 9))} maoE={[-60, -90]} maoD={[118, -150]} /></g>
   <FoiAndre a={a} t={P.foi1} />
 </V>; };
 const c11 = (a: number) => { const x = lerp(760, 930, suave(a, C.p11, P.foi2 + 0.3)); return <V>
   <Campo27 id="p4c11" />
   <g filter="url(#t2)"><Ps id="p4j11" a={a} k={2} x={1620} y={1270} s={2.65} {...JESUS2} expr="sorri" vira={-0.5} maoE={[-100, -172]} maoD={[70, -130]} />
-    <Ps id="p4g2" a={a} k={5} x={x - 660} y={1230 - 16 * abs(s_(a * 9 - 2))} s={2.15} {...GREGOS34[1]} expr="sorri" vira={0.6} maoD={[112, -160]} maoE={[-70, -130]} />
-    <Puxa id="p4x11" a={a} x={x + 90} y={1250} s={2.5} s2={2.3} gap={470} maoY={360} seg={{ ...GREGOS34[0], expr: "sorri" }} />
-    <Ov id="p4o11" a={a} k={1} x={1190} y={1210} s={1.4} expr="ri" vira={0.5} pulo={14 * abs(s_(a * 9))} maoE={[-96, -180]} maoD={[100, -176]} /></g>
+    <Ps id="p4g2" a={a} k={5} x={x - 590} y={1230 - 16 * abs(s_(a * 9 - 2))} s={2.15} {...GREGOS34[1]} expr="sorri" vira={0.6} maoD={[112, -160]} maoE={[-70, -130]} />
+    <Puxa id="p4x11" a={a} x={x + 90} y={1250} s={2.5} s2={2.3} gap={470} maoY={360} seg={{ ...GREGOS34[0], tunica: "#e9c46a", faixa: "#5f8347", manto: { tipo: "faixa", cor: "#5f8347" }, expr: "sorri" }} />
+    <Ov id="p4o11" a={a} k={1} x={130} y={1170} s={1.5} expr="ri" vira={0.5} pulo={14 * abs(s_(a * 9))} maoE={[-96, -180]} maoD={[100, -176]} /></g>
   <FoiAndre a={a} t={P.foi2} />
 </V>; };
 // ---------------------------------------------------------------- P12 — toda vez: três quadrinhos puxando alguém
@@ -306,7 +305,7 @@ export const PLANOS_4: Plano[] = [
   { de: C.p22, cam: push(1.0, 1.04, 960, 540, 1100, 560), cena: c22 },
 ];
 export const APOIO_4: Ap[] = [
-  { t: P.trouxe - 0.05, txt: "QUEM VOCÊ *TROUXE*", ate: C.p2 - 0.1 }, { t: P.prega - 0.05, txt: "SEM PREGAÇÃO *NENHUMA*", ate: C.p5 - 0.1 }, { t: P.coisa - 0.3, txt: "REPARA *NUMA COISA*", ate: C.p6 - 0.1 },
+  { t: P.prega - 0.05, txt: "SEM PREGAÇÃO *NENHUMA*", ate: C.p5 - 0.1 }, { t: P.coisa - 0.3, txt: "REPARA *NUMA COISA*", ate: C.p6 - 0.1 },
   { t: P.e - 0.05, txt: "A *PRIMEIRA* COISA", ate: C.p9 - 0.1 }, { t: P.paes - 0.05, txt: "O MENINO DOS *CINCO PÃES*", ate: C.p11 - 0.1 }, { t: P.estr - 0.05, txt: "OS *ESTRANGEIROS*", ate: C.p12 - 0.1 },
   { t: P.vez - 0.05, txt: "SEMPRE TRAZENDO *ALGUÉM*", ate: C.p13 - 0.1 }, { t: P.creram - 0.05, txt: "NUM *DIA SÓ*", ate: C.p16 - 0.1 }, { t: P.convite - 0.05, txt: "COMEÇOU NUM *CONVITE*", ate: C.p17 - 0.1 },
   { t: P.voces - 0.05, txt: "MINHA COROA SÃO *VOCÊS*", ate: C.p20 - 0.1 }, { t: P.pe - 0.05, txt: "HOJE TÁ *DE PÉ*", ate: C.p22 - 0.05 }, { t: P.com - 0.05, txt: "VAI *COM VOCÊ*", ate: INI.i3 - 0.05 },

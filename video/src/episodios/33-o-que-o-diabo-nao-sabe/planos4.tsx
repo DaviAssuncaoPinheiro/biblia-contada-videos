@@ -121,7 +121,7 @@ const c6 = (a: number) => {
     <g filter="url(#t2)">
       <Fazenda a={a} qCam={k01(a, t1, t1 + 0.55)} qCam2={k01(a, t2, t2 + 0.55)} qReb={k01(a, t3, t3 + 0.55)} qCasa={k01(a, t4 - 0.1, t4 + 0.45)} />
       <Ps id="p4jo6" a={a} {...(pobre ? JOPOBRE33 : JO33)} x={980} y={1110} s={2.15} expr={a > t3 ? "triste" : "espanto"} vira={a < t2 ? -0.8 : a < t3 ? -0.5 : a < t4 ? -0.8 : 0.3} maoE={a < t3 ? [-112, -250] : [-62, -116]} maoD={a < t3 ? [112, -250] : [62, -116]} />
-      {pobre && <g transform="translate(980 1110) scale(2.15)" opacity={1 - k01(a, M.dtudo + 0.2, M.dtudo + 0.5)}><circle cy={-200} r={170} fill="#fffaf0" /></g>}
+      {pobre && <Poeira a={a} de={M.dtudo + 0.2} x={980} y={1000} s={2} />}
       <Ov id="p4f" a={a} k={1} x={420} y={1180} s={1.95} expr={a > t3 ? "triste" : "surpresa"} vira={0.6} olho={a < t3 ? [-20, -6] : [22, -6]} maoE={[-40, -170]} maoD={[50, -170]} />
     </g>
     <Poeira a={a} de={t1 + 0.4} x={330} y={830} s={1.4} /><Poeira a={a} de={t2 + 0.4} x={760} y={770} /><Poeira a={a} de={t3 + 0.4} x={300} y={900} s={1.4} /><Poeira a={a} de={t4 + 0.3} x={1500} y={800} s={2} />

@@ -8,7 +8,7 @@ import { M as MASC } from "../../estilo/v2/ovelha2";
 import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { Agulha2, Bau2, Bilhete2, CamaFrente2, CamaFundo2, CeleiroCai, Presente2, Trilho2 } from "./elenco2";
 import { boca, D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, T, V, w } from "./comum";
-import { Balao, Balcao34, Campo27, Carimbo34, Celeiro34, Ceu32, ChaoNuvem, DORCAS34, Dinheiro34, FAZENDEIRO34, Feixe33, FundoRaios, J27, JESUS2, Mala34, Painel34, PEDRO34, Placa, PortaCeu, Rafa, Ref26, Saco34, Sala33, Tio, Trigal30, TrigalFrente30, Tunica34, Tv34, VIUVAS34 } from "./kit34";
+import { Balao, Balcao34, Campo27, Carimbo34, Celeiro34, Ceu32, ChaoNuvem, DORCAS34, Dinheiro34, FAZENDEIRO34, Feixe33, FundoRaios, J27, JESUS2, Mala34, Painel34, PEDRO34, Placa, PortaCeu, Rafa, Ref26, Saco34, Sala33, Sofa29, Tio, Trigal30, TrigalFrente30, Tunica34, Tv34, VIUVAS34 } from "./kit34";
 
 const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
 const M = {
@@ -36,13 +36,13 @@ const Lagrima: React.FC<{ x: number; y: number; a: number; f?: number; s?: numbe
 // ---------------------------------------------------------------- P1 — Um: o que você deu (mala azul 1)
 const p1 = (a: number) => {
   const tira = suave(a, M.leva - 0.1, M.leva + 0.2), desce = suave(a, C.p1, M.leva - 0.15);
-  const tv: [number, number] = [lerp(1130, 1500, tira), lerp(lerp(640, 790, desce), 640, tira)];
+  const tv: [number, number] = [lerp(1150, 1600, tira), lerp(lerp(650, 800, desce), 990, tira)];
   const voa = k01(a, M.leva + 0.12, M.que + 0.22), [gx, gy] = arco(a, M.leva + 0.12, M.que + 0.22, [640, 700], [960, 800], 230);
   return <V>
     <Ceu32 a={a} /><Sol a={a} x={960} y={520} /><ChaoNuvem y={990} a={a} />
     <g filter="url(#t2)">
-      <g transform="translate(960 1150)"><Mala34 s={1.75} cor="#7dbcd3" cor2="#5a98b0" aberta={1} adesivo="1">{voa >= 1 && <g transform="translate(0 4) scale(0.66)"><Presente2 rot={-6} /></g>}</Mala34></g>
-      <Rafa id="p2r1" a={a} x={1560} y={1370} s={2.75} expr={a > M.leva ? (a > DEU ? "sorri" : "espanto") : "sorri"} vira={-0.6} maoE={[(tv[0] + 130 - 1560) / 2.75, (tv[1] - 90 - 1370) / 2.75]} maoD={a > M.leva ? [(tv[0] + 190 - 1560) / 2.75, (tv[1] - 20 - 1370) / 2.75] : [-20, -160]} />
+      <g transform="translate(960 1150)"><Mala34 s={1.75} cor="#7dbcd3" cor2="#5a98b0" aberta={1} adesivo="1">{voa >= 1 && <g transform="translate(0 -40) scale(0.72)"><Presente2 rot={-6} /></g>}</Mala34></g>
+      <Rafa id="p2r1" a={a} x={1600} y={1370} s={2.75} expr={a > M.leva ? (a > DEU ? "sorri" : "espanto") : "sorri"} vira={-0.6} maoE={[(tv[0] + lerp(140, -140, tira) - 1600) / 2.75, (tv[1] - 90 - 1370) / 2.75]} maoD={[lerp(40, (tv[0] + 140 - 1600) / 2.75, tira), lerp(-130, (tv[1] - 90 - 1370) / 2.75, tira)]} />
       <g transform={`translate(${tv[0]} ${tv[1]}) rotate(${lerp(-8, 6, tira)})`}><Tv34 s={1.15} /></g>
       <Ov id="p2o1" a={a} k={1} x={360} y={1270} s={2.6} expr={a > DEU ? "ri" : a > M.leva - 0.1 ? "firme" : "surpresa"} vira={0.6} olho={[20, -6]} pulo={a > DEU ? 22 * abs(s_((a - DEU) * 9)) : 0} maoE={[-30, -110]} maoD={a < M.leva + 0.12 ? [108, -184] : voa < 1 ? [126, -196] : [112, -150]} />
       {voa < 1 && <g transform={`translate(${a < M.leva + 0.12 ? 640 : gx} ${a < M.leva + 0.12 ? 720 : gy}) rotate(${360 * O(voa) - 6}) scale(0.95)`}><Presente2 /></g>}
@@ -71,8 +71,8 @@ const p3 = (a: number) => { const ch = lerp(0.45, 1.35, suave(a, C.p3, M.guardar
     <g transform="translate(1060 930)"><Celeiro34 s={1.62} cheio={ch} /></g>
     {[[1560, 930, 1.25, M.mais - 0.3], [1720, 960, 1.35, M.mais], [1640, 840, 1.15, M.mais + 0.25], [760, 960, 1.2, M.guardar - 0.25], [1500, 1040, 1.3, M.guardar]].map(([x, y, s, t], i) => <g key={i} transform={`translate(${x} ${lerp(y - 700, y, Easing.in(Easing.quad)(k01(a, t - 0.25, t)))}) scale(${a < t - 0.25 ? 0 : 1})`}><g transform={`scale(${amassa(a, [t], 0.2)[0]} ${amassa(a, [t], 0.2)[1]})`}><Saco34 s={s} /></g></g>)}
     <Ps id="p2f3" a={a} k={2} x={330} y={1360} s={2.6} {...FAZENDEIRO34} expr="espanto" vira={0.4} incl={6 * s_(a * 4)} maoE={[-70, -130]} maoD={[34 + 8 * s_(a * 14), -336]} />
-    <Ov id="p2o3" a={a} k={1} x={1190} y={lerp(1220, 1290, aperto)} s={2.15} expr={a > M.guardar - 0.2 ? "medo" : "surpresa"} vira={-0.2} olho={[-8, -10]} maoE={[-110, -190]} maoD={[110, -190]} />
-    <path d={`M880 1100 L900 ${lerp(1100, 960, aperto)} Q1030 ${lerp(1100, 860, aperto)} 1170 ${lerp(1100, 920, aperto)} Q1320 ${lerp(1100, 870, aperto)} 1460 1100 Z`} fill="#f2c94c" {...J27} strokeWidth={7} />
+    <Ov id="p2o3" a={a} k={1} x={1190} y={lerp(1180, 1215, aperto)} s={2.15} expr={a > M.guardar - 0.2 ? "medo" : "surpresa"} vira={-0.2} olho={[-8, -10]} maoE={[-110, -190]} maoD={[110, -190]} />
+    <path d={`M880 1100 L900 ${lerp(1100, 1010, aperto)} Q1030 ${lerp(1100, 910, aperto)} 1170 ${lerp(1100, 960, aperto)} Q1320 ${lerp(1100, 920, aperto)} 1460 1100 Z`} fill="#f2c94c" {...J27} strokeWidth={7} />
   </g>
 </V>; };
 
@@ -82,11 +82,11 @@ const p4 = (a: number) => { const k = k01(a, CAI, CAI + 0.62), pensa = a < CAI -
   <g filter="url(#t2)">
     <g transform="translate(1230 950)"><CeleiroCai s={1.55} k={k} /></g>
     <Ps id="p2f4" a={a} k={2} x={400} y={1360} s={2.75} {...FAZENDEIRO34} expr={pensa ? "firme" : a < CAI ? "fala" : "sorri"} boca={boca(a, "I1b")} vira={0.4} incl={pensa ? 8 : 0} maoE={[-60, -120]} maoD={pensa ? [22, -236] : [118, -270]} />
+    {[[1120, 960], [1330, 980], [1620, 950], [1460, 930]].map(([x, y], i) => <Poeira key={i} a={a} de={CAI + 0.08 + i * 0.1} x={x} y={y} s={3.2} />)}
     <Ov id="p2o4" a={a} k={1} x={800} y={1220} s={2.0} expr={a < CAI ? "firme" : "surpresa"} vira={0.6} olho={[20, -10]} maoE={[-20, -110]} maoD={[100, -150]} />
     <g transform={`translate(1000 920) rotate(${bate})`}><path d="M-9 0 L-9 -150 L9 -150 L9 0 Z" fill="#b97a48" {...J27} /><rect x={-52} y={-196} width={104} height={64} rx={14} fill="#8a8f96" {...J27} strokeWidth={6} /></g>
   </g>
-  {[[900, 950], [1230, 970], [1560, 950], [1080, 930]].map(([x, y], i) => <Poeira key={i} a={a} de={CAI + 0.08 + i * 0.1} x={x} y={y} s={3.2} />)}
-  {a >= CAI && <Impacto a={a} de={CAI} x={1050} y={780} r={220} n={10} />}
+  {a >= CAI && <Impacto a={a} de={CAI} x={1100} y={720} r={220} n={10} />}
   <g transform={`translate(760 250) scale(${salta(a, C.p4 + 0.15, 0.3) * (a < CAI - 0.3 ? 1 : 1 - k01(a, CAI - 0.3, CAI - 0.15))})`} filter="url(#t2)"><ellipse rx={230} ry={170} fill="#fffdf6" {...J27} strokeWidth={8} /><circle cx={-160} cy={160} r={34} fill="#fffdf6" {...J27} strokeWidth={7} /><circle cx={-204} cy={226} r={18} fill="#fffdf6" {...J27} strokeWidth={6} /><g transform="translate(0 100)"><Celeiro34 s={0.5} cheio={0.6} /></g></g>
 </V>; };
 
@@ -101,36 +101,33 @@ const p5 = (a: number) => { const u = Easing.out(Easing.back(1.1))(k01(a, C.p5, 
   {[[800, 960], [1060, 970], [1320, 960]].map(([x, y], i) => <Poeira key={i} a={a} de={C.p5 + 0.2 + i * 0.12} x={x} y={y} s={3.6} />)}
 </V>; };
 
-// ---------------------------------------------------------------- P6/P7 — a rede: descansa, come, bebe
-const Rede: React.FC<{ a: number; frente?: boolean }> = ({ a, frente }) => frente
-  ? <g><path d="M-330 -150 Q-200 -96 -40 -112 Q140 -130 330 -150 Q250 40 0 44 Q-250 40 -330 -150 Z" fill="#e2705a" {...J27} strokeWidth={6} />{[-180, -90, 0, 90, 180].map((x) => <path key={x} d={`M${x} -108 Q${x * 0.92} -40 ${x * 0.82} 30`} stroke="#f2c94c" strokeWidth={15} fill="none" strokeLinecap="round" />)}<path d="M-330 -150 Q-200 -96 -40 -112 Q140 -130 330 -150" stroke="#fffaf0" strokeWidth={14} fill="none" strokeLinecap="round" />{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${-220 + i * 40} ${34 - abs(i - 5.5) * 5} l${3 * s_(a * 5 + i)} 36`} stroke={L} strokeWidth={6} strokeLinecap="round" />)}</g>
-  : <g><path d="M-330 -150 L-520 -330 M330 -150 L520 -330" stroke="#8a5631" strokeWidth={11} strokeLinecap="round" /><path d="M-330 -150 Q-200 -210 0 -200 Q200 -210 330 -150 Q150 -80 0 -80 Q-150 -80 -330 -150 Z" fill="#b8503d" {...J27} strokeWidth={6} /></g>;
-const Postes: React.FC = () => <g>{[-1, 1].map((l) => <path key={l} d={`M${960 + l * 700} 1100 L${960 + l * 716} 330 Q${960 + l * 722} 300 ${960 + l * 748} 330 L${960 + l * 770} 1100 Z`} fill="#b97a48" {...J27} strokeWidth={7} />)}</g>;
+// ---------------------------------------------------------------- P6/P7 — a poltrona no quintal: descansa, come, bebe
 const Uva: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}>{[[-22, 0], [0, 4], [22, 0], [-11, 20], [11, 20], [0, 38]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={15} fill="#8a4f9e" {...J27} />)}<path d="M0 -12 q4 -16 20 -20" stroke="#5f8347" strokeWidth={7} fill="none" strokeLinecap="round" /></g>;
-const p6 = (a: number) => { const bal = 26 * s_(a * 3); return <V>
+const Poltrona: React.FC<{ x: number; parte: "tras" | "frente"; bate?: number }> = ({ x, parte, bate }) => <g transform={`translate(${x} 1150) scale(1.35 1.7)`}><Sofa29 parte={parte} cor="#e2705a" cor2="#b8503d" pernas={parte === "frente" ? "#5f8f4e" : undefined} bate={bate} /></g>;
+const p6 = (a: number) => <V>
   <Campo27 id="p2t6" />
   <g filter="url(#t2)">
-    {[[330, 1000, 1.5], [1560, 1000, 1.6], [1730, 1030, 1.4], [1630, 900, 1.3]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y})`}><Saco34 s={s} /></g>)}
-    <Postes />
-    <g transform={`translate(${960 + bal} 960)`}><g transform="scale(1.6)"><Rede a={a} /></g>
-      <Ps id="p2f6" a={a} k={2} x={0} y={140} s={2.55} {...FAZENDEIRO34} expr="fala" boca={boca(a, "I1c")} vira={0} incl={5 * s_(a * 2.4)} maoE={[-30 + 6 * s_(a * 8), -176]} maoD={[100, -150]} />
-      <g transform="scale(1.6)"><Rede a={a} frente /></g></g>
-    <Ov id="p2o6" a={a} k={1} x={290} y={1250} s={2.15} expr="doce" vira={0.6} olho={[20, -6]} maoE={[-20, -110]} maoD={[120, -160 + 18 * s_(a * 3)]} />
+    {[[170, 990, 1.5], [1650, 970, 1.6], [1810, 1040, 1.5], [1720, 870, 1.3]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y})`}><Saco34 s={s} /></g>)}
+    <Poltrona x={1010} parte="tras" />
+    <Ps id="p2f6" a={a} k={2} x={1010} y={1230} s={2.8} {...FAZENDEIRO34} expr="fala" boca={boca(a, "I1c")} vira={0} incl={5 * s_(a * 2.4)} maoE={[-26 + 6 * s_(a * 8), -172]} maoD={[108, -150 + 8 * s_(a * 3)]} />
+    <Poltrona x={1010} parte="frente" bate={2 * s_(a * 3)} />
+    <Ov id="p2o6" a={a} k={1} x={330} y={1260} s={2.15} expr="doce" vira={0.6} olho={[20, -6]} maoE={[-20, -110]} maoD={[120, -160 + 18 * s_(a * 3)]} />
   </g>
-</V>; };
-const p7 = (a: number) => { const co = a >= M.come - 0.1, be = a >= M.bebe - 0.1, bal = 12 * s_(a * 2.6); return <V>
+</V>;
+const p7 = (a: number) => { const co = a >= M.come - 0.1, be = a >= M.bebe - 0.1, fx = 1200, fy = 1240, fs = 2.85;
+  const me: [number, number] = co ? [-34, -226 + 6 * s_(a * 12)] : [-92, -156], md: [number, number] = be ? [112, -276] : [96, -160]; return <V>
   <Campo27 id="p2t7" />
   <g filter="url(#t2)">
-    {[[200, 990, 1.4], [330, 1040, 1.5], [1800, 1000, 1.5]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y})`}><Saco34 s={s} /></g>)}
-    <g transform={`translate(${1150 + bal} 980)`}><g transform="scale(1.6)"><Rede a={a} /></g>
-      <Ps id="p2f7" a={a} k={2} x={0} y={150} s={2.7} {...FAZENDEIRO34} expr={be ? "sorri" : co ? "olhos-fechados" : "sorri"} vira={-0.2} incl={co && !be ? -8 : 4} maoE={co ? [-38, -228 + 8 * s_(a * 12)] : [-86, -150]} maoD={be ? [112, -282] : [88, -160]} />
-      <g transform={`translate(${co ? -100 : -232} ${co ? -468 : -255})`}><Uva s={1.6} /></g>
-      <g transform={`translate(${be ? 316 : 254} ${be ? -600 : -285}) rotate(${be ? -16 : 0})`}><path d="M-44 -46 L44 -46 Q40 22 0 26 Q-40 22 -44 -46 Z" fill="#f2c94c" {...J27} strokeWidth={6} /><path d="M0 26 L0 62 M-28 66 L28 66" stroke={L} strokeWidth={10} strokeLinecap="round" /></g>
-      <g transform="scale(1.6)"><Rede a={a} frente /></g></g>
-    <Ov id="p2o7" a={a} k={1} x={400} y={1280} s={2.3} expr={be ? "ri" : "doce"} vira={0.6} olho={[20, -10]} maoE={[-30, -106]} maoD={[112, -128]} />
-    <g transform={`translate(668 ${1000 + 6 * s_(a * 5)})`}><ellipse rx={112} ry={24} fill="#d9a566" {...J27} /><g transform="translate(-42 -40)"><Uva /></g><circle cx={32} cy={-28} r={34} fill="#e0483a" {...J27} /><path d="M32 -60 l8 -18" stroke={L} strokeWidth={7} strokeLinecap="round" /></g>
+    {[[1790, 980, 1.5], [1850, 1060, 1.5]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y})`}><Saco34 s={s} /></g>)}
+    <Poltrona x={fx} parte="tras" />
+    <Ps id="p2f7" a={a} k={2} x={fx} y={fy} s={fs} {...FAZENDEIRO34} expr={co && !be ? "olhos-fechados" : "sorri"} vira={-0.2} incl={co && !be ? -7 : 4} maoE={me} maoD={md} />
+    <Poltrona x={fx} parte="frente" bate={3 * s_(a * 3)} />
+    <g transform={`translate(${fx + me[0] * fs - 18} ${fy + me[1] * fs - 30})`}><Uva s={1.6} /></g>
+    <g transform={`translate(${fx + md[0] * fs + 26} ${fy + md[1] * fs - 62}) rotate(${be ? -14 : 0})`}><path d="M-44 -46 L44 -46 Q40 22 0 26 Q-40 22 -44 -46 Z" fill="#f2c94c" {...J27} strokeWidth={6} /><path d="M0 26 L0 62 M-28 66 L28 66" stroke={L} strokeWidth={10} strokeLinecap="round" /></g>
+    <Ov id="p2o7" a={a} k={1} x={330} y={1270} s={2.3} expr={be ? "ri" : "doce"} vira={0.6} olho={[20, -10]} maoE={[-30, -106]} maoD={[112, -128]} />
+    <g transform={`translate(598 ${990 + 6 * s_(a * 5)})`}><ellipse rx={112} ry={24} fill="#d9a566" {...J27} /><g transform="translate(-42 -40)"><Uva /></g><circle cx={32} cy={-28} r={34} fill="#e0483a" {...J27} /><path d="M32 -60 l8 -18" stroke={L} strokeWidth={7} strokeLinecap="round" /></g>
   </g>
-  <Balao x={470} y={420} w={700} h={270} tam={90} ponta={[950, 520]} s={salta(a, M.descansa - 0.08, 0.25)} txt={a < M.come - 0.08 ? ["DESCANSA,"] : a < M.bebe - 0.08 ? ["DESCANSA,", "COME,"] : ["DESCANSA,", "COME, *BEBE*"]} />
+  <Balao x={470} y={420} w={700} h={270} tam={90} ponta={[980, 500]} s={salta(a, M.descansa - 0.08, 0.25)} txt={a < M.come - 0.08 ? ["DESCANSA,"] : a < M.bebe - 0.08 ? ["DESCANSA,", "COME,"] : ["DESCANSA,", "COME, *BEBE*"]} />
 </V>; };
 
 // ---------------------------------------------------------------- P8 — comida pra muitos anos
@@ -401,8 +398,8 @@ export const PLANOS_2: Plano[] = [
   { de: C.p25, cam: push(1.0, 1.07, 960, 540, 1100, 520), cena: p25 },
 ];
 export const APOIO_2: Ap[] = [
-  { t: M.leva - 0.05, txt: "O QUE VOCÊ *DEU*", ate: T.I1b - 0.15 }, { t: M.tanto - 0.05, txt: "COLHEU *DEMAIS*", ate: M.ai - 0.15 }, { t: M.derrubar - 0.05, txt: "DERRUBAR *TUDO*", ate: T.I1c - 0.15 },
-  { t: M.muitos - 0.05, txt: "PRA MUITOS *ANOS*", ate: T.I1d - 0.15 }, { t: M.ultima - 0.05, txt: "A *ÚLTIMA* NOITE", ate: M.vai - 0.15 }, { t: M.cost - 0.05, txt: "ELA *COSTURAVA*", ate: M.quando - 0.15 }, { t: M.roupa - 0.05, txt: "A ROUPA QUE *ELA FEZ*", ate: T.I1f - 0.15 },
+  { t: M.tanto - 0.05, txt: "COLHEU *DEMAIS*", ate: M.ai - 0.15 }, { t: M.derrubar - 0.05, txt: "DERRUBAR *TUDO*", ate: M.e - 0.15 },
+  { t: M.muitos - 0.05, txt: "PRA MUITOS *ANOS*", ate: T.I1d - 0.15 }, { t: M.ultima - 0.05, txt: "A *ÚLTIMA* NOITE", ate: M.deus - 0.2 }, { t: M.cost - 0.05, txt: "ELA *COSTURAVA*", ate: M.quando - 0.15 }, { t: M.roupa - 0.05, txt: "A ROUPA QUE *ELA FEZ*", ate: T.I1f - 0.15 },
   { t: M.guard2 - 0.55, txt: "O QUE ELA *GUARDOU?*", ate: M.mostr - 0.15 }, { t: M.deu2 - 0.3, txt: "O QUE ELA *DEU*", ate: M.ai2 - 0.15 }, { t: M.orou - 0.3, txt: "PEDRO *OROU*", ate: M.dorc2 - 0.15 }, { t: M.viva - 0.05, txt: "*VIVA!*", ate: T.I1g - 0.15 },
   { t: M.compra - 0.05, txt: "ISSO NÃO *COMPRA* O CÉU", ate: M.quem2 - 0.15 }, { t: M.jesus - 0.05, txt: "QUEM PAGOU FOI *JESUS*", ate: M.so2 - 0.15 }, { t: M.frente - 0.05, txt: "VAI NA *FRENTE*", ate: M.espera - 0.15 }, { t: M.espera, txt: "E TE ESPERA *LÁ*", ate: INI.cta - 0.1 },
 ];

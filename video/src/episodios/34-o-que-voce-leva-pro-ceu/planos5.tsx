@@ -9,7 +9,7 @@ import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { Vassoura4b, Balde4 } from "../32-o-que-jesus-ta-fazendo-agora/elenco4";
 import { Ovelhinha33 } from "../33-o-que-o-diabo-nao-sabe/kit33";
 import { boca, D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, T, V, w } from "./comum";
-import { Banquete5, Cachorro5, Celular5, Corredor5, CrachaCargo5, Pao5, PlacaFamilia5, Prato5, Sentado5 } from "./elenco5";
+import { Banquete5, Cachorro5, Celular5, Corredor5, CrachaCargo5, CrachaSeu5, Pao5, PlacaFamilia5, Prato5, Sentado5 } from "./elenco5";
 import { ANDRE34, Balao, Campo27, Carimbo34, Casarao34, Ceu32, ChaoNuvem, DORCAS34, Esteira34, FundoRaios, GREGOS34, J27, JESUS2, LAZARO34, Lupa26, Mala34, Nome34, Placa, RaioX34, Ref26, RICO34, Sala33, Tio, VIUVAS34 } from "./kit34";
 
 const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
@@ -20,7 +20,7 @@ const M = {
   emend: w("I3d", "E"), laz: w("I3d", "Lázaro"), emn: w("I3d", "Em"), parab: w("I3d", "parábola"), nomep: w("I3d", "nome"), nessa: w("I3d", "Nessa"), deu: w("I3d", "deu"), foi: w("I3d", "foi"), mend2: w("I3d", "mendigo", 2),
   aqui: w("I3e", "Aqui"), sabia: w("I3e", "sabia"), orico: w("I3e", "rico"), ninguem: w("I3e", "ninguém"), portao2: w("I3e", "portão"), ceu: w("I3e", "céu"), contrario: w("I3e", "contrário"),
   cargo: w("I3f", "cargo"), fica1: w("I3f", "fica"), seguidor: w("I3f", "seguidor"), fica2: w("I3f", "fica", 2), sobre: w("I3f", "sobrenome"), fica3: w("I3f", "fica", 3),
-  talvez: w("I3g", "Talvez"), trab: w("I3g", "trabalha"), ning2: w("I3g", "ninguém"), nome2: w("I3g", "nome"), joao: w("I3g", "João"), chama: w("I3g", "chama"), ovelhas: w("I3g", "ovelhas"), pelo: w("I3g", "pelo"), oseu: w("I3g", "O"), ja: w("I3g", "já"), sabe2: w("I3g", "sabe", 2), falar: w("I3g", "falar"),
+  talvez: w("I3g", "Talvez"), trab: w("I3g", "trabalha"), ning2: w("I3g", "ninguém"), nome2: w("I3g", "nome"), joao: w("I3g", "João"), chama: w("I3g", "chama"), ovelhas: w("I3g", "ovelhas"), pelo: w("I3g", "pelo"), oseu: w("I3g", "O", 3), ja: w("I3g", "já"), sabe2: w("I3g", "sabe", 2), falar: w("I3g", "falar"),
 };
 const C = {
   p1: INI.i3, p2: D(M.seu - 0.2), p3: D(M.contou - 0.08), p4: D(M.festa - 0.08), p5: D(M.e - 0.08), p6: D(M.procura - 0.12), p7: D(M.nao - 0.14), p8: D(M.emend - 0.08), p9: D(M.emn - 0.1),
@@ -31,12 +31,12 @@ const Luz: React.FC<{ x: number; y: number; rx: number; ry: number; o?: number; 
 const VERDE = { cor: "#9fbf7a", cor2: "#7a9c56" };
 
 // ---------------------------------------------------------------- P1 — a mala verde "3" abre: o crachá sobe brilhando
-const c1 = (a: number) => { const cai = salta(a, C.p1 + 0.05, 0.35, 1.3), ab = Easing.out(Easing.back(1.3))(k01(a, M.leva - 0.2, M.leva + 0.12)), sobe = salta(a, M.leva - 0.04, 0.42, 1.5); return <V>
+const c1 = (a: number) => { const cai = salta(a, C.p1 + 0.05, 0.35, 1.3), t = M.tres + 0.22, ab = Easing.out(Easing.back(1.3))(k01(a, t, t + 0.3)), sobe = salta(a, t + 0.18, 0.42, 1.5); return <V>
   <Ceu32 a={a} /><Luz x={1220} y={420} rx={620} ry={480} /><ChaoNuvem y={900} a={a} />
   <g filter="url(#t2)">
     <g transform={`translate(1220 ${lerp(-60, 990, Math.min(1, cai))}) scale(1.6)`}><Mala34 {...VERDE} aberta={ab} adesivo="3" /></g>
-    <Ov id="p5o1" a={a} k={1} x={430} y={1150} s={2.5} expr={ab > 0.5 ? "ri" : "surpresa"} vira={0.6} olho={[22, lerp(8, -10, sobe)]} pulo={ab > 0.5 ? 16 * abs(s_((a - M.leva) * 7)) : 0} maoE={ab > 0.5 ? [-96, -185] : [-60, -90]} maoD={ab > 0.5 ? [116, -180] : [70, -90]} />
-    {sobe > 0 && <g transform={`translate(1220 ${lerp(640, 345, sobe) + 8 * s_(a * 4)})`}><Luz x={0} y={0} rx={330} ry={230} o={0.9} cor="#fff1a8" /><g transform={`scale(${sobe})`}><Nome34 ouro nome="" s={1.25} rot={3 * s_(a * 3)} /></g></g>}
+    <Ov id="p5o1" a={a} k={1} x={430} y={1150} s={2.5} expr={ab > 0.5 ? "ri" : "surpresa"} vira={0.6} olho={[22, lerp(8, -10, sobe)]} pulo={ab > 0.5 ? 16 * abs(s_((a - t) * 7)) : 0} maoE={ab > 0.5 ? [-96, -185] : [-60, -90]} maoD={ab > 0.5 ? [116, -180] : [70, -90]} />
+    {sobe > 0 && <g transform={`translate(1220 ${lerp(640, 345, sobe) + 8 * s_(a * 4)})`}><Luz x={0} y={0} rx={330} ry={230} o={0.9} cor="#fff1a8" /><g transform={`scale(${sobe})`}><CrachaSeu5 s={1.25} rot={3 * s_(a * 3)} /></g></g>}
   </g>
   <Poeira a={a} de={C.p1 + 0.3} x={1220} y={1000} s={2} />
   {sobe > 0.5 && <Brilhos a={a} pts={[[850, 300, 40], [1600, 250, 34], [1620, 560, 26], [860, 560, 28]]} />}
@@ -44,7 +44,7 @@ const c1 = (a: number) => { const cai = salta(a, C.p1 + 0.05, 0.35, 1.3), ab = E
 // ---------------------------------------------------------------- P2 — o nome PASSA
 const c2 = (a: number) => { const ok = M.nome - 0.04, x = lerp(-430, 0, Easing.out(Easing.cubic)(k01(a, C.p2 - 0.1, ok))); return <V>
   <Ceu32 a={a} /><ChaoNuvem y={900} a={a} />
-  <g filter="url(#t2)"><g transform="translate(1180 930) scale(1.4)"><Esteira34 a={a} vel={1.6} /><RaioX34 parte="fundo" luz={a >= ok ? 1 : 0} a={a} /><g transform={`translate(${x} -112)`}><Nome34 ouro nome="" s={0.85} /></g><RaioX34 parte="frente" luz={a >= ok ? 1 : 0} a={a} /></g>
+  <g filter="url(#t2)"><g transform="translate(1180 930) scale(1.4)"><Esteira34 a={a} vel={1.6} /><RaioX34 parte="fundo" luz={a >= ok ? 1 : 0} a={a} /><g transform={`translate(${x} -112)`}><CrachaSeu5 s={0.85} /></g><RaioX34 parte="frente" luz={a >= ok ? 1 : 0} a={a} /></g>
     <Ov id="p5o2" a={a} k={1} x={340} y={1200} s={2.5} expr={a >= ok ? "ri" : "surpresa"} vira={0.6} olho={[22, -6]} pulo={a >= ok ? 22 * abs(s_((a - ok) * 9)) : 0} maoE={[-84, -190]} maoD={[110, -185]} /></g>
   {a >= ok && <Impacto a={a} de={ok} x={1180} y={180} r={220} n={10} />}
 </V>; };
@@ -64,8 +64,8 @@ const c4 = (a: number) => { const dias = ["SEG", "TER", "QUA"], t0 = M.festa - 0
   {Array.from({ length: 34 }, (_, n) => <rect key={n} x={(n * 317) % 1900} y={((n * 143 + a * (240 + (n % 5) * 40)) % 1200) - 60} width={22} height={34} rx={6} fill={["#e2705a", "#7fb3c8", "#f2c94c", "#9fbf7a", "#b98bb0"][n % 5]} stroke={L} strokeWidth={3.5} transform={`rotate(${a * 180 + n * 40} ${(n * 317) % 1900 + 11} ${((n * 143 + a * (240 + (n % 5) * 40)) % 1200) - 43})`} />)}
   <g filter="url(#t2)">
     <Ps id="p5r4" a={a} k={2} x={1260} y={1420} s={3.1} {...RICO34} expr="sorri" vira={0.25 * gira} incl={4 * gira} maoE={ro ? [-124, -170] : [-112, -236 + 14 * gira]} maoD={ro ? [124, -170] : [112, -236 - 14 * gira]} frente={<g><path d="M-36 -238 Q0 -156 36 -238" fill="none" stroke={L} strokeWidth={16} strokeLinecap="round" /><path d="M-36 -238 Q0 -156 36 -238" fill="none" stroke="#ffd45a" strokeWidth={9} strokeLinecap="round" /><circle cy={-188} r={16} fill="#e2453a" stroke={L} strokeWidth={4} />{[-1, 1].map((l) => <path key={l} d={`M${l * 50} -56 L${l * 8} -40`} stroke="#ffd45a" strokeWidth={9} strokeLinecap="round" />)}</g>} />
-    <g transform={`translate(560 500) rotate(-4) scale(${0.9 + 0.1 * vira} ${0.3 + 0.7 * vira})`}><path d="M-170 -180 L170 -184 L174 170 L-166 174 Z" fill="#fffaf0" {...J27} strokeWidth={7} /><path d="M-170 -180 L170 -184 L171 -96 L-169 -92 Z" fill="#c8392b" {...J27} strokeWidth={6} />{[-90, 90].map((x) => <path key={x} d={`M${x} -210 L${x} -160`} stroke={L} strokeWidth={18} strokeLinecap="round" />)}<text y={46} fontFamily={FONTE.titulo} fontSize={150} fill={L} textAnchor="middle">{dias[i]}</text><g transform="translate(0 112)">{[-70, 0, 70].map((x, n) => <path key={x} d={`M${x} -30 l9 20 l22 3 l-16 15 l4 22 l-19 -11 l-19 11 l4 -22 l-16 -15 l22 -3 Z`} fill={["#f2c94c", "#e2705a", "#7fb3c8"][n]} {...J27} />)}</g></g>
-    <Ov id="p5o4" a={a} k={1} x={420} y={1220} s={2.2} expr={ro ? "surpresa" : "ri"} vira={0.6} olho={[22, -14]} pulo={16 * abs(s_(a * 8))} maoE={[-96, -176]} maoD={[108, -172]} />
+    <g transform={`translate(600 450) rotate(-4) scale(${0.9 + 0.1 * vira} ${0.3 + 0.7 * vira})`}><path d="M-170 -180 L170 -184 L174 170 L-166 174 Z" fill="#fffaf0" {...J27} strokeWidth={7} /><path d="M-170 -180 L170 -184 L171 -96 L-169 -92 Z" fill="#c8392b" {...J27} strokeWidth={6} />{[-90, 90].map((x) => <path key={x} d={`M${x} -210 L${x} -160`} stroke={L} strokeWidth={18} strokeLinecap="round" />)}<text y={46} fontFamily={FONTE.titulo} fontSize={150} fill={L} textAnchor="middle">{dias[i]}</text><g transform="translate(0 112)">{[-70, 0, 70].map((x, n) => <path key={x} d={`M${x} -30 l9 20 l22 3 l-16 15 l4 22 l-19 -11 l-19 11 l4 -22 l-16 -15 l22 -3 Z`} fill={["#f2c94c", "#e2705a", "#7fb3c8"][n]} {...J27} />)}</g></g>
+    <Ov id="p5o4" a={a} k={1} x={400} y={1270} s={2.1} expr={ro ? "surpresa" : "ri"} vira={0.6} olho={[22, -14]} pulo={16 * abs(s_(a * 8))} maoE={[-96, -176]} maoD={[108, -172]} />
   </g>
   {ro && <Brilhos a={a} pts={[[940, 560, 44], [1620, 520, 40], [1560, 850, 30], [960, 860, 34], [1700, 260, 26]]} />}
 </V>; };
@@ -96,13 +96,13 @@ const c6 = (a: number) => { const v = s_(a * 3.6), lx = 1090 + 26 * v, ly = 742 
 const c7 = (a: number) => { const l = Easing.out(Easing.back(1.6))(k01(a, C.p7 + 0.02, M.tem)), hx = 1020, hy = lerp(1000, 868, l); return <V>
   <Sala33 janela={430} cor={["#f3e3f0", "#e7cfe4"]} />
   <g filter="url(#t2)">
-    <Ps id="p5r7" a={a} k={2} x={1530} y={1000} s={2.0} {...RICO34} expr="triste" vira={-0.5} incl={5 * suave(a, M.jesus, M.falou)} maoE={[-118, lerp(-130, -196, suave(a, M.jesus - 0.1, M.jesus + 0.2))]} maoD={[118, lerp(-130, -196, suave(a, M.jesus - 0.1, M.jesus + 0.2))]} />
+    <Ps id="p5r7" a={a} k={2} x={1600} y={1090} s={2.0} {...RICO34} expr="triste" vira={-0.5} incl={5 * suave(a, M.jesus, M.falou)} maoE={[-118, lerp(-130, -196, suave(a, M.jesus - 0.1, M.jesus + 0.2))]} maoD={[118, lerp(-130, -196, suave(a, M.jesus - 0.1, M.jesus + 0.2))]} />
     <path d={`M${hx + 40} 1090 L1780 1072 L1680 968 L1180 960 Z`} fill="#6b4329" opacity={0.18} />
     <path d={`M${hx} ${hy} Q1150 ${lerp(960, 930, l)} 1240 958 L1720 962 L1830 1070 L1160 1082 Q1090 ${lerp(1070, 990, l)} ${hx} ${hy} Z`} fill="#d8604a" {...J27} strokeWidth={7} /><path d="M1300 990 L1680 994 L1736 1046 L1290 1052 Z" fill="none" stroke="#f2c94c" strokeWidth={10} strokeLinejoin="round" />
     <Ov id="p5o7" a={a} k={1} x={680} y={1070} s={2.5} expr="surpresa" vira={0.7} olho={[24, 14]} incl={13} maoE={[-70, -76]} maoD={[(hx - 680) / 2.5, (hy - 1070) / 2.5]} />
   </g>
   <Poeira a={a} de={M.tem - 0.1} x={1130} y={1040} s={1.4} />
-  <Placa x={1230} y={270} w={600} rot={-3} linhas={[["*NÃO TEM!*", 118]]} s={salta(a, M.tem - 0.1, 0.22)} />
+  <Placa x={1220} y={190} w={560} rot={-3} linhas={[["*NÃO TEM!*", 118]]} s={salta(a, M.tem - 0.1, 0.22)} />
 </V>; };
 // ---------------------------------------------------------------- P8 — PLANO-CHAVE: o crachá do mendigo vira: LÁZARO
 const c8 = (a: number) => { const HIT = M.laz, f = k01(a, HIT - 0.16, HIT + 0.12), on = f > 0.5, sx = Math.max(0.04, abs(Math.cos(Math.PI * f))), p = salta(a, C.p8 + 0.02, 0.3, 1.4); return <V>
@@ -164,12 +164,12 @@ const c12 = (a: number) => <V>
   <g filter="url(#t2)">
     <Fa a={a} id="p5f1" x={700} y={1190} s={2.0} p={VIUVAS34[1]} lado={1} i={0} />
     <Fa a={a} id="p5f2" x={1720} y={1190} s={2.0} p={ANDRE34} lado={-1} i={1} />
-    <Ps id="p5r12" a={a} k={2} x={1220} y={1170} s={2.45} {...RICO34} expr="sorri" vira={0.3 * s_(a * 2)} maoE={[-86, -140]} maoD={[108, -250 + 14 * s_(a * 7)]} frente={<g><path d="M-34 -236 Q0 -168 34 -236" fill="none" stroke={L} strokeWidth={14} strokeLinecap="round" /><path d="M-34 -236 Q0 -168 34 -236" fill="none" stroke="#ffd45a" strokeWidth={8} strokeLinecap="round" /></g>} />
+    <Ps id="p5r12" a={a} k={2} x={1220} y={1225} s={2.45} {...RICO34} expr="sorri" vira={0.3 * s_(a * 2)} maoE={[-86, -140]} maoD={[108, -250 + 14 * s_(a * 7)]} frente={<g><path d="M-34 -236 Q0 -168 34 -236" fill="none" stroke={L} strokeWidth={14} strokeLinecap="round" /><path d="M-34 -236 Q0 -168 34 -236" fill="none" stroke="#ffd45a" strokeWidth={8} strokeLinecap="round" /></g>} />
     <Fa a={a} id="p5f3" x={920} y={1330} s={1.9} p={GREGOS34[0]} lado={1} i={2} />
     <Fa a={a} id="p5f4" x={1530} y={1330} s={1.9} p={VIUVAS34[3]} lado={-1} i={3} />
     <Ov id="p5o12" a={a} k={1} x={270} y={1130} s={1.9} expr="surpresa" vira={-0.6} olho={[-20, 8]} maoE={[-118, -110]} maoD={[50, -90]} />
   </g>
-  <Placa x={1220} y={190} w={420} rot={-2} linhas={[["*AQUI*", 130]]} s={salta(a, C.p12 + 0.12, 0.25)} />
+  <Placa x={1220} y={170} w={420} rot={-2} linhas={[["*AQUI*", 130]]} s={salta(a, C.p12 + 0.12, 0.25)} />
   <Brilhos a={a} pts={a > M.orico - 0.3 ? [[1010, 480, 34], [1440, 460, 40], [1230, 350, 28]] : []} />
 </V>;
 // ---------------------------------------------------------------- P13 — ninguém sabia quem era o do portão: passam sem olhar
@@ -190,6 +190,7 @@ const c14 = (a: number) => { const d = suave(a, C.p14, C.p14 + 0.3), ch = salta(
     <Casarao34 id="p5c14" a={a} festa />
     <g filter="url(#t2)">
       <Ps id="p5r14" a={a} k={2} x={560} y={1120} s={1.8} {...RICO34} expr="sorri" maoE={[-90, -140]} maoD={[106, -240]} />
+      {a > M.contrario - 0.3 && <g transform={`translate(560 830) rotate(-4) scale(${salta(a, M.contrario - 0.3, 0.3, 1.8)})`}><Nome34 s={0.56} /></g>}
       <Fa a={a} id="p5g1" x={250} y={1170} s={1.6} p={VIUVAS34[1]} lado={1} i={0} />
       <Fa a={a} id="p5g2" x={830} y={1170} s={1.6} p={ANDRE34} lado={-1} i={1} />
     </g>
@@ -240,7 +241,7 @@ const c19 = (a: number) => { const u = a - C.p19; return <V>
 const c20 = (a: number) => { const u = suave(a, M.pelo - 0.3, M.pelo + 0.4); return <V>
   <Campo27 id="p5p20" /><Luz x={1460} y={430} rx={480} ry={430} />
   <g filter="url(#t2)">
-    {[[140, 840, 0.95], [420, 800, 0.85], [690, 850, 1.05], [960, 810, 0.9], [1130, 900, 1.1], [1850, 860, 1.0]].map(([x, y, s], i) => { const t = M.chama + i * 0.2, h = a > t ? 46 * abs(s_(Math.min(Math.PI, (a - t) * 8))) : 0; return <g key={i} transform={`translate(${x} ${y - h})`}><Ovelhinha33 a={a} f={i * 1.7} s={s} vira={x > 1500 ? -1 : 1} />{a > t && a < t + 0.5 && <g transform="translate(70 -220)" stroke={L} strokeWidth={8} strokeLinecap="round"><path d="M0 0 L0 -44 M26 10 L52 -20 M-26 10 L-52 -20" /></g>}</g>; })}
+    {[[140, 840, 0.95], [420, 800, 0.85], [690, 850, 1.05], [960, 810, 0.9], [1130, 900, 1.1], [1850, 860, 1.0]].map(([x, y, s], i) => { const t = M.chama + i * 0.2, h = a > t ? 46 * abs(s_(Math.min(Math.PI, (a - t) * 8))) : 0; return <g key={i} transform={`translate(${x} ${y - h})`}><Ovelhinha33 a={a} f={i * 1.7} s={s * 1.3} vira={x > 1500 ? -1 : 1} />{a > t && a < t + 0.5 && <g transform="translate(70 -220)" stroke={L} strokeWidth={8} strokeLinecap="round"><path d="M0 0 L0 -44 M26 10 L52 -20 M-26 10 L-52 -20" /></g>}</g>; })}
     <Ps id="p5j20" a={a} k={2} x={1470} y={1330} s={2.85} {...JESUS2} expr={a < M.pelo ? "fala" : "sorri"} boca={boca(a, "I3g")} vira={-0.5} incl={-5} maoE={[-118, -196 + 12 * s_(a * 3)]} maoD={[lerp(66, 30, u), lerp(-128, -170, u)]} cajado />
     <Ov id="p5o20" a={a} k={1} x={lerp(360, 900, u)} y={1160} s={2.0} expr={a > M.chama ? "ri" : "surpresa"} vira={0.6} olho={[22, -12]} pulo={u > 0 && u < 1 ? 50 * abs(s_(u * Math.PI * 3)) : 10 * abs(s_(a * 7))} maoE={[-96, -176]} maoD={[114, -176]} />
   </g>
@@ -288,7 +289,7 @@ export const APOIO_5: Ap[] = [
   { t: M.ning2 - 0.05, txt: "NINGUÉM *SABE?*", ate: M.joao - 0.15 }, { t: M.pelo - 0.05, txt: "ELE CHAMA *PELO NOME*", ate: M.oseu - 0.15 }, { t: M.ja - 0.05, txt: "ELE *JÁ SABE* FALAR", ate: INI.i4 - 0.15 },
 ];
 export const SFX_5: Sfx[] = [
-  { t: C.p1 + 0.3, sfx: "baque", forca: 0.35 }, { t: M.leva, sfx: "coral_brilho", forca: 0.35 }, { t: M.nome - 0.04, sfx: "ding", forca: 0.55 }, { t: C.p3, sfx: "multidao", forca: 0.3 }, { t: M.dia - 0.3, sfx: "pagina", forca: 0.35 }, { t: M.roupa, sfx: "tilintar", forca: 0.45 },
+  { t: C.p1 + 0.3, sfx: "baque", forca: 0.35 }, { t: M.tres + 0.4, sfx: "coral_brilho", forca: 0.35 }, { t: M.nome - 0.04, sfx: "ding", forca: 0.55 }, { t: C.p3, sfx: "multidao", forca: 0.3 }, { t: M.dia - 0.3, sfx: "pagina", forca: 0.35 }, { t: M.roupa, sfx: "tilintar", forca: 0.45 },
   { t: M.portao, sfx: "vento_seco", forca: 0.3 }, { t: M.procura + 0.2, sfx: "pop", forca: 0.35 }, { t: C.p7 + 0.05, sfx: "pano", forca: 0.45 }, { t: M.tem - 0.1, sfx: "boing", forca: 0.35 },
   { t: M.laz - 0.14, sfx: "papel_arranca", forca: 0.4 }, { t: M.laz, sfx: "impacto_luz", forca: 0.6 }, { t: C.p9, sfx: "coral_brilho", forca: 0.4 }, ...[0, 0.14, 0.28].map((d) => ({ t: C.p10 + d, sfx: "pop", forca: 0.3 })), { t: M.nomep - 0.1, sfx: "luz", forca: 0.45 }, { t: M.deu + 0.1, sfx: "sino", forca: 0.4 },
   { t: C.p12, sfx: "multidao", forca: 0.35 }, { t: M.ceu - 0.1, sfx: "luz_passa", forca: 0.45 }, { t: M.contrario - 0.25, sfx: "sinos_alegria", forca: 0.4 },

@@ -5,9 +5,9 @@ import { FONTE } from "../../estilo/tintaPapel";
 import { M } from "../../estilo/v2/ovelha2";
 import { PELE, Pessoa2Props } from "../../estilo/v2/pessoa2";
 export { JESUS2 } from "../../estilo/v2/pessoa2";
-export { Balao, Campo27, ChaoNuvem, Folha26, FundoRaios, J27, Lupa26, Mesa, Nair, Placa, PortaCeu, Praia27, Quadrinho, Raios27, Ref26, Ze } from "../27-nao-vai-existir-no-ceu/kit27";
+export { Balao, Campo27, ChaoNuvem, Folha26, FundoRaios, Igrejinha, J27, Lupa26, Mesa, Nair, Placa, PortaCeu, Praia27, Quadrinho, Raios27, Ref26, Ze } from "../27-nao-vai-existir-no-ceu/kit27";
 export { Bia, Celular29, Rafa, Sofa29, Tio } from "../29-o-que-deus-nao-faz-por-voce/kit29";
-export { CasaEstrada30, FILHO30, LuzMao30, MAE30, MaoDeus30, PortaRetrato30, Trigal30, TrigalFrente30 } from "../30-por-que-deus-nao-acaba-com-o-diabo/kit30";
+export { CasaEstrada30, FILHO30, LuzMao30, MaoDeus30, PortaRetrato30, Trigal30, TrigalFrente30 } from "../30-por-que-deus-nao-acaba-com-o-diabo/kit30";
 export { BarcoG32, Ceu32, Coracao32, DISC32, IDOSA32, Mar32, MarFrente32 } from "../32-o-que-jesus-ta-fazendo-agora/kit32";
 export { Cadeado33, Feixe33, Rebanho33, Sala33 } from "../33-o-que-o-diabo-nao-sabe/kit33";
 
@@ -17,6 +17,8 @@ type Pre = Partial<Pessoa2Props>;
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 
 // ------------------------------------------------------------------ elenco (use <Ps {...X}>)
+/** a mãe do Rafa: grisalha de cabelo comprido, vestido rosa com faixa (no ep. 30 o cabelo era curto e lia como homem) */
+export const MAE30: Pre = { mulher: true, tunica: "#c98aa0", faixa: "#8f5570", cabeloTipo: "longo", cabelo: "#cfc8bd", pele: PELE.morena };
 /** o homem do celeiro (Lc 12): gordinho, verde e ouro */
 export const FAZENDEIRO34: Pre = { tunica: "#5f8f4e", faixa: "#f2c94c", manto: { tipo: "capa", cor: "#e0a93a", cor2: "#b9822a" }, cabeca: "turbante", cabecaCor: "#fbf2de", barba: "cheia", barbaCor: "#6b3f24", cabelo: "#6b3f24", pele: PELE.media, larg: 1.3 };
 export const DORCAS34: Pre = { mulher: true, tunica: "#e2705a", faixa: "#f2c94c", cabeca: "veu", cabecaCor: "#a9d6ea", cabelo: "#5a3923", pele: PELE.media };
