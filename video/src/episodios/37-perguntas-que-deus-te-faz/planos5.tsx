@@ -98,7 +98,7 @@ const c8 = (a: number) => <V>
   <Deserto37 a={a} />
   <g filter="url(#t2)">
     <g transform="translate(720 1010)"><Zimbro37 a={a} s={2.2} /></g>
-    <Sentado5 id="p5s8" a={a} x={760} y={1270} s={3.2} {...E} expr={a > P.chega ? "clama" : "triste"} vira={0.2} incl={lerp(8, -8, suave(a, P.chega - 0.2, P.chega + 0.3))} olho={[8, -18]} maoE={[-60, -140]} maoD={[60, -140]} />
+    <Sentado5 id="p5s8" a={a} x={760} y={1270} s={3.2} {...E} expr={a > P.chega ? "clama" : "triste"} vira={0.2} incl={lerp(8, -8, suave(a, P.chega - 0.2, P.chega + 0.3))} maoE={[-60, -140]} maoD={[60, -140]} />
     <Ov id="p5o8" a={a} k={1} x={1590} y={1060} s={1.9} expr="triste" vira={-0.6} olho={[-24, -10]} incl={-6} maoE={[-112, -150 - 16 * s_(a * 6)]} maoD={[60, -90]}
       objE={<g transform={`rotate(${-20 + 18 * s_(a * 6)})`}><path d="M0 0 L-20 -44" stroke="#5f8f45" strokeWidth={8} strokeLinecap="round" /><path d="M-18 -40 Q-80 -70 -66 -140 Q-6 -118 -18 -40 Z" fill="#8fbb74" {...J} /></g>} />
   </g>

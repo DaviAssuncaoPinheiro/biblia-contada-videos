@@ -1,0 +1,227 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 39,
+ "slug": "39-ninguem-escolheria",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 pessoas que ninguém escolheria. Deus escolheu",
+ "decupagem": "claude/roteiro-39-ninguem-escolheria.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus não escolhe só gente boa. Nunca escolheu. Tá escrito: Mateus nove."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que primeiro tem que ficar pronto. Ler a Bíblia inteira. Parar de errar. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Olha quatro pessoas que ninguém escolheria. A primeira, o próprio pai esqueceu de chamar.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta largou tudo no meio do caminho. Talvez você também.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: o que nem foi chamado.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Deus mandou o profeta Samuel escolher o próximo rei, na casa de um homem chamado Jessé. E Jessé colocou os filhos em fila.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "O primeiro era alto, bonito, com cara de rei. Samuel pensou: é esse! E Deus falou: não olha pra altura dele. O homem vê a aparência. Eu vejo o coração.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Passaram sete. Nenhum. E Samuel perguntou: acabou? Não tem mais nenhum?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "E Jessé: ah, tem o menor. Tá lá, cuidando das ovelhas.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1f",
+   "texto": "O pai nem lembrou de chamar. E era ele. Davi.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I1g",
+   "texto": "Talvez você também seja aquele que ninguém lembra de chamar. Deus sabe em que pasto você tá.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: a que a cidade inteira apontava.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Raabe se vendia pra viver, em Jericó. A casa dela ficava em cima do muro da cidade.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Dois espiões do povo de Deus entraram lá. E o rei mandou soldado atrás. E ela escondeu os dois no telhado, debaixo de um monte de palha de linho.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "E falou: eu sei que o Deus de vocês é Deus no céu e na terra. Ela só tinha ouvido falar dele. E acreditou.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Eles mandaram ela amarrar um cordão vermelho na janela. E, quando o muro de Jericó caiu, quem tava na casa do cordão saiu vivo.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2f",
+   "texto": "E não acabou aí. Abre Mateus um, na lista da família de Jesus. O nome dela tá lá. Raabe.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2g",
+   "texto": "O que falam do seu passado não apaga o seu nome da lista de Deus.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: o que todo mundo odiava.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Mateus cobrava imposto do próprio povo, pra mandar pra Roma. E cobrador tinha fama de ladrão.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Um dia, Jesus passou na frente da mesa dele, com as moedas em cima e tudo. E falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Vem comigo.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3d",
+   "texto": "E ele largou a mesa, as moedas, tudo. E ainda fez um almoço pra Jesus, com os amigos dele. Só gente mal falada.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3e",
+   "texto": "Os religiosos reclamaram: por que ele come com essa gente? E Jesus respondeu:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J2",
+   "texto": "Quem precisa de médico é quem tá doente.",
+   "silencio_antes": 0.16,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3f",
+   "texto": "E a mão que anotava dívida escreveu o primeiro livro do Novo Testamento.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3g",
+   "texto": "Então não precisa esconder de Deus a bagunça da sua vida. Foi bem ali, na mesa, que Jesus parou.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E o quarto. O que largou no meio.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "João Marcos saiu em viagem com Paulo e Barnabé, pra falar de Jesus de cidade em cidade. E, no meio do caminho, ele voltou pra casa. A Bíblia nem explica por quê.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4b2",
+   "texto": "Quem nunca, né? Você começa a ler a Bíblia em janeiro. Em fevereiro, já parou.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4c",
+   "texto": "Passou um tempo, e Barnabé quis levar ele de novo. E Paulo: não! Esse aí deixou a gente na mão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "Os dois discutiram feio, e cada um foi pra um lado. E Barnabé levou o Marcos. Todo mundo precisa de um Barnabé.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4e",
+   "texto": "Só que olha o final. Anos depois, Paulo tava preso, e escreveu uma carta: traz o Marcos. Ele me ajuda muito.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "E sabe o segundo livro do Novo Testamento? Marcos. O que desistiu no meio contou a história de Jesus pro mundo inteiro.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4g",
+   "texto": "Então, se você começou com Deus, e parou, dá pra voltar. O seu lugar ainda tá lá.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "O esquecido. A mal falada. O odiado. O que desistiu. E Deus olhou pra cada um, e falou: é você.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Ele não tá esperando você ficar pronto. Ele tá chamando você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Manda pra alguém que acha que não serve pra Deus.",
+   "silencio_antes": 0.28
+  }
+ ]
+}
