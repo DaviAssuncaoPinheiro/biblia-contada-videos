@@ -139,13 +139,14 @@ const c8 = (a: number) => { const p = (d: number) => Easing.out(Easing.back(1.5)
   <Morro2 id="p6h" d="M-200 960 Q500 860 1100 940 Q1600 880 2120 920 L2120 1300 L-200 1300 Z" cor="#a9c77f" />
   <Luz x={1300} y={260} rx={600} ry={420} />
   <g filter="url(#t2)">
-    <Anjos a={a} id="p6k" pos={[[1340, lerp(1000, 640, p3), 1.6, -3]]} />
-    <Anjos a={a} id="p6l" pos={[[1080, lerp(1150, 800, p1), 1.75, -13], [1610, lerp(1150, 790, p2), 1.75, 12]]} />
-    <Nuvem6 x={1340} y={560} w={940} a={a} h={290} />
+    <clipPath id="p6cl8"><rect x={500} y={-200} width={1800} height={860} /></clipPath>
+    <g clipPath="url(#p6cl8)"><Anjos a={a} id="p6k" pos={[[1340, lerp(1000, 640, p3), 1.6, -3]]} />
+      <Anjos a={a} id="p6l" pos={[[1080, lerp(1150, 800, p1), 1.75, -13], [1610, lerp(1150, 790, p2), 1.75, 12]]} /></g>
+    <Nuvem6 x={1340} y={560} w={940} a={a} h={150} />
     {[[1010, 575], [1160, 590], [1270, 585], [1410, 585], [1540, 590], [1690, 575]].map(([x, y], i) => <circle key={i} cx={x} cy={y + lerp(330, 0, i < 2 ? p1 : i < 4 ? p3 : p2)} r={24} fill="#f8d3b4" stroke={L} strokeWidth={6} opacity={(i < 2 ? p1 : i < 4 ? p3 : p2) > 0.8 ? 1 : 0} />)}
     <Ov id="p6o8" a={a} k={1} x={430} y={1170} s={2.35} expr="ri" vira={0.7} olho={[22, -20]} incl={-9} maoE={[-44, -96]} maoD={[108 + 16 * s_(a * 11), -188]} />
   </g>
-  <Ref26 x={620} y={420} txt="1 PE 1:12" s={1.35 * salta(a, C.s8 + 0.35, 0.3)} rot={-4} />
+  <Ref26 x={580} y={360} txt="1 PE 1:12" s={1.35 * salta(a, C.s8 + 0.35, 0.3)} rot={-4} />
 </V>; };
 // ---------------------------------------------------------------- S9 — olhar isso de perto: close dos curiosos (a ovelha espreme junto)
 const c9 = (a: number) => { const d = suave(a, M.perto - 0.3, M.perto + 0.2); return <V>
@@ -164,8 +165,9 @@ const c10 = (a: number) => <V>
   <Raios x={1180} y={800} a={a} o={0.7} />
   <Morro2 id="p6n" d="M-200 960 Q500 880 1100 930 Q1600 890 2120 950 L2120 1300 L-200 1300 Z" cor="#a9c77f" />
   <g filter="url(#t2)">
-    <Anjos a={a} id="p6p" olho={-0.1} expr="espanto" pos={[[1050, 540, 1.15, -12], [1330, 500, 1.2, 0], [1610, 540, 1.15, 12]]} />
-    <Nuvem6 x={1330} y={290} w={880} a={a} h={190} />
+    <clipPath id="p6cl10"><rect x={600} y={-200} width={1500} height={570} /></clipPath>
+    <g clipPath="url(#p6cl10)"><Anjos a={a} id="p6p" olho={-0.1} expr="espanto" pos={[[1050, 540, 1.15, -12], [1330, 500, 1.2, 0], [1610, 540, 1.15, 12]]} /></g>
+    <Nuvem6 x={1330} y={290} w={880} a={a} h={130} />
     <Ps id="p6j10" a={a} k={2} x={1340} y={1330} s={2.4} {...JESUS2} expr="olhos-fechados" vira={-0.5} incl={-9} maoE={[-112, -158]} maoD={[20, -176]} />
     <Rafa id="p6r10" a={a} k={6} x={1050} y={1330} s={2.2} expr="olhos-fechados" vira={0.5} incl={11} rot={6} maoE={[-30, -170]} maoD={[104, -196]} />
     <g transform="translate(1340 1330) scale(2.4)"><circle cx={-116} cy={-160} r={14} fill="#ecbd96" stroke={L} strokeWidth={4} /></g>
@@ -313,7 +315,6 @@ const c21 = (a: number) => <V>
   <g filter="url(#t2)">
     <Diabo26 x={820} y={1120} s={2.5} expr="sonso" olho={[14, 6 + 4 * s_(a * 5)]} rot={2 * s_(a * 3)} maoE={[-30, -196]} maoD={[190, -270 + 4 * s_(a * 12)]} fase={a * 6} garraE garraD />
     <g transform={`translate(1270 ${lerp(470, 440, suave(a, C.s21, C.s21 + 0.4))})`}><Rolo6 h={570 * Easing.out(Easing.quad)(k01(a, C.s21, M.contar + 0.3)) + 40} /></g>
-    {[[1075, 455], [760, 635]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={30} fill="#7b5ea0" stroke={L} strokeWidth={6} opacity={i ? 0 : 1} />)}
     <Ov id="p6o21" a={a} k={1} x={280} y={1180} s={2.0} expr="firme" vira={0.6} olho={[22, -6]} maoE={[-30, -110]} maoD={[30, -110]} />
   </g>
 </V>;

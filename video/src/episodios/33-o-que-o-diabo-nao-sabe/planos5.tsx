@@ -37,10 +37,11 @@ const Galhos: React.FC = () => <g><Binoculo />{[-1, 1].map((l) => <path key={l} 
 const c1 = (a: number) => <V>
   <g transform="translate(-240 -240) scale(1.24)"><Campo27 id="p5a" /></g>
   <g filter="url(#t2)">
-    <g transform="translate(1010 990)"><Vaso5 a={a} tag="VOCÊ" s={1.7} /></g>
+    <g transform="translate(940 990)"><Vaso5 a={a} tag="VOCÊ" s={1.7} /></g>
     <Diabo26 x={1560} y={1100} s={2.1} espelha rot={-6 * suave(a, C.p1, C.p1 + 0.8)} expr={a > M.sabe ? "tonto" : "sonso"} olho={[10, 8]} maoE={[-116, -90]} maoD={[132, -200]} fase={a * 6} garraD />
     <g transform={`translate(${1345 + 8 * s_(a * 3)} ${660 + 10 * s_(a * 2.3)})`}><Lupa26 s={0.95} rot={8}><circle r={128} fill="#e4f1f5" /><Txt x={0} y={0} t="?" tam={200} /></Lupa26></g>
-    <Ov id="p5o1" a={a} k={1} x={330} y={1180} s={2.5} expr="doce" vira={0.6} olho={[20, 4]} maoE={[-60, -96]} maoD={[116, -150]} objD={<g transform="scale(0.9)"><Regador5 a={a} /></g>} />
+    <g transform="translate(330 1000)"><path d="M-190 0 L190 0 L200 220 L-200 220 Z" fill="#b9793f" {...J27} strokeWidth={7} /><path d="M-194 70 L194 70 M-197 145 L197 145" stroke={L} strokeWidth={5} /></g>
+    <Ov id="p5o1" a={a} k={1} x={330} y={1000} s={2.5} expr="doce" vira={0.6} olho={[20, 4]} maoE={[-60, -96]} maoD={[112, -212]} objD={<g transform="scale(0.9)"><Regador5 a={a} /></g>} />
   </g>
 </V>;
 // ---------------------------------------------------------------- P2 — quem você vai ser: a árvore de amanhã aparece; ele não vê
@@ -113,7 +114,7 @@ const c6 = (a: number) => { const ap = salta(a, M.anjo - 0.06, 0.45, 1.3), viu =
     <Ps id="p5g6" a={a} k={2} {...GIDEAO33} x={800} y={1330} s={2.45} expr={viu ? "espanto" : "firme"} vira={viu ? 0.9 : -0.6} maoE={viu ? [-112, -250] : [-80, -186]} maoD={viu ? [70, -262] : [80, -186]} />
     <g transform="translate(940 850) scale(1.15)"><Lagar33 parte="frente" /></g>
     <Cacho5 x={470} y={850} s={1.3} />
-    {a > M.anjo - 0.06 && <g transform={`translate(0 ${lerp(-500, 0, ap)})`}><AnjoBorda a={a} id="p5an6" x={1440} y={830} s={2.25} expr="sorri" maoE={[-78, -150]} maoD={[104, -240 + 14 * s_(a * 8)]} /></g>}
+    {a > M.anjo - 0.06 && <g transform={`translate(0 ${lerp(-500, 0, ap)})`}><AnjoBorda a={a} id="p5an6" x={1440} y={830} s={2.25} expr="sorri" maoE={[-92, -206]} maoD={[104, -240 + 14 * s_(a * 8)]} /></g>}
     <Ov id="p5o6" a={a} k={1} x={250} y={1150} s={2.2} expr={viu ? "ri" : "firme"} vira={0.6} olho={[22, -10]} maoE={[-60, -96]} maoD={viu ? [96, -196] : [60, -150]} />
   </g>
   {a >= M.anjo && <Impacto a={a} de={M.anjo} x={1440} y={420} r={300} n={12} />}
@@ -126,7 +127,7 @@ const c7 = (a: number) => <V>
     <g transform="translate(640 900) scale(1.1)"><Lagar33 parte="fundo" /></g>
     <Ps id="p5g7" a={a} k={2} {...GIDEAO33} x={520} y={lerp(1590, 1500, suave(a, M.valente - 0.1, M.valente + 0.3))} s={2.4} expr="espanto" vira={0.9} maoE={[-84, -190]} maoD={[84, -190]} />
     <g transform="translate(640 900) scale(1.1)"><Lagar33 parte="frente" /></g>
-    <AnjoBorda a={a} id="p5an7" x={1460} y={880} s={2.75} expr="fala" boca={boca(a, "I3b")} maoE={[-118, -196]} maoD={[104, -150]} />
+    <AnjoBorda a={a} id="p5an7" x={1460} y={880} s={2.75} expr="fala" boca={boca(a, "I3b")} maoE={[-118, -210]} maoD={[108, -208]} />
     <Ov id="p5o7" a={a} k={1} x={150} y={1150} s={1.85} expr="ri" vira={0.6} olho={[22, -10]} pulo={14 * abs(s_(a * 8))} maoE={[-70, -190]} maoD={[96, -196]} />
   </g>
   <Balao x={700} y={380} w={820} h={340} tam={130} ponta={[1230, 500]} txt={["HOMEM", "*VALENTE!*"]} s={salta(a, M.homem - 0.12, 0.3)} />

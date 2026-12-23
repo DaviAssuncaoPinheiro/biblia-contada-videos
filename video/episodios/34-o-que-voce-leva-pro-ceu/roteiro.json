@@ -5,7 +5,7 @@
  "formato": "horizontal 1920x1080, 30 fps",
  "estilo": "Tinta e Papel + Estilo Mascote v2",
  "titulo": "4 coisas que você LEVA pro céu",
- "decupagem": "claude/roteiro-34-o-que-voce-leva.md",
+ "decupagem": "claude/roteiro-34-o-que-voce-leva-pro-ceu.md",
  "voz": {
   "nome": "Victor Power",
   "voice_id": "YNOujSUmHtgN6anjqXPf",
@@ -103,12 +103,12 @@
   },
   {
    "id": "I2d",
-   "texto": "O menino dos cinco pães? Foi André que trouxe. Os estrangeiros que queriam ver Jesus? Foi André que levou.",
+   "texto": "O menino dos cinco pães? Foi André que trouxe. Os estrangeiros que queriam ver Jesus? Foi André que levou o recado.",
    "silencio_antes": 0.15
   },
   {
    "id": "I2e",
-   "texto": "Toda vez que André aparece, ele tá trazendo alguém.",
+   "texto": "Em João, toda vez que André aparece, ele tá trazendo alguém.",
    "silencio_antes": 0.15
   },
   {

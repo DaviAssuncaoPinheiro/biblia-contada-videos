@@ -27,10 +27,14 @@ export const Arvore5: React.FC<{ a: number; s?: number }> = ({ a, s = 1 }) => <g
 /** cacho de uva */
 export const Cacho5: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M0 -20 Q6 -44 24 -48" stroke={L} strokeWidth={7} fill="none" />{[[-22, 0], [2, -4], [26, 0], [-10, 22], [14, 22], [2, 44]].map(([u, v], i) => <circle key={i} cx={u} cy={v} r={16} fill="#8a6bab" {...J} strokeWidth={4} />)}</g>;
 
-/** colo e pés balançando de quem senta na borda; (0,0) = borda */
+/** manto comprido de quem senta na borda (cai até os pés, que balançam); (0,0) = borda */
 export const PernasSentado5: React.FC<{ a: number; cor?: string; pele?: string }> = ({ a, cor = "#fffdf6", pele = "#f6d2b0" }) => <g>
-  {[-1, 1].map((l) => <g key={l} transform={`translate(${l * 46} 34) rotate(${7 * s_(a * 3 + l)})`}><path d="M-22 0 L-18 84 L18 84 L22 0 Z" fill={cor} {...J} /><ellipse cy={104} rx={30} ry={19} fill={pele} {...J} /><path d="M-6 86 L8 118" stroke="#8a5631" strokeWidth={8} strokeLinecap="round" /></g>)}
-  <path d="M-112 -20 Q0 -36 112 -20 L104 46 Q0 66 -104 46 Z" fill={cor} {...J} /><path d="M0 -8 L0 52" stroke={L} strokeWidth={3} opacity={0.35} />
+  <g transform={`rotate(${2.5 * s_(a * 3)})`}>
+    {[-1, 1].map((l) => <ellipse key={l} cx={l * 48} cy={196 + 5 * s_(a * 3 + l * 2)} rx={32} ry={20} fill={pele} {...J} />)}
+    <path d="M-110 -18 Q0 -34 110 -18 L122 178 Q62 198 0 182 Q-62 198 -122 178 Z" fill={cor} {...J} />
+    <path d="M-106 166 Q-60 182 -4 168 M4 168 Q60 182 106 166" fill="none" stroke="#f2c94c" strokeWidth={11} strokeLinecap="round" />
+    <path d="M-46 34 L-58 150 M0 46 L0 160 M46 34 L58 150" stroke={L} strokeWidth={3.5} opacity={0.3} strokeLinecap="round" />
+  </g>
 </g>;
 
 /** muro de pedra claro ao sol (fundo inteiro) */
