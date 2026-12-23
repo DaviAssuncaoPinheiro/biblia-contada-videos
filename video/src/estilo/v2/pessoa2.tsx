@@ -34,7 +34,7 @@ const BARBA = {
   curta: "M-53 -300 C-52 -287 -44 -277 -31 -277 C-19 -277 -10 -283 0 -279 C10 -283 19 -277 31 -277 C44 -277 52 -287 53 -300 C57 -272 40 -243 0 -239 C-40 -243 -57 -272 -53 -300 Z",
   longa: "M-53 -302 C-52 -288 -44 -278 -31 -278 C-19 -278 -10 -284 0 -280 C10 -284 19 -278 31 -278 C44 -278 52 -288 53 -302 C61 -262 42 -206 0 -192 C-42 -206 -61 -262 -53 -302 Z",
 } as const;
-const CACHOS = laPath(0, -334, 60, 31, 11, 5, 0.2);
+const CACHOS = laPath(0, -343, 60, 27, 11, 5, 0.2);
 
 const OlhoP: React.FC<{ x: number; sx: number; expr: ExprP2; mulher?: boolean }> = ({ x, sx, expr, mulher }) => {
   const y = -298;
@@ -177,9 +177,10 @@ export const Pessoa2: React.FC<Pessoa2Props> = ({
         )}
         {!coberto && cabeloTipo === "longo" && (
           <path d={mulher
-            ? "M-54 -310 C-70 -270 -72 -220 -64 -180 C-54 -170 -38 -174 -32 -190 L32 -190 C38 -174 54 -170 64 -180 C72 -220 70 -270 54 -310 C38 -362 -38 -362 -54 -310 Z"
+            ? "M-54 -310 C-70 -270 -76 -218 -68 -174 C-58 -162 -40 -166 -35 -182 C-30 -204 -33 -228 -28 -250 L28 -250 C33 -228 30 -204 35 -182 C40 -166 58 -162 68 -174 C76 -218 70 -270 54 -310 C38 -362 -38 -362 -54 -310 Z"
             : "M-54 -310 C-66 -280 -66 -246 -58 -222 C-50 -214 -36 -216 -30 -228 L30 -228 C36 -216 50 -214 58 -222 C66 -246 66 -280 54 -310 C38 -362 -38 -362 -54 -310 Z"} fill={cabelo} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
         )}
+        {!coberto && mulher && cabeloTipo === "longo" && <Fio d="M-58 -262 C-62 -232 -60 -206 -52 -184 M58 -262 C62 -232 60 -206 52 -184" sw={2.4} op={0.4} cor={claro(cabelo) ? L : "#f6dcbc"} />}
         {!coberto && cabeloTipo !== "longo" && [-1, 1].map((l) => <ellipse key={l} cx={l * 52 + dxF} cy={-296} rx={7} ry={10} fill={pele} stroke={L} strokeWidth={SW} />)}
         <g transform={`translate(${dxF} 0)`}><path d={ROSTO} fill={pele} stroke={L} strokeWidth={SW} strokeLinejoin="round" /></g>
         {temBarba && (

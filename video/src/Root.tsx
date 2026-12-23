@@ -75,6 +75,12 @@ import { Capa25 } from "./episodios/25-quem-ja-morreu/capa";
 import { Ep25, QUADROS_EP25 } from "./episodios/25-quem-ja-morreu";
 import { Capa26 } from "./episodios/26-como-e-o-inferno/capa";
 import { Ep26, QUADROS_EP26 } from "./episodios/26-como-e-o-inferno";
+import { Capa28 } from "./episodios/28-presepio-que-nao-esta-na-biblia/capa";
+import { Ep28, QUADROS_EP28 } from "./episodios/28-presepio-que-nao-esta-na-biblia";
+import { Capa29 } from "./episodios/29-o-que-deus-nao-faz-por-voce/capa";
+import { Ep29, QUADROS_EP29 } from "./episodios/29-o-que-deus-nao-faz-por-voce";
+import { Capa30 } from "./episodios/30-por-que-deus-nao-acaba-com-o-diabo/capa";
+import { Ep30, QUADROS_EP30 } from "./episodios/30-por-que-deus-nao-acaba-com-o-diabo";
 import { Capa27 } from "./episodios/27-nao-vai-existir-no-ceu/capa";
 import { Ep27, QUADROS_EP27 } from "./episodios/27-nao-vai-existir-no-ceu";
 import { Ep23, QUADROS_EP23 } from "./episodios/23-e-pecado-ou-nao";
@@ -241,6 +247,18 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ceu27Mudo" component={Ep27} durationInFrames={QUADROS_EP27} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaCeu27" component={Capa27} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaCeu27Vertical" component={Capa27} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Presepio28" component={Ep28} durationInFrames={QUADROS_EP28} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Presepio28Mudo" component={Ep28} durationInFrames={QUADROS_EP28} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaPresepio28" component={Capa28} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaPresepio28Vertical" component={Capa28} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Nao29" component={Ep29} durationInFrames={QUADROS_EP29} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Nao29Mudo" component={Ep29} durationInFrames={QUADROS_EP29} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaNao29" component={Capa29} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaNao29Vertical" component={Capa29} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Diabo30" component={Ep30} durationInFrames={QUADROS_EP30} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Diabo30Mudo" component={Ep30} durationInFrames={QUADROS_EP30} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaDiabo30" component={Capa30} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaDiabo30Vertical" component={Capa30} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="Pecado23" component={Ep23} durationInFrames={QUADROS_EP23} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="Pecado23Mudo" component={Ep23} durationInFrames={QUADROS_EP23} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaPecado23" component={Capa23} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />

@@ -4,7 +4,7 @@ import type { Ap } from "../../estilo/apoio";
 import { ANJO2, PELE } from "../../estilo/v2/pessoa2";
 import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, V, w } from "./comum";
-import { Bebe28, Boi28, CampoBelem28, CasaBelem28, JOSE28, Manjedoura28, MARIA2, PASTORES28, Placa, Presepio28, Ref26, SalaVo28, Vo } from "./kit28";
+import { Bebe28, CampoBelem28, CasaBelem28, JOSE28, Manjedoura28, MARIA2, PASTORES28, Placa, Presepio28, Ref26, SalaVo28, Vo } from "./kit28";
 import { Conta, Foto, Hoje28, LugarVazio, MochilaAberta, Remedio, Remendos } from "./elenco6";
 
 const s_ = Math.sin, abs = Math.abs, L = "#3b2416";

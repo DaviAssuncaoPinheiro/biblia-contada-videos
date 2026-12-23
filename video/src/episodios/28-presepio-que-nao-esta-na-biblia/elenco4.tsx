@@ -32,7 +32,7 @@ export const EstabuloCai: React.FC<{ k: number }> = ({ k }) => {
   </g>;
 };
 /** porta da hospedaria de papelão: base y=0 (dobradiça), 360×600. `cai` 0..1 ela tomba pra frente */
-export const PortaHosp: React.FC<{ cai: number; treme?: number }> = ({ cai, treme = 0 }) => { const q = cai * cai; return <g transform={`translate(${treme} 0) matrix(1 0 0 ${1 - 1.16 * q} 0 0)`}>
+export const PortaHosp: React.FC<{ cai: number; treme?: number }> = ({ cai, treme = 0 }) => { const q = cai * cai; return <g transform={`translate(${treme} 0) matrix(1 0 0 ${1 - 0.82 * q} 0 0)`}>
   <path d="M-180 0 L-180 -470 Q-180 -600 0 -600 Q180 -600 180 -470 L180 0 Z" fill="#a8713f" {...J} strokeWidth={8} /><path d="M-148 -8 L-148 -462 Q-148 -566 0 -566 Q148 -566 148 -462 L148 -8 Z" fill="#c98a56" {...J} />
   {[-74, 0, 74].map((x) => <path key={x} d={`M${x} -556 L${x} -10`} stroke={L} strokeWidth={4} opacity={0.45} />)}{[-440, -130].map((y) => <g key={y}><rect x={-148} y={y} width={180} height={34} rx={8} fill="#6b5a50" {...J} />{[-120, -60, 0].map((x) => <circle key={x} cx={x} cy={y + 17} r={6} fill="#cfc4ba" />)}</g>)}
   <circle cx={92} cy={-270} r={34} fill="none" stroke={L} strokeWidth={18} /><circle cx={92} cy={-270} r={34} fill="none" stroke="#f2c94c" strokeWidth={9} />

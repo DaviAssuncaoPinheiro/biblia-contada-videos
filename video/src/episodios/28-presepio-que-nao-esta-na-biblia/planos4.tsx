@@ -15,8 +15,8 @@ const W = {
   o: w("I2", "o"), est: w("I2", "estábulo"),
   abre: w("I2b", "Abre"), lucas: w("I2b", "Lucas"), dois: w("I2b", "dois"), nao1: w("I2b", "Não", 1), est2: w("I2b", "estábulo"), nao2: w("I2b", "Não", 2), burr: w("I2b", "burrinho"), nao3: w("I2b", "Não", 3), dono: w("I2b", "dono"), bat: w("I2b", "batendo"), porta: w("I2b", "porta"),
   so: w("I2c", "Só"), lugar: w("I2c", "lugar"), eles: w("I2c", "eles"), maria: w("I2c", "Maria"), deitou: w("I2c", "deitou"), numa: w("I2c", "numa"), mj: w("I2c", "manjedoura"),
-  mj2: w("I2d", "Manjedoura"), comida: w("I2d", "comida"), bicho: w("I2d", "bicho"), O: w("I2d", "O"), rei: w("I2d", "Rei"), chegou: w("I2d", "chegou"), e: w("I2d", "e"), sobrou: w("I2d", "sobrou"), esse: w("I2d", "esse"),
-  entao: w("I2e", "Então"), natal: w("I2e", "Natal"), simples: w("I2e", "simples"), nao: w("I2e", "não"), verg: w("I2e", "vergonha"), prim: w("I2e", "O"), tambem: w("I2e", "também"), foi: w("I2e", "foi"),
+  mj2: w("I2d", "Manjedoura"), comida: w("I2d", "comida"), bicho: w("I2d", "bicho"), O: w("I2d", "O"), rei: w("I2d", "Rei"), chegou: w("I2d", "chegou"), e: w("I2d", "e", 2), sobrou: w("I2d", "sobrou"), esse: w("I2d", "esse"),
+  entao: w("I2e", "Então"), natal: w("I2e", "Natal"), simples: w("I2e", "simples"), nao: w("I2e", "não"), verg: w("I2e", "vergonha"), prim: w("I2e", "primeiro") - 0.1, tambem: w("I2e", "também"), foi: w("I2e", "foi"),
 };
 const C = {
   p2: D(W.abre - 0.06), p3: D(W.nao1 - 0.06), p4: D(W.nao2 - 0.06), p5: D(W.nao3 - 0.06), p6: D(W.so - 0.06), p7: D(w("I2c", "e") - 0.06), p7b: D(W.numa - 0.06),
@@ -103,7 +103,7 @@ const c5 = (a: number) => {
       <Ov id="p4o5" a={a} k={1} x={ox + (bate ? 18 * toc : 0)} y={oy} s={os} expr={olha ? "doce" : caiu ? "surpresa" : "firme"} vira={olha ? 0 : 0.7} olho={olha ? [0, 0] : [18, 2]} incl={olha ? 9 : 0} maoE={olha ? [-112, -166] : [-70, -62]} maoD={olha ? [112, -166] : [lerp(108, 130, toc), -150]} />
     </g>
     {[W.dono + 0.07, W.dono + 0.42, W.bat + 0.1].map((t) => <Impacto key={t} a={a} de={t} x={1010} y={700} r={60} />)}
-    <Poeira a={a} de={t1 + 0.28} x={1210} y={930} s={2.8} />
+    <Poeira a={a} de={t1 + 0.28} x={1210} y={880} s={2.8} />
   </V>;
 };
 
@@ -165,14 +165,14 @@ const c7b = (a: number) => <V>
 // ---------------------------------------------------------------- P8 — "Manjedoura é onde se põe a comida do bicho.": o boi vem comer, cheira e recua com respeito
 const c8 = (a: number) => {
   const chega = suave(a, C.p8, W.comida + 0.1), cheira = a > W.comida + 0.15 && a < W.bicho + 0.15, recua = suave(a, W.bicho + 0.1, W.bicho + 0.55);
-  const bx = lerp(330, 800, chega) - 250 * recua, inc = 7 * suave(a, W.comida - 0.15, W.comida + 0.15) * (1 - suave(a, W.bicho + 0.1, W.bicho + 0.35)) + 9 * suave(a, W.bicho + 0.45, W.bicho + 0.75);
+  const bx = lerp(360, 690, chega) - 200 * recua, inc = 7 * suave(a, W.comida - 0.15, W.comida + 0.15) * (1 - suave(a, W.bicho + 0.1, W.bicho + 0.35)) + 9 * suave(a, W.bicho + 0.45, W.bicho + 0.75);
   return <V>
     <CasaBelem28 id="p4c8" a={a} />
     <g filter="url(#t2)">
-      <g transform={`translate(1420 1050)`}><Manjedoura28 s={1.35} /></g>
-      <g transform={`translate(1420 ${1050 - 318 * 1.35})`}><Bebe28 a={a} s={1.12} luz={0.65} acordado={a > W.bicho} /></g>
+      <g transform={`translate(1490 1050)`}><Manjedoura28 s={1.35} /></g>
+      <g transform={`translate(1490 ${1050 - 318 * 1.35})`}><Bebe28 a={a} s={1.12} luz={0.65} acordado={a > W.bicho} /></g>
       <g transform={`translate(${bx} ${1040 - 12 * Math.abs(s_(a * 9)) * (chega < 1 ? 1 : 0)}) rotate(${inc} -110 0)`}><Boi28 s={1.6} a={a} /></g>
-      <Ov id="p4o8" a={a} k={1} x={230} y={1180} s={2.05} expr={recua > 0.5 ? "doce" : a > W.comida ? "medo" : "surpresa"} vira={0.65} olho={[18, -2]} maoE={[-70, -62]} maoD={recua > 0.5 ? [-10, -100] : [96, -156]} />
+      <Ov id="p4o8" a={a} k={1} x={290} y={1180} s={1.95} expr={recua > 0.5 ? "doce" : a > W.comida ? "medo" : "surpresa"} vira={0.65} olho={[18, -2]} maoE={[-70, -62]} maoD={recua > 0.5 ? [-10, -100] : [96, -156]} />
     </g>
     {cheira && [0, 1, 2].map((i) => { const u = ((a - W.comida) * 2.4 + i / 3) % 1; return <path key={i} d={`M${bx + 405 + 40 * u} ${700 + i * 36} q18 -12 36 0 t36 0`} fill="none" stroke={L} strokeWidth={7} strokeLinecap="round" opacity={1 - u} />; })}
   </V>;
@@ -187,7 +187,7 @@ const c9 = (a: number) => {
   const k = salta(a, W.rei - 0.06, 0.4, 1.4), some = suave(a, W.chegou + 0.25, W.e - 0.05), op = 0.92 * k01(a, W.rei - 0.06, W.rei + 0.1) * (1 - some);
   return <V>
     <CasaBelem28 id="p4c9" a={a} />
-    {op > 0 && <g opacity={op}><ellipse cx={1180} cy={420} rx={620} ry={460} fill="#ffe27a" opacity={0.8} filter="url(#bri2)" /><g transform={`translate(1180 660) scale(${0.88 * k})`}><Trono /></g></g>}
+    {op > 0 && <g opacity={op}><ellipse cx={1180} cy={420} rx={620} ry={460} fill="#ffe27a" opacity={0.8} filter="url(#bri2)" /><g transform={`translate(1180 690) scale(${0.83 * k})`}><Trono /></g></g>}
     <g filter="url(#t2)">
       <g transform="translate(1180 1080)"><Manjedoura28 s={1.3} /></g>
       <g transform={`translate(1180 ${1080 - 318 * 1.3})`}><Bebe28 a={a} s={1.08} luz={0.55} acordado /></g>
@@ -212,14 +212,14 @@ const c10 = (a: number) => {
 };
 
 // ---------------------------------------------------------------- HOJE (P11–P13): a mesa simples
-const Sala: React.FC<{ a: number; luz?: number }> = ({ a, luz = 0.8 }) => <g>
+const Sala: React.FC<{ a: number; luz?: number; nicho?: boolean }> = ({ a, luz = 0.8, nicho = true }) => <g>
   <rect x={-100} y={-100} width={2120} height={1300} fill="#f6e2bd" />{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${i * 180} -100 L${i * 180} 850`} stroke="#efd5a4" strokeWidth={40} />)}
   <g filter="url(#t2)">
     <rect x={930} y={190} width={260} height={240} rx={10} fill="#bfe0ea" stroke={L} strokeWidth={20} /><circle cx={1110} cy={260} r={34} fill="#fbdc7c" /><path d="M1060 190 L1060 430 M930 310 L1190 310" stroke={L} strokeWidth={9} />
-    <path d="M1540 850 L1540 420 Q1540 260 1710 260 Q1880 260 1880 420 L1880 850 Z" fill="#e8c98e" stroke={L} strokeWidth={8} />
+    {nicho && <path d="M1540 850 L1540 420 Q1540 260 1710 260 Q1880 260 1880 420 L1880 850 Z" fill="#e8c98e" stroke={L} strokeWidth={8} />}
   </g>
   <ellipse cx={1710} cy={620} rx={360} ry={420} fill="#fff1b8" opacity={luz} filter="url(#bri2)" />
-  <g filter="url(#t2)" transform="translate(1710 850)"><Manjedoura28 s={0.6} /><g transform="translate(0 -191)"><Bebe28 a={a} s={0.5} luz={0.5} /></g></g>
+  {nicho && <g filter="url(#t2)" transform="translate(1710 850)"><Manjedoura28 s={0.6} /><g transform="translate(0 -191)"><Bebe28 a={a} s={0.5} luz={0.5} /></g></g>}
   <path d="M-100 850 L2020 850 L2020 1200 L-100 1200 Z" fill="#d9a566" stroke={L} strokeWidth={5} /><path d="M-100 950 L2020 950" stroke={L} strokeWidth={3} opacity={0.25} />
 </g>;
 const MAE4: Partial<Pessoa2Props> = { mulher: true, tunica: "#e0a24e", faixa: null, cabeloTipo: "longo", cabelo: "#4a2f1e", pele: PELE.morena };
@@ -233,8 +233,8 @@ const c11 = (a: number) => {
     <g filter="url(#t2)">
       <g transform="translate(1000 760)"><MesaSimples a={a} w={600} /></g>
       <Ps id="p4mae11" a={a} k={3} x={x + tr} y={1150} s={2.45} {...MAE4} expr="triste" vira={-0.45} incl={6} olho={[-10, 4]} maoE={[lerp(-60, -118, tampa), lerp(-128, -196, tampa)]} maoD={[lerp(60, 112, tampa), lerp(-128, -172, tampa)]} />
-      <Ps id="p4fi11" a={a} k={5} x={330} y={1180} s={2.3} {...FILHA4} expr={a > W.natal ? "calmo" : "sorri"} vira={0.6} maoE={[-30, -150]} maoD={[108, -212]} objD={<Celular4 s={1.1} rot={-6} />} />
-      <Ov id="p4o11" a={a} k={1} x={1470} y={1130} s={1.9} expr={a > W.natal ? "surpresa" : "feliz"} vira={-0.65} olho={[-18, -2]} maoE={[-104, -150]} maoD={[60, -70]} />
+      <Ps id="p4fi11" a={a} k={5} x={330} y={1180} s={2.3} {...FILHA4} expr={a > W.natal ? "calmo" : "sorri"} vira={0.6} maoE={[-30, -150]} maoD={[112, -222]} objD={<g><Celular4 s={1.1} rot={-6} /><circle cy={-4} r={15} fill={PELE.media} stroke={L} strokeWidth={4} /></g>} />
+      <Ov id="p4o11" a={a} k={1} x={1520} y={1130} s={1.9} expr={a > W.natal ? "surpresa" : "feliz"} vira={-0.65} olho={[-18, -2]} maoE={[-104, -150]} maoD={[60, -70]} />
     </g>
     {[0, 1, 2].map((i) => a > W.simples && <path key={i} d={`M${x - 190 - i * 8} ${430 + i * 70} l-44 ${-16 + i * 16}`} stroke={L} strokeWidth={8} strokeLinecap="round" />)}
   </V>;
@@ -259,10 +259,10 @@ const c12 = (a: number) => {
 const c13 = (a: number) => {
   const olha = suave(a, C.p13 + 0.1, W.tambem);
   return <V>
-    <Sala a={a} luz={0} />
+    <Sala a={a} luz={0} nicho={false} />
     <ellipse cx={1500} cy={640} rx={420 + 560 * suave(a, W.tambem - 0.1, W.foi + 0.3)} ry={520} fill="#fff1b8" opacity={0.78} filter="url(#bri2)" />
     <g filter="url(#t2)">
-      <Ps id="p4fo13" a={a} k={7} x={150} y={1100} s={1.8} {...FILHO4} expr="sorri" vira={0.6} />
+      <Ps id="p4fo13" a={a} k={7} x={200} y={1100} s={1.8} {...FILHO4} expr="sorri" vira={0.6} />
       <Ps id="p4mae13" a={a} k={3} x={430} y={1080} s={2.05} {...MAE4} expr="sorri" vira={0.55} olho={[14, 0]} maoE={[-50, -140]} maoD={[30, -150]} />
       <g transform="translate(430 800)"><MesaSimples a={a} w={600} /></g>
       <g transform="translate(1420 1120)"><Manjedoura28 s={1.25} /></g>
@@ -302,7 +302,7 @@ export const APOIO_4: Ap[] = [
   { t: W.comida - 0.05, txt: "A COMIDA DO *BICHO*", ate: C.p9 - 0.05 },
   { t: W.rei - 0.05, txt: "O *REI* DO MUNDO", ate: C.p10 - 0.05 },
   { t: W.sobrou - 0.05, txt: "O LUGAR QUE *SOBROU*", ate: C.p11 - 0.05 },
-  { t: W.simples - 0.05, txt: "NATAL *SIMPLES* ESSE ANO?", ate: C.p12 - 0.05 },
+  { t: W.natal - 0.05, txt: "NATAL *SIMPLES* ESSE ANO?", ate: C.p12 - 0.05 },
   { t: W.verg - 0.05, txt: "SEM *VERGONHA*", ate: C.p13 - 0.05 },
   { t: W.prim - 0.05, txt: "O *PRIMEIRO* TAMBÉM FOI", ate: INI.i3 - 0.1 },
 ];

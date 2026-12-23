@@ -213,15 +213,15 @@ const c11 = (a: number) => {
   return <V>
     <CasaBelem28 id="p2c11" a={a} />
     <ellipse cx={1420} cy={600} rx={560} ry={500} fill="#fff1b8" opacity={0.55 + 0.35 * toca} filter="url(#bri2)" />
-    <g filter="url(#t2)">
-      <Ps id="p2mar" a={a} k={5} x={1720} y={925} s={2.3} {...MARIA2} expr="sorri" vira={-0.6} incl={-7} maoE={[-40, -160]} maoD={[14, -172]} />
+    <g filter="url(#t2)" transform="translate(0 -48)">
+      <Ps id="p2mar" a={a} k={5} x={1720} y={928} s={2.08} {...MARIA2} expr="sorri" vira={-0.6} incl={-7} maoE={[-40, -160]} maoD={[14, -172]} />
       <Pessoa2Mago.Joelho id="p2j1" a={a} k={2} x={230} y={900} s={1.95} kj={k1} pre={MAGOS[1]} incl={8 * k1} maoE={[lerp(-66, -6, k1), -170]} maoD={[lerp(66, 30, k1), -170]} />
       <Pessoa2Mago.Joelho id="p2j2" a={a} k={3} x={560} y={860} s={1.9} kj={k2} pre={MAGOS[2]} incl={9 * k2} maoE={[lerp(-66, -4, k2), -168]} maoD={[lerp(66, 32, k2), -168]} />
       <Pessoa2Mago.Prostrado id="p2j3" a={a} x={800} y={885} s={2.3} kj={k3} b={prost} pre={MAGOS[0]} />
       <MeninoSemLuz id="p2mn11" a={a} x={1360} y={920} s={2.4} olho={[-18, 6]} incl={-6 * toca} maoE={[lerp(-66, -164, toca), lerp(-130, -204, toca) + 4 * s_(a * 7) * (toca >= 1 ? 1 : 0)]} maoD={[60, -140]} />
       <Ov id="p2o11" a={a} k={1} x={420} y={ov ? 985 : 975} s={1.6} sentada={ov} expr={ov ? "reza" : "doce"} vira={0.65} olho={[18, 0]} incl={ov ? 12 * suave(a, M.ajoelhar, M.frente) : 0} maoE={[-6, -92]} maoD={[34, -92]} />
     </g>
-    <Brilhos a={a} pts={[[1180, 540, 34 * toca], [1560, 330, 28], [1230, 280, 22], [1010, 450, 18 * toca]]} />
+    <Brilhos a={a} pts={[[1180, 492, 34 * toca], [1560, 330, 28], [1230, 280, 22], [1010, 450, 18 * toca]]} />
   </V>;
 };
 

@@ -6,7 +6,7 @@ import { tremor } from "../../estilo/dinamica";
 import { FONTE } from "../../estilo/tintaPapel";
 import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, V, w } from "./comum";
-import { Bebe28, BibliaGrande, Folha26, Manjedoura28, Placa, Ref26, SalaVo28 } from "./kit28";
+import { Bebe28, BibliaGrande, Folha26, Manjedoura28, Ref26, SalaVo28 } from "./kit28";
 import { Argolas, Arvore5, Caixa5, Coracao5, Coxa, CUNHADO, Estudo5, Folhinha, GorroP, Mesa5, NATALINO, Oculos, PAULO5, Pergaminho5, Sala5, SEMNADA, TIO, Tufos5 } from "./elenco5";
 
 const s_ = Math.sin, L = "#3b2416";
