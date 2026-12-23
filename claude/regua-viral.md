@@ -41,4 +41,10 @@ As regras descrevem os vencedores, mas ainda não separam os vídeos novos.
 | 27 Não vai existir no céu | 7/8 | 2:38, roteiro aprovado |
 | 28 Presépio | 3/8 | Tema de data, foge do molde de propósito; 2:38 |
 | 29 Deus não vai fazer por você | 8/8 | 4:04 estimado |
-| 30 Por que não acaba com o diabo | ver régua | 3:46 estimado |
+| 30 Por que não acaba com o diabo | 6/8 | 3:46 estimado |
+| 31 Os livros que Deus tem | 7/8 | 3:57 estimado |
+| 32 O que Jesus tá fazendo agora | 7/8 | 3:50 estimado |
+| 33 O que o diabo não sabe | 7/8 | 3:59 estimado |
+| 34 O que você leva pro céu | 7/8 | 3:57 estimado |
+| 35 O que Jesus nunca fez | 7/8 | 4:03 estimado |
+| 36 O que Deus nunca prometeu | 8/8 | 4:01 estimado |
