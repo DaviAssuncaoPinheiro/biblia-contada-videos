@@ -17,7 +17,7 @@ const M = {
   arr: w("F1", "Arrumando"), lugar: w("F1", "lugar"), seg: w("F1", "Segurando"), voce: w("F1", "você", 2), jesus: w("F1", "Jesus"), longe: w("F1", "longe"), ele: w("F1", "Ele"), ocup: w("F1", "ocupado"), vc: w("F1", "você", 3),
   manda: w("F2", "Manda"), acha: w("F2", "acha"), deus: w("F2", "Deus"), e: w("F2", "E"), ele2: w("F2", "ele"), por: w("F2", "por"),
 };
-const C = { porta: D(M.arr - 0.06), mao: D(M.seg - 0.06), longe: D(M.jesus - 0.06), perto: D(M.ele - 0.06), rafa: D(w("F2", "Manda") - 0.06), fone: D(M.e - 0.06), fim: D(DURACAO - 0.5) };
+const C = { porta: D(M.arr - 0.06), mao: D(M.seg - 0.06), longe: D(M.jesus - 0.06), perto: D(M.ele - 0.06), rafa: D(w("F2", "Manda") - 0.06), fone: D(M.e - 0.06), fim: D(DURACAO - 0.46) };
 
 // ---------------------------------------------------------------- F1a — orando por você: as mãos dele, juntas, em luz
 const orando = (a: number) => <V>
@@ -50,7 +50,7 @@ const porta = (a: number) => {
 const maos = (a: number) => {
   const peg = D(M.voce - 0.05), sobe = Easing.in(Easing.quad)(k01(a, C.mao + 0.25, peg)), alivio = salta(a, peg, 0.45, 2.2);
   const pesa = 70 * suave(a, C.mao, peg - 0.05), treme = a < peg ? 7 * s_(a * 47) : 0;
-  const by = 560 + pesa - 86 * alivio + treme, jy = lerp(1320, 748 + pesa - 86 * alivio, sobe), jx = lerp(1700, 1330, sobe), ang = 12 * (pesa / 70) * (1 - Math.min(1, alivio));
+  const by = 600 + pesa - 86 * alivio + treme, jy = lerp(1320, 788 + pesa - 86 * alivio, sobe), jx = lerp(1700, 1330, sobe), ang = 12 * (pesa / 70) * (1 - Math.min(1, alivio));
   return <V>
     <Ceu32 a={a} y={1000} />
     <ellipse cx={960} cy={560} rx={560} ry={440} fill="#fff6d0" opacity={0.35 + 0.55 * k01(a, peg, peg + 0.3)} filter="url(#bri2)" />
@@ -61,9 +61,9 @@ const maos = (a: number) => {
       <g transform={`translate(${jx} ${jy}) scale(-2.7 2.7)`}><MaoPalma7 /></g>
       {/* braço dela (a manga verde de bolinhas) */}
       <path d={`M-200 40 C150 130 420 ${by - 260} 690 ${by - 90} L660 ${by + 90} C420 ${by - 40} 150 420 -200 400 Z`} fill="#6fab8a" {...J27} strokeWidth={8} />
-      {[[60, 225], [210, 262], [330, 330], [130, 320], [450, 395]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y + (by - 560) * (x / 700)})`}><circle r={17} fill="#fffaf0" /><circle r={6} fill="#edbd4f" /></g>)}
+      {[[60, 225], [210, 262], [330, 330], [130, 320], [450, 395]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y + (by - 600) * (x / 700)})`}><circle r={17} fill="#fffaf0" /><circle r={6} fill="#edbd4f" /></g>)}
       <g transform={`translate(668 ${by}) scale(2)`}><MaoPalma7 pele="#ecbd96" /></g>
-      <g transform={`translate(912 ${by - 70}) rotate(${-ang + (a < peg ? 1.6 * s_(a * 31) : 0)}) scale(1.3)`}><Trouxa7 /></g>
+      <g transform={`translate(912 ${by - 70}) rotate(${-ang + (a < peg ? 1.6 * s_(a * 31) : 0)}) scale(1.15)`}><Trouxa7 /></g>
       <g transform={`translate(668 ${by}) scale(2)`}><MaoPolegar7 pele="#ecbd96" /></g>
       {a < peg && [[640, -250], [1180, -200]].map(([x, y], i) => <path key={i} d={`M${x} ${by + y} q${i ? 34 : -34} 20 ${i ? 20 : -20} 62 M${x + (i ? 44 : -44)} ${by + y - 14} q${i ? 34 : -34} 20 ${i ? 20 : -20} 62`} fill="none" stroke={L} strokeWidth={8} strokeLinecap="round" />)}
       <Ov id="p7o3" a={a} k={1} x={310} y={1300} s={2.35} expr={a > peg ? "doce" : "medo"} vira={0.6} olho={[20, -22]} incl={a > peg ? 5 : -4 + 2 * s_(a * 20)} maoE={a > peg ? [-30, -120] : [-72, -170]} maoD={a > peg ? [30, -120] : [96, -190]} />
@@ -132,7 +132,7 @@ const rafa = (a: number) => {
   </V>;
 };
 // ---------------------------------------------------------------- F2b — escreve só isso: ELE TÁ ORANDO POR VOCÊ
-const TD0 = M.e + 0.12, ENV = D(M.ele2), REP = D(M.por - 0.12), NT = TXT7.join("").length;
+const TD0 = M.e + 0.12, ENV = D(M.ele2), REP = D(M.por - 0.3), NT = TXT7.join("").length;
 const fone = (a: number) => {
   const n = Math.max(0, Math.min(NT, Math.floor(((a - TD0) / (ENV - 0.3 - TD0)) * NT)));
   const env = salta(a, ENV, 0.26), ap = suave(a, ENV - 0.26, ENV), solta = suave(a, ENV + 0.12, ENV + 0.4), ent = Easing.out(Easing.back(1.05))(k01(a, C.fone - 0.05, C.fone + 0.36));
@@ -143,7 +143,7 @@ const fone = (a: number) => {
     <Sala7 a={a} />
     <g filter="url(#t2)">
       <Rafa id="p7raf2" a={a} k={2} x={250} y={1300} s={2.5} expr={feliz ? "sorri" : "calmo"} vira={0.55} incl={5} maoE={[-32, -146]} maoD={[36, -146]} frente={<g transform="translate(2 -152) rotate(-5)"><rect x={-30} y={-44} width={60} height={88} rx={12} fill="#2f2a3a" stroke={L} strokeWidth={4} /><circle cy={-24} r={6} fill="#bfe3ef" /></g>} />
-      <g transform={`translate(920 ${lerp(1700, 540, ent)})`}><Fone7 a={a} n={n} enviado={a > ENV ? env : 0} azul={a > ENV + 0.28} digitando={salta(a, ENV + 0.36, 0.2)} resposta={salta(a, REP, 0.24, 2.4)} aperto={ap * (1 - solta)} /></g>
+      <g transform={`translate(920 ${lerp(1700, 540, ent)})`}><Fone7 a={a} n={n} enviado={a > ENV ? env : 0} azul={a > ENV + 0.28} digitando={salta(a, ENV + 0.26, 0.18)} resposta={salta(a, REP, 0.24, 2.4)} aperto={ap * (1 - solta)} /></g>
       <Ov id="p7o7" a={a} k={1} x={ox} y={oy} s={os} expr={feliz ? "ri" : a > ENV ? "surpresa" : "firme"} vira={-0.65} olho={[-22, -4]} pulo={feliz ? 16 * abs(s_((a - REP) * 9)) : 0} maoE={[(hx - ox) / os, (hy - oy) / os]} maoD={feliz ? [96, -180] : [62, -80]} />
     </g>
   </g></V>;

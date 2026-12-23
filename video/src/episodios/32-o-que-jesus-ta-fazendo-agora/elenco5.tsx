@@ -28,7 +28,6 @@ export const MaoG: React.FC = () => (
 /** as duas mãos em concha, centro (x,y); `ab` = meia distância */
 export const Maos: React.FC<{ x: number; y: number; s?: number; ab?: number; a?: number }> = ({ x, y, s = 1, ab = 290, a = 0 }) => (
   <g transform={`translate(${x} ${y + 5 * s_(a * 1.8)})`}>
-    <ellipse cy={-60} rx={720 * s} ry={300 * s} fill="#fff1b8" opacity={0.75} filter="url(#bri2)" />
     <g transform={`translate(${ab * s} 0) scale(${s})`}><MaoG /></g>
     <g transform={`translate(${-ab * s} 0) scale(${-s} ${s})`}><MaoG /></g>
   </g>

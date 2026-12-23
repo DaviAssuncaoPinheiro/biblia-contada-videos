@@ -14,7 +14,7 @@ const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
 const M = {
   um: w("I1", "Um"), orando: w("I1", "orando"), voce: w("I1", "você"),
   hb: w("I1b", "Hebreus"), vive: w("I1b", "vive"), sempre: w("I1b", "sempre"), pedir: w("I1b", "pedir"), quem: w("I1b", "quem"), deus: w("I1b", "Deus"), dele: w("I1b", "dele"), sempre2: w("I1b", "Sempre", 2),
-  quer: w("I1c", "Quer"), pedro: w("I1c", "Pedro"), nunca: w("I1c", "nunca"), e: w("I1c", "E"), sabia: w("I1c", "sabia"), cair: w("I1c", "cair"), sabe: w("I1c", "Sabe"), falou: w("I1c", "falou"),
+  quer: w("I1c", "Quer"), pedro: w("I1c", "Pedro"), nunca: w("I1c", "nunca"), e: w("I1c", "E", 2), sabia: w("I1c", "sabia"), cair: w("I1c", "cair"), sabe: w("I1c", "Sabe"), falou: w("I1c", "falou"),
   eu: w("J1", "Eu"), orei: w("J1", "orei"), pra: w("J1", "pra"), fe: w("J1", "fé"), acabar: w("J1", "acabar"),
   rep: w("I1d", "Repara"), antes: w("I1d", "antes"), antes2: w("I1d", "antes", 2), erro: w("I1d", "erro"), choro: w("I1d", "choro"), pdir: w("I1d", "pedir"), ajuda: w("I1d", "ajuda"),
   caiu: w("I1d2", "caiu"), tres: w("I1d2", "Três"), vezes: w("I1d2", "vezes"), chorou: w("I1d2", "Chorou"), soque: w("I1d2", "Só"), semanas: w("I1d2", "semanas"), depois: w("I1d2", "depois"), pe: w("I1d2", "pé"), falando: w("I1d2", "falando"), mil: w("I1d2", "mil"), tresmil: w("I1d2", "três"), afe: w("I1d2", "A"), fed: w("I1d2", "fé"), acabou: w("I1d2", "acabou"),
@@ -108,7 +108,7 @@ const c7 = (a: number) => { const q = suave(a, M.sabia - 0.2, M.sabia + 0.3); re
     <Ps id="p2pe7" a={a} k={3} x={440} y={1500} s={2.5} {...PEDRO32} larg={1.1} expr="sorri" vira={0.4} incl={-4} maoD={[10, -176]} />
     <Ps id="p2j7" a={a} k={2} x={1340} y={1690} s={3.9} {...JESUS2} expr="calmo" vira={-0.8} incl={lerp(0, -8, q)} maoE={[-22, -168]} maoD={[22, -168]} />
     <Mesa x0={60} x1={900} y0={950} alt={120} cor="#c98f5a" />
-    <Ov id="p2o7" a={a} k={1} x={720} y={1260} s={1.95} expr={a > M.cair - 0.1 ? "triste" : "surpresa"} vira={0.7} olho={[22, -16]} orelha={0.5 * suave(a, M.cair - 0.1, M.cair + 0.2)} maoE={[-46, -110]} maoD={[30, -150]} />
+    <Ov id="p2o7" a={a} k={1} x={800} y={1260} s={1.95} expr={a > M.cair - 0.1 ? "triste" : "surpresa"} vira={0.7} olho={[22, -16]} orelha={0.5 * suave(a, M.cair - 0.1, M.cair + 0.2)} maoE={[-46, -110]} maoD={[30, -150]} />
   </g>
 </V>; };
 // ---------------------------------------------------------------- P8 — "sabe o que ele falou?": a mão no ombro
@@ -129,9 +129,9 @@ const c9 = (a: number) => { const f = suave(a, M.fe - 0.1, M.fe + 0.3); return <
   <g filter="url(#t2)">
     <Ps id="p2pe9" a={a} k={3} x={720} y={1540} s={3.1} {...PEDRO32} expr={a > M.fe ? "triste" : "calmo"} vira={0.7} incl={2} maoE={[-50, -130]} maoD={[30, -150]} />
     <Ps id="p2j9" a={a} k={2} x={1360} y={1550} s={3.35} {...JESUS2} expr="fala" boca={boca(a, "J1")} vira={-0.65} incl={-5 + 1.2 * s_(a * 3)} maoE={[-146, -212 + 3 * s_(a * 3)]} maoD={[a > M.pra - 0.1 ? 22 : 66, a > M.pra - 0.1 ? -176 : -130]} />
-    <Ov id="p2o9" a={a} k={1} x={210} y={1270} s={2.1} expr={a > M.fe ? "doce" : "surpresa"} vira={0.7} olho={[22, -14]} incl={4} maoE={[-14, -120]} maoD={[18, -120]} />
+    <Ov id="p2o9" a={a} k={1} x={320} y={1270} s={2.1} expr={a > M.fe ? "doce" : "surpresa"} vira={0.7} olho={[22, -14]} incl={4} maoE={[-14, -120]} maoD={[18, -120]} />
   </g>
-  <g transform="translate(730 905)"><Chama2 a={a} s={0.5 * salta(a, M.fe - 0.08, 0.3)} /></g>
+  <g transform="translate(722 868)"><Chama2 a={a} s={0.5 * salta(a, M.fe - 0.08, 0.3)} /></g>
   <Ref26 x={1660} y={150} txt="LC 22:32" s={1.2 * salta(a, M.orei - 0.05, 0.3)} rot={2} />
   {f > 0 && <Brilhos a={a} pts={[[520, 860, 28], [930, 800, 34], [900, 1000, 22]]} />}
 </V>; };
@@ -157,10 +157,12 @@ const c11 = (a: number) => { const t = [C.p11, M.erro, M.choro, M.pdir];
   return <V>
     <Estrada a={a} y={880} />
     <g filter="url(#t2)">
+      {[[80, 800], [470, 790], [960, 786], [1430, 780], [1850, 776]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><path d="M-34 8 q4 -34 14 -6 q6 -48 18 -2 q10 -36 18 0 q14 -24 16 8 Z" fill="#8fbb6a" stroke={L} strokeWidth={4} strokeLinejoin="round" />{i % 2 === 0 && <><circle cx={46} cy={-4} r={12} fill="#fffaf0" stroke={L} strokeWidth={3.5} /><circle cx={46} cy={-4} r={4} fill="#f2c94c" /></>}</g>)}
+      {[[190, 1070], [760, 1040], [1310, 1085], [1780, 1030]].map(([x, y]) => <ellipse key={x} cx={x} cy={y} rx={34} ry={14} fill="#e3cf9c" stroke={L} strokeWidth={4} />)}
       <path d={`M${MX[0]} 850 L${MX[3]} 838`} stroke={L} strokeWidth={22} strokeLinecap="round" /><path d={`M${MX[0]} 850 L${lerp(MX[0], MX[3], k01(a, C.p11, M.ajuda))} ${lerp(850, 838, k01(a, C.p11, M.ajuda))}`} stroke="#f2c94c" strokeWidth={12} strokeLinecap="round" />
       {(["oracao", "erro", "choro", "ajuda"] as const).map((tp, i) => <g key={tp} transform={`translate(${MX[i]} ${555 - i * 3})`}><Marco2 tipo={tp} a={a} aceso={i === 0 ? 1 : suave(a, t[i] - 0.08, t[i] + 0.1)} /></g>)}
       <g transform={`translate(${MX[0] + 80} 470) rotate(${6 * s_(a * 3)})`}><Chama2 a={a} s={0.42} /></g>
-      <Ov id="p2o11" a={a} k={1} x={ox} y={1190} s={1.85} expr={andando ? "feliz" : "surpresa"} vira={andando ? 0.7 : 0.15} olho={andando ? [20, -8] : [6, -22]} passo={andando ? s_(a * 13) : 0} pulo={andando ? 14 * abs(s_(a * 13)) : 0} maoE={[-84, -120]} maoD={[92, -140]} />
+      <Ov id="p2o11" a={a} k={1} x={ox} y={1200} s={2.05} expr={andando ? "feliz" : "surpresa"} vira={andando ? 0.7 : 0.15} olho={andando ? [20, -8] : [6, -22]} passo={andando ? s_(a * 13) : 0} pulo={andando ? 14 * abs(s_(a * 13)) : 0} maoE={[-84, -120]} maoD={[92, -140]} />
     </g>
     {pal.map(([tx, x, de, ate, wd]) => a < ate ? <Placa key={tx} x={Math.min(x, 1600)} y={300} w={wd} rot={-3} linhas={[[tx, 130]]} s={salta(a, de - 0.06, 0.2)} /> : null)}
   </V>;
@@ -267,7 +269,7 @@ export const PLANOS_2: Plano[] = [
   { de: C.p19, cam: (a) => camEntre(a, C.p19, C.p19 + 1.3, [1.45, 760, 600], [1.0 + 0.04 * suave(a, M.efoi - 0.2, INI.cta), 960, 540]), cena: c19 },
 ];
 export const APOIO_2: Ap[] = [
-  { t: M.quem - 0.05, txt: "É POR QUEM *CHEGA*", ate: C.p4 - 0.06 }, { t: M.sabia - 0.05, txt: "E ELE JÁ *SABIA*", ate: C.p8 - 0.06 }, { t: M.fe - 0.05, txt: "ELE OROU ANTES DA *QUEDA*", ate: C.p10 - 0.06 },
+  { t: M.sabia - 0.05, txt: "E ELE JÁ *SABIA*", ate: C.p8 - 0.06 }, { t: M.fe - 0.05, txt: "ELE OROU ANTES DA *QUEDA*", ate: C.p10 - 0.06 },
   { t: M.caiu - 0.05, txt: "PEDRO *CAIU* MESMO", ate: C.p14 - 0.06 }, { t: M.soque - 0.05, txt: "MAS NÃO FICOU *NO CHÃO*", ate: C.p16 - 0.06 }, { t: M.acabou - 0.05, txt: "A FÉ DELE *NÃO ACABOU*", ate: C.p17 - 0.06 },
   { t: M.naoc - 0.05, txt: "NEM UMA *PALAVRA* SAÍA", ate: C.p19 - 0.06 }, { t: M.por - 0.05, txt: "VOCÊ NÃO FICOU *SEM ORAÇÃO*", ate: INI.cta - 0.1 },
 ];

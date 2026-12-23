@@ -5,7 +5,6 @@
 //  - pigmento irregular dentro de cada forma (filtro #pig2), como aguada de verdade;
 //  - olhos com brilho de papel, mãos com polegar, dobras de pano, proporção com ombro e pescoço.
 import React from "react";
-import { RUIDO_T2 } from "./ruidoT2";
 import { rng } from "../pecas";
 
 export type Pt = [number, number];
@@ -25,11 +24,6 @@ export const Defs2: React.FC = () => (
   <defs>
     <filter id="t2" x="-4%" y="-4%" width="108%" height="108%">
       <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves={2} seed={4} result="t" />
-      <feDisplacementMap in="SourceGraphic" in2="t" scale={3.2} xChannelSelector="R" yChannelSelector="G" />
-    </filter>
-    <filter id="t2img" x="-4%" y="-4%" width="108%" height="108%" colorInterpolationFilters="sRGB">
-      <feImage href={RUIDO_T2} x={0} y={0} width={512} height={512} preserveAspectRatio="none" result="i" />
-      <feTile in="i" result="t" />
       <feDisplacementMap in="SourceGraphic" in2="t" scale={3.2} xChannelSelector="R" yChannelSelector="G" />
     </filter>
     {/* pigmento: manchas claras e escuras só dentro da forma */}

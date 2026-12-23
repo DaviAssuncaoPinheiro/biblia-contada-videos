@@ -63,10 +63,10 @@ const c3 = (a: number) => <V>
     <Pousa a={a} t={M.dele} x={1150} y={845}><Ps id="p5c" a={a} k={4} x={0} y={0} s={1.35} {...CRIANCA2} expr="sorri" maoE={[-100, -240 - 14 * s_(a * 9)]} maoD={[100, -240 + 14 * s_(a * 9)]} /></Pousa>
     <Pousa a={a} t={M.pal} x={930} y={836} s={1.1}><FlorG a={a} /></Pousa>
     <Pousa a={a} t={M.pela} x={1400} y={520 + 8 * s_(a * 5)} s={1.35}><Passarinho a={a} /></Pousa>
-    <Nuvem2 x={240} y={730} s={1.9} />
-    <Ov id="p5d" a={a} k={1} x={240} y={724} s={1.35} expr={a > M.todas2 ? "ri" : "surpresa"} vira={0.7} olho={[22, 0]} pulo={a > M.todas2 ? 30 * abs(s_((a - M.todas2) * 8)) : 0} maoE={a > M.todas2 ? [-90, -196] : [-40, -110]} maoD={[108, -168]} />
+    <Nuvem2 x={290} y={730} s={1.9} />
+    <Ov id="p5d" a={a} k={1} x={290} y={724} s={1.35} expr={a > M.todas2 ? "ri" : "surpresa"} vira={0.7} olho={[22, 0]} pulo={a > M.todas2 ? 30 * abs(s_((a - M.todas2) * 8)) : 0} maoE={a > M.todas2 ? [-90, -196] : [-40, -110]} maoD={[108, -168]} />
   </g>
-  <Placa x={1350} y={150} w={660} rot={-2} linhas={[["*TODAS.*", 150]]} s={salta(a, M.todas2 - 0.06, 0.22)} />
+  <Placa x={1350} y={205} w={660} rot={-2} linhas={[["*TODAS.*", 150]]} s={salta(a, M.todas2 - 0.06, 0.22)} />
   <Brilhos a={a} pts={a > M.todas2 ? [[600, 420, 40], [1780, 420, 36], [1110, 330, 32]] : []} />
 </V>;
 // ---------------------------------------------------------------- P4/P5 — o sol nasce bocejando; o despertador não precisa
@@ -87,7 +87,7 @@ const c4 = (a: number) => { const u = Easing.out(Easing.cubic)(k01(a, C.p4, M.na
 </V>; };
 const c5 = (a: number) => { const chega = Easing.out(Easing.quad)(k01(a, C.p5 - 0.05, M.ninguem + 0.2)), toca = a < M.acordar ? 1 : 0, viu = a > M.acordar - 0.1, x = lerp(100, 640, chega), y = 1090 - 26 * abs(s_(a * 9)) * (1 - chega); return <V>
   <Manha a={a} id="p5m5" sol={<g transform="translate(1340 420)"><SolCara a={a} r={230} /></g>}>
-    <Ov id="p5f" a={a} k={1} x={x} y={y} s={2.5} expr={a > M.ele - 0.05 ? "ri" : viu ? "surpresa" : "firme"} vira={0.7} olho={[22, -14]} incl={a > M.ele ? 7 : 0} maoE={a > M.ele ? [-100, -168] : [-44, -96]} maoD={[118, -136]} />
+    <Ov id="p5f" a={a} k={1} x={x} y={y} s={2.5} expr={a > M.ele - 0.05 ? "ri" : viu ? "surpresa" : "feliz"} vira={0.7} olho={[22, -14]} incl={a > M.ele ? 7 : 0} maoE={a > M.ele ? [-100, -168] : [-44, -96]} maoD={[118, -136]} />
     <g transform={`translate(${x + 128 * 2.5} ${y - 166 * 2.5})`}><Despertador a={a} toca={toca} /></g>
   </Manha>
 </V>; };
@@ -108,8 +108,8 @@ const TioDorme: React.FC<{ a: number; id: string; x?: number }> = ({ a, id, x = 
 const c6 = (a: number) => <V>
   <Sala a={a} />
   <g filter="url(#t2)"><TioDorme a={a} id="p5g" />
-    <path d="M655 535 C640 790 900 900 1080 690" fill="none" stroke={L} strokeWidth={22} strokeLinecap="round" /><path d="M655 535 C640 790 900 900 1080 690" fill="none" stroke="#6f93b8" strokeWidth={11} strokeLinecap="round" />
     <Ov id="p5h" a={a} k={1} x={720} y={1150} s={2.4} expr={batida(a) > 0.4 ? "surpresa" : "doce"} vira={0.6} olho={[22, -6]} incl={8} maoE={[-52, -92]} maoD={[152, -188]} />
+    <path d="M1080 700 C1040 900 880 900 790 790" fill="none" stroke={L} strokeWidth={22} strokeLinecap="round" /><path d="M1080 700 C1040 900 880 900 790 790" fill="none" stroke="#6f93b8" strokeWidth={11} strokeLinecap="round" />
     <g transform={`translate(1090 ${1150 - 190 * 2.4})`}><circle r={44 + 5 * batida(a)} fill="#c9d3d8" {...J} strokeWidth={7} /><circle r={22} fill="#8d9aa0" {...J} /></g>
   </g>
 </V>;
@@ -197,15 +197,16 @@ const c12 = (a: number) => { const sac = a < M.imp + 0.5 ? s_(a * 22) : 0.3 * s_
   <Popa a={a} calmo={0.15}>
     <Ps id="p5p" a={a} k={5} x={1070 + 16 * sac} y={1100} s={2.45} {...PEDRO32} expr="clama" vira={0.6} incl={5 + 3 * sac} rot={7 + 2 * sac} maoE={[20 + 6 * sac, -150]} maoD={[118, -150 + 8 * sac]} />
     <JesusDeitado a={a} id="p5q" acordado={ac} sx={14 * sac} />
+    {[[985, 560, 1050, 668], [1150, 555, 1178, 655]].map(([x0, y0, x1, y1], i) => <g key={i} transform={`translate(${16 * sac} 0)`} strokeLinecap="round"><path d={`M${x0} ${y0} L${x1} ${y1}`} stroke={L} strokeWidth={64} /><path d={`M${x0} ${y0} L${x1} ${y1}`} stroke="#5f8f9a" strokeWidth={52} /><circle cx={x1 + 6} cy={y1 + 20} r={32} fill="#ecbd96" {...J} strokeWidth={8} /></g>)}
     <OvBoia a={a} id="p5r" x={350} y={1090} s={1.9} expr="medo" olho={[22, -10]} incl={4 * s_(a * 10)} maoE={[-44, -150]} maoD={[44, -150]} />
   </Popa>
-  <Balao x={590} y={410} w={760} h={250} tam={74} txt={["O SENHOR NÃO SE", "*IMPORTA?*"]} ponta={[930, 385]} s={salta(a, M.senhor - 0.1, 0.24)} />
+  <Balao x={545} y={400} w={730} h={240} tam={74} txt={["O SENHOR NÃO SE", "*IMPORTA?*"]} ponta={[975, 415]} s={salta(a, M.senhor - 0.1, 0.24)} />
 </V>; };
 // ---------------------------------------------------------------- Jesus levanta, mão pro vento
 const c13 = (a: number) => { const u = Easing.inOut(Easing.cubic)(k01(a, C.p13, M.falou + 0.35)), m = suave(a, M.falou - 0.1, M.vento); return <V>
   <Mar32 a={a} calmo={0.05} />
   <g filter="url(#t2)">
-    <Ps id="p5s" a={a} k={2} x={1360} y={lerp(1420, 1130, u)} s={2.75} {...JESUS2} expr="firme" vira={-0.5} incl={lerp(8, -2, u)} maoE={[-70, -132]} maoD={[lerp(66, 120, m), lerp(-130, -290, m)]} />
+    <Ps id="p5s" a={a} k={2} x={1360} y={lerp(1420, 1130, u)} s={2.75} {...JESUS2} expr="calmo" vira={-0.5} incl={lerp(8, -2, u)} maoE={[-70, -132]} maoD={[lerp(66, 120, m), lerp(-130, -290, m)]} />
     <path d="M300 790 Q960 850 1900 780 L1880 1000 Q960 1140 340 1010 Z" fill="#b98557" {...J} strokeWidth={8} /><path d="M330 870 Q960 940 1890 860" fill="none" stroke="#8a5f3a" strokeWidth={8} />
     <Disc a={a} id="p5s1" i={-1} x={850} y={1130} s={1.9} boq />
     <path d="M300 930 Q960 990 1900 920 L1880 1000 Q960 1140 340 1010 Z" fill="#a37450" {...J} strokeWidth={8} />
@@ -220,10 +221,10 @@ const c14 = (a: number) => { const q = suave(a, M.sil, M.fica + 0.4); return <V>
   <Luz x={1340} y={430} rx={480} ry={480} o={0.55 + 0.35 * q} />
   <g filter="url(#t2)">
     <Ps id="p5t" a={a} k={2} x={1350} y={1650} s={3.9} {...JESUS2} expr={boca(a, "J3") > 0 ? "fala" : "calmo"} boca={boca(a, "J3")} vira={-0.35} incl={-2} maoE={[-126, -200 - 8 * salta(a, M.sil, 0.3)]} maoD={[70, -130]} />
-    <Ov id="p5u" a={a} k={1} x={330} y={1280} s={1.95} expr="surpresa" vira={0.7} olho={[22, -12]} incl={-5 + 2 * s_(a * 3)} maoE={[-40, -110]} maoD={[96, -168]} />
+    <Ov id="p5u" a={a} k={1} x={330} y={1225} s={1.95} expr="surpresa" vira={0.7} olho={[22, -12]} incl={-5 + 2 * s_(a * 3)} maoE={[-40, -110]} maoD={[96, -168]} />
   </g>
   <Placa x={555} y={465} w={940} rot={-2} linhas={[["*SILÊNCIO.*", 170]]} s={salta(a, M.sil - 0.04, 0.2)} />
-  <Ref26 x={620} y={680} txt="MC 4:39" s={1.2 * salta(a, M.sil + 0.4, 0.3)} />
+  <Ref26 x={690} y={680} txt="MC 4:39" s={1.2 * salta(a, M.sil + 0.4, 0.3)} />
 </V>; };
 // ---------------------------------------------------------------- o mar liso
 const c15 = (a: number) => { const calmo = suave(a, C.p15, M.liso + 0.05), v = 1 - calmo, p = k01(a, M.liso - 0.1, M.liso + 0.75); return <V>
@@ -293,13 +294,14 @@ const c18 = (a: number) => {
       <g transform="translate(610 804) scale(0.85)"><Contas /></g>
       <Ps id="p5y1" a={a} k={5} x={1110} y={808} s={0.78} {...CRIANCA2} expr="sorri" maoE={[-86, -200 - 14 * s_(a * 8)]} maoD={[66, -128]} />
       <Ps id="p5y2" a={a} k={6} x={1215} y={808} s={0.66} {...CRIANCA2} tunica="#8fc0a9" cabelo="#a35c30" expr="sorri" maoD={[86, -200 + 14 * s_(a * 8)]} />
-      <Bia id="p5y3" a={a} k={3} x={bx} y={by} s={bs} expr={a > M.voce4 - 0.15 ? "sorri" : a > M.seg2 ? "olhos-fechados" : "firme"} incl={lerp(3 * s_(a * 8), 6, senta)} maoE={[lerp(-90, -44, senta), lerp(-160, -112, senta)]} maoD={mD} />
+      <Bia id="p5y3" a={a} k={3} x={bx} y={by} s={bs} expr={a > M.voce4 - 0.15 ? "sorri" : a > M.seg2 ? "olhos-fechados" : "triste"} incl={lerp(3 * s_(a * 8), 6, senta)} maoE={[lerp(-90, -44, senta), lerp(-160, -112, senta)]} maoD={mD} />
       {/* a saia dobrada quando ela senta */}
       {senta > 0.05 && <g transform={`translate(${bx} 838) scale(${senta})`}><path d="M-128 24 Q-132 -44 -60 -42 Q0 -18 60 -42 Q132 -44 128 24 Q0 50 -128 24 Z" fill="#6fab8a" {...J} strokeWidth={6} />{[-84, 84].map((x) => <ellipse key={x} cx={x} cy={22} rx={28} ry={16} fill="#ecbd96" {...J} />)}</g>}
       <path d={`M930 790 Q${lerp(1000, px - 20, 0.8)} ${lerp(790, py + 70, puxa)} ${px} ${py - 10} Q${px + 22} ${py - 6} ${px + 16} ${py + 14} Q${lerp(1050, px + 40, puxa)} ${lerp(796, py + 110, puxa)} 1080 796 Z`} fill="#e2806a" {...J} strokeWidth={6} />
+      <path d={`M1020 790 Q${lerp(1030, px + 6, 0.8)} ${lerp(786, py + 80, puxa)} ${px + 4} ${py + 6}`} fill="none" stroke="#fbeed4" strokeWidth={11} strokeLinecap="round" />
       {puxa > 0.5 && <circle cx={hx - 3} cy={hy + 1} r={15 * bs * 0.8} fill="#ecbd96" {...J} />}
       {sopro > 0 && sopro < 1 && <g transform={`translate(${bx - 80 - 110 * sopro} ${by - 262 * bs + 10 * sopro}) scale(${0.6 + sopro})`} opacity={1 - sopro * sopro}><path d="M-46 8 C-70 8 -72 -22 -46 -24 C-44 -48 -6 -52 6 -30 C34 -44 58 -16 40 0 C54 20 20 32 6 18 C-10 34 -44 30 -46 8 Z" fill="#fffaf0" {...J} /></g>}
-      <Ov id="p5y4" a={a} k={1} x={318} y={800 + 20 * senta} s={0.86} expr={a > M.seg2 ? "doce" : "surpresa"} vira={0.7} olho={[20, -6]} maoE={[-60, -90]} maoD={[104, -176]} />
+      <Ov id="p5y4" a={a} k={1} x={318} y={806 + 20 * senta} s={1.02} expr={a > M.seg2 ? "doce" : "surpresa"} vira={0.7} olho={[20, -6]} maoE={[-60, -90]} maoD={[104, -176]} />
     </g>
     <Brilhos a={a} pts={a > M.eleg ? [[240, 420, 34], [1110, 300, 38], [1810, 200, 30]] : []} />
   </V>;
@@ -324,7 +326,7 @@ export const PLANOS_5: Plano[] = [
   { de: C.p16, cam: push(1.02, 1.07, 960, 560, 900, 560), cena: c16 },
   { de: C.p17, cam: push(1.0, 1.05, 960, 540, 960, 520), cena: c17 },
   // começa colado na mão dela segurando a pontinha e abre até mostrar as mãos
-  { de: C.p18, cam: (a) => { const u = suave(a, M.pont + 0.15, M.eleg + 0.15), z = lerp(lerp(2.2, 2.32, k01(a, C.p18, M.pont + 0.15)), 1, u); return [z + 0.025 * k01(a, M.eleg + 0.15, INI.i4), lerp(960, 960, u), lerp(530, 540, u)]; }, cena: c18 },
+  { de: C.p18, cam: (a) => { const u = suave(a, M.pont + 0.15, M.eleg + 0.15), z = lerp(lerp(2.2, 2.32, k01(a, C.p18, M.pont + 0.15)), 1, u); return [z + 0.025 * k01(a, M.eleg + 0.15, INI.i4), lerp(900, 960, u), lerp(530, 540, u)]; }, cena: c18 },
 ];
 export const APOIO_5: Ap[] = [
   { t: M.seg - 0.05, txt: "O MUNDO NAS *MÃOS DELE*", ate: C.p2 - 0.1 },

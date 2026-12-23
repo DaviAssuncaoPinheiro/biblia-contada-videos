@@ -34,11 +34,12 @@ const Luz: React.FC<{ x: number; y: number; rx: number; ry: number; o?: number; 
 // ---------------------------------------------------------------- P1 — trono de lado: os pés descem e tocam a nuvem
 const c1 = (a: number) => {
   const desce = Easing.in(Easing.quad)(k01(a, M.apar, M.pe)), toca = a >= M.pe;
-  const fy = lerp(690, 925, desce) - (a < M.apar ? 10 * s_(a * 4) : 0), fx = lerp(1330, 1130, desce);
+  const fy = lerp(650, 862, desce) - (a < M.apar ? 10 * s_(a * 4) : 0), fx = lerp(1180, 990, desce);
   return <V>
     <Ceu32 a={a} y={2000} quente /><Luz x={1350} y={350} rx={700} ry={600} />
     <g filter="url(#t2)">
       {/* trono de perfil: encosto, braço enrolado, assento e dois degraus de ouro */}
+      <g transform="translate(-170 -50)">
       <path d="M1640 560 L1640 -80 Q1640 -160 1740 -160 Q1840 -160 1840 -40 L1830 560 Z" fill="#fffaf0" {...J27} strokeWidth={9} /><path d="M1682 500 L1682 -30 Q1684 -90 1740 -90 Q1796 -90 1796 -20 L1790 500 Z" fill="#f6d27a" {...J27} strokeWidth={6} /><circle cx={1736} cy={-168} r={40} fill="#f2c94c" {...J27} strokeWidth={6} />
       <path d="M1420 370 L1660 370 L1660 450 L1420 450 Q1360 444 1366 400 Q1376 366 1420 370 Z" fill="#f2c94c" {...J27} strokeWidth={8} /><circle cx={1416} cy={410} r={18} fill="#fbe7a0" {...J27} />
       <path d="M1440 450 L1490 450 L1500 640 L1450 640 Z" fill="#fffaf0" {...J27} strokeWidth={7} />
@@ -46,18 +47,19 @@ const c1 = (a: number) => {
       <path d="M1290 690 L2100 690 L2100 810 L1290 810 Z" fill="#f6dc8e" {...J27} strokeWidth={8} />
       <path d="M1220 810 L2100 810 L2100 1000 L1220 1000 Z" fill="#eccb72" {...J27} strokeWidth={8} />
       <path d="M1320 750 L2040 750 M1260 880 L2040 880" stroke="#fff3c4" strokeWidth={10} strokeLinecap="round" />
+      </g>
     </g>
-    <ChaoNuvem y={960} a={a} />
+    <ChaoNuvem y={905} a={a} />
     <g filter="url(#t2)">
       {/* pé de trás, ainda no degrau */}
-      <g transform="translate(1520 675) scale(1.12)"><Pe6 /></g><g transform="translate(1540 525) scale(1.05)"><Barra6 a={a} /></g>
+      <g transform="translate(1360 625) scale(1.12)"><Pe6 /></g><g transform="translate(1380 475) scale(1.05)"><Barra6 a={a} /></g>
       {/* pé da frente, descendo */}
       <g transform={`translate(${fx} ${fy}) rotate(${lerp(-12, 0, desce)}) scale(1.4)`}><Pe6 /></g><g transform={`translate(${fx + 24} ${fy - 186}) scale(1.22)`}><Barra6 a={a} bal={10 * (1 - desce)} /></g>
       <Ov id="p6a" a={a} k={1} x={lerp(360, 430, suave(a, M.apar, M.pe))} y={1180} s={2.6} expr={toca ? "ri" : "surpresa"} vira={0.7} olho={[22, lerp(-8, 8, desce)]} incl={lerp(2, 11, desce)} pulo={toca ? 24 * abs(s_((a - M.pe) * 9)) * Math.exp(-2.5 * (a - M.pe)) : 0} maoE={toca ? [-60, -176] : [-40, -104]} maoD={toca ? [66, -184] : [118, -132]} />
     </g>
-    {toca && <g fill="none" stroke="#e8ad35" strokeLinecap="round">{[0, 0.14, 0.28].map((d) => { const p = k01(a, M.pe + d, M.pe + d + 0.6); return p > 0 && p < 1 && <ellipse key={d} cx={fx - 40} cy={935} rx={120 + 420 * p} ry={28 + 80 * p} strokeWidth={14 * (1 - p)} />; })}</g>}
-    <Poeira a={a} de={M.pe} x={fx - 40} y={940} s={1.7} />
-    <Brilhos a={a} pts={toca ? [[850, 800, 36], [1500, 930, 28], [760, 940, 24], [1220, 560, 30]] : [[900, 300, 24], [1200, 200, 30]]} />
+    {toca && <g fill="none" stroke="#e8ad35" strokeLinecap="round">{[0, 0.14, 0.28].map((d) => { const p = k01(a, M.pe + d, M.pe + d + 0.6); return p > 0 && p < 1 && <ellipse key={d} cx={fx - 40} cy={875} rx={120 + 420 * p} ry={28 + 80 * p} strokeWidth={14 * (1 - p)} />; })}</g>}
+    <Poeira a={a} de={M.pe} x={fx - 40} y={880} s={1.7} />
+    <Brilhos a={a} pts={toca ? [[730, 760, 36], [1300, 870, 28], [700, 880, 24], [800, 400, 30]] : [[900, 300, 24], [1200, 200, 30]]} />
   </V>;
 };
 // ---------------------------------------------------------------- P2 — a porta aberta: ele abre os braços; a ovelha segura BEM-VINDO
@@ -66,7 +68,7 @@ const c2 = (a: number) => { const q = Easing.out(Easing.back(1.3))(k01(a, M.esp 
   <g filter="url(#t2)">
     <g transform="translate(1330 1010) scale(1.04)"><PortaCeu a={a} abre={Easing.out(Easing.cubic)(k01(a, C.p2 - 0.1, C.p2 + 0.8))} /></g>
     <Ps id="p6b" a={a} k={2} x={1330} y={1090} s={2.5} {...JESUS2} expr="sorri" vira={-0.4} incl={-3 + 1.5 * s_(a * 2)} maoE={lerpP([-30, -150], [-126, -214], q)} maoD={lerpP([30, -150], [126, -214], q)} />
-    <Ov id="p6b2" a={a} k={1} x={450} y={1140} s={2.55} expr={a > M.chega ? "ri" : "feliz"} vira={0.45} olho={[16, -6]} pulo={pula / 2.55} incl={3 * s_(a * 2.4)} maoE={[-112, -96]} maoD={[112, -96]}
+    <Ov id="p6b2" a={a} k={1} x={450} y={1095} s={2.55} expr={a > M.chega ? "ri" : "feliz"} vira={0.45} olho={[16, -6]} pulo={pula / 2.55} incl={3 * s_(a * 2.4)} maoE={[-112, -96]} maoD={[112, -96]}
       objFrente={<g transform={`translate(0 -88) rotate(${2.5 * s_(a * 2.4)})`}><path d="M-112 -34 L112 -38 L116 36 L-108 40 Z" fill="#dcae74" {...J27} strokeWidth={4} /><path d="M-102 -26 L103 -29 L106 27 L-99 31 Z" fill="#fffaf0" {...J27} strokeWidth={2.4} /><text y={13} fontFamily={FONTE.titulo} fontSize={40} fill="#c8392b" textAnchor="middle">BEM-VINDO</text>{[-112, 114].map((x) => <circle key={x} cx={x} cy={0} r={13} fill="#8a5631" stroke={L} strokeWidth={4} />)}</g>} />
   </g>
   <Brilhos a={a} pts={[[820, 320, 34], [1850, 420, 32], [860, 760, 26], [1800, 840, 28]]} />
@@ -76,11 +78,11 @@ const c3 = (a: number) => <V>
   <Ceu32 a={a} y={950} />
   <g filter="url(#t2)">
     <g transform="translate(1300 1080) scale(1.28)"><JesusTrono32 id="p6c" a={a} expr="sorri" vira={-0.35} /></g>
-    <g transform="translate(470 1010)">{[[-150, 20, 80], [0, 40, 104], [160, 22, 78]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#fffdf6" stroke={L} strokeWidth={5} />)}<rect x={-220} y={38} width={440} height={200} fill="#fffdf6" /></g>
-    <Ov id="p6c2" a={a} k={1} x={470} y={990} s={2.3} sentada expr={a > M.biblia + 0.8 ? "doce" : "feliz"} vira={0.6} olho={[20, -10]} incl={4 * s_(a * 1.8)} maoE={[-20, -98]} maoD={[30, -100 - 26 * suave(a, M.biblia, M.biblia + 0.5)]}
+    <g transform="translate(350 1010)">{[[-150, 20, 80], [0, 40, 104], [160, 22, 78]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#fffdf6" stroke={L} strokeWidth={5} />)}<rect x={-220} y={38} width={440} height={200} fill="#fffdf6" /></g>
+    <Ov id="p6c2" a={a} k={1} x={350} y={990} s={2.3} sentada expr={a > M.biblia + 0.8 ? "doce" : "feliz"} vira={0.6} olho={[20, -10]} incl={4 * s_(a * 1.8)} maoE={[-20, -98]} maoD={[44, -84 - 8 * suave(a, M.biblia, M.biblia + 0.5)]}
       objD={<g transform="translate(-4 -18)"><path d="M-24 -14 L24 -14 Q24 22 0 22 Q-24 22 -24 -14 Z" fill="#7fa3c4" {...J27} strokeWidth={3.6} /><path d="M24 -8 q18 2 2 20" fill="none" {...J27} strokeWidth={3.6} /><path d={`M-8 -24 q-8 -10 0 -18 t0 -18 M10 -24 q-8 -10 0 -18`} fill="none" stroke={L} strokeWidth={2.6} opacity={0.5} strokeLinecap="round" transform={`translate(${3 * s_(a * 5)} 0)`} /></g>} />
   </g>
-  <Ref26 x={650} y={360} txt="HB 10:12" s={1.45 * salta(a, M.biblia - 0.05, 0.3)} rot={-4} />
+  <Ref26 x={780} y={340} txt="HB 10:12" s={1.3 * salta(a, M.biblia - 0.05, 0.3)} rot={-4} />
 </V>;
 // ---------------------------------------------------------------- P4 — sentado à DIREITA da glória
 const c4 = (a: number) => <V>
@@ -94,7 +96,7 @@ const c4 = (a: number) => <V>
   <Brilhos a={a} pts={[[300, 420, 34], [850, 260, 40], [760, 720, 26], [1830, 330, 30]]} />
 </V>;
 // ---------------------------------------------------------------- P5 — a cruz vazia, sol atrás; a ovelha carimba PRONTO
-const c5 = (a: number) => { const H = M.pronto, ida = Easing.in(Easing.quad)(k01(a, H - 0.42, H)), volta = suave(a, H + 0.14, H + 0.5); const ox = lerp(330, 660, ida) - 210 * volta; return <V>
+const c5 = (a: number) => { const H = M.pronto, ida = Easing.in(Easing.quad)(k01(a, H - 0.42, H)), volta = suave(a, H + 0.07, H + 0.3); const ox = lerp(330, 710, ida) - 420 * volta; return <V>
   <rect x={-200} y={-200} width={2320} height={1480} fill="#bfe2ee" />
   <g transform="translate(820 420)"><Luz x={0} y={0} rx={520} ry={430} />{Array.from({ length: 16 }, (_, i) => <path key={i} transform={`rotate(${i * 22.5 + a * 6})`} d="M0 0 L-30 -640 L30 -640 Z" fill="#ffe9a0" opacity={0.6} />)}<circle r={210} fill="#ffdf7a" stroke={L} strokeWidth={5} /></g>
   <Nuvem2 x={1280 + 16 * s_(a * 0.5)} y={200} s={0.9} />
@@ -104,10 +106,10 @@ const c5 = (a: number) => { const H = M.pronto, ida = Easing.in(Easing.quad)(k01
   <g filter="url(#t2)">
     <g transform="translate(820 880) scale(1.4)"><Cruz31 /></g>
     <Ps id="p6e" a={a} k={2} x={1520} y={1270} s={2.85} {...JESUS2} expr="sorri" vira={-0.6} incl={-4 + 1.5 * s_(a * 2)} maoE={[-122, -226 + 3 * s_(a * 3)]} maoD={[10, -172]} />
-    {a >= H && <g transform={`translate(1000 750) rotate(-6) scale(${1 + 0.35 * (1 - k01(a, H, H + 0.1))})`}><Selo6 /></g>}
-    <Ov id="p6e3" a={a} k={1} x={ox} y={1160} s={2.35} expr={a > H ? "ri" : "firme"} vira={0.6} olho={[20, -6]} ss={amassa(a, [H], 0.1, 0.3)} incl={lerp(0, 8, ida) - 8 * volta} maoE={[-70, -80]} maoD={a < H - 0.42 ? [108, -176] : a < H + 0.14 ? lerpP([108, -200], [132, -112], ida) : lerpP([132, -112], [104, -180], volta)} objD={<Carimbo6 />} />
+    {a >= H && <g transform={`translate(1060 750) rotate(-6) scale(${1 + 0.35 * (1 - k01(a, H, H + 0.1))})`}><Selo6 /></g>}
+    <Ov id="p6e3" a={a} k={1} x={ox} y={1160} s={2.35} expr={a > H ? "ri" : "firme"} vira={0.6} olho={[20, -6]} ss={amassa(a, [H], 0.1, 0.3)} incl={lerp(0, 8, ida) - 8 * volta} maoE={[-70, -80]} maoD={a < H - 0.42 ? [108, -176] : a < H + 0.07 ? lerpP([108, -200], [132, -112], ida) : lerpP([132, -112], [96, -180], volta)} objD={<Carimbo6 />} />
   </g>
-  <Impacto a={a} de={H} x={1000} y={750} r={360} n={14} />
+  <Impacto a={a} de={H} x={1060} y={750} r={360} n={14} />
 </V>; };
 // ---------------------------------------------------------------- P6 — um dia diferente: ele se debruça pra olhar
 const c6 = (a: number) => { const at = suave(a, M.dif - 0.2, M.dif + 0.25); return <V>
@@ -129,12 +131,12 @@ const c7 = (a: number) => { const ch = Easing.out(Easing.quad)(k01(a, M.est + 0.
     <Bravo6 id="p6g1" a={a} i={0} x={lerp(-260, 150, ch)} y={1110} s={2.1} vira={0.7} />
     <Bravo6 id="p6g2" a={a} i={1} x={lerp(2180, 1760, ch)} y={1110} s={2.1} vira={-0.7} />
     <Ps id="p6g" a={a} k={2} x={1000} y={1210} s={2.9} {...ESTEVAO32} expr="calmo" vira={lerp(-0.5, 0.5, suave(a, M.est + 0.2, M.est + 1.1))} maoE={[-70, -132]} maoD={[70, -132]} />
-    <Ov id="p6g3" a={a} k={1} x={lerp(520, 690, suave(a, C.p7, C.p7 + 0.5))} y={1180} s={2.05} expr="firme" vira={0.5} olho={[18, -12]} rot={8 * suave(a, C.p7 + 0.35, C.p7 + 0.7)} maoE={[-60, -82]} maoD={[118, -110]} />
+    <Ov id="p6g3" a={a} k={1} x={lerp(520, 690, suave(a, C.p7, C.p7 + 0.5))} y={1110} s={2.05} expr="firme" vira={0.5} olho={[18, -12]} rot={8 * suave(a, C.p7 + 0.35, C.p7 + 0.7)} maoE={[-60, -82]} maoD={[118, -110]} />
   </g>
 </V>; };
 // ---------------------------------------------------------------- P8 — no meio de um monte de gente com raiva
 const FUNDO: [number, number, number][] = [[250, 0, 1], [590, 2, 2], [1330, 3, 3], [1690, 1, 0]];
-const FRENTE: [number, number, number][] = [[130, 1, 1], [490, 3, 0], [1450, 0, 2], [1800, 2, 3]];
+const FRENTE: [number, number, number][] = [[110, 1, 1], [430, 3, 0], [1500, 0, 2], [1820, 2, 3]];
 const c8 = (a: number) => <V>
   <Patio6 a={a} />
   <Luz x={960} y={470} rx={260} ry={470} o={0.7} />
@@ -162,12 +164,12 @@ const c10 = (a: number) => { const u = suave(a, M.cima - 0.45, M.cima + 0.2); re
   <Patio6 a={a} />
   <g filter="url(#t2)" opacity={0.55}><Bravo6 id="p6j1" a={a} i={1} x={120} y={1000} s={1.6} vira={0.7} /><Bravo6 id="p6j2" a={a} i={3} x={1830} y={1000} s={1.6} vira={-0.7} /></g>
   <rect x={-200} y={-200} width={2320} height={1480} fill="#ffd98a" opacity={0.3 * u} />
+  <path d="M1720 -200 L2120 -200 L1020 760 L560 560 Z" fill="#fff6cf" opacity={0.5 * u} />
+  <Luz x={840} y={420} rx={300} ry={320} o={0.8 * u} cor="#fffbe6" />
   <g filter="url(#t2)">
     <Ps id="p6j" a={a} k={2} x={790} y={1760 - 14 * u} s={4.1} {...ESTEVAO32} expr={a > M.cima + 0.25 ? (a > M.falou2 ? "sorri" : "espanto") : "calmo"} vira={0.55 * u} incl={lerp(2, -10, u)} maoE={[-70, -128]} maoD={[70, -128]} />
     <Ov id="p6j3" a={a} k={1} x={1450} y={1190} s={2.45} expr={a > M.cima ? "surpresa" : "doce"} vira={lerp(-0.6, 0.5, u)} olho={[lerp(-20, 16, u), lerp(-4, -22, u)]} incl={lerp(0, -8, u)} maoE={[-20, -112]} maoD={[20, -112]} />
   </g>
-  <path d="M1720 -200 L2120 -200 L1020 760 L560 560 Z" fill="#fff6cf" opacity={0.5 * u} />
-  <Luz x={840} y={420} rx={300} ry={320} o={0.35 * u} cor="#fffbe6" />
   <Brilhos a={a} pts={u > 0.5 ? [[1270, 260, 40], [1620, 520, 28], [420, 380, 30]] : []} />
 </V>; };
 // ---------------------------------------------------------------- P11 — GOLPE: o céu aberto e Jesus DE PÉ

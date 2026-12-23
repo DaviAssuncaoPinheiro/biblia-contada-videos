@@ -54,9 +54,9 @@ const c2 = (a: number) => <V>
   <RuaCeu4 a={a} />
   <g filter="url(#t2)">
     <Ps id="p4j2" a={a} k={2} x={1400} y={1580} s={3.6} {...JESUS2} expr={boca(a, "J2") > 0 ? "fala" : "sorri"} boca={boca(a, "J2")} vira={-0.35} incl={-3 + 1.5 * s_(a * 2)} maoE={[lerp(-72, -118, suave(a, M.muito - 0.2, M.muito + 0.15)), lerp(-130, -212, suave(a, M.muito - 0.2, M.muito + 0.15))]} maoD={[70, -130]} />
-    <Ov id="p4o2" a={a} k={1} x={360} y={1240} s={2.35} expr={a > M.muito ? "surpresa" : "doce"} vira={a > M.muito ? -0.6 + 1.2 * suave(a, M.muito + 0.2, M.muito + 0.6) : 0.6} olho={[22, -10]} maoE={[-60, -96]} maoD={[62, -100]} />
+    <Ov id="p4o2" a={a} k={1} x={360} y={1180} s={2.35} expr={a > M.muito ? "surpresa" : "doce"} vira={a > M.muito ? -0.6 + 1.2 * suave(a, M.muito + 0.2, M.muito + 0.6) : 0.6} olho={[22, -10]} maoE={[-60, -96]} maoD={[62, -100]} />
   </g>
-  <Ref26 x={1730} y={130} txt="JO 14:2" s={1.2 * salta(a, C.p2 + 0.3, 0.3)} />
+  <Ref26 x={1650} y={140} txt="JO 14:2" s={1.2 * salta(a, C.p2 + 0.3, 0.3)} />
   <Brilhos a={a} pts={[[960, 330, 36], [690, 520, 24], [1800, 420, 28]]} />
 </V>;
 // ---------------------------------------------------------------- P3 — "eu vou preparar um pra vocês": pendura a lanterna na casinha
@@ -99,7 +99,7 @@ const c6 = (a: number) => {
     <Sala4 a={a} janelaX={360} />
     {casa > 0 && <ellipse cx={700} cy={760} rx={620 * casa} ry={460 * casa} fill="#fff1b8" opacity={0.6} filter="url(#bri2)" />}
     <g filter="url(#t2)">
-      <Turma a={a} id="p4d6" y={1330} calmo={calmo} />
+      <g transform="translate(120 0)"><Turma a={a} id="p4d6" y={1330} calmo={calmo} /></g>
       <Ov id="p4o6" a={a} k={1} x={220} y={1180} s={1.95} expr={calmo > 0.5 ? "ri" : "surpresa"} vira={0.7} olho={[22, -20]} maoE={[-60, -96]} maoD={[calmo > 0.5 ? 96 : 40, -170]} />
       <Ps id="p4j6" a={a} k={2} x={1640} y={1200} s={2.6} {...JESUS2} expr="sorri" vira={-0.7} incl={-4} maoE={[-116, -196]} maoD={[62, -126]} />
     </g>
@@ -148,7 +148,7 @@ const c9 = (a: number) => { const anda = Easing.out(Easing.quad)(k01(a, C.p9, C.
     <Ov id="p4o9" a={a} k={1} x={250} y={1180} s={2.05} expr={a > M.carp ? "ri" : "feliz"} vira={0.6} olho={[20, -12]} maoE={[-52, -92]} maoD={[100, -170]} objFrente={<Capacete4 vira={0.6} />} />
   </g>
   <Balao x={1080} y={270} w={560} h={220} tam={78} ponta={[835, 415]} txt={["O", "*CARPINTEIRO!*"]} s={salta(a, M.carp - 0.25, 0.25)} />
-  <Ref26 x={1750} y={130} txt="MC 6:3" s={1.2 * salta(a, C.p9 + 0.4, 0.3)} />
+  <Ref26 x={1690} y={140} txt="MC 6:3" s={1.2 * salta(a, C.p9 + 0.4, 0.3)} />
 </V>; };
 // ---------------------------------------------------------------- P10/P11 — não é quartinho dos fundos; não é o que sobrou
 const c10 = (a: number) => <V>
