@@ -1,0 +1,216 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 36,
+ "slug": "36-o-que-deus-nunca-prometeu",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que Deus NUNCA prometeu",
+ "decupagem": "claude/roteiro-36-o-que-deus-nunca-prometeu.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus te prometeu uma vida sem problema? Não. Tá escrito: João dezesseis, trinta e três."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que, se você orar direitinho, nada de ruim vai te acontecer. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Tem quatro coisas que Deus nunca te prometeu. A primeira afundou um navio inteiro, com um homem de Deus dentro.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é o motivo de você tá tão cansado de esperar.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: Deus nunca prometeu que ia ser fácil.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Paulo tava num navio, preso, indo pra Roma. E veio uma tempestade que durou quatorze dias.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Aí um anjo falou com Paulo. E olha o recado: ninguém vai morrer. Mas o navio… vocês vão perder.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Repara. Deus não prometeu salvar o navio. Ele prometeu salvar as pessoas.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1e",
+   "texto": "E o navio quebrou. Só que as duzentas e setenta e seis pessoas chegaram na praia. Umas nadando. Outras, agarradas num pedaço de madeira.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1f",
+   "texto": "Talvez o seu navio quebrou também. O emprego. O casamento. O plano que você tinha. Mas olha pra você. Você chegou na praia.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: Deus nunca prometeu que todo mundo ia gostar de você.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Jesus voltou pra Nazaré, a cidade onde ele cresceu. Ali, todo mundo conhecia ele desde pequeno.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Ele leu a Bíblia, falou a verdade, e o povo ficou furioso. Levaram ele até o alto do morro, pra empurrar lá de cima.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Os vizinhos dele. Gente que talvez ainda tinha em casa uma mesa que ele fez.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "E o que Jesus fez? Não gritou. Não discutiu. Lucas quatro conta que ele passou pelo meio deles, e foi embora. E continuou curando gente na cidade seguinte.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2f",
+   "texto": "Se nem Jesus agradou a cidade dele, você também não vai agradar todo mundo da sua família. Nem do seu trabalho. Nem da sua igreja.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2g",
+   "texto": "Então faz igual ele. Passa pelo meio. E continua andando.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3",
+   "texto": "Três: Deus nunca prometeu te explicar tudo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Jó era um homem bom, e perdeu tudo. E ele fez a pergunta que você também já fez: por quê?",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Deus respondeu. São quatro capítulos de resposta. E sabe do que ele fala? Do mar. Da neve. E… de um avestruz.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Sério! Um avestruz, que esquece o ovo no chão. Mas, quando ele corre, ele ri até do cavalo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "E o motivo? Deus não contou. Em nenhum dos quatro capítulos.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3f",
+   "texto": "E, mesmo assim, Jó parou de perguntar. Ele falou: antes, eu só tinha ouvido falar de você. Agora, os meus olhos te viram.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3g",
+   "texto": "Talvez você nunca vai saber por que aconteceu com você. Mas você não vai passar por isso sozinho.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A de quem tá cansado de esperar.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: Deus nunca prometeu que ia ser rápido.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "O profeta Samuel foi na casa de Davi, derramou óleo na cabeça dele, na frente da família toda. Escolhido. O próximo rei.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "E sabe pra onde o próximo rei voltou depois disso? Pro pasto. Pra cuidar de ovelha.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4e",
+   "texto": "E passaram anos. Ele enfrentou um gigante. Ele fugiu. Ele se escondeu em caverna. E só com trinta anos sentou no trono.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4f",
+   "texto": "O óleo na cabeça dele já tinha secado fazia muito tempo. A promessa, não.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4g",
+   "texto": "E o pasto não foi tempo perdido. O Salmo setenta e oito conta que Deus tirou Davi de trás das ovelhas, pra cuidar do povo dele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4h",
+   "texto": "Então, se Deus falou com você, e até agora nada mudou… talvez você não tá esquecido. Talvez você tá no pasto.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Tá, e o que ele prometeu? Tá na última frase de Mateus. Jesus olhou pros amigos dele, e falou:",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "J1",
+   "texto": "Eu tô com vocês todos os dias, até o fim do mundo.",
+   "silencio_antes": 0.2,
+   "voz": "jesus"
+  },
+  {
+   "id": "F1b",
+   "texto": "Não tá escrito: nos dias bons. Tá escrito: todos. Até hoje.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra alguém que tá cansado de esperar.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
