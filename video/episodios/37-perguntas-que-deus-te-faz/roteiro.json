@@ -1,0 +1,222 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 37,
+ "slug": "37-perguntas-que-deus-te-faz",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 perguntas que Deus te faz",
+ "decupagem": "claude/roteiro-37-perguntas-que-deus-te-faz.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus sabe tudo. Então, por que ele faz pergunta? Não é porque ele não sabe."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que Deus só dá ordem. Esquece. Gênesis três: a primeira coisa que ele falou pro homem que errou foi uma pergunta.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Tem quatro perguntas na Bíblia que servem pra você. A segunda abriu um mar no meio.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é tão óbvia que parece até maldade. Só que quase ninguém responde.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: onde você tá?",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Adão comeu do fruto que não podia. E, quando ouviu Deus andando no jardim, ele se escondeu no meio das árvores.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Pensa nisso. Se esconder de Deus… atrás de uma árvore.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "E Deus sabia qual era a árvore. Mesmo assim, ele chamou: onde você tá?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Não era pra achar Adão. Era pra Adão sair de trás da árvore.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Teve consequência? Teve. Mas sabe quem fez a roupa pra ele vestir? Deus. Então, se você anda se escondendo, pode sair. Ele já sabe. E ele veio te procurar.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: o que é isso na sua mão?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Moisés cuidava das ovelhas do sogro. E Deus mandou ele tirar um povo inteiro da mão do Faraó.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Moisés falou: quem sou eu? Ninguém vai acreditar em mim.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I2d",
+   "texto": "E Deus só perguntou: o que é isso na sua mão? Era um cajado. Um pedaço de pau, de tocar ovelha.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d2",
+   "texto": "Deus mandou jogar no chão. Virou uma cobra! E Moisés saiu correndo. Aí ele pegou pelo rabo, e virou pau de novo.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I2e",
+   "texto": "Pois foi esse pedaço de pau que ele levantou, e o mar abriu. Foi com ele que ele bateu na pedra, e saiu água.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Você fica olhando pro que falta. O dinheiro. O estudo. E Deus tá perguntando do que já tá aí. A sua panela. A sua voz. O seu carro velho.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2g",
+   "texto": "Na sua mão, parece pouco. Na mão de Deus, abre mar.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3",
+   "texto": "Três: o que você tá fazendo aqui?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Elias tinha encarado quatrocentos e cinquenta profetas sozinho. Aí uma rainha ameaçou ele. E ele saiu correndo.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Sentou debaixo de uma árvore, no deserto, e falou: chega, Deus. Eu não aguento mais.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "E Deus não deu bronca. Mandou um anjo… com pão quentinho. Duas vezes. Come, que a viagem é longa.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "Lá no monte, passou um vento forte. Um terremoto. Fogo. E Deus veio foi num sussurro, bem baixinho: o que você tá fazendo aqui, Elias? E ele falou: só sobrou eu.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3f",
+   "texto": "Só que não. Tinha mais sete mil do lado dele. Ele que não tava vendo.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3g",
+   "texto": "Talvez você também foi parar num lugar que não era o seu, de tanto cansaço. Come. Descansa. E volta. Você não sobrou sozinho.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que parece maldade.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Em Jerusalém tinha um tanque, cheio de gente doente em volta. De vez em quando, a água mexia, e o povo corria, porque acreditava que o primeiro a entrar saía curado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4b2",
+   "texto": "E um homem tava ali, doente fazia trinta e oito anos. Jesus chegou nele, e perguntou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Você quer ficar curado?",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4c",
+   "texto": "Trinta e oito anos! É claro que ele quer, né? Só que olha o que ele respondeu: não tem ninguém que me ajuda. Sempre entra outro na minha frente.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "Jesus perguntou se ele queria. E ele explicou por que não dava.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4e",
+   "texto": "E não é só doença. É aquela mágoa. Aquele medo. Aquilo que você já até chama de: meu jeito.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "E Jesus não discutiu. Só falou:",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "J2",
+   "texto": "Levanta. Pega a sua cama, e anda.",
+   "silencio_antes": 0.16,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4g",
+   "texto": "E ele andou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Deus sabe as quatro respostas. Ele só quer ouvir de você. Então responde, hoje. Nem que seja baixinho.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra alguém que parou de falar com Deus.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
