@@ -1,0 +1,221 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 34,
+ "slug": "34-o-que-voce-leva-pro-ceu",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que você LEVA pro céu",
+ "decupagem": "claude/roteiro-34-o-que-voce-leva.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Você não leva nada pro céu? Leva, sim. Tá escrito: Apocalipse quatorze, treze."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que vai chegar lá de mão vazia. Esquece. A casa fica, o carro fica, e o dinheiro ainda dá briga na família.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Mas quatro coisas passam com você. E a primeira já saiu da sua mão.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta, você nem lembra mais que fez. Mas Deus lembra.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: você leva o que você deu.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus contou de um homem que colheu tanto, que não tinha mais onde guardar. Aí ele pensou: vou derrubar tudo, e fazer um celeiro maior.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "E falou pra ele mesmo: agora descansa, come, bebe. Tem comida pra muitos anos.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Só que era a última noite dele. E Deus perguntou: e tudo isso que você guardou, vai ficar pra quem?",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1e",
+   "texto": "Agora olha a Dorcas. Ela costurava roupa pra quem não tinha. Quando ela morreu, a casa encheu de viúva, chorando… e mostrando a roupa que ela fez.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Ninguém mostrou o que ela guardou. Mostraram o que ela deu. Aí Pedro orou, e Dorcas abriu os olhos, viva.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1g",
+   "texto": "E olha, isso não compra o céu. Quem pagou a entrada foi Jesus. Só que o que você dá, vai na frente, e te espera lá.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: você leva quem você trouxe.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "André era um dos doze. Quase ninguém lembra dele. A Bíblia não conta nenhuma pregação dele. Mas repara numa coisa.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Ele conheceu Jesus, e a primeira coisa que ele fez foi buscar o irmão. Vem ver quem eu achei.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "O menino dos cinco pães? Foi André que trouxe. Os estrangeiros que queriam ver Jesus? Foi André que levou.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Toda vez que André aparece, ele tá trazendo alguém.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "E sabe quem era o irmão? Pedro. Num dia só, três mil pessoas creram ouvindo Pedro. E tudo começou num convite.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2g",
+   "texto": "Paulo falou pros amigos dele: a minha coroa… são vocês. Primeira Tessalonicenses dois.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2h",
+   "texto": "Aquela pessoa que você chamou, e que hoje tá de pé… ela vai com você.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: você leva o seu nome.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Jesus contou de um homem muito rico. Festa todo dia, roupa cara. E, no portão da casa dele, um mendigo.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Agora procura o nome do rico. Não tem. Jesus não falou.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3d",
+   "texto": "E o mendigo? Lázaro. Em nenhuma outra parábola Jesus dá nome pra alguém. Nessa, ele deu. E foi pro mendigo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "Aqui, a cidade inteira sabia quem era o rico. E ninguém sabia quem era o do portão. No céu, era o contrário.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3f",
+   "texto": "O cargo fica. O seguidor fica. O sobrenome importante fica.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3g",
+   "texto": "Talvez, onde você trabalha, ninguém sabe o seu nome. João dez: o pastor chama as ovelhas dele pelo nome. O seu… ele já sabe falar.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que você nem lembra.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: você leva o que ninguém viu.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "A vez que você ficou no hospital com alguém. A comida que você dividiu, quando já era pouca. A mensagem que você mandou, na hora certa.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "O filho que você criou no cansaço. A oração que você fez por quem te machucou.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4e",
+   "texto": "Ninguém bateu palma. Ninguém postou. E você mesmo já esqueceu.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4f",
+   "texto": "Só que Jesus falou uma coisa pequenininha, que quase ninguém repara:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Quem der nem que seja um copo de água fria… não vai perder a recompensa.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4g",
+   "texto": "Um copo d'água. Ele não esqueceu nem o copo d'água.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4h",
+   "texto": "Hebreus seis: Deus não é injusto pra esquecer o que você fez. Você esqueceu. Ele guardou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "O que você deu, vai. Quem você trouxe, vai. O seu nome, vai. E o que ninguém viu… Deus viu.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra alguém que fez muito por você, e acha que ninguém reparou.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
