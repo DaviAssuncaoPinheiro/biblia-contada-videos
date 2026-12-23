@@ -233,7 +233,7 @@ const c19 = (a: number) => { const u = a - C.p19; return <V>
   <Corredor5 />
   <g filter="url(#t2)">
     {[[GREGOS34[0], 1500, -520], [VIUVAS34[1], 2100, -620]].map(([p, x0, vel], i) => <g key={i} opacity={0.55}><Ps id={`p5x${i}`} a={a} k={i + 5} x={(x0 as number) + u * (vel as number)} y={1010 - 16 * abs(s_(a * 9 + i))} s={1.9} {...(p as object)} expr="olhos-fechados" vira={-0.9} maoE={[-70, -130]} maoD={[50, -130]} /></g>)}
-    <Tio id="p5t19" a={a} k={2} x={1140} y={1610} s={3.7} {...UNIF} expr="triste" vira={-0.1} incl={6 * suave(a, C.p19, M.nome2)} maoE={[-70, -100]} maoD={[70, -100]} frente={<g><Bone /><g transform="translate(0 -168) rotate(-4)"><Nome34 s={0.27} /></g></g>} />
+    <Tio id="p5t19" a={a} k={2} x={1140} y={1470} s={3.7} {...UNIF} expr="triste" vira={-0.1} incl={6 * suave(a, C.p19, M.nome2)} maoE={[-70, -100]} maoD={[70, -100]} frente={<g><Bone /><g transform="translate(0 -178) rotate(-4)"><Nome34 s={0.23} /></g></g>} />
     <Ov id="p5o19" a={a} k={1} x={380} y={1200} s={2.3} expr="triste" vira={0.7} olho={[24, -18]} incl={-6} maoE={[-30, -120]} maoD={[30, -120]} />
   </g>
 </V>; };
@@ -252,11 +252,11 @@ const c21 = (a: number) => { const t = M.ja - 0.1, on = a >= t, c = salta(a, M.f
   <FundoRaios a={a} cx={1500} cy={500} cor={on ? "#ffe9a8" : "#d5e6e2"} cor2={on ? "#f8d57c" : "#c3dad5"} /><Luz x={1500} y={500} rx={620} ry={560} cor="#fffbe0" /><ChaoNuvem y={940} a={a} />
   <g filter="url(#t2)">
     <Ps id="p5j21" a={a} k={2} x={1490} y={1360} s={2.85} {...JESUS2} expr={a < M.falar + 0.4 ? "fala" : "sorri"} boca={boca(a, "I3g")} vira={-0.5} incl={-5} maoE={[-124, -170]} maoD={[50, -150]} />
-    <Tio id="p5t21" a={a} k={3} x={610} y={1400} s={2.85} {...UNIF} expr={on ? "sorri" : "triste"} vira={0.6} incl={lerp(12, -3, y)} maoE={[-56, -110]} maoD={[lerp(56, 30, y), lerp(-110, -200, y)]} frente={<Bone />} />
-    {c > 0 && <g transform={`translate(600 900) rotate(-5) scale(${c})`}><Luz x={0} y={0} rx={260} ry={170} o={0.8} cor="#fff1a8" /><Nome34 ouro nome="BETO" s={0.82} /></g>}
+    <Tio id="p5t21" a={a} k={3} x={610} y={1310} s={2.85} {...UNIF} expr={on ? "sorri" : "triste"} vira={0.6} incl={lerp(12, -3, y)} maoE={[-56, -110]} maoD={[lerp(56, 30, y), lerp(-110, -200, y)]} frente={<Bone />} />
+    {c > 0 && <g transform={`translate(600 812) rotate(-5) scale(${c})`}><Luz x={0} y={0} rx={260} ry={170} o={0.8} cor="#fff1a8" /><Nome34 ouro nome="VOCÊ" s={0.82} /></g>}
     <Ov id="p5o21" a={a} k={1} x={1030} y={1150} s={1.75} expr={on ? "ri" : "doce"} vira={-0.7} olho={[-22, -14]} pulo={c > 0 ? 18 * abs(s_((a - M.falar) * 8)) : 0} maoE={[-90, -170]} maoD={[60, -90]} />
   </g>
-  <Balao x={1070} y={250} w={470} h={190} tam={88} ponta={[1385, 500]} txt={["SEU *NOME*"]} s={salta(a, M.oseu + 0.05, 0.28)} />
+  <Balao x={1070} y={250} w={470} h={190} tam={88} ponta={[1345, 405]} txt={["SEU *NOME*"]} s={salta(a, M.oseu + 0.05, 0.28)} />
   {c > 0.5 && <Brilhos a={a} pts={[[240, 520, 38], [960, 620, 30], [330, 900, 28], [1840, 260, 34]]} />}
 </V>; };
 

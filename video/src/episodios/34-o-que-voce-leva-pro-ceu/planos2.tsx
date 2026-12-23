@@ -200,13 +200,13 @@ const p12 = (a: number) => { const oi = a >= M.dorcas - 0.1; return <V>
 </V>; };
 
 // ---------------------------------------------------------------- P13 — costurava
-const p13 = (a: number) => { const v = s_(a * 9), ax = 960 + 80 * v, ay = 900 - 90 * abs(v); return <V>
+const p13 = (a: number) => { const v = s_(a * 9), ax = 960 + 80 * v, ay = 800 - 80 * abs(v); return <V>
   <Janela a={a} />
   <g filter="url(#t2)">
     <Pilha x={1680} y={1060} n={Math.min(7, 3 + Math.floor((a - C.p13) * 2.4))} s={1.3} />
-    <Ps id="p2d13" a={a} k={2} x={1060} y={1420} s={3.3} {...DORCAS34} expr="sorri" vira={-0.15} incl={3 * v} maoE={[-70, -156]} maoD={[(ax - 1060) / 3.3 + 8, (ay - 1420) / 3.3 - 6]} />
-    <path d="M700 900 Q960 850 1220 920 L1270 1140 Q980 1190 660 1130 Z" fill="#7fb3c8" {...J27} strokeWidth={7} /><path d="M710 1080 Q980 1130 1230 1088" stroke="#fffaf0" strokeWidth={8} fill="none" strokeDasharray="18 12" />
-    <Agulha2 x={ax - 6} y={ay + 16} fio={[840, 960]} rot={-30 + 20 * v} />
+    <Ps id="p2d13" a={a} k={2} x={1060} y={1310} s={3.3} {...DORCAS34} expr="sorri" vira={-0.15} incl={3 * v} maoE={[-70, -156]} maoD={[(ax - 1060) / 3.3 + 8, (ay - 1310) / 3.3 - 6]} />
+    <path d="M700 800 Q960 750 1220 820 L1270 1040 Q980 1090 660 1030 Z" fill="#7fb3c8" {...J27} strokeWidth={7} /><path d="M710 980 Q980 1030 1230 988" stroke="#fffaf0" strokeWidth={8} fill="none" strokeDasharray="18 12" />
+    <Agulha2 x={ax - 6} y={ay + 16} fio={[840, 860]} rot={-30 + 20 * v} />
     <Ov id="p2o13" a={a} k={1} x={380} y={1270} s={2.4} expr="feliz" vira={0.6} olho={[20, 4 * v]} incl={3 * v} maoE={[-22, -112]} maoD={[112, -140]} />
     <g transform="translate(670 910)"><path d="M-40 -56 L40 -56 L30 56 L-30 56 Z" fill="#c8392b" {...J27} strokeWidth={5} /><path d="M-52 -74 L52 -74 L40 -54 L-40 -54 Z M-40 56 L40 56 L52 76 L-52 76 Z" fill="#b97a48" {...J27} /><path d="M-30 -20 L30 -32 M-30 8 L30 -4 M-30 36 L30 24" stroke="#8a2a20" strokeWidth={5} /><path d={`M34 -10 Q120 ${-60 + 20 * v} 170 50`} stroke="#c8392b" strokeWidth={6} fill="none" /></g>
   </g>
@@ -219,7 +219,7 @@ const p14 = (a: number) => { const k = suave(a, C.p14, M.tinha - 0.05), ab = a >
     <Ps id="p2d14" a={a} k={2} x={ab ? lerp(770, 930, suave(a, M.tinha + 0.1, M.tinha + 0.4)) : 770} y={1400} s={3.0} {...DORCAS34} expr="sorri" vira={0.6} incl={ab ? 9 : 0} maoE={ab ? [70, -170] : [(tx - 150 - 770) / 3, -170]} maoD={ab ? [134, -198] : [(tx - 90 - 770) / 3, -200]} />
     <Ps id="p2v14" a={a} k={3} x={1340} y={1400} s={3.0} {...v} tunica="#b9a58a" expr={ab ? "sorri" : "triste"} vira={-0.6} incl={ab ? -9 : 0} maoE={ab ? [-106, -170] : [-44, -150]} maoD={ab ? [-40, -130] : [44, -150]} />
     <g transform={`translate(${ab ? 1190 : tx} ${ab ? 915 : lerp(760, 830, k)}) scale(${ab ? 0.95 : 1})`}><Tunica34 cor="#f2c063" /></g>
-    <Ov id="p2o14" a={a} k={1} x={280} y={1260} s={2.2} expr={ab ? "ri" : "doce"} vira={0.6} olho={[22, -8]} maoE={ab ? [-56, -170] : [-20, -110]} maoD={ab ? [56, -170] : [40, -110]} />
+    <Ov id="p2o14" a={a} k={1} x={280} y={1260} s={2.2} expr={ab ? "ri" : "doce"} vira={0.6} olho={[22, -8]} maoE={ab ? [-36, -112] : [-20, -110]} maoD={ab ? [36, -112] : [40, -110]} />
   </g>
   {ab && [[1060, 420], [1180, 340], [960, 350]].map(([x, y], i) => <path key={i} transform={`translate(${x} ${y - 90 * k01(a, M.tinha + 0.1 + i * 0.12, M.tinha + 1)}) scale(${salta(a, M.tinha + 0.1 + i * 0.12, 0.25) * (1.3 - i * 0.2)})`} d="M0 30 C-58 -6 -46 -52 -18 -46 Q0 -42 0 -22 Q0 -42 18 -46 C46 -52 58 -6 0 30 Z" fill="#e2705a" {...J27} strokeWidth={6} />)}
 </V>; };
@@ -323,10 +323,10 @@ const p21 = (a: number) => { const ab = a >= M.abriu + 0.12, sobe = salta(a, M.o
 const p22 = (a: number) => { const emp = suave(a, M.nao - 0.12, M.nao + 0.12), dx = lerp(a < M.nao - 0.12 ? lerp(1400, 1120, suave(a, C.p22, M.nao - 0.3)) : 1120, 1380, emp); return <V>
   <Ceu32 a={a} /><g transform="translate(300 930)" filter="url(#t2)"><PortaCeu s={0.85} a={a} /></g><ChaoNuvem y={930} a={a} />
   <g filter="url(#t2)">
-    <Ov id="p2o22" a={a} k={1} x={740} y={1030} s={2.45} expr={a > M.nao - 0.12 ? "firme" : "feliz"} vira={0.5} olho={[20, 0]} incl={a > M.nao ? 6 * s_((a - M.nao) * 9) : 0} maoE={[-70, -120]} maoD={[lerp(100, 126, emp), -150]} />
-    <g transform="translate(800 1160)"><Balcao34 s={1.2} /></g>
-    <Tio id="p2t22" a={a} x={1600} y={1390} s={2.8} expr={a > M.nao ? "espanto" : "sorri"} vira={-0.6} maoE={[(dx + 80 - 1600) / 2.8, -225]} maoD={[50, -130]} />
-    <g transform={`translate(${dx} 778)`}><Dinheiro34 s={1.05} /></g>
+    <Ov id="p2o22" a={a} k={1} x={740} y={965} s={2.45} expr={a > M.nao - 0.12 ? "firme" : "feliz"} vira={0.5} olho={[20, 0]} incl={a > M.nao ? 6 * s_((a - M.nao) * 9) : 0} maoE={[-70, -120]} maoD={[lerp(100, 126, emp), -150]} />
+    <g transform="translate(800 1050)"><Balcao34 s={1.2} /></g>
+    <Tio id="p2t22" a={a} x={1670} y={1390} s={2.8} expr={a > M.nao ? "espanto" : "sorri"} vira={-0.6} maoE={[(dx + 80 - 1670) / 2.8, -245]} maoD={[50, -130]} />
+    <g transform={`translate(${dx} 720)`}><Dinheiro34 s={1.05} /></g>
   </g>
   {a >= M.nao + 0.05 && <g transform={`translate(1190 330) scale(${salta(a, M.nao + 0.05, 0.25, 2)}) rotate(-8)`} filter="url(#t2)"><circle r={110} fill="#fffaf0" stroke="#c8392b" strokeWidth={24} /><text y={38} fontFamily={FONTE.titulo} fontSize={104} fill={L} textAnchor="middle">R$</text><path d="M-74 -74 L74 74" stroke="#c8392b" strokeWidth={24} /></g>}
 </V>; };
@@ -391,7 +391,7 @@ export const PLANOS_2: Plano[] = [
   { de: C.p18, cam: push(1.0, 1.05, 960, 540, 1100, 620), cena: p18 },
   { de: C.p19, cam: push(1.0, 1.05, 960, 540, 960, 500), cena: p19 },
   { de: C.p20, cam: push(1.0, 1.05, 960, 540, 800, 620), cena: p20 },
-  { de: C.p21, cam: push(1.0, 1.05, 960, 540, 960, 600), tremor: (a) => tremor(a, [ACORDA + 0.02], 12, 0.3), cena: p21 },
+  { de: C.p21, cam: (a) => { const k = suave(a, M.olhos - 0.05, M.olhos + 0.35); return [lerp(1.65, 1.02, k), lerp(720, 960, k), lerp(760, 550, k)]; }, tremor: (a) => tremor(a, [ACORDA + 0.02], 12, 0.3), cena: p21 },
   { de: C.p22, cam: push(1.0, 1.04, 960, 540, 1100, 600), cena: p22 },
   { de: C.p23, cam: push(1.0, 1.06, 960, 540, 1000, 600), cena: p23 },
   { de: C.p24, cam: push(1.0, 1.04, 960, 540, 1100, 560), cena: p24 },
@@ -399,7 +399,7 @@ export const PLANOS_2: Plano[] = [
 ];
 export const APOIO_2: Ap[] = [
   { t: M.tanto - 0.05, txt: "COLHEU *DEMAIS*", ate: M.ai - 0.15 }, { t: M.derrubar - 0.05, txt: "DERRUBAR *TUDO*", ate: M.e - 0.15 },
-  { t: M.muitos - 0.05, txt: "PRA MUITOS *ANOS*", ate: T.I1d - 0.15 }, { t: M.ultima - 0.05, txt: "A *ÚLTIMA* NOITE", ate: M.deus - 0.2 }, { t: M.cost - 0.05, txt: "ELA *COSTURAVA*", ate: M.quando - 0.15 }, { t: M.roupa - 0.05, txt: "A ROUPA QUE *ELA FEZ*", ate: T.I1f - 0.15 },
+  { t: M.muitos - 0.05, txt: "PRA MUITOS *ANOS*", ate: T.I1d - 0.15 }, { t: M.ultima - 0.05, txt: "A *ÚLTIMA* NOITE", ate: M.deus - 0.2 }, { t: M.cost - 0.05, txt: "ELA *COSTURAVA*", ate: M.quando - 0.15 },
   { t: M.guard2 - 0.55, txt: "O QUE ELA *GUARDOU?*", ate: M.mostr - 0.15 }, { t: M.deu2 - 0.3, txt: "O QUE ELA *DEU*", ate: M.ai2 - 0.15 }, { t: M.orou - 0.3, txt: "PEDRO *OROU*", ate: M.dorc2 - 0.15 }, { t: M.viva - 0.05, txt: "*VIVA!*", ate: T.I1g - 0.15 },
   { t: M.compra - 0.05, txt: "ISSO NÃO *COMPRA* O CÉU", ate: M.quem2 - 0.15 }, { t: M.jesus - 0.05, txt: "QUEM PAGOU FOI *JESUS*", ate: M.so2 - 0.15 }, { t: M.frente - 0.05, txt: "VAI NA *FRENTE*", ate: M.espera - 0.15 }, { t: M.espera, txt: "E TE ESPERA *LÁ*", ate: INI.cta - 0.1 },
 ];

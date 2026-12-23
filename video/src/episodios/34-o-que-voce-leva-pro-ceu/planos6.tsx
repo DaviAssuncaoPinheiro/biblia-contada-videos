@@ -231,15 +231,15 @@ const c12 = (a: number) => { const u = Easing.out(Easing.back(1.1))(k01(a, C.p12
   <Brilhos a={a} pts={u > 0.8 ? [[1180, 560, 34], [790, 560, 24], [1150, 800, 20]] : []} />
 </V>; };
 // ---------------------------------------------------------------- P13 — close: Jesus fala, o copo na mão
-const c13 = (a: number) => { const b = boca(a, "J1"), e = suave(a, M.copo - 0.35, M.copo + 0.15); const s = 4.5, x = 1330, y = 1790; const mx = lerp(-70, -104, e), my = lerp(-160, -200, e); return <V>
+const c13 = (a: number) => { const b = boca(a, "J1"), e = suave(a, M.copo - 0.35, M.copo + 0.15); const s = 4.5, x = 1330, y = 1790; const mx = lerp(-70, -104, e), my = lerp(-164, -212, e); return <V>
   <HaloDef />
   <FundoRaios a={a} cx={1330} cy={430} />
   <Halo x={1330} y={440} r={760} />
   <g filter="url(#t2)">
     <Halo x={x + mx * s - 10} y={y + my * s - 70} r={270} o={e} />
     <Ps id="p6j13" a={a} k={2} x={x} y={y} s={s} {...JESUS2} expr="fala" boca={b} vira={-0.35} incl={-3 + 1.5 * s_(a * 2)} maoE={[mx, my]} maoD={[80, -110]} />
-    <g transform={`translate(${x + mx * s - 20} ${y + my * s + 60})`}><CopoAgua34 s={1.7} a={a} /></g>
-    <circle cx={x + mx * s + 56} cy={y + my * s + 4} r={40} fill="#ecbd96" {...J27} strokeWidth={8} /><circle cx={x + mx * s + 46} cy={y + my * s - 46} r={24} fill="#ecbd96" {...J27} strokeWidth={8} />
+    <g transform={`translate(${x + mx * s - 20} ${y + my * s + 16})`}><CopoAgua34 s={1.7} a={a} /></g>
+    <circle cx={x + mx * s + 56} cy={y + my * s - 30} r={40} fill="#ecbd96" {...J27} strokeWidth={8} /><circle cx={x + mx * s + 46} cy={y + my * s - 78} r={24} fill="#ecbd96" {...J27} strokeWidth={8} />
     <Ov id="p6o13" a={a} k={1} x={300} y={1200} s={1.85} expr="doce" vira={0.7} olho={[22, -14]} incl={6} maoE={[-30, -112]} maoD={[30, -112]} />
   </g>
   <Brilhos a={a} pts={a > M.agua - 0.1 ? [[560, 420, 34], [900, 330, 26], [780, 900, 24], [1800, 700, 32]] : []} />
@@ -298,7 +298,7 @@ const c15 = (a: number) => {
       {a < t0 && <ellipse cx={VAGA} cy={HY - 6} rx={84} ry={16} fill="#fff3bf" stroke="#fffaf0" strokeWidth={8} strokeDasharray="20 14" />}
     </g></g>
     {/* brilho do copo novo: sempre ATRÁS de Jesus */}
-    <Halo x={nx} y={ny - 110} r={240 + 420 * luz * (1 - 0.5 * k01(a, pou + 0.3, pou + 1.1))} />
+    <Halo x={nx} y={ny - 110} r={220 + 200 * luz} o={1 - 0.45 * k01(a, pou + 0.2, pou + 0.7)} />
     <g filter="url(#t2)">
       <Ps id="p6j15" a={a} k={2} x={jx} y={jy} s={js} {...JESUS2} expr="sorri" vira={-0.7} incl={-7} maoE={[(hx - jx) / js, (hy - jy) / js]} maoD={[50, -130]} />
       <g transform={`translate(${nx} ${ny})`}><Copo s={1.55} a={a} icone="coracao" /></g>
@@ -317,7 +317,7 @@ const c16 = (a: number) => { const e = Easing.out(Easing.back(1.1))(k01(a, C.p16
   <Halo x={1180} y={560} r={900} />
   <g transform={`translate(1180 ${lerp(900, 560, e)})`}><Folha26 titulo="HEBREUS 6:10" linhas={[{ txt: "DEUS NÃO", tam: 150 }, { txt: "*ESQUECE*", tam: 184, m }]} h={780} w={1040} rot={1} /></g>
   <g filter="url(#t2)">
-    <Ov id="p6o16" a={a} k={1} x={320} y={1220} s={2.6} expr={a > M.nj + 0.3 ? "doce" : "surpresa"} vira={0.6} olho={[20, -8]} incl={4 + 2 * s_(a * 2)} maoE={[-30, -126]} maoD={[110, -128]} objFrente={<g transform="translate(132 -100)"><CopoAgua34 s={0.55} a={a} /></g>} />
+    <Ov id="p6o16" a={a} k={1} x={320} y={1220} s={2.6} expr={a > M.nj + 0.3 ? "doce" : "surpresa"} vira={0.6} olho={[20, -8]} incl={4 + 2 * s_(a * 2)} maoE={[-30, -126]} maoD={[110, -128]} objFrente={<g transform="translate(100 -90)"><CopoAgua34 s={0.55} a={a} /></g>} />
   </g>
   <Brilhos a={a} pts={[[640, 400, 30], [1780, 320, 34], [1750, 830, 26]]} />
 </V>; };
@@ -332,7 +332,7 @@ const c17 = (a: number) => { const u = Easing.out(Easing.quad)(k01(a, C.p17, C.p
     <Ps id="p6m17" a={a} k={2} x={lerp(120, 690, u)} y={1270 - 18 * passo} s={2.45} {...MAE30} expr={of > 0.5 ? "espanto" : "sorri"} vira={0.7} maoE={[-66, -128]} maoD={[of > 0.5 ? 40 : 66, of > 0.5 ? -186 : -128]} />
     <Apoio x={1130} y={920} />
     <g transform="translate(1130 920)"><Mala34 s={0.95} {...VERM} adesivo="4" /></g>
-    <Ps id="p6j17" a={a} k={3} x={1520} y={1270} s={2.65} {...JESUS2} expr="sorri" vira={-0.7} incl={-6} maoE={[lerp(-60, -76, of), lerp(-130, -166, of)]} maoD={[50, -130]} />
+    <Ps id="p6j17" a={a} k={3} x={1520} y={1270} s={2.65} {...JESUS2} expr="sorri" vira={-0.7} incl={-6} maoE={[lerp(-66, -90, of), lerp(-130, -162, of)]} maoD={[50, -130]} />
     <Ov id="p6o17" a={a} k={1} x={lerp(-160, 300, u)} y={1200 - 30 * passo} s={1.85} expr="ri" vira={0.7} olho={[22, -14]} maoE={[-70, -150]} maoD={[100, -170]} />
   </g>
   <Brilhos a={a} pts={[[520, 240, 30], [1420, 220, 34], [1780, 560, 26]]} />
@@ -345,7 +345,7 @@ const c18 = (a: number) => { const ab = Easing.out(Easing.back(1.3))(k01(a, C.p1
     <Halo x={1130} y={780} r={330 + 340 * ab + 140 * g} o={ab} />
     <Apoio x={1130} y={1000} />
     <g transform="translate(1130 1000)"><Mala34 s={1.15} {...VERM} adesivo="4" aberta={ab}>{copos(a, ab)}</Mala34></g>
-    <Ps id="p6j18" a={a} k={3} x={1590} y={1340} s={3.0} {...JESUS2} expr={g > 0.5 ? "olhos-fechados" : "sorri"} vira={-0.7} incl={-7 - 3 * g} maoE={[-78, -150]} maoD={[44, -128]} />
+    <Ps id="p6j18" a={a} k={3} x={1590} y={1340} s={3.0} {...JESUS2} expr={g > 0.5 ? "olhos-fechados" : "sorri"} vira={-0.7} incl={-7 - 3 * g} maoE={[-92, -152]} maoD={[44, -128]} />
     <Ps id="p6m18" a={a} k={2} x={600} y={1420} s={3.0} {...MAE30} expr={mo > 0.5 ? "chora" : "espanto"} lagrima={mo > 0.5 ? (a * 0.5) % 1 : 0} vira={0.55} incl={5 * mo} maoE={[lerp(-66, -44, mo), lerp(-128, -168, mo)]} maoD={[lerp(66, 8, mo), lerp(-128, -262, mo)]} />
     <Ov id="p6o18" a={a} k={1} x={400} y={1150} s={1.8} expr="doce" vira={0.6} incl={14} rot={6} maoE={[20, -120]} maoD={[128, -130]} />
   </g>

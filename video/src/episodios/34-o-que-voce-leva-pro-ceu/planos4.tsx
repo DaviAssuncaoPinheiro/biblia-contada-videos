@@ -156,7 +156,7 @@ const c11 = (a: number) => { const x = lerp(760, 930, suave(a, C.p11, P.foi2 + 0
   <g filter="url(#t2)"><Ps id="p4j11" a={a} k={2} x={1620} y={1270} s={2.65} {...JESUS2} expr="sorri" vira={-0.5} maoE={[-100, -172]} maoD={[70, -130]} />
     <Ps id="p4g2" a={a} k={5} x={x - 590} y={1230 - 16 * abs(s_(a * 9 - 2))} s={2.15} {...GREGOS34[1]} expr="sorri" vira={0.6} maoD={[112, -160]} maoE={[-70, -130]} />
     <Puxa id="p4x11" a={a} x={x + 90} y={1250} s={2.5} s2={2.3} gap={470} maoY={360} seg={{ ...GREGOS34[0], tunica: "#e9c46a", faixa: "#5f8347", manto: { tipo: "faixa", cor: "#5f8347" }, expr: "sorri" }} />
-    <Ov id="p4o11" a={a} k={1} x={130} y={1170} s={1.5} expr="ri" vira={0.5} pulo={14 * abs(s_(a * 9))} maoE={[-96, -180]} maoD={[100, -176]} /></g>
+    <Ov id="p4o11" a={a} k={1} x={215} y={1180} s={1.4} expr="ri" vira={0.5} pulo={14 * abs(s_(a * 9))} maoE={[-96, -180]} maoD={[100, -176]} /></g>
   <FoiAndre a={a} t={P.foi2} />
 </V>; };
 // ---------------------------------------------------------------- P12 — toda vez: três quadrinhos puxando alguém
@@ -184,7 +184,7 @@ const c13 = (a: number) => { const r = a >= P.pedro - 0.05; return <V>
 </V>; };
 // ---------------------------------------------------------------- P14 — três mil num dia
 const FILAS = [{ y: 640, s: 0.55, n: 24 }, { y: 700, s: 0.68, n: 20 }, { y: 775, s: 0.83, n: 16 }, { y: 870, s: 1.02, n: 13 }, { y: 990, s: 1.25, n: 10 }, { y: 1140, s: 1.5, n: 8 }];
-const c14 = (a: number) => { const u = suave(a, C.p14, P.creram), n = Math.round((3000 * u) / 10) * 10; return <V>
+const c14 = (a: number) => { const u = suave(a, C.p14, P.creram - 0.4), n = Math.round((3000 * u) / 10) * 10; return <V>
   <rect x={-200} y={-200} width={2400} height={1500} fill="#bfe0ec" /><circle cx={1760} cy={130} r={70} fill="#ffe08a" />
   <path d="M-100 600 L-100 330 L180 330 L180 420 L420 420 L420 280 L700 280 L700 440 L980 440 L980 340 L1260 340 L1260 410 L1560 410 L1560 300 L2020 300 L2020 600 Z" fill="#f6e3bd" {...J27} />
   {[40, 280, 520, 820, 1090, 1380, 1700].map((x) => <path key={x} d={`M${x} 560 l0 -70 q26 -40 52 0 l0 70 Z`} fill="#d9b98c" {...J27} />)}
@@ -203,10 +203,10 @@ const c15 = (a: number) => { const e = suave(a, C.p15, C.p16); return <V>
     {Array.from({ length: 12 }, (_, i) => <g key={i} transform={`translate(${i * 190} ${600 - 10 * abs(s_(a * 6 + i))}) scale(1.15)`}><Cabeca4 i={i * 7} feliz /></g>)}
     <ellipse cx={1020} cy={620} rx={400} ry={440} fill="#fff3bf" opacity={0.8} filter="url(#bri2)" />
     <g filter="url(#t2)"><Ps id="p4a15" a={a} k={2} x={1040} y={1360} s={2.9} {...ANDRE34} expr="sorri" vira={-0.3} maoE={[-50, -130]} maoD={[30, -150]} />
-      <Ov id="p4o15" a={a} k={1} x={520} y={1180} s={2.0} expr="doce" vira={0.6} olho={[22, -12]} incl={6} maoE={[-60, -96]} maoD={[126, -160]} /></g>
+      <Ov id="p4o15" a={a} k={1} x={620} y={1170} s={2.0} expr="doce" vira={0.6} olho={[22, -12]} incl={6} maoE={[-60, -96]} maoD={[126, -160]} /></g>
   </g>
   {/* costas da multidão em primeiro plano, só nas bordas */}
-  <g filter="url(#t2)">{[[60, 0], [330, 1], [1650, 2], [1900, 3]].map(([x, i]) => <g key={i} transform={`translate(${x} ${1060 + 12 * s_(a * 3 + i)})`}><path d="M-190 260 Q-180 -70 0 -80 Q180 -70 190 260 Z" fill={["#e2705a", "#7fa36b", "#7fb3c8", "#b98bb0"][i]} {...J27} strokeWidth={8} /><circle cy={-150} r={104} fill={["#4a2f1f", "#2f2119", "#6b3f24", "#d9d4ca"][i]} {...J27} strokeWidth={8} /></g>)}</g>
+  <g filter="url(#t2)">{[[40, 0], [250, 1], [1650, 2], [1900, 3]].map(([x, i]) => <g key={i} transform={`translate(${x} ${1060 + 12 * s_(a * 3 + i)})`}><path d="M-190 260 Q-180 -70 0 -80 Q180 -70 190 260 Z" fill={["#e2705a", "#7fa36b", "#7fb3c8", "#b98bb0"][i]} {...J27} strokeWidth={8} /><circle cy={-150} r={104} fill={["#4a2f1f", "#2f2119", "#6b3f24", "#d9d4ca"][i]} {...J27} strokeWidth={8} /></g>)}</g>
   <Brilhos a={a} pts={[[760, 300, 30], [1360, 340, 36], [1420, 700, 24]]} />
 </V>; };
 // ---------------------------------------------------------------- P16 — começou num convite: o bilhete cai na água e as ondas abrem
@@ -244,7 +244,7 @@ const c19 = (a: number) => <V>
     <Ps id="p4am4" a={a} k={1} x={640} y={1300} s={2.25} {...DISC32[1]} expr="sorri" vira={0.4} maoD={[96, -190]} />
     <Ps id="p4am5" a={a} k={3} x={1390} y={1300} s={2.25} {...DISC32[3]} expr="sorri" vira={-0.4} maoE={[-96, -190]} />
     <Ps id="p4pa19" a={a} k={2} x={1010} y={1340} s={2.7} {...PAULO34} expr="sorri" maoE={[-128, -196]} maoD={[126, -196]} />
-    <g transform="translate(1010 420)"><CoroaGente4 a={a} t={0} s={0.42} /></g>
+    <g transform="translate(1010 420)"><CoroaGente4 a={a} t={0} s={0.5} /></g>
     <Ov id="p4o19" a={a} k={1} x={230} y={1190} s={1.9} expr="ri" vira={0.6} pulo={22 * abs(s_(a * 7))} maoE={[-100, -196]} maoD={[104, -200]} /></g>
   <Ref26 x={1610} y={250} txt="1 TS 2:19" s={salta(a, P.tess + 0.05, 0.25) * 1.25} />
 </V>;
@@ -258,7 +258,7 @@ const c20 = (a: number) => { const env = a >= P.chamou - 0.1, u = suave(a, P.cha
     <Rafa id="p4r20" a={a} x={1420} y={1340} s={2.55} expr={a > P.chamou + 0.3 ? "espanto" : "triste"} incl={a > P.chamou + 0.3 ? 0 : 9} vira={-0.3} maoE={[-70, -150]} maoD={[30, -150]} objE={<g transform="translate(-6 -34) rotate(-8)"><rect x={-26} y={-46} width={52} height={92} rx={9} fill="#2f2a3a" {...J27} strokeWidth={3} /><rect x={-19} y={-37} width={38} height={72} rx={4} fill={env && u > 0.9 ? "#cfe8b4" : "#8d9aa0"} /></g>} />
     <Ov id="p4o20" a={a} k={1} x={200} y={1180} s={1.6} expr="feliz" vira={0.6} olho={[24, -10]} maoE={[-60, -90]} maoD={[122, -170]} />
   </g>
-  <Fone x={lerp(760, 1340, u)} y={330 - 110 * s_(Math.PI * u)}><g transform={`scale(${salta(a, P.aquela + 0.05, 0.25)})`}><Balao x={0} y={0} w={640} h={160} tam={76} ponta={u < 0.5 ? [-120, 180] : [60, 180]} txt={["*VEM COMIGO?*"]} /></g></Fone>
+  <Fone x={lerp(800, 1340, u)} y={300 - 100 * s_(Math.PI * u)}><g transform={`scale(${salta(a, P.aquela + 0.05, 0.25)})`}><Balao x={0} y={0} w={640} h={160} tam={76} ponta={u < 0.5 ? [-150, 122] : [60, 122]} txt={["*VEM COMIGO?*"]} /></g></Fone>
 </V>; };
 // ---------------------------------------------------------------- P21 — hoje tá de pé: Bia leva o Rafa pela mão até a igreja
 const c21 = (a: number) => { const x = lerp(560, 760, k01(a, C.p21, C.p22 + 0.3)); return <V>
