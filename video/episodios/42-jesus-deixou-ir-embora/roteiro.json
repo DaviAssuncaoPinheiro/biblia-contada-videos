@@ -1,0 +1,250 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 42,
+ "slug": "42-jesus-deixou-ir-embora",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 pessoas que Jesus DEIXOU ir embora",
+ "decupagem": "claude/roteiro-42-jesus-deixou-ir-embora.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Quatro vezes, alguém foi embora, e Jesus não correu atrás. Tá escrito: João seis."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que Deus segura todo mundo. Que ele não deixa ninguém sair. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "O primeiro tinha tudo, e saiu triste. E o quarto…",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "foi o único que fez ele correr.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: o homem que tinha tudo.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Ele chegou correndo, e ajoelhou na frente de Jesus: o que eu faço pra ter a vida eterna?",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Ele obedecia a Deus desde novo. E Marcos conta um detalhe: Jesus olhou pra ele, e amou ele. Aí falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Falta uma coisa. Vende o que você tem, dá pros pobres, e vem comigo.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I1d",
+   "texto": "O rosto dele caiu. E ele foi embora, triste. Porque era muito rico.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1e",
+   "texto": "Jesus não gritou: volta! Não deu desconto. Ele amava aquele homem. E deixou ele ir.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Agora pensa em você. Se ele pedisse uma coisa só, qual você não ia conseguir largar?",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: a multidão.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Um dia, Jesus deu comida pra mais de cinco mil pessoas. Pão e peixe, de graça. Eles amaram!",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "No outro dia, atravessaram o mar atrás dele. E Jesus falou a verdade:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J2",
+   "texto": "Vocês tão atrás de mim por causa do pão.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2d",
+   "texto": "Eles queriam mais pão. E ele falou: o pão da vida sou eu. Aí ficou difícil.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2e",
+   "texto": "Muita gente que andava com ele virou as costas. E não andou mais com ele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Você ia correr atrás, né? Gente, calma, eu explico! Jesus virou pros doze amigos, e perguntou:",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J3",
+   "texto": "Vocês também querem ir?",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2g",
+   "texto": "E Pedro respondeu: ir pra quem, Senhor? Só você tem palavra de vida eterna.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2h",
+   "texto": "Tem dia que você tá com Deus só pelo pão. Pelo emprego. Pela resposta que você pediu. E, se o pão acaba, você fica?",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: os nove que não voltaram.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Dez homens com lepra gritaram de longe: Jesus, tem pena da gente!",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Ele mandou eles irem até o sacerdote. E, no meio do caminho, a pele ficou limpa. Dos dez!",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Só um voltou. Gritando de alegria. E caiu no pé de Jesus, pra agradecer.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J4",
+   "texto": "Não eram dez? Cadê os outros nove?",
+   "silencio_antes": 0.2,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3e",
+   "texto": "Agora olha isso. A Bíblia não conta que ele foi atrás pra cobrar. Nem que ele tirou a cura de ninguém.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3f",
+   "texto": "Deus não te dá as coisas com recibo. Mas ele repara quando você volta, só pra falar obrigado. Você já voltou hoje?",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E o quarto. O que fez ele correr.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Essa história, foi Jesus que contou. Um filho pediu a herança, com o pai vivo. É quase falar: pai, eu não quero você. Quero o que é seu.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "E o pai deixou. Não trancou a porta. O filho pegou tudo, e foi embora.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Calma! A ovelha perdida, o pastor foi buscar. Mas a ovelha se perdeu. O filho escolheu sair.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4e",
+   "texto": "Ele gastou tudo. E foi cuidar de porco, com tanta fome, que queria a comida deles.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4f",
+   "texto": "Aí ele resolveu voltar. Com vergonha. E com um discurso pronto: eu não mereço mais ser seu filho.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4g",
+   "texto": "Só que olha o detalhe: ele ainda tava longe… e o pai viu ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4h",
+   "texto": "Como você vê alguém que ainda tá longe? Só se você não parou de olhar pra estrada.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4i",
+   "texto": "E aí, sim, ele correu. O pai correu. Abraçou, e beijou o filho.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4j",
+   "texto": "E nem deixou ele terminar o discurso. Traz a melhor roupa! Hoje tem festa!",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J5",
+   "texto": "Meu filho tava perdido. E foi achado.",
+   "silencio_antes": 0.2,
+   "voz": "jesus"
+  },
+  {
+   "id": "F1",
+   "texto": "Deus não te segura pelo braço. Ele te deixa ir. Só que ele não sai da estrada.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Você pode ter ido longe. Pode ter gastado tudo. Quando você volta, ele corre.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Manda pra alguém que se afastou de Deus. E escreve só isso: ele tá olhando a estrada.",
+   "silencio_antes": 0.28
+  }
+ ]
+}
