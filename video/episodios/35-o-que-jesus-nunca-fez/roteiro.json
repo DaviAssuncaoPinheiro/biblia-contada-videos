@@ -1,0 +1,243 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 35,
+ "slug": "35-o-que-jesus-nunca-fez",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que Jesus NUNCA fez",
+ "decupagem": "claude/roteiro-35-o-que-jesus-nunca-fez.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Jesus já cansou de você? Não. Tá escrito: João seis, trinta e sete."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que ele tá ocupado. Que ele tá bravo. Que ele nem quer mais te ouvir. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Tem quatro coisas que Jesus nunca fez. A primeira, numa estrada, com todo mundo mandando um cego calar a boca.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é pra você que já prometeu alguma coisa pra Deus, e não cumpriu.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: Jesus nunca esteve ocupado demais.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus tava saindo de Jericó com uma multidão atrás. E, na beira da estrada, tinha um cego pedindo esmola. Bartimeu.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Ele escuta que é Jesus, e começa a gritar: Jesus, tem pena de mim!",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1d",
+   "texto": "E o povo? Cala a boca, cego. Aí ele gritou mais alto ainda.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1e",
+   "texto": "Agora repara em duas palavras de Marcos dez: Jesus parou.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Ele tava indo pra Jerusalém. Era a viagem mais importante da vida dele. E ele parou, por um homem que todo mundo achava que tava atrapalhando.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1g",
+   "texto": "Bartimeu largou a capa, deu um pulo, e saiu dali enxergando.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1h",
+   "texto": "Então pode falar com ele. No ônibus, na fila, lavando a louça. A sua oração não tá atrapalhando ninguém.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: Jesus nunca teve nojo de ninguém.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Naquele tempo, quem tinha lepra morava fora da cidade. E, se alguém chegasse perto, ele tinha que gritar: impuro, impuro.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Ninguém dava a mão. Ninguém abraçava. Pensa quanto tempo sem um toque.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Aí um deles cai de joelhos na frente de Jesus, e fala: se você quiser, você pode me curar.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Jesus podia curar de longe. Ele fez isso com o servo de um soldado, sem nem entrar na casa.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Mas Marcos um conta que ele esticou a mão… e encostou nele.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J1",
+   "texto": "Eu quero. Fica limpo.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2g",
+   "texto": "Primeiro o toque. Depois a cura.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2h",
+   "texto": "Aquilo que você fez, e nunca contou pra ninguém. Você acha que, se ele chegar perto, ele vai virar o rosto. Não vai.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: Jesus nunca esperou ninguém melhorar pra chegar perto.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Zaqueu era chefe dos cobradores de imposto. Rico. E a cidade não gostava dele, porque ele tinha fama de cobrar a mais.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Ele era baixinho, e não conseguia ver Jesus. Aí o homem mais rico da rua subiu numa árvore, que nem menino.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Jesus chega debaixo da árvore, olha pra cima, e chama pelo nome.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J2",
+   "texto": "Zaqueu, desce depressa. Hoje eu vou ficar na sua casa.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3e",
+   "texto": "E olha a ordem. Zaqueu ainda não tinha devolvido uma moeda. Jesus foi primeiro. Ele mudou depois.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3f",
+   "texto": "Você vive falando: quando eu parar com isso, eu volto pra Deus. Só que, com Jesus, é ele que chega primeiro.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. Pra quem prometeu, e não cumpriu.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: Jesus nunca jogou na cara.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Pedro prometeu: eu morro, mas não te abandono. E, poucas horas depois, falou três vezes que nem conhecia Jesus.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "O galo cantou. E Pedro saiu, chorando.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4e",
+   "texto": "Passou um tempo. Jesus já tinha ressuscitado, e Pedro tava no barco, pescando. E quem tá na praia? Jesus.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "Você já sabe o que vem, né? Eu te avisei. Cadê a sua promessa?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4g",
+   "texto": "Não. Jesus tinha acendido um foguinho. Tinha peixe assando. Tinha pão.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "J3",
+   "texto": "Vem comer.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4h",
+   "texto": "Café da manhã… pra quem falou que nem conhecia ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4i",
+   "texto": "Três vezes Pedro negou. Três vezes Jesus deixou ele falar: eu te amo. E ainda pediu pra ele cuidar das ovelhas.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4j",
+   "texto": "Talvez você também prometeu. Que ia parar. Que ia voltar. Que esse ano ia ser diferente. E ele tá falando a mesma coisa pra você: vem comer.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F1",
+   "texto": "Ele não tá ocupado. Ele não tem nojo. Ele não tá esperando você melhorar. E ele não vai jogar na cara.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra alguém que acha que Jesus já cansou dele.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
