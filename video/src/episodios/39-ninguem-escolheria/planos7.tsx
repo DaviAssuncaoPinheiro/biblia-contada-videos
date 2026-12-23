@@ -8,7 +8,7 @@ import { D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, T, V, w } fr
 import { Balao, Bia, Campo27, Coracao32, DAVI31, Etiqueta38, J27, JESUS2, MARCOS39, MATEUS39, Nair, Placa, RAABE39, Sala33 } from "./kit39";
 import { cena1 } from "./planos1";
 const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
-const M = { e1: w("F1", "esquecido."), e2: w("F1", "falada."), e3: w("F1", "odiado."), e4: w("F1", "desistiu."), deus: w("F1", "Deus"), eh: w("F1", "é"), pronto: w("F2", "pronto."), cham: w("F2", "chamando"), voce: w("F2", "você.", 1), alg: w("F3", "alguém"), acha: w("F3", "acha"), serve: w("F3", "serve"), fim: w("F3", "Deus.") };
+const M = { e1: w("F1", "esquecido."), e2: w("F1", "falada."), e3: w("F1", "odiado."), e4: w("F1", "desistiu."), deus: w("F1", "Deus"), eh: w("F1", "é", 3), pronto: w("F2", "pronto."), cham: w("F2", "chamando"), voce: w("F2", "você.", 1), alg: w("F3", "alguém"), acha: w("F3", "acha"), serve: w("F3", "serve"), fim: w("F3", "Deus.") };
 const C = { a: INI.final, b: D(M.e2 - 0.42), c: D(M.e3 - 0.2), d: D(M.e4 - 0.42), e: D(M.deus - 0.18), f: D(T.F2 - 0.1), g: D(M.cham - 0.5), h: D(T.F3 - 0.1), i: D(M.acha - 0.16), loop: D(M.fim + 0.42) };
 const ENVIA = M.alg + 0.05;
 const rotulo = (n: number, p: object, txt: string, t: number, fundo: string) => (a: number) => { const l = n % 2 ? -1 : 1; return <V><rect width={1920} height={1080} fill={fundo} /><ellipse cx={960 + 120 * l} cy={520} rx={760} ry={600} fill="#fffaf0" opacity={0.55} filter="url(#bri2)" />

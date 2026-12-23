@@ -7,7 +7,7 @@ import { FONTE } from "../../estilo/tintaPapel";
 import { MARTA2, PELE, Pessoa2, REI2, CRIANCA2 } from "../../estilo/v2/pessoa2";
 import { Brilhos, Impacto, pisca } from "../04-como-vai-ser-o-ceu/kit";
 import { boca, D, INI, k01, lerp, Ov, Plano, Ps, push, salta, Sfx, suave, V, w } from "./comum";
-import { Balao, Bia, Coracao32, Cordao39, Dedo38, Elmo39, ESPIAO39, Etiqueta38, Folha26, FundoRaios, HOMENS38, JESSE39, Jerico39, Linho39, Livro39, Muro39, Placa, RAABE39, Rua38, SOLDADO39 } from "./kit39";
+import { Balao, Bia, Sala33, Coracao32, Cordao39, Dedo38, Elmo39, ESPIAO39, Etiqueta38, Folha26, FundoRaios, HOMENS38, JESSE39, Jerico39, Linho39, Livro39, Muro39, Placa, RAABE39, Rua38, SOLDADO39 } from "./kit39";
 import { Bebe4, Bigode4, Casa4, Feixe4, Fofoca4, J4, Marcador4, Medalhao4, Moedas4, Pes4, Poeira4, Porta4, Telhado4 } from "./elenco4";
 
 const s_ = Math.sin, abs = Math.abs;
@@ -257,11 +257,11 @@ const c21 = (a: number) => { const k = suave(a, M.oNome + 0.25, M.nome + 0.15), 
   {a > M.nome && <Brilhos a={a} pts={[[620, 470, 34], [1420, 450, 30], [1400, 780, 26]]} />}
 </V>; };
 // ---------------------------------------------------------------- P22 — o que falam do seu passado
-const Fone: React.FC = () => <g transform="translate(22 -30) rotate(-6) scale(0.62)"><rect x={-40} y={-66} width={80} height={132} rx={14} fill="#2f2a3a" {...J4} /><rect x={-31} y={-52} width={62} height={104} rx={6} fill="#d5d0cc" /></g>;
+const Fone: React.FC = () => <g transform="translate(10 -44) rotate(-6) scale(0.9)"><rect x={-40} y={-66} width={80} height={132} rx={14} fill="#2f2a3a" {...J4} /><rect x={-31} y={-52} width={62} height={104} rx={6} fill="#d5d0cc" /></g>;
 const c22 = (a: number) => <V>
-  <Casa4 a={a} janela={250} />
+  <Sala33 janela={null} cor={["#e9e3ee", "#dcd4e4"]} />
   <g filter="url(#t2)">
-    <Bia id="p4b22" a={a} x={640} y={1470} s={3.05} expr="triste" vira={0.35} incl={4 + 1.5 * s_(a * 2)} maoE={[-14, -168]} maoD={[30, -168]} objD={<Fone />} />
+    <Bia id="p4b22" a={a} x={640} y={1470} s={3.05} expr="triste" vira={0.35} incl={4 + 1.5 * s_(a * 2)} maoE={[-40, -110]} maoD={[86, -176]} objD={<Fone />} />
     {([["SEMPRE ERRA", 1350, 330, -3], ["NÃO PRESTA", 1180, 570, 3], ["LEMBRA DAQUILO?", 1400, 800, -2]] as const).map(([t, x, y, r], i) => <g key={t} transform={`translate(${x} ${y + 8 * s_(a * 3 + i)})`}><Fofoca4 txt={t} rot={r} s={salta(a, C.p22 + 0.02 + i * 0.32, 0.22, 1.5)} /></g>)}
     <Ov id="p4o22" a={a} k={1} x={1760} y={1310} s={1.8} expr="firme" vira={-0.55} olho={[-22, -16]} incl={-5 + 3 * s_(a * 6)} maoE={[-108, -176]} maoD={[50, -90]} />
   </g>
