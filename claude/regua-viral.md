@@ -1,0 +1,44 @@
+# Régua viral: o que o "algoritmo" consegue e não consegue dizer (23/12/2026)
+
+Pedido do dono: criar um jeito de saber, antes de postar, se a pessoa vai gostar ou pular o vídeo, comparando com os que viralizaram.
+
+## Resumo
+- **Não existe previsão confiável de visualização com os dados que temos** (18 vídeos com views reais). Duas tentativas foram testadas e nenhuma acerta fora da amostra.
+- O que serve: uma **conferência de molde** (o roteiro repete a estrutura dos vídeos de 1 milhão?) e um **painel para achar trecho confuso**. Nenhum dos dois é nota de sucesso.
+- O padrão mais forte: **4 dos 5 vídeos com 4:00 a 4:20 passaram de 1 milhão. Nenhum mais curto passou de 147 mil.** Pode ser a duração, mas também a época e o formato, porque eles mudaram juntos.
+
+## Teste 1: painel de espectadores simulados
+9 personas leram, sem saber os números, os 18 vídeos publicados e 7 ideias. Comparação da nota com as views reais (1 = acerta sempre, 0 = sorte, negativo = erra ao contrário):
+
+| Medida | Correlação |
+|---|---|
+| Nota total | −0,21 |
+| "Eu mandaria pra alguém" | −0,44 |
+| "Eu assistiria até o fim" | +0,07 |
+| "Me surpreendeu" | −0,04 |
+
+O painel colocou "O que o diabo não pode fazer" (1,3 milhão) em penúltimo. **Não use a nota dele para escolher tema.**
+
+## Teste 2: sinais de molde (`python3 tools/regua/regua.py`)
+8 sinais objetivos: negação nos 6 s, assunto Deus/Jesus/diabo/céu, "você imagina… esquece", último item anunciado, versículo até 12 s, 4:00 a 4:20, "você" por minuto, envio com destinatário.
+
+| Onde | Correlação |
+|---|---|
+| Todos os vídeos | +0,57 |
+| Vídeos de onde as regras saíram | +0,83 |
+| **9 vídeos posteriores (teste justo)** | **−0,08** |
+
+As regras descrevem os vencedores, mas ainda não separam os vídeos novos.
+
+## Como usar
+1. Escrever o roteiro e rodar a régua. Falta de sinal é pergunta ("foi de propósito?"), não reprovação.
+2. Depois de postar, anotar as views em `video/tools/regua/views_mil.json` e rodar `calibra.py` de novo. Com uns 30 vídeos no mesmo formato, dá para refazer o teste.
+3. Para saber o que o público faz de verdade, valem os números do próprio Instagram: **retenção aos 3 s, tempo médio assistido e envios por mil contas alcançadas**. Print desses três em cada vídeo vale mais do que qualquer simulação.
+
+## Notas da noite
+| Vídeo | Sinais | Observação |
+|---|---|---|
+| 27 Não vai existir no céu | 7/8 | 2:38, roteiro aprovado |
+| 28 Presépio | 3/8 | Tema de data, foge do molde de propósito; 2:38 |
+| 29 Deus não vai fazer por você | 8/8 | 4:04 estimado |
+| 30 Por que não acaba com o diabo | ver régua | 3:46 estimado |

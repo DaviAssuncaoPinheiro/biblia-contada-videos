@@ -1,0 +1,211 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 30,
+ "slug": "30-por-que-deus-nao-acaba-com-o-diabo",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Por que Deus NÃO acaba com o diabo agora?",
+ "decupagem": "claude/roteiro-30-por-que-nao-acaba-com-o-diabo.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Se Deus é mais forte, por que ele não acaba com o diabo agora? Porque não consegue? Não. Tá escrito: segunda Pedro três, nove."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que Deus tá perdendo a briga. Ou que ele esqueceu desse mundo. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia mostra quatro motivos. E o primeiro, até os demônios já sabem.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E o quarto é o nome de uma pessoa. E você conhece ela.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: porque já tem data marcada.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus desceu do barco, e dois homens atormentados vieram na direção dele. E os demônios gritaram:",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Você veio aqui acabar com a gente antes do tempo? Mateus oito, vinte e nove.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Repara. Eles não perguntaram se iam perder. Eles perguntaram se já era hora.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1e",
+   "texto": "E tiveram que pedir licença até pra entrar nos porcos. Licença! E Jesus só falou uma palavra: vão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1f",
+   "texto": "O diabo não tá solto porque Deus perdeu a chave. Ele tá contando os dias. Apocalipse doze: sabe que o tempo dele é curto.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1g",
+   "texto": "Então, quando ele fizer barulho na sua casa, lembra: quem tá com pressa é ele. Não é você.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: porque a sentença dele já saiu.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Quando um general romano vencia a guerra, ele fazia um desfile. E o inimigo derrotado vinha atrás, sem arma, pra cidade inteira ver.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Paulo usou essa cena pra falar da cruz. Colossenses dois, quinze: Jesus tirou as armas deles, e mostrou pra todo mundo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "O que você vê hoje não é uma guerra empatada. É um condenado fazendo barulho no corredor.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2e",
+   "texto": "E barulho assusta. Mas não muda a sentença. E o final dele já tá escrito, em Apocalipse vinte. Não tem segunda temporada.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3",
+   "texto": "Três: porque Deus usa até o golpe dele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Lucas vinte e dois: Satanás entrou em Judas. Judas vendeu Jesus por trinta moedas. E veio a cruz.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Naquele dia, o diabo fez festa. Achou que tinha ganhado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Só que a cruz era o plano. Paulo escreveu: se eles soubessem, não teriam crucificado o Senhor da glória.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "O diabo pagou trinta moedas… pela própria derrota.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3e2",
+   "texto": "E não foi só na cruz. Paulo tinha um espinho na carne. Ele mesmo chamou de mensageiro de Satanás. Pediu três vezes pra Deus tirar.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3e3",
+   "texto": "Deus não tirou. Respondeu: a minha graça é suficiente pra você. E foi esse Paulo, com espinho e tudo, que escreveu quase metade dos livros do Novo Testamento.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3f",
+   "texto": "E se Deus virou aquilo, ele também sabe o que fazer com o que fizeram com você.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E o quarto. O nome da pessoa.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Jesus contou de um homem que plantou trigo. E, enquanto todo mundo dormia, o inimigo jogou erva ruim no meio.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I4c",
+   "texto": "Os empregados falaram: a gente arranca tudo agora! E o dono disse:",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "J1",
+   "texto": "Não. Senão vocês arrancam o trigo junto.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4d",
+   "texto": "Se Deus acabasse com tudo hoje, ia gente junto. Gente que ainda não voltou pra ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4e",
+   "texto": "Segunda Pedro três, nove: ele não demora. Ele tem paciência. Porque não quer que ninguém se perca.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4f",
+   "texto": "Agora pensa no nome. Seu filho. Seu marido. Sua irmã. Aquela pessoa por quem você ora, e nada muda.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4g",
+   "texto": "Cada dia que Deus espera, é mais um dia pra ela voltar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4h",
+   "texto": "E teve um tempo em que esse nome… era o seu. Ele esperou você também.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F1",
+   "texto": "Deus não tá atrasado. O diabo tem data, tem sentença, e já caiu no próprio golpe. E Deus tá na porta de casa… olhando a estrada.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Manda pra pessoa que você tá esperando voltar. Não precisa escrever nada. Só manda.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

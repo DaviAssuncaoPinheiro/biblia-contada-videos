@@ -1,0 +1,155 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 28,
+ "slug": "28-presepio-que-nao-esta-na-biblia",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "O presépio da sua casa NÃO tá na Bíblia (3 coisas a mais, e 1 que falta)",
+ "decupagem": "claude/roteiro-28-presepio.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Três reis magos? A Bíblia não diz que eram três. Nem que eram reis. Tá escrito: Mateus dois, um."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina o Natal igualzinho ao presépio da sua sala. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "São três coisas que todo mundo coloca, e a Bíblia não conta. E a segunda vai fazer sua avó brigar comigo.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E tem uma quarta, que tá na Bíblia… e falta no seu presépio. Vai lá olhar.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: os três reis.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Mateus só fala: uns magos, do oriente. Três foram os presentes: ouro, incenso e mirra.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "E eles não chegaram naquela noite. Tá escrito que entraram na casa. Casa! E Jesus podia ter até dois anos.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Pensa na cena: homens de estudo, com ouro na mão, vindo de longe… pra se ajoelhar na frente de uma criança.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: o estábulo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Abre Lucas dois. Não tem estábulo. Não tem burrinho. Não tem dono de hospedaria batendo a porta.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Só diz que não tinha lugar pra eles, e que Maria deitou o menino numa manjedoura.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Manjedoura é onde se põe a comida do bicho. O Rei do mundo chegou… e o lugar que sobrou foi esse.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Então, se o seu Natal esse ano é simples, não tenha vergonha. O primeiro também foi.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: o vinte e cinco de dezembro.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "A Bíblia não dá o dia, nem o mês. A data foi escolhida uns trezentos anos depois.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Então é errado comemorar? Paulo responde, em Romanos catorze: um acha um dia mais importante, outro acha todos iguais. Cada um tenha certeza no coração.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3d",
+   "texto": "Pode montar a árvore. Pode não montar. Só não vale brigar na ceia.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que tá na Bíblia, e falta no seu presépio.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Tem Maria, tem José, tem o menino. Agora escuta o que o anjo falou pros pastores: hoje nasceu, pra vocês, o Salvador.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I4c",
+   "texto": "Pra vocês! E pastor era gente simples, que trabalhava enquanto os outros dormiam. Foram os primeiros a saber.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Então falta você. Ajoelhado, do lado da manjedoura, com a vida do jeito que ela tá hoje.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "Ele não nasceu porque a casa tava arrumada. Ele nasceu porque a casa precisava dele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F1",
+   "texto": "Pode faltar rei. Pode faltar estábulo. Pode faltar até a data certa. Só não pode faltar ele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "E, pra ele, não pode faltar você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Agora manda no grupo da família, antes da ceia… e vê quem vai discordar primeiro.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

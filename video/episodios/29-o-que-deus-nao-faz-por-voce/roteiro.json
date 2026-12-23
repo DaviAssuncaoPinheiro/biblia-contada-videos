@@ -1,0 +1,222 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 29,
+ "slug": "29-o-que-deus-nao-faz-por-voce",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que Deus NÃO vai fazer por você",
+ "decupagem": "claude/roteiro-29-nao-faz-por-voce.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus faz tudo por você? Não. Tem coisa que ele não vai fazer no seu lugar. Tá escrito: Mateus cinco, vinte e quatro."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que é só orar, sentar no sofá e esperar. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que Deus não vai fazer por você. E a primeira tem a ver com alguém que você bloqueou.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta tá escondida num quadro famoso, de Jesus batendo numa porta. Falta uma coisa nessa porta. Você nunca reparou.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: Deus não vai pedir desculpa no seu lugar.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jacó enganou o próprio irmão, Esaú, e fugiu. Foram vinte anos sem se falar.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Um dia, Deus mandou Jacó voltar. E, no caminho, ele lutou até o sol nascer, e foi abençoado ali mesmo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Só que a bênção não cancelou a conversa. Jacó ainda teve que andar, mancando, até o irmão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "E Esaú, que tinha prometido matar Jacó… correu. Abraçou. Beijou. E os dois choraram.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Jesus falou: deixa a sua oferta no altar, e vai primeiro fazer as pazes com o seu irmão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1g",
+   "texto": "Deus perdoa você. Mas a mensagem pra essa pessoa, quem manda é você.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1h",
+   "texto": "E se ela não responder? Você fez a sua parte. Romanos doze: no que depender de você, tenha paz com todo mundo.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: Deus não vai fazer a parte que você consegue.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Lázaro tava morto há quatro dias. Jesus ia trazer ele de volta só com a voz. Só que, antes, ele olhou pro túmulo fechado, e disse:",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "J1",
+   "texto": "Tirem a pedra.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2c",
+   "texto": "Espera. Quem levanta um morto não consegue empurrar uma pedra? Consegue. Mas ele mandou o povo empurrar.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "A pedra era com eles. O milagre era com ele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "E quando Lázaro saiu, todo enrolado, Jesus falou: desamarrem ele. Até na hora de soltar, sobrou serviço pra alguém.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Então, a pedra que tá na sua mão, empurra. O currículo. A consulta. O primeiro passo. A parte impossível é com ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: Deus não vai fazer do seu jeito.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Naamã era general, rico, respeitado. E tinha lepra. Ele foi atrás do profeta Eliseu com prata, ouro, e dez roupas de festa.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "E o profeta nem saiu na porta. Mandou um recado: vai lá, e se lava sete vezes no rio Jordão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Naamã ficou furioso. Ele já tinha o milagre inteiro na cabeça: o profeta ia sair, ia orar bonito, ia passar a mão na ferida.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "E quase voltou pra casa doente. Por orgulho. Até que os empregados perguntaram: se fosse uma coisa difícil, o senhor não fazia?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3f",
+   "texto": "Aí ele desceu. Uma vez. Duas. Três. Seis. E na sétima… a pele ficou limpa, igual a de uma criança.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3g",
+   "texto": "Talvez Deus já respondeu você. Só não foi do jeito que você ensaiou.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A do quadro.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Um pintor inglês pintou Jesus batendo numa porta velha, cheia de mato. E falta uma coisa nela: a maçaneta.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I4c",
+   "texto": "Não foi erro. A maçaneta fica só do lado de dentro.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Quatro: Deus não vai arrombar a sua porta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "Em Apocalipse três, Jesus diz:",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "J2",
+   "texto": "Eis que estou à porta, e bato. Se alguém ouvir a minha voz, e abrir a porta, eu entro, e janto com ele.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4f",
+   "texto": "E sabe pra quem foi isso? Pra uma igreja. Cheia de gente que tava lá dentro… e deixou ele do lado de fora.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4g",
+   "texto": "Aí você pensa: ele já desistiu de mim. Faz tempo demais que essa porta tá fechada.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4h",
+   "texto": "Lê de novo. Não tá escrito: eu bati. Tá escrito: eu bato. Ele ainda tá aí.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "A desculpa, você pede. A pedra, você empurra. O orgulho, você larga. A porta, você abre. E o impossível… é com ele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra quem tá te devendo aquela conversa. E vê quem responde primeiro.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

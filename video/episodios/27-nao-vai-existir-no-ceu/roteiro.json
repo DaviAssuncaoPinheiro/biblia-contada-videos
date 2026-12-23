@@ -1,0 +1,155 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 27,
+ "slug": "27-nao-vai-existir-no-ceu",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que NÃO vão existir no céu",
+ "decupagem": "claude/roteiro-27-nao-vai-existir-no-ceu.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "No céu, você não vai ser casado. E quem falou isso foi Jesus. Tá escrito: Mateus vinte e dois, trinta."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina o céu igual à sua vida de hoje, só que sem boleto. Esquece.",
+   "silencio_antes": 0.08
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que não vão existir lá. E a primeira vai dar assunto na sua casa hoje.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é aquela coisa que você fez… e nunca contou pra ninguém.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: casamento.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Uns homens tentaram pegar Jesus numa pergunta: uma mulher ficou viúva de sete irmãos, um depois do outro. No céu, ela é esposa de quem?",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "E Jesus: na ressurreição, ninguém casa, nem se dá em casamento.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1d",
+   "texto": "Calma! Ele não disse que você vai amar menos. Nem que vai esquecer quem dormiu do seu lado a vida inteira.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I1e",
+   "texto": "Paulo conta que o casamento é uma figura de Cristo com a igreja. É o convite. O céu é a festa.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: igreja. Nem a sua.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "João viu a cidade inteira e escreveu: não vi templo nenhum.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I2c",
+   "texto": "Porque Deus é o templo. Você não vai mais precisar ir até um lugar pra encontrar com ele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Aqui, a gente ainda precisa se reunir. Lá, ninguém vai te perguntar de que igreja você é.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3",
+   "texto": "Três: mar. Quem mora na praia já ficou triste.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Apocalipse vinte e um: e o mar já não existe.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Só que João escreveu isso preso numa ilha. Pra ele, o mar era o que separava.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3d",
+   "texto": "É literal, ou é imagem? Os cristãos discordam. Mas muita gente lê assim: lá, nada mais te separa de ninguém.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. Aquela que você nunca contou pra ninguém.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Isaías sessenta e cinco: Deus vai criar novo céu e nova terra. E as coisas passadas não vão ser lembradas.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I4c",
+   "texto": "Sabe aquilo que ainda volta na sua cabeça, e te dá vergonha até hoje?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4d",
+   "texto": "Deus prometeu, em Jeremias trinta e um: eu perdoo a maldade deles, e do pecado deles não me lembro mais.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "Entrega pra ele hoje. Porque lá, essa vergonha não entra.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Não vai ter casamento, porque vai ter a festa. Não vai ter igreja, porque vai ter Deus. Não vai ter mar, porque acabou a distância.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "E não vai ter vergonha, porque Jesus já pagou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Agora manda pra quem é casado com você… e vê a reação.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

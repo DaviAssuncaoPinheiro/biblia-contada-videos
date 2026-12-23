@@ -2,7 +2,7 @@
 
 Horizontal 1920x1080 · ~2:40 · voz Victor Power · estilo **Tinta e Papel** (o dos 4 vídeos acima de 1 milhão) · tudo de dia, sem susto · ovelhinha em todas as cenas.
 
-**Status:** tema aprovado pelo dono. Roteiro aguardando aprovação. Nenhum áudio gerado.
+**Status:** tema aprovado pelo dono. Roteiro aprovado em 23/12/2026. Voz: ElevenLabs (Victor Power).
 
 ## Roteiro
 
