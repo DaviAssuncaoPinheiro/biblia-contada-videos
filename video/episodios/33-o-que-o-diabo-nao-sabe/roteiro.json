@@ -1,0 +1,216 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 33,
+ "slug": "33-o-que-o-diabo-nao-sabe",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que o diabo NÃO sabe sobre você",
+ "decupagem": "claude/roteiro-33-o-que-o-diabo-nao-sabe.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "O diabo sabe tudo sobre você? Não. Tem coisa que ele não faz ideia. Tá escrito: Primeiro Reis oito, trinta e nove."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina ele dentro da sua cabeça, lendo o que você pensa. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro coisas que o diabo não sabe. E a primeira tá na sua cabeça agora.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é uma coisa que você já sentiu. E ele nunca vai sentir.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: ele não sabe o que você tá pensando.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Salomão orou assim: Deus, só o senhor conhece o coração de cada pessoa. Só ele. O diabo, não.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Quer ver? Um rei da Babilônia teve um sonho, e chamou todos os magos do reino. Só que ele fez uma exigência:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1c2",
+   "texto": "Eu não vou contar o sonho. Vocês é que vão me falar o que eu sonhei.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1d",
+   "texto": "Silêncio. Mago, adivinho, encantador. Ninguém sabia. Daniel dois: eles mesmos falaram, isso ninguém consegue.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Aí Daniel orou. E Deus contou pra ele o sonho inteiro.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1f",
+   "texto": "O diabo pode ver o que você faz, e chutar o resto. Mas aquela oração que você fez calado, só na mente? Só Deus ouviu.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: ele não sabe o que você vai responder.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Jó era o homem mais rico da região. E o diabo falou pra Deus: tira tudo dele, e ele vai te xingar na cara.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Ele falou com certeza. Parecia aposta ganha.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2d",
+   "texto": "E, num dia só, Jó perdeu tudo. Ele caiu de joelhos, chorando. E falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "O Senhor deu, o Senhor tirou. Bendito seja o nome do Senhor.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Errou. Aí ele tentou de novo: agora mexe na saúde, que ele xinga. E Jó não xingou. Errou duas vezes.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2g",
+   "texto": "Ele já viu você cair. E acha que já sabe o final. Só que, toda vez que você acorda sem força, e mesmo assim fala com Deus… ele perde a aposta.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: ele não sabe quem você vai ser.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Gideão tava escondido, batendo trigo dentro do tanque de pisar uva, com medo dos inimigos. E um anjo apareceu e disse: oi, homem valente!",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Valente? Ele tava escondido! Ele mesmo respondeu: minha família é a mais fraca, e eu sou o menor da casa.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Só que Deus não tava falando do Gideão de hoje. Tava falando do Gideão de amanhã.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3e",
+   "texto": "Eram trinta e dois mil soldados. Deus deixou só trezentos. E esse medroso venceu um exército inteiro, com trombeta e jarro de barro na mão.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3f",
+   "texto": "Isaías quarenta e seis: só Deus conta o final antes do começo. O diabo, não. Ele só tem a sua foto antiga.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3g",
+   "texto": "Então, quando ele te chamar pelo seu erro, lembra: Deus já tá te chamando pelo seu nome novo.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que ele nunca vai sentir.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: ele não sabe o que é ser perdoado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Quando os anjos se rebelaram, não teve cruz pra eles. Hebreus dois, dezesseis: não foi anjo que Jesus veio socorrer. Foi gente.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Pedro conta que até os anjos do céu queriam olhar isso de perto. Porque nunca viram nada igual.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4e",
+   "texto": "E Jesus explicou como é, com uma história. Um homem tinha cem ovelhas. E uma se perdeu.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "Ele deixou as noventa e nove, e foi atrás. Procurou até achar. E, quando achou, ele não deu bronca. Botou no ombro.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4g",
+   "texto": "E chamou os vizinhos pra comemorar. E Jesus falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "No céu, tem festa por uma pessoa só que volta.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4h",
+   "texto": "O diabo sabe contar os seus erros. Um por um. Ele só não sabe o que acontece… depois do me perdoa.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "O que você pensa, só Deus ouve. O que você vai responder, é você que decide. Quem você vai ser, Deus já viu. E o seu perdão… tem festa.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Manda pra quem acha que não tem mais jeito. E escreve só isso: ele não sabe o seu final.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

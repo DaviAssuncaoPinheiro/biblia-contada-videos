@@ -196,7 +196,7 @@ const c14 = (a: number) => { const up = Easing.out(Easing.back(1.5))(k01(a, M.pe
   <g filter="url(#t2)">
     <Degraus2 x={1250} y={930} />
     <Ps id="p2pe14" a={a} k={3} x={1250} y={lerp(1210, 955, up)} s={2.45} {...PEDRO32} expr={a > M.pe - 0.1 ? "sorri" : "triste"} vira={-0.3} incl={lerp(-9, 0, up)} maoE={[lerp(-24, -110, up), lerp(-150, -226, up)]} maoD={[lerp(24, 100, up), lerp(-150, -130, up)]} />
-    {[0, 1, 2, 3, 4].map((i) => { const k = k01(a, M.semanas - 0.2 + i * 0.14, M.semanas + 0.75 + i * 0.14); return k <= 0 || k >= 1 ? null : <g key={i} transform={`translate(${lerp(560, 1960, k)} ${620 - 330 * s_(Math.PI * k) + i * 40}) rotate(${k * 500 + i * 30}) scale(1.3)`}><rect x={-60} y={-70} width={120} height={140} rx={8} fill="#fffaf0" stroke={L} strokeWidth={5} /><rect x={-60} y={-70} width={120} height={36} fill="#d8553f" stroke={L} strokeWidth={5} />{[0, 1, 2].map((r) => <path key={r} d={`M-38 ${-6 + r * 26} h76`} stroke={L} strokeWidth={5} strokeDasharray="14 12" />)}</g>; })}
+    {[0, 1, 2, 3, 4].map((i) => { const k = k01(a, M.semanas - 0.2 + i * 0.14, M.semanas + 0.75 + i * 0.14); return k <= 0 || k >= 1 ? null : <g key={i} transform={`translate(${lerp(820, 2080, k)} ${330 - 210 * s_(Math.PI * k) + i * 14}) rotate(${k * 500 + i * 30}) scale(1.3)`}><rect x={-60} y={-70} width={120} height={140} rx={8} fill="#fffaf0" stroke={L} strokeWidth={5} /><rect x={-60} y={-70} width={120} height={36} fill="#d8553f" stroke={L} strokeWidth={5} />{[0, 1, 2].map((r) => <path key={r} d={`M-38 ${-6 + r * 26} h76`} stroke={L} strokeWidth={5} strokeDasharray="14 12" />)}</g>; })}
     <Ov id="p2o14" a={a} k={1} x={520} y={1190} s={2.3} expr={a > M.pe ? "ri" : "surpresa"} vira={0.7} olho={[22, -14]} pulo={a > M.pe ? 40 * abs(s_((a - M.pe) * 7)) : 0} maoE={a > M.pe ? [-96, -196] : [-60, -90]} maoD={a > M.pe ? [96, -196] : [70, -110]} />
   </g>
   <Placa x={560} y={400} w={880} rot={-3} linhas={[["SEMANAS *DEPOIS*", 100]]} s={a < M.pe - 0.15 ? salta(a, M.semanas - 0.1, 0.22) : 0} />
@@ -209,11 +209,11 @@ const c15 = (a: number) => <V>
   <Luz x={1520} y={560} rx={360} ry={500} o={0.75} cor="#fff3bf" />
   <g filter="url(#t2)">
     <Multidao a={a} viva={M.mil} />
-    <Degraus2 x={1550} y={890} />
-    <Ps id="p2pe15" a={a} k={3} x={1530} y={915} s={2.15} {...PEDRO32} expr="fala" boca={boca(a, "I1d2")} vira={-0.7} incl={2 * s_(a * 5)} maoE={[-126, -228 + 10 * s_(a * 5)]} maoD={[92, -270 - 10 * s_(a * 5)]} />
+    <Degraus2 x={1550} y={965} />
+    <Ps id="p2pe15" a={a} k={3} x={1530} y={990} s={2.0} {...PEDRO32} expr="fala" boca={boca(a, "I1d2")} vira={-0.7} incl={2 * s_(a * 5)} maoE={[-126, -228 + 10 * s_(a * 5)]} maoD={[92, -270 - 10 * s_(a * 5)]} />
     <Ov id="p2o15" a={a} k={1} x={1110} y={1200} s={1.55} expr="ri" vira={0.7} olho={[22, -20]} pulo={36 * abs(s_(a * 7))} maoE={[-96, -200]} maoD={[96, -200]} />
   </g>
-  <Placa x={1400} y={170} w={880} rot={-2} linhas={[["3 MIL *PESSOAS*", 108]]} s={salta(a, M.tresmil - 0.08, 0.22)} />
+  <Placa x={1400} y={152} w={880} rot={-2} linhas={[["3 MIL *PESSOAS*", 108]]} s={salta(a, M.tresmil - 0.08, 0.22)} />
 </V>;
 // ---------------------------------------------------------------- P16 — a fé dele não acabou
 const c16 = (a: number) => { const ch = salta(a, M.fed - 0.1, 0.35); return <V>
@@ -226,7 +226,7 @@ const c16 = (a: number) => { const ch = salta(a, M.fed - 0.1, 0.35); return <V>
   {a > M.fed && <Brilhos a={a} pts={[[720, 420, 36], [1530, 330, 40], [1650, 760, 30], [820, 760, 24]]} />}
 </V>; };
 // ---------------------------------------------------------------- P17/P18/P19 — o dia sem oração; alguém orou por você
-const QuartoCena: React.FC<{ a: number; id: string; rev: number }> = ({ a, id, rev }) => {
+const QuartoCena: React.FC<{ a: number; id: string; rev: number; oy?: number }> = ({ a, id, rev, oy = 1170 }) => {
   const tenta = (t: number) => suave(a, t, t + 0.34) - suave(a, t + 0.46, t + 0.85);
   const j = Math.max(tenta(M.naoc - 0.55), tenta(M.conseg + 0.02) * 0.85, tenta(M.conseg + 0.86) * 0.6), caiu = suave(a, M.orar + 0.1, M.orar + 0.5);
   const olha = a > M.ele - 0.1;
@@ -234,17 +234,17 @@ const QuartoCena: React.FC<{ a: number; id: string; rev: number }> = ({ a, id, r
     <QuartoHoje2 a={a} id={id} />
     <g opacity={rev}><Luz x={1500} y={560} rx={430} ry={560} cor="#fff1a8" o={0.95} /><path d="M1300 -200 L1700 -200 L1900 930 L1130 930 Z" fill="#fff3bf" opacity={0.5} /></g>
     <g filter="url(#t2)">
-      <g transform="translate(620 850)"><Cama2 parte="tras" /></g>
-      <Rafa id={`${id}r`} a={a} k={3} x={620} y={1190} s={2.45} expr={olha ? "espanto" : "triste"} vira={olha ? 0.75 : 0} incl={olha ? 3 : -6 - 4 * caiu} maoE={[lerp(lerp(-62, -14, j), -44, caiu), lerp(lerp(-138, -192, j), -126, caiu)]} maoD={[lerp(lerp(62, 14, j), 44, caiu), lerp(lerp(-138, -192, j), -126, caiu)]} />
-      <g transform="translate(620 850)"><Cama2 parte="frente" pernas="#4f6f95" /></g>
+      <g transform="translate(620 895)"><Cama2 parte="tras" /></g>
+      {(() => { const mx = lerp(lerp(62, 31, j), 46, caiu), my = lerp(lerp(-140, -182, j), -146, caiu), treme = j > 0.5 ? 2.5 * s_(a * 34) : 0; return <Rafa id={`${id}r`} a={a} k={3} x={620} y={1190} s={2.45} expr={olha ? "espanto" : "triste"} vira={olha ? 0.75 : 0} incl={olha ? 3 : -6 - 4 * caiu} maoE={[-mx, my + treme]} maoD={[mx, my - treme]} frente={<g>{[-1, 1].map((l) => <circle key={l} cx={l * (mx - 9)} cy={my - l * treme} r={13} fill="#d8a077" stroke={L} strokeWidth={4} />)}</g>} />; })()}
+      <g transform="translate(620 895)"><Cama2 parte="frente" pernas="#4f6f95" /></g>
       {rev > 0 && <g opacity={rev}><Ps id={`${id}j`} a={a} k={2} x={1500} y={1330} s={2.85} {...JESUS2} expr={olha ? "calmo" : "olhos-fechados"} vira={olha ? -0.7 : -0.3} incl={-5 + s_(a * 2)} maoE={[-15, -174]} maoD={[15, -174]} frente={<Juntas y={-178} />} /></g>}
-      <Ov id={`${id}o`} a={a} k={1} x={1030} y={1170} s={1.75} expr={a > M.ele - 0.1 ? "doce" : a > M.alguem ? "surpresa" : "triste"} vira={a > M.alguem ? 0.75 : -0.7} olho={a > M.alguem ? [22, -14] : [-20, -10]} orelha={a > M.alguem ? 0 : 0.6} maoE={a > M.alguem ? [-40, -100] : [-122, -130]} maoD={a > M.ele - 0.1 ? [110, -176] : [50, -96]} />
+      <Ov id={`${id}o`} a={a} k={1} x={1030} y={oy} s={1.75} expr={a > M.ele - 0.1 ? "doce" : a > M.alguem ? "surpresa" : "triste"} vira={a > M.alguem ? 0.75 : -0.7} olho={a > M.alguem ? [22, -14] : [-20, -10]} orelha={a > M.alguem ? 0 : 0.6} maoE={a > M.alguem ? [-40, -100] : [-122, -130]} maoD={a > M.ele - 0.1 ? [110, -176] : [50, -96]} />
     </g>
     {rev > 0.5 && <Brilhos a={a} pts={[[1220, 330, 30], [1800, 300, 40], [1830, 760, 28], [1290, 720, 20]]} />}
   </>;
 };
 const c17 = (a: number) => <V><QuartoCena a={a} id="p2q7" rev={0} /></V>;
-const c18 = (a: number) => <V><QuartoCena a={a} id="p2q8" rev={0} /></V>;
+const c18 = (a: number) => <V><QuartoCena a={a} id="p2q8" rev={0} oy={1095} /></V>;
 const c19 = (a: number) => <V><QuartoCena a={a} id="p2q9" rev={suave(a, M.alguem - 0.05, M.alguem + 0.6)} /></V>;
 
 export const PLANOS_2: Plano[] = [
@@ -265,7 +265,7 @@ export const PLANOS_2: Plano[] = [
   { de: C.p15, cam: push(1.0, 1.05, 960, 540, 1150, 540), cena: c15 },
   { de: C.p16, cam: push(1.0, 1.07, 960, 560, 1060, 620), cena: c16 },
   { de: C.p17, cam: push(1.08, 1.13, 800, 600, 780, 600), cena: c17 },
-  { de: C.p18, cam: push(1.55, 1.66, 700, 610, 690, 620), cena: c18 },
+  { de: C.p18, cam: push(1.45, 1.51, 710, 662, 700, 668), cena: c18 },
   { de: C.p19, cam: (a) => camEntre(a, C.p19, C.p19 + 1.3, [1.45, 760, 600], [1.0 + 0.04 * suave(a, M.efoi - 0.2, INI.cta), 960, 540]), cena: c19 },
 ];
 export const APOIO_2: Ap[] = [

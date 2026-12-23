@@ -187,15 +187,16 @@ const c12 = (a: number) => { const p = k01(a, M.pronto - 0.16, M.pronto + 0.4), 
 const c13 = (a: number) => { const tapa = abs(s_(a * 9)), liso = suave(a, C.p13, C.p13 + 0.7); return <V>
   <g transform="translate(960 600) scale(1.5) translate(-1400 -760)"><Quarto32 a={a} pronto={1} /></g>
   <g filter="url(#t2)">
-    <path d={`M760 ${560} Q1050 ${lerp(470, 548, liso)} ${lerp(1100, 1520, liso)} ${565} L${lerp(1090, 1510, liso)} 640 Q1050 ${lerp(720, 636, liso)} 760 642 Z`} fill="#f6d27a" stroke={L} strokeWidth={7} strokeLinejoin="round" />
-    <g transform={`translate(850 ${500 + 14 * tapa}) scale(${1.06 - 0.08 * tapa} ${0.84 + 0.22 * tapa})`}><Travesseiro32 s={1.6} /></g>
-    {tapa < 0.4 && [[-1, 650], [1, 1050]].map(([d, x]) => <path key={x} d={`M${x} 440 l${d * 40} -26 M${x} 500 l${d * 52} -4`} stroke={L} strokeWidth={7} strokeLinecap="round" />)}
-    <Ov id="p4o13" a={a} k={1} x={1180} y={960} s={2.35} expr="ri" vira={-0.6} olho={[-20, 2]} incl={-6 + 4 * s_(a * 9)} maoE={[-150, lerp(-222, -186, tapa)]} maoD={[96, -124 + 14 * s_(a * 9)]} />
+    <path d={`M1270 556 Q1410 ${lerp(470, 548, liso)} ${lerp(1430, 1580, liso)} 560 L${lerp(1425, 1572, liso)} 650 Q1420 ${lerp(720, 644, liso)} 1270 640 Z`} fill="#f6d27a" stroke={L} strokeWidth={7} strokeLinejoin="round" />
+    <g transform={`translate(800 ${500 + 14 * tapa}) scale(${1.06 - 0.08 * tapa} ${0.84 + 0.22 * tapa})`}><Travesseiro32 s={1.6} /></g>
+    {tapa < 0.4 && [[-1, 600], [1, 1000]].map(([d, x]) => <path key={x} d={`M${x} 440 l${d * 40} -26 M${x} 500 l${d * 52} -4`} stroke={L} strokeWidth={7} strokeLinecap="round" />)}
+    <Ov id="p4o13" a={a} k={1} x={1100} y={970} s={2.35} expr="ri" vira={-0.6} olho={[-20, 2]} incl={-6 + 4 * s_(a * 9)} maoE={[-150, lerp(-222, -186, tapa)]} maoD={[84, -158 + 8 * s_(a * 9)]} />
+    <Dedos4 x={1100 + 84 * 2.35} y={970 - 158 * 2.35} s={1.7} cor="#8a5631" />
   </g>
   <Brilhos a={a} pts={[[620, 300, 32], [1700, 420, 28]]} />
 </V>; };
 // ---------------------------------------------------------------- P14 — corre pra janela: a visita vem
-const c14 = (a: number) => { const q = Easing.out(Easing.cubic)(k01(a, C.p14, M.quer)), chega = k01(a, M.quer - 0.2, M.venha + 0.4), x = lerp(230, 700, q); return <V>
+const c14 = (a: number) => { const q = Easing.out(Easing.cubic)(k01(a, C.p14, M.quer)), chega = k01(a, M.quer - 0.2, M.venha + 0.4), x = lerp(200, 640, q); return <V>
   <Quarto32 a={a} pronto={1} />
   <clipPath id="p4jan"><path d="M834 516 L834 270 Q834 124 1000 124 Q1166 124 1166 270 L1166 516 Z" /></clipPath>
   <g clipPath="url(#p4jan)"><rect x={820} y={110} width={360} height={420} fill="#bfe2ee" /><circle cx={1100} cy={200} r={34} fill="#fbe2a0" stroke={L} strokeWidth={5} /><path d="M820 420 Q920 340 1040 400 T1180 390 L1180 530 L820 530 Z" fill="#c9dcae" stroke={L} strokeWidth={4} /><path d="M990 390 L1010 390 L1100 530 L900 530 Z" fill="#fbe6ae" stroke={L} strokeWidth={4} />
@@ -216,7 +217,7 @@ const c15 = (a: number) => <V>
     <Rafa id="p4r" a={a} x={640} y={1180} s={2.4} expr="triste" vira={0.3} olho={[0, 0]} incl={7 + 1.5 * s_(a * 2)} maoE={[-52, -148]} maoD={[92, -148]} />
     <g transform="translate(520 800) rotate(-24) scale(1.2)"><Colchonete4 /></g><Dedos4 x={515} y={826} s={2.3} />
     <g transform={`translate(862 ${822}) rotate(${2 * s_(a * 2)}) scale(1.15)`}><Mala4 /></g><Dedos4 x={862} y={824} s={2.3} />
-    <Ov id="p4o15" a={a} k={1} x={240} y={1180} s={1.95} expr="triste" vira={0.7} olho={[22, -16]} incl={5} maoE={[-30, -130]} maoD={[36, -130]} objFrente={<g transform="translate(0 -112) scale(0.62)"><Travesseiro32 /></g>} />
+    <Ov id="p4o15" a={a} k={1} x={240} y={1180} s={1.95} expr="triste" vira={0.7} olho={[22, -16]} incl={5} maoE={[-72, -96]} maoD={[72, -96]} objPeito={<g transform="translate(0 -86) scale(0.6)"><Travesseiro32 /></g>} />
   </g>
 </V>;
 // ---------------------------------------------------------------- P16 — a mesa cheia, sem cadeira pra ela
@@ -264,10 +265,10 @@ const c19 = (a: number) => {
   return <V>
     <Ceu32 a={a} y={920} quente />
     <g filter="url(#t2)">
-      <g transform="translate(1390 990) scale(1.05)"><Porta4 a={a} abre={suave(a, C.p19, M.volto + 0.2)} /></g>
+      <g transform="translate(1040 990) scale(1.05)"><Porta4 a={a} abre={suave(a, C.p19, M.volto + 0.2)} /></g>
       <Ps id="p4j19" a={a} k={2} x={1420} y={1470} s={3.25} {...JESUS2} expr="sorri" vira={-0.35} incl={-4 + 1.5 * s_(a * 2)} maoE={[-52, -190]} maoD={[76, -136]} />
       {/* braço estendido pra quem assiste */}
-      <path d={`M1250 690 Q${(1250 + mx) / 2} ${my + 110} ${mx + 60 * ms} ${my + 70 * ms} L${mx + 100 * ms} ${my - 30 * ms} Q${(1330 + mx) / 2} ${my - 40} 1320 760 Z`} fill="#fffaf0" stroke={L} strokeWidth={12} strokeLinejoin="round" />
+      {[["#3b2416", 108], ["#fffaf0", 92]].map(([c, wd]) => <path key={c} d={`M1300 750 Q${(1300 + mx) / 2} ${my + 150} ${mx + 40 * ms} ${my + 88 * ms}`} fill="none" stroke={c as string} strokeWidth={(wd as number) * (0.55 + 0.45 * k)} strokeLinecap="round" />)}
       <g transform={`translate(${mx} ${my})`}><MaoAberta4 s={ms} rot={-24} /></g>
       <Ov id="p4o19" a={a} k={1} x={300} y={1190} s={2.25} expr={a > M.voces - 0.1 ? "ri" : "doce"} vira={0.6} olho={[20, -14]} pulo={a > M.voces - 0.1 ? 22 * abs(s_(a * 8)) : 0} maoE={[-86, -190]} maoD={[60, -100]} />
     </g>
