@@ -7,7 +7,7 @@ import { FONTE } from "../../estilo/tintaPapel";
 import { M as MASC } from "../../estilo/v2/ovelha2";
 import { Brilhos, Impacto, Poeira } from "../04-como-vai-ser-o-ceu/kit";
 import { c01, D, DURACAO, INI, k01, lerp, Ov, Plano, Ps, pulso, push, salta, Sfx, suave, V, w } from "./comum";
-import { Calendario30, CasaEstrada30, Campo27, Diabo26, FILHO30, FundoRaios, J27, MaoDeus30, MAE30, Placa } from "./kit30";
+import { Calendario30, CasaEstrada30, Campo27, Diabo26, FILHO30, FundoRaios, J27, LuzMao30, MaoDeus30, MAE30, Placa } from "./kit30";
 
 const L = MASC.linha, s_ = Math.sin, abs = Math.abs;
 const M = {
@@ -95,8 +95,8 @@ const Presenca: React.FC<{ a: number; forte: number }> = ({ a, forte }) => <g>
 const cenaCasa = (a: number) => {
   // o filho vem do horizonte pela estrada, crescendo; a mãe corre ao encontro
   const kf = Easing.in(Easing.quad)(k01(a, C.p3 + 0.2, ABRACO)), u = 1 - kf;
-  const fx = u * u * 1430 + 2 * u * kf * 1540 + kf * kf * 1245, fy = u * u * 612 + 2 * u * kf * 800 + kf * kf * 1075, fs = lerp(0.3, 2.2, kf);
-  const km = suave(a, M.casa - 0.1, ABRACO), mx = lerp(280, 985, km), my = lerp(945, 1080, km), ms = lerp(1.5, 2.2, km);
+  const fx = u * u * 1430 + 2 * u * kf * 1540 + kf * kf * 1285, fy = u * u * 612 + 2 * u * kf * 800 + kf * kf * 1075, fs = lerp(0.3, 2.2, kf);
+  const km = suave(a, M.casa - 0.1, ABRACO), mx = lerp(280, 955, km), my = lerp(945, 1080, km), ms = lerp(1.5, 2.2, km);
   const junto = a >= ABRACO, ap = suave(a, ABRACO, ABRACO + 0.35), pf = junto ? 0 : abs(s_(a * 11)) * 16 * fs, pm = junto || km <= 0 ? 0 : abs(s_(a * 12)) * 26;
   return <V>
     <CasaEstrada30 id="p7d" a={a} />
@@ -154,24 +154,25 @@ const cenaCel = (a: number) => {
       <Ov id="p7e2" a={a} k={1} x={1565} y={1180} s={2.4} expr={dig ? "ri" : azul ? "surpresa" : env ? "doce" : "firme"} vira={-0.6} olho={[-24, dig ? -10 : -4]} pulo={dig ? 16 * abs(s_((a - M.nao) * 8)) : 0} maoE={dig ? [-104, -196] : mE} maoD={dig ? [92, -200] : [70, -62]} />
     </g>
     {dig && <Brilhos a={a} pts={[[560, 420, 30], [1520, 260, 34], [600, 760, 24]]} />}
-    {a >= M.so - 0.06 && <Placa x={360} y={150} w={540} rot={-3} linhas={[["SÓ *MANDA*", 92]]} s={salta(a, M.so - 0.06, 0.24)} />}
+    {a >= M.so - 0.06 && <Placa x={420} y={176} w={540} rot={-3} linhas={[["SÓ *MANDA*", 92]]} s={salta(a, M.so - 0.06, 0.24)} />}
   </V>;
 };
 // ---------------------------------------------------------------- LOOP — o diabinho passa correndo e a mão começa a descer (= quadro 0)
 const cenaLoop = (a: number) => {
   const t = a - FIM; // termina em 0
-  const q = Easing.out(Easing.quad)(k01(t, -0.2, D(w("H1", "por") - 0.1))), y = lerp(250, 520, q) - 620 * (1 - suave(t, C.p7 - FIM, -0.08));
+  const q = Easing.out(Easing.quad)(k01(t, -0.2, D(w("H1", "por") - 0.1))), y = lerp(240, 500, q) - 620 * (1 - suave(t, C.p7 - FIM, -0.08));
   const ch = Easing.out(Easing.quad)(k01(t, C.p7 - FIM - 0.05, -0.12)), corre = 1 - ch, som = k01(t, C.p7 - FIM + 0.08, 0);
   const arm = (lado: number): [number, number] => [lado * lerp(150, 84, ch), lerp(-130 + lado * 70 * s_(a * 30), -300 + 10 * s_(t * 17 + (lado > 0 ? 2 : 0)), ch)];
   return <V>
     <Campo27 id="p7z" />
     <g filter="url(#t2)">
-      <ellipse cx={1010} cy={1010} rx={lerp(20, lerp(190, 330, q), som)} ry={lerp(6, 44, som)} fill="#3b2416" opacity={(0.16 + 0.12 * q) * c01(som * 2)} />
-      <Diabo26 x={lerp(2100, 1010, ch) + 5 * s_(t * 44)} y={1020 - 60 * corre * abs(s_(t * 18))} s={1.62} rot={-14 * corre} ss={[1 + 0.1 * q, 1 - 0.12 * q]} expr="medo" olho={[-18 * corre, -16 * ch]} maoE={arm(-1)} maoD={arm(1)} fase={t * 9 + 20 * corre} suor />
-      <g transform={`translate(1010 ${y})`}><MaoDeus30 a={t} s={0.92} /></g>
-      <Ov id="p7z2" a={a} k={1} x={330} y={1250} s={2.5} expr="surpresa" vira={0.5} olho={[20, -14]} pulo={16 * abs(s_(t * 7))} maoE={[-76, -190 + 8 * s_(t * 14)]} maoD={[84, -204 + 8 * s_(t * 14 + 1)]} />
+      <g transform={`translate(1160 ${y})`}><LuzMao30 a={t} s={1.1} /></g>
+      <ellipse cx={1160} cy={1060} rx={lerp(20, lerp(260, 430, q), som)} ry={lerp(6, 50, som)} fill="#3b2416" opacity={(0.16 + 0.12 * q) * c01(som * 2)} />
+      <Diabo26 x={lerp(2250, 1160, ch) + 6 * s_(t * 44)} y={1150 - 60 * corre * abs(s_(t * 18))} s={2.15} rot={-14 * corre} ss={[1 + 0.1 * q, 1 - 0.12 * q]} expr="medo" olho={[-18 * corre, -16 * ch]} maoE={arm(-1)} maoD={arm(1)} fase={t * 9 + 20 * corre} suor />
+      <g transform={`translate(1160 ${y})`}><MaoDeus30 a={t} s={1.1} semLuz /></g>
+      <Ov id="p7z2" a={a} k={1} x={400} y={1330} s={2.9} expr="surpresa" vira={0.5} olho={[20, -14]} pulo={16 * abs(s_(t * 7))} maoE={[-76, -190 + 8 * s_(t * 14)]} maoD={[84, -204 + 8 * s_(t * 14 + 1)]} />
     </g>
-    <Placa x={360} y={150} w={540} rot={-3} linhas={[["SÓ *MANDA*", 92]]} />
+    <Placa x={420} y={176} w={540} rot={-3} linhas={[["SÓ *MANDA*", 92]]} />
   </V>;
 };
 

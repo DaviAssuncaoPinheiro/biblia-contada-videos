@@ -87,17 +87,16 @@ const cenaA = (a: number) => {
 };
 // ---------------------------------------------------------------- B1 — Jesus desce do barco
 const cenaB1 = (a: number) => {
-  const q = suave(a, M.desc - 0.15, M.desc + 0.55), qo = suave(a, M.desc + 0.1, M.desc + 0.75), arco = 4 * q * (1 - q), bx = 1480, by = 850 + 5 * s_(a * 2.4);
-  const jx = lerp(bx, 1180, q), jy = lerp(by, 1120, q) - 230 * arco, fora = q > 0.42, ofora = qo > 0.42;
+  const q = suave(a, M.desc - 0.15, M.desc + 0.55), arco = 4 * q * (1 - q), bx = 1480, by = 850 + 5 * s_(a * 2.4);
+  const jx = lerp(bx, 1180, q), jy = lerp(by, 1120, q) - 230 * arco, fora = q > 0.42;
   return <V>
     <Praia27 id="p2b" a={a} />
     <g filter="url(#t2)">
       <g transform={`rotate(${1.6 * s_(a * 2)} ${bx} ${by})`}><Barco2 x={bx} y={by} s={2.3}>
         {!fora && <Ps id="p2bj" {...JESUS2} a={a} x={20} y={0} s={0.83} expr="sorri" vira={-0.4} />}
-        {!ofora && <Ov id="p2bo0" a={a} k={1} x={-112} y={10} s={0.72} expr="feliz" vira={-0.4} />}
       </Barco2></g>
       {fora && <Ps id="p2bj2" {...JESUS2} a={a} x={jx} y={jy} s={2.0} ss={amassa(a, [M.desc + 0.55], 0.1, 0.35)} expr={q > 0.95 ? "calmo" : "sorri"} vira={-0.5} olho={[-12, 0]} maoE={q < 0.95 ? [-120, -210] : [-70, -130]} maoD={q < 0.95 ? [120, -210] : [66, -128]} />}
-      {ofora && <Ov id="p2bo" a={a} k={1} x={lerp(1230, 560, qo)} y={lerp(860, 1150, qo) - 260 * 4 * qo * (1 - qo)} s={lerp(1.4, 2.3, qo)} ss={amassa(a, [M.desc + 0.75], 0.16, 0.4)} expr={qo > 0.95 ? "feliz" : "ri"} vira={qo > 0.95 ? 0.6 : -0.4} olho={qo > 0.95 ? [20, -8] : [-10, 0]} maoE={qo < 0.95 ? [-112, -180] : [-70, -70]} maoD={qo < 0.95 ? [112, -180] : [80, -150 + 14 * s_(a * 9)]} />}
+      <Ov id="p2bo" a={a} k={1} x={520} y={1060} s={2.2} expr={q > 0.95 ? "ri" : "feliz"} vira={0.6} olho={[20, -10]} incl={4 * s_(a * 4)} pulo={10 * abs(s_(a * 6))} maoE={[-64, -80]} maoD={[108 + 24 * s_(a * 11), -204 + 8 * abs(s_(a * 11))]} />
     </g>
     <Poeira a={a} de={M.desc + 0.55} x={1180} y={1070} s={1.4} />
   </V>;
@@ -147,8 +146,8 @@ const cenaC1 = (a: number) => {
   return <V>
     <g transform="translate(-200 -260) scale(1.25)"><Praia27 id="p2e" a={a} /></g>
     <g filter="url(#t2)">
-      <Diabo26 x={X + tr} y={Y} s={S} ss={amassa(a, [M.antes], 0.1, 0.4)} expr="medo" olho={[t ? -14 : 14, t ? 4 : -4]} boca={0.35 + 0.55 * abs(s_(a * 11))} maoE={mE} maoD={[-110, -92 + 12 * s_(a * 16)]} garraE fase={a * 12} suor />
-      <g transform={`translate(${X + tr + mE[0] * S} ${Y + mE[1] * S})`}><path d="M-10 58 Q30 40 58 66" stroke="#8a5631" strokeWidth={20} fill="none" strokeLinecap="round" /><g transform={`scale(${1.05 + 0.1 * pulso(a, [M.antes, M.tempo], 6)})`}><Relogio a={a} /></g></g>
+      <Diabo26 x={X + tr} y={Y} s={S} ss={amassa(a, [M.antes], 0.1, 0.4)} expr={t ? "susto" : "medo"} olho={[t ? -9 : 9, t ? 3 : -3]} boca={0.35 + 0.55 * abs(s_(a * 11))} maoE={mE} maoD={[-110, -92 + 12 * s_(a * 16)]} garraE fase={a * 12} suor />
+      <g transform={`translate(${X + tr + mE[0] * S} ${Y + mE[1] * S})`}><path d="M-10 58 Q30 40 58 66" stroke="#8a5631" strokeWidth={20} fill="none" strokeLinecap="round" /><g transform={`scale(${1.3 + 0.12 * pulso(a, [M.antes, M.tempo], 6)})`}><Relogio a={a} /></g></g>
       <Ov id="p2eo" a={a} k={1} x={1640} y={1240} s={2.3} expr={t ? "surpresa" : "firme"} vira={-0.7} olho={[-22, -10]} incl={-4} maoE={[-86, -150]} maoD={[56, -92]} />
     </g>
     <Balao x={1380} y={300} w={740} h={330} txt={["ANTES DO", "*TEMPO?!*"]} tam={130} ponta={[1000, 620]} s={e * (1 + 0.05 * pulso(a, [M.tempo], 6))} />
@@ -161,7 +160,7 @@ const cenaC2 = (a: number) => {
     <Praia27 id="p2f" a={a} />
     <g filter="url(#t2)">
       <Barco2 x={1930} y={840} s={1.5} />
-      <Diabo26 x={660 + t} y={1110} s={1.65} rot={8} expr="medo" olho={[16, -4]} maoE={[-40, -190]} maoD={[150, -130]} fase={a * 12} suor />
+      <Diabo26 x={660 + t} y={1110} s={1.65} rot={8} expr="susto" olho={[8, -3]} maoE={[-40, -190]} maoD={[150, -130]} fase={a * 12} suor />
       <Diabo26 x={940 - t} y={1120} s={1.4} rot={-9} expr="susto" olho={[7, -3]} maoE={[-150, -120]} maoD={[70, -200]} fase={a * 14 + 2} />
       <Ps id="p2fj" {...JESUS2} a={a} x={1540} y={1140} s={2.25} expr="calmo" vira={-0.6} olho={[-18, 0]} />
       <Ov id="p2fo" a={a} k={1} x={250} y={1210} s={2.15} expr={a > M.mat + 0.5 ? "ri" : "firme"} vira={0.6} olho={[20, -6]} maoE={[-46, -130]} maoD={[62, -130]} objFrente={<g transform="translate(8 -132)"><Pergaminho2 w={118} h={100} /></g>} />
@@ -216,7 +215,7 @@ const cenaE1 = (a: number) => {
   const passo = suave(a, M.lic - 0.1, M.lic + 0.4);
   return <V>
     <Campo27 id="p2j" />
-    <Porcos a={a} y={800} xs={[420, 860, 1260]} />
+    <Porcos a={a} y={735} xs={[420, 860, 1260]} />
     <g filter="url(#t2)">
       {[[1120, 1], [790, 2], [480, 3]].map(([x, n], i) => { const bx = (x as number) + 50 * passo, p = salta(a, C.e1 + 0.12 + i * 0.16, 0.3, 2), mx = bx + 112 * 1.35, my = 1100 - 190 * 1.35; return <g key={n as number}>
         <Diabo26 x={bx} y={1100 - 14 * abs(s_(a * 6 + i))} s={1.35} expr={i === 0 ? "medo" : i === 1 ? "sonso" : "bravo"} olho={[16, -4]} maoE={[-116, -70]} maoD={[112, -190]} garraD fase={a * 7 + i * 2} suor={i === 0} />
@@ -260,14 +259,14 @@ const cenaE3 = (a: number) => {
 // ---------------------------------------------------------------- F1 — a chave tá com Deus
 const cenaF1 = (a: number) => {
   const desce = salta(a, C.f1 - 0.05, 0.55, 1.1), pula = Math.max(0, s_((a - C.f1) * 5.2)), bal = 6 * s_(a * 2.6) * (1 + pulso(a, [M.chave], 3));
-  const hx = 1330, hy = lerp(-100, 430, desce);
+  const hx = 1330, hy = lerp(-60, 540, desce);
   return <V>
     <FundoRaios a={a} cx={1330} cy={520} />
     <path d="M-200 960 Q500 880 1000 950 T2200 930 L2200 1300 L-200 1300 Z" fill="#a9c77f" stroke={L} strokeWidth={6} />
     <Nuvem2 x={280} y={380} s={1.2} /><Nuvem2 x={1810} y={620} s={0.9} />
     <g filter="url(#t2)">
       <Diabo26 x={840} y={1090 - 150 * pula} s={1.7} ss={amassa(a, [C.f1 + 0.6, C.f1 + 1.8], 0.14, 0.35)} rot={7 * pula} expr={a > M.chave ? "bravo" : "esforco"} olho={[15, -16]} maoE={[-100, -120]} maoD={[lerp(110, 150, pula), lerp(-170, -270, pula)]} fase={a * 9} suor />
-      <g transform={`translate(${hx} ${hy})`}><MaoDeus30 a={a} s={0.82} /><g transform={`translate(0 34) rotate(${bal} 0 -40) scale(1.3)`}><ChaveOuro brilho={0.6 + 0.4 * pulso(a, [M.chave], 3)} /></g></g>
+      <g transform={`translate(${hx} ${hy})`}><MaoDeus30 a={a} s={0.66} /><g transform={`translate(0 34) rotate(${bal} 0 -40) scale(1.1)`}><ChaveOuro brilho={0.6 + 0.4 * pulso(a, [M.chave], 3)} /></g></g>
       <Ov id="p2mo" a={a} k={1} x={330} y={1230} s={2.4} expr={a > M.chave ? "ri" : "doce"} vira={0.5} olho={[20, -14]} maoE={[-60, -96]} maoD={[90, -170 + 8 * s_(a * 7)]} />
     </g>
     <Brilhos a={a} pts={[[1120, 520, 34], [1560, 640, 28], [1180, 820, 24]]} />
@@ -350,14 +349,14 @@ const cenaG3 = (a: number) => {
   return <V>
     <SalaCasa a={a} />
     <g filter="url(#t2)">
-      <Diabo26 x={1720} y={1000} s={1.45} ss={[1.06, 0.9]} rot={8} expr="tonto" maoE={[-130, -30]} maoD={[120, -30]} fase={a * 3} suor />
-      <g transform="translate(1470 850) scale(0.6)"><Ampulheta areia={0} a={a} /></g>
-      <g transform="translate(820 1150) scale(2.05)">
+      <Diabo26 x={1735} y={1000} s={1.45} ss={[1.06, 0.9]} rot={8} expr="tonto" maoE={[-130, -30]} maoD={[120, -30]} fase={a * 3} suor />
+      <g transform="translate(1550 820) scale(0.6)"><Ampulheta areia={0} a={a} /></g>
+      <g transform="translate(720 1150) scale(2.05)">
         <Sofa29 parte="tras" />
-        <Bia id="p2sb" a={a} k={3} x={-110} y={-40} s={1.1} expr={gole > 0.6 ? "olhos-fechados" : "sorri"} vira={0.3} maoE={[-48, -130]} maoD={[mx, my]} />
+        <Bia id="p2sb" a={a} k={3} x={-10} y={-40} s={1.1} expr={gole > 0.6 ? "olhos-fechados" : "sorri"} vira={0.3} maoE={[-48, -130]} maoD={[mx, my]} />
         <Sofa29 parte="frente" pernas="#4f6f95" />
-        <g transform={`translate(${-110 + mx * 1.1} ${-40 + my * 1.1})`}><g transform="scale(0.72) translate(0 8)"><Caneca a={a} /></g><circle cx={16} cy={12} r={13} fill="#ecbd96" stroke={L} strokeWidth={4} /></g>
-        <Ov id="p2so" a={a} k={1} x={125} y={-92} s={0.95} sentada expr={paz ? "ri" : "doce"} vira={-0.3} incl={-6} maoE={[-30, -100]} maoD={[30, -100]} objFrente={<g transform="translate(0 -92) scale(0.66)"><Caneca a={a + 0.4} /></g>} />
+        <g transform={`translate(${-10 + mx * 1.1} ${-40 + my * 1.1})`}><g transform="scale(0.72) translate(0 8)"><Caneca a={a} /></g><circle cx={16} cy={12} r={13} fill="#ecbd96" stroke={L} strokeWidth={4} /></g>
+        <Ov id="p2so" a={a} k={1} x={170} y={-92} s={0.95} sentada expr={paz ? "ri" : "doce"} vira={-0.3} incl={-6} maoE={[-30, -100]} maoD={[30, -100]} objFrente={<g transform="translate(0 -92) scale(0.66)"><Caneca a={a + 0.4} /></g>} />
       </g>
     </g>
   </V>;
@@ -380,7 +379,7 @@ export const PLANOS_2: Plano[] = [
   { de: C.f3, cam: push(1.0, 1.05, 960, 540, 1020, 560), cena: cenaF3 },
   { de: C.g1, cam: push(1.0, 1.04, 960, 540, 980, 580), cena: cenaG1 },
   { de: C.g2, cam: push(1.0, 1.05, 960, 540, 1020, 560), cena: cenaG2 },
-  { de: C.g3, cam: push(1.0, 1.06, 960, 540, 800, 620), cena: cenaG3 },
+  { de: C.g3, cam: push(1.0, 1.05, 960, 540, 920, 600), cena: cenaG3 },
 ];
 export const APOIO_2: Ap[] = [
   { t: M.marc - 0.3, txt: "DEUS NÃO *IMPROVISA*", ate: C.b1 - 0.1 },

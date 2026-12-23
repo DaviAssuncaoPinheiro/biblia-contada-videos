@@ -25,7 +25,16 @@ const C = {
   p7: D(w("I2c", "Paulo") - 0.08), p8: D(M.colo - 0.08), p9: D(M.jesus - 0.08), p10: D(M.mostrou - 0.16), p11: D(w("I2d", "O") - 0.08),
   p12: D(w("I2d", "É", 2) - 0.08), p13: D(w("I2e", "E") - 0.08), p14: D(w("I2e", "Mas") - 0.08), p15: D(w("I2e", "E", 2) - 0.08), p16: D(M.nao2 - 0.08),
 };
-const INIM = { tunica: "#8b8f96", faixa: "#5f646c", cabeloTipo: "cacheado" as const, cabelo: "#2f2119", barba: "curta" as const, barbaCor: "#2f2119", pele: PELE.media };
+/** o general INIMIGO: mesma pele do romano, cabelo curto castanho liso, peitoral cinza de soldado, sem capa e sem arma */
+const INIM = { tunica: "#6f7f99", faixa: null, cabeloTipo: "curto" as const, cabelo: "#7a4a2b", barba: "nenhuma" as const, pele: GENERAL30.pele };
+/** peitoral por cima da túnica; os braços são redesenhados por cima dele até as mãos (±mx, my) */
+const Peitoral: React.FC<{ mx: number; my: number }> = ({ mx, my }) => <g>
+  {[-30, -15, 0, 15, 30].map((x) => <path key={x} d={`M${x - 7} -162 L${x + 7} -162 L${x * 1.25 + 7} -112 L${x * 1.25 - 7} -112 Z`} fill="#8f9aa2" {...J} strokeWidth={3} />)}
+  <path d="M-44 -238 Q-22 -244 -18 -236 Q0 -222 18 -236 Q22 -244 44 -238 L46 -196 L40 -160 Q0 -148 -40 -160 L-46 -196 Z" fill="#b4bcc2" {...J} />
+  <path d="M-30 -212 Q-14 -196 -2 -212 M2 -212 Q14 -196 30 -212 M0 -212 L0 -168" fill="none" stroke={L} strokeWidth={3} opacity={0.55} strokeLinecap="round" />
+  <path d="M-42 -170 Q0 -158 42 -170" fill="none" stroke="#8a5631" strokeWidth={9} strokeLinecap="round" />
+  {[-1, 1].map((l) => <g key={l}><path d={`M${l * 46} -220 Q${l * 56} -166 ${l * mx} ${my}`} fill="none" stroke={L} strokeWidth={31} strokeLinecap="round" /><path d={`M${l * 46} -220 Q${l * 56} -166 ${l * mx} ${my}`} fill="none" stroke="#6f7f99" strokeWidth={23} strokeLinecap="round" /><circle cx={l * mx} cy={my} r={13} fill={GENERAL30.pele} {...J} strokeWidth={4} /><path d={`M${l * 28} -238 Q${l * 62} -246 ${l * 62} -206 Q${l * 46} -214 ${l * 30} -220 Z`} fill="#c9d0d5" {...J} /></g>)}
+</g>;
 const GENTE = [
   { mulher: true, tunica: "#8fc0a9", faixa: "#8a5631", cabeloTipo: "longo" as const, cabelo: "#3a2418", pele: PELE.morena },
   { tunica: "#e9b44c", faixa: "#8a5631", cabeloTipo: "curto" as const, cabelo: "#5a3923", barba: "curta" as const, barbaCor: "#5a3923", pele: PELE.media },
@@ -126,7 +135,7 @@ const c5 = (a: number) => {
       <Povo a={a} id="p4v5" xs={[190, 430, 620, 1420]} s={1.1} vira={0.6} />
       <g transform={`translate(${lerp(1760, 1960, anda)} 905)`}><Carro4 a={a} ang={a * 150} timao={false} /></g>
       <path d={`M${x + 30} ${y - 150 * s} Q${x + 350} ${y - 100} ${lerp(1610, 1810, anda)} 850`} fill="none" stroke={L} strokeWidth={14} strokeLinecap="round" /><path d={`M${x + 30} ${y - 150 * s} Q${x + 350} ${y - 100} ${lerp(1610, 1810, anda)} 850`} fill="none" stroke="#e8707c" strokeWidth={6} strokeLinecap="round" />
-      <Ps id="p4in5" a={a} k={3} x={x} y={y} s={s} {...INIM} expr="triste" vira={0.3} incl={8} rot={2 * s_(a * 6)} maoE={[-14, -150]} maoD={[14, -150]} />
+      <Ps id="p4in5" a={a} k={3} x={x} y={y} s={s} {...INIM} expr="triste" vira={0.3} incl={8} rot={2 * s_(a * 6)} maoE={[-14, -150]} maoD={[14, -150]} frente={<Peitoral mx={14} my={-150} />} />
       <Fita x={x + 4} y={y - 150 * s} s={1.7} a={a} />
       <Ov id="p4o5" a={a} k={1} x={290} y={1190} s={2.2} expr="feliz" vira={0.6} olho={[22, -6]} maoE={[-62, -84]} maoD={[106, -160 + 12 * s_(a * 9)]} objD={<Bandeira4 a={a} />} />
     </g>
@@ -139,7 +148,7 @@ const c6 = (a: number) => {
     <g transform="translate(-200 -150) scale(1.2)"><RuaRoma30 id="p4r6" a={a} /></g>
     <g filter="url(#t2)">
       <g transform={`translate(0 ${lerp(700, 0, povo)})`}><Povo a={a} id="p4v6" xs={[640, 1560, 1810]} y={1010} s={1.6} espanto dedo /></g>
-      <Ps id="p4in6" a={a} k={3} x={x} y={y} s={s} {...INIM} expr={a > M.pra ? "olhos-fechados" : "triste"} incl={7} maoE={[-16 - 6 * abre, -170]} maoD={[16 + 6 * abre, -170]} />
+      <Ps id="p4in6" a={a} k={3} x={x} y={y} s={s} {...INIM} expr={a > M.pra ? "olhos-fechados" : "triste"} incl={7} maoE={[-16 - 6 * abre, -170]} maoD={[16 + 6 * abre, -170]} frente={<Peitoral mx={16 + 6 * abre} my={-170} />} />
       <Fita x={x + 6} y={y - 162 * s} s={2.1} a={a} />
       <Ov id="p4o6" a={a} k={1} x={300} y={1240} s={2.5} expr={a > M.pra ? "ri" : "surpresa"} vira={0.6} olho={[22, -4]} maoE={[-62, -84]} maoD={[128, -154]} />
     </g>
@@ -164,14 +173,14 @@ const c7 = (a: number) => {
       <g transform="translate(1180 846)"><path d="M-220 -20 L180 -26 L200 30 L-200 36 Z" fill="#f4e1b9" {...J} /><path d={`M-170 -2 q20 -8 40 0 t40 0 t40 0 M-160 18 q20 -8 40 0 t40 0 ${a > M.cena ? "t40 0 t40 0" : ""}`} fill="none" stroke={L} strokeWidth={5} opacity={0.6} /></g>
       <g transform={`translate(${1220 + (18 + pen * 0.6) * 2.7 + 16} ${1330 - 182 * 2.7}) rotate(30)`}><path d="M0 16 L6 -40 C20 -100 58 -124 86 -138 C84 -100 60 -62 18 -46 Z" fill="#fffaf0" {...J} /></g>
       <g transform="translate(1600 860)"><path d="M-44 0 Q-54 -66 -22 -66 L22 -66 Q54 -66 44 0 Z" fill="#8a5631" {...J} /><ellipse cy={-68} rx={26} ry={9} fill={L} /></g>
-      <Ov id="p4o7" a={a} k={1} x={480} y={1220} s={2.2} expr={a > M.cruz ? "doce" : "surpresa"} vira={0.6} olho={[10, -20]} maoE={[-62, -84]} maoD={[78, -196]} />
+      <Ov id="p4o7" a={a} k={1} x={480} y={1220} s={2.2} expr={a > M.cruz ? "doce" : "surpresa"} vira={0.6} olho={[10, -20]} maoE={[-62, -84]} maoD={[92, -168]} objD={<g transform="translate(6 -14)"><path d="M-30 26 Q-40 -22 -14 -22 L14 -22 Q40 -22 30 26 Z" fill="#8a5631" {...J} /><ellipse cy={-24} rx={17} ry={6} fill={L} /></g>} />
     </g>
   </V>;
 };
 // ---------------------------------------------------------------- P8 — Cl 2:15: o desfile se transforma — Jesus na frente, o diabinho atrás
-const Monte: React.FC<{ a: number; x: number }> = ({ a, x }) => <g filter="url(#t2)"><g transform={`translate(${x} 292) scale(1.05)`}><CruzLonge4 a={a} /></g><path d={`M${x - 210} 296 Q${x} 200 ${x + 210} 296 Z`} fill="#a9c77f" {...J} /></g>;
+const Monte: React.FC<{ a: number; x: number }> = ({ a, x }) => <g filter="url(#t2)"><g transform={`translate(${x} 292) scale(1.05)`}><CruzLonge4 a={a} /></g><path d={`M${x - 250} 296 C${x - 150} 292 ${x - 110} 212 ${x} 212 C${x + 110} 212 ${x + 150} 292 ${x + 250} 296 Z`} fill="#a9c77f" {...J} /></g>;
 const c8 = (a: number) => {
-  const t = a - C.p8, ent = suave(a, C.p8, C.p8 + 0.45), q = 9 * abs(s_(a * 6)), dx = lerp(640, 720, k01(a, C.p8, C.p9)), jx = lerp(2000, 1540, ent);
+  const t = a - C.p8, ent = suave(a, C.p8, C.p8 + 0.45), q = 9 * abs(s_(a * 6)), dx = lerp(690, 780, k01(a, C.p8, C.p9)), jx = lerp(2000, 1540, ent);
   return <V>
     <RuaRoma30 id="p4r8" a={a} />
     <Monte a={a} x={1120} />
@@ -182,7 +191,7 @@ const c8 = (a: number) => {
       <g transform={`translate(${dx + 132 * 1.85} ${1045 - q - 110 * 1.85}) rotate(12)`}><Tridente4 /></g>
       <g transform={`translate(${dx} ${1045 - q - 268 * 1.85})`}><Chifre4 /></g>
       <Ps id="p4j8" a={a} k={2} x={jx} y={1055 - 8 * abs(s_(a * 5))} s={2.15} {...JESUS2} expr="sorri" vira={0.35} maoE={[-70, -140]} maoD={[90, -236]} />
-      <Ov id="p4o8" a={a} k={1} x={220} y={1200} s={2} expr="surpresa" vira={0.6} olho={[22, -10]} maoE={[-62, -84]} maoD={[108, -166]} objD={<Bandeira4 a={a} />} />
+      <Ov id="p4o8" a={a} k={1} x={190} y={1220} s={1.95} expr="surpresa" vira={0.6} olho={[22, -10]} maoE={[-62, -84]} maoD={[108, -166]} objD={<Bandeira4 a={a} />} />
     </g>
     <Petalas a={a} n={34} />
     <rect x={-200} y={-200} width={2400} height={1500} fill="#fff6c8" opacity={t < 0.35 ? 1 - t / 0.35 : 0} />
@@ -193,25 +202,25 @@ const c8 = (a: number) => {
 const voa = (a: number, t0: number, de: [number, number], ate: [number, number], alt = 260) => { const k = suave(a, t0, t0 + 0.42); return { x: lerp(de[0], ate[0], k), y: lerp(de[1], ate[1], k) - alt * 4 * k * (1 - k), k }; };
 const c9 = (a: number) => {
   const dx = 560, dy = 1060, s = 2.05, tT = M.tirou - 0.05, tC = M.armas - 0.02, tK = M.deles;
-  const t1 = voa(a, tT, [dx + 140 * s, dy - 120 * s], [1000, 890]), t2 = voa(a, tC, [dx, dy - 268 * s], [1110, 870], 200), t3 = voa(a, tK, [dx - 70, dy - 180 * s], [1070, 860], 420);
+  const t1 = voa(a, tT, [dx + 140 * s, dy - 120 * s], [1000, 760]), t2 = voa(a, tC, [dx, dy - 268 * s], [1110, 740], 180), t3 = voa(a, tK, [dx - 70, dy - 180 * s], [1070, 730], 320);
   return <V>
     <Campo27 id="p4c9" />
     <g filter="url(#t2)">
-      <g transform="translate(1070 1070)"><CaixaArmas4 parte="tras" /></g>
+      <g transform="translate(1070 935)"><CaixaArmas4 parte="tras" /></g>
       <g transform={`translate(${t3.x} ${t3.y}) rotate(${400 * t3.k * (1 - t3.k)}) scale(${lerp(1.5, 0.9, t3.k)})`}><Capa4 a={a} /></g>
       <Diabo26 x={dx} y={dy} s={s} expr={a < tT ? "bravo" : a < tC ? "susto" : a < tK + 0.3 ? "medo" : "sonso"} olho={[16, 0]} maoE={a > tK ? [-60, -40] : [-130, -90]} maoD={a < tT ? [140, -120] : a < tK ? [70, -250] : [60, -40]} garraD={a < tT} fase={a * 8} suor={a > tC} />
       <g transform={`translate(${t1.x} ${t1.y}) rotate(${12 + 340 * t1.k})`}><Tridente4 /></g>
       <g transform={`translate(${t2.x} ${t2.y}) rotate(${-360 * t2.k}) scale(${1.2})`}><Chifre4 /></g>
-      <g transform="translate(1070 1070)"><CaixaArmas4 parte="frente" /></g>
+      <g transform="translate(1070 935)"><CaixaArmas4 parte="frente" /></g>
       <Ps id="p4j9" a={a} k={2} x={1620} y={1100} s={2.45} {...JESUS2} expr={a > tK ? "sorri" : "firme"} vira={-0.6} maoE={a > tT - 0.1 ? [-150, -230] : [-70, -130]} maoD={[70, -130]} />
       <Ov id="p4o9" a={a} k={1} x={190} y={1220} s={1.9} expr={a > tT ? "ri" : "firme"} vira={0.6} olho={[22, -6]} pulo={a > tT ? 16 * abs(s_(a * 9)) : 0} maoE={[-70, -180]} maoD={[104, -184]} />
     </g>
-    {a >= tT + 0.42 && <Impacto a={a} de={tT + 0.42} x={1070} y={830} r={150} />}
+    {a >= tT + 0.42 && <Impacto a={a} de={tT + 0.42} x={1070} y={700} r={150} />}
   </V>;
 };
 // ---------------------------------------------------------------- P10 — "e mostrou pra todo mundo": de mãos abanando, o povo vê
 const c10 = (a: number) => {
-  const q = 10 * abs(s_(a * 7)), anda = k01(a, C.p10, C.p11), dx = lerp(720, 800, anda), ab = 30 * s_(a * 13);
+  const q = 10 * abs(s_(a * 7)), anda = k01(a, C.p10, C.p11), dx = lerp(790, 860, anda), ab = 30 * s_(a * 13);
   return <V>
     <RuaRoma30 id="p4r10" a={a} />
     <Monte a={a} x={1120} />

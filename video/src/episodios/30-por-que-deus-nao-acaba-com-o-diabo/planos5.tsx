@@ -13,17 +13,17 @@ import { Bolo, Carta, Confete, Corda, CorRemendo, Espinho, J5, PECA, PlacaSeta, 
 const L = "#3b2416", s_ = Math.sin, abs = Math.abs;
 const M = {
   tres: w("I3", "Três"), deus: w("I3", "Deus"), ate: w("I3", "até"), golpe: w("I3", "golpe"),
-  sat: w("I3b", "Satanás"), entrou: w("I3b", "entrou"), judas2: w("I3b", "Judas", 2), trinta: w("I3b", "trinta"), moedas: w("I3b", "moedas"), e: w("I3b", "E"), cruz: w("I3b", "cruz"),
+  sat: w("I3b", "Satanás"), entrou: w("I3b", "entrou"), judas2: w("I3b", "Judas", 2), trinta: w("I3b", "trinta"), moedas: w("I3b", "moedas"), e: w("I3b", "veio"), cruz: w("I3b", "cruz"),
   festa: w("I3c", "festa"), achou: w("I3c", "Achou"),
   cruzd: w("I3d", "cruz"), plano: w("I3d", "plano"), paulo: w("I3d", "Paulo"), soub: w("I3d", "soubessem"), nao: w("I3d", "não"), gloria: w("I3d", "glória"),
   pagou: w("I3e", "pagou"), pela: w("I3e", "pela"), derrota: w("I3e", "derrota"),
   so: w("I3e2", "só"), pl2: w("I3e2", "Paulo"), espinho: w("I3e2", "espinho"), ele: w("I3e2", "Ele"), satan: w("I3e2", "Satanás"), pediu: w("I3e2", "Pediu"), tres3: w("I3e2", "três"), vezes: w("I3e2", "vezes"), tirar: w("I3e2", "tirar"),
-  tirou: w("I3e3", "tirou"), resp: w("I3e3", "Respondeu"), graca: w("I3e3", "graça"), sufic: w("I3e3", "suficiente"), efoi: w("I3e3", "E"), escreveu: w("I3e3", "escreveu"), metade: w("I3e3", "metade"), novo: w("I3e3", "Novo"),
+  tirou: w("I3e3", "tirou"), resp: w("I3e3", "Respondeu"), graca: w("I3e3", "graça"), sufic: w("I3e3", "suficiente"), efoi: w("I3e3", "foi"), escreveu: w("I3e3", "escreveu"), metade: w("I3e3", "metade"), novo: w("I3e3", "Novo"),
   virou: w("I3f", "virou"), elef: w("I3f", "ele"), sabe: w("I3f", "sabe"), fizeram: w("I3f", "fizeram"), voce: w("I3f", "você"),
 };
 const C = {
-  coch: D(T.I3b - 0.06), moe: D(M.judas2 - 0.06), cruz: D(M.e - 0.06), festa: D(T.I3c - 0.06), achou: D(M.achou - 0.06), rolo: D(T.I3d - 0.06), lupa: D(M.paulo - 0.06), susto: D(M.nao - 0.08),
-  paga: D(T.I3e - 0.06), rec: D(M.pela - 0.06), tum: D(T.I3e2 - 0.06), esp: D(M.pl2 - 0.06), cart: D(M.ele - 0.06), pede: D(M.pediu - 0.06), luz: D(T.I3e3 - 0.05), folha: D(M.resp - 0.06), escr: D(M.efoi - 0.06), pilha: D(M.escreveu - 0.1),
+  coch: D(T.I3b - 0.06), moe: D(M.judas2 - 0.06), cruz: D(M.e - 0.18), festa: D(T.I3c - 0.06), achou: D(M.achou - 0.06), rolo: D(T.I3d - 0.06), lupa: D(M.paulo - 0.06), susto: D(M.nao - 0.08),
+  paga: D(T.I3e - 0.06), rec: D(M.pela - 0.06), tum: D(T.I3e2 - 0.06), esp: D(M.pl2 - 0.06), cart: D(M.ele - 0.06), pede: D(M.pediu - 0.06), luz: D(T.I3e3 - 0.05), folha: D(M.resp - 0.06), escr: D(M.efoi - 0.18), pilha: D(M.escreveu - 0.1),
   rafa: D(T.I3f - 0.06), vit: D(M.elef - 0.06),
 };
 const Sala: React.FC<{ parede?: string; faixa?: string; chao?: number }> = ({ parede = "#fbe6b8", faixa = "#f3d596", chao = 860 }) => <><rect x={-200} y={-200} width={2400} height={1500} fill={parede} />{Array.from({ length: 20 }, (_, i) => <path key={i} d={`M${-160 + i * 120} -200 L${-160 + i * 120} ${chao}`} stroke={faixa} strokeWidth={34} />)}<rect x={-200} y={chao} width={2400} height={600} fill="#d9a566" /><path d={`M-200 ${chao} L2200 ${chao}`} stroke={L} strokeWidth={6} /></>;
@@ -79,7 +79,7 @@ const c3 = (a: number) => {
       {[[-290, -16], [-250, -18], [262, -16], [300, -14]].map(([x, y], i) => a > t0 + 0.6 + i * 0.25 ? <g key={i} transform={`translate(${940 + x} ${850 + y}) scale(1.3)`}><Prata30 gira={0.4 * i} /></g> : null)}
       <Ov id="p53o" a={a} k={1} x={330} y={1240} s={2.4} expr="triste" vira={0.6} olho={[22, -6]} incl={7} maoE={[-52, -92]} maoD={[60, -100]} />
     </g>
-    <Placa x={1400} y={190} w={360} rot={-3} linhas={[[String(n), 190]]} s={1 + 0.14 * p} />
+    <Placa x={1740} y={300} w={300} rot={-3} linhas={[[String(n), 190]]} s={1 + 0.14 * p} />
   </V>;
 };
 // 4 — e veio a cruz (de longe, de dia, com luz)
@@ -181,12 +181,12 @@ const c11 = (a: number) => {
   return <V>
     <FundoRaios a={a} cx={960} cy={560} />
     <g filter="url(#t2)">
-      <g transform="translate(1720 960) scale(0.62)"><Tumulo a={a} abre={suave(a, M.derrota, M.derrota + 0.5)} /></g>
-      <g transform={`translate(930 ${lerp(-720, 232, e)}) rotate(-1.5)`}><Recibo derrota={d} /></g>
-      <Diabo26 x={1555} y={1110} s={1.85} ss={amassa(a, [M.derrota + 0.04], 0.14, 0.35)} expr={hit ? "susto" : "ri"} olho={[-14, 0]} maoE={hit ? [-90, -270] : [-130, -110]} maoD={hit ? [90, -270] : [110, -110]} fase={a * (hit ? 18 : 5)} suor={hit} coroa={hit ? null : [0, 0, 8]} />
+      <g transform="translate(1770 940) scale(0.56)"><Tumulo a={a} abre={suave(a, M.derrota, M.derrota + 0.5)} /></g>
+      <g transform={`translate(880 ${lerp(-720, 232, e)}) rotate(-1.5)`}><Recibo derrota={d} /></g>
+      <Diabo26 x={1455} y={1110} s={1.75} ss={amassa(a, [M.derrota + 0.04], 0.14, 0.35)} expr={hit ? "susto" : "ri"} olho={[-14, 0]} maoE={hit ? [-90, -270] : [-130, -110]} maoD={hit ? [90, -270] : [110, -110]} fase={a * (hit ? 18 : 5)} suor={hit} coroa={hit ? null : [0, 0, 8]} />
       <Ov id="p5bo" a={a} k={1} x={265} y={1220} s={2.2} expr={hit ? "ri" : "surpresa"} vira={0.6} olho={[22, -8]} pulo={hit ? 22 * abs(s_(a * 9)) : 0} maoE={hit ? [-80, -200] : [-56, -96]} maoD={hit ? [100, -200] : [80, -130]} />
     </g>
-    {hit && <Impacto a={a} de={M.derrota} x={930} y={780} r={520} n={14} />}
+    {hit && <Impacto a={a} de={M.derrota} x={880} y={780} r={520} n={14} />}
   </V>;
 };
 // 12 — e não foi só na cruz: o túmulo aberto
@@ -221,9 +221,9 @@ const c14 = (a: number) => {
     <g filter="url(#t2)">
       <Ps {...PAULO30} id="p5p14" a={a} x={730} y={1290} s={2.6} expr="firme" vira={0.6} olho={[18, 0]} maoE={[-66, -140]} maoD={[104, -170]} frente={<g transform="translate(80 -196)"><Espinho s={0.95} rot={12} /></g>} />
       <g transform={`translate(${lerp(500, 0, q)} ${8 * s_(a * 9)})`}>
-        <Diabo26 x={1420} y={1110} s={2.1} expr={a > M.satan ? "ri" : "sonso"} olho={[-14, 0]} maoE={[-118, -74]} maoD={[108, -84]} fase={a * 8} garraE />
-        <g transform="translate(1420 560) scale(2.1)"><Quepe cor="#8a2f4a" /></g>
-        <g transform="translate(1290 930) rotate(-5)"><Carta w={520} h={230} /><rect x={-230} y={20} width={460} height={82} fill="#fffaf0" {...J5} /><text y={84} fontFamily={FONTE.titulo} fontSize={66} fill="#8a2f4a" textAnchor="middle">DE: SATANÁS</text></g>
+        <Diabo26 x={1420} y={950} s={2.1} expr={a > M.satan ? "ri" : "sonso"} olho={[-14, 0]} maoE={[-118, -74]} maoD={[108, -84]} fase={a * 8} garraE />
+        <g transform="translate(1420 945) scale(2.1)"><Quepe cor="#8a2f4a" /></g>
+        <g transform="translate(1290 780) rotate(-5)"><Carta w={520} h={230} /><rect x={-230} y={20} width={460} height={82} fill="#fffaf0" {...J5} /><text y={84} fontFamily={FONTE.titulo} fontSize={66} fill="#8a2f4a" textAnchor="middle">DE: SATANÁS</text></g>
       </g>
       <Ov id="p5eo" a={a} k={1} x={230} y={1230} s={2.1} expr="firme" vira={0.6} olho={[22, -4]} maoE={[-50, -90]} maoD={[94, -160]} />
     </g>
@@ -286,14 +286,14 @@ const c18 = (a: number) => {
 // 19 — a pilha de 13 cartas passa da altura dele
 const c19 = (a: number) => {
   const ts = Array.from({ length: 13 }, (_, i) => C.pilha + 0.05 + i * ((M.novo - 0.2 - C.pilha) / 13));
-  const n = ts.filter((t) => a >= t).length, topo = 980 - n * 58;
+  const n = ts.filter((t) => a >= t).length, topo = 980 - n * 52;
   return <V>
     <Sala parede="#f6dfae" faixa="#eccf90" chao={930} />
     <g filter="url(#t2)">
       <Janela x={330} y={430} />
       <Ps {...PAULO30} id="p5p19" a={a} x={760} y={1090} s={1.95} expr={n > 9 ? "espanto" : "sorri"} vira={0.6} olho={[18, -14]} incl={n > 9 ? 8 : 0} maoE={[-66, -130]} maoD={[108, -170]} frente={<g transform="translate(78 -198)"><Espinho s={0.85} rot={20} /></g>} />
-      {ts.map((t, i) => { if (a < t) return null; const u = Easing.in(Easing.quad)(k01(a, t, t + 0.2)); return <g key={i} transform={`translate(${1180 + 16 * s_(i * 2.7)} ${lerp(-60, 950 - i * 58, u)}) rotate(${3 * s_(i * 4.1)})`}><Carta w={320} h={60} cor={["#fdf0cf", "#f6e0b4", "#fffaf0"][i % 3]} /></g>; })}
-      <g transform={`translate(1180 ${Math.max(topo, 226)})`}><Ov id="p5jo" a={a} k={1} x={0} y={0} s={0.62} expr="ri" maoE={[-84, -190]} maoD={[92, -196]} /><g transform="scale(0.62)"><Quepe /></g></g>
+      {ts.map((t, i) => { if (a < t) return null; const u = Easing.in(Easing.quad)(k01(a, t, t + 0.2)); return <g key={i} transform={`translate(${1180 + 16 * s_(i * 2.7)} ${lerp(-60, 950 - i * 52, u)}) rotate(${3 * s_(i * 4.1)})`}><Carta w={320} h={60} cor={["#fdf0cf", "#f6e0b4", "#fffaf0"][i % 3]} /></g>; })}
+      <g transform={`translate(1180 ${Math.max(topo, 300)})`}><Ov id="p5jo" a={a} k={1} x={0} y={0} s={0.9} expr="ri" maoE={[-84, -190]} maoD={[92, -196]} /><g transform="scale(0.9)"><Quepe /></g></g>
       <Diabo26 x={1760} y={1100} s={1.5} espelha expr="bravo" olho={[14, -10]} maoE={[-100, -60]} maoD={[100, -60]} fase={a * 6} />
     </g>
     <Placa x={1650} y={300} w={440} rot={3} linhas={[[`${n} CARTAS`, 76]]} s={salta(a, C.pilha + 0.1, 0.3)} />
@@ -357,9 +357,9 @@ export const APOIO_5: Ap[] = [
   { t: M.deus - 0.05, txt: "DEUS *VIRA* O JOGO", ate: C.coch - 0.1 },
   { t: M.sat - 0.05, txt: "SATANÁS ENTROU EM *JUDAS*", ate: C.moe - 0.1 }, { t: M.judas2 - 0.02, txt: "JUDAS VENDEU *JESUS*", ate: C.cruz - 0.05 }, { t: M.e - 0.05, txt: "E VEIO A *CRUZ*", ate: C.festa - 0.1 },
   { t: M.achou - 0.05, txt: "ACHOU QUE TINHA *GANHADO*", ate: C.rolo - 0.1 }, { t: M.cruzd - 0.05, txt: "A CRUZ JÁ ESTAVA *ALI*", ate: C.lupa - 0.1 }, { t: M.soub - 0.05, txt: "SE ELES *SOUBESSEM...*", ate: C.paga - 0.15 },
-  { t: M.so - 0.3, txt: "E NÃO FOI *SÓ* NA CRUZ", ate: C.esp - 0.1 }, { t: M.espinho - 0.05, txt: "UM *ESPINHO* NA CARNE", ate: C.pede - 0.15 }, { t: M.pediu - 0.02, txt: "PEDIU *TRÊS VEZES*", ate: C.luz - 0.05 }, { t: M.tirou - 0.3, txt: "DEUS *NÃO* TIROU", ate: C.folha - 0.05 },
+  { t: M.so - 0.3, txt: "E NÃO FOI *SÓ* NA CRUZ", ate: C.esp - 0.1 }, { t: M.espinho - 0.05, txt: "UM *ESPINHO* NA CARNE", ate: C.cart - 0.1 }, { t: M.pediu - 0.02, txt: "PEDIU *TRÊS VEZES*", ate: C.luz - 0.05 }, { t: M.tirou - 0.3, txt: "DEUS *NÃO* TIROU", ate: C.folha - 0.05 },
   { t: M.escreveu - 0.05, txt: "COM ESPINHO E *TUDO*", ate: M.metade - 0.15 }, { t: M.metade - 0.05, txt: "QUASE *METADE* DO NOVO TESTAMENTO", ate: C.rafa - 0.1 },
-  { t: M.virou - 0.2, txt: "DEUS SABE *VIRAR*", ate: M.sabe - 0.15 }, { t: M.fizeram - 0.05, txt: "O QUE FIZERAM COM *VOCÊ*", ate: INI.i4 - 0.1 },
+  { t: M.virou - 0.2, txt: "SE DEUS VIROU *AQUILO...*", ate: M.sabe - 0.15 }, { t: M.fizeram - 0.05, txt: "O QUE FIZERAM COM *VOCÊ*", ate: INI.i4 - 0.1 },
 ];
 export const SFX_5: Sfx[] = [
   { t: M.deus - 0.1, sfx: "luz", forca: 0.4 }, { t: M.ate, sfx: "whoosh", forca: 0.45 }, { t: M.golpe, sfx: "boing", forca: 0.55 },

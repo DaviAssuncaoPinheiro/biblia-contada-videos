@@ -1,0 +1,228 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 31,
+ "slug": "31-os-livros-que-deus-tem",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Deus tem 4 livros sobre você",
+ "decupagem": "claude/roteiro-31-os-livros-que-deus-tem.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus tem um livro com o seu nome? Um, não. Pelo menos quatro. Apocalipse vinte, doze: e os livros foram abertos."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina Deus com um caderninho, anotando cada erro seu. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "No primeiro livro, o dia de hoje já tava escrito, antes de você nascer.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E no quarto só tem nome. E dá pra saber se o seu tá lá.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: o livro dos seus dias.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Salmo cento e trinta e nove: todos os meus dias foram escritos no teu livro, antes de qualquer um deles existir.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1b2",
+   "texto": "Todos. O dia que você nasceu. O dia que você quase desistiu. E hoje.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I1c",
+   "texto": "E sabe quem cantou isso? Davi. O filho que o próprio pai esqueceu.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "O profeta foi na casa dele escolher um rei. O pai mostrou sete filhos. E nem falou do oitavo, que tava lá fora, cuidando das ovelhas.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "O pai esqueceu. Mas Deus já tinha escrito o dia em que aquele menino ia ser rei.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Então, se alguém já falou que você veio por acidente… essa pessoa não leu o livro.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: o livro do que ninguém agradeceu.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Em Malaquias três, o povo tava falando: não adianta servir a Deus, ninguém vê. E Deus mandou escrever um livro, pra lembrar de quem continuou.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Parece uma história do livro de Ester. Mardoqueu salvou a vida do rei. E não ganhou nem um obrigado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "O tempo passou. Até que o rei perdeu o sono, e pediu pra lerem o livro do reino. E tava lá: o nome de Mardoqueu.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Naquele mesmo dia, ele desfilou na rua, com a roupa do rei, no cavalo do rei.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e2",
+   "texto": "E sabe quem teve que puxar o cavalo? Hamã. O homem que queria acabar com ele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "Aquela pessoa que você cuidou. Aquela conta que você pagou calado. Ninguém agradeceu você? Tá anotado.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: o livro do que você fez.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Esse dá frio na barriga. Apocalipse fala que cada um vai ser julgado pelo que tá escrito ali. Tudo. Até o que você apagou do celular.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Só que Paulo contou o que Jesus fez com a nossa dívida. Colossenses dois, catorze: ele riscou a lista inteira, e pregou na cruz.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3d",
+   "texto": "Do lado de Jesus, tinha um ladrão. Página cheia. Nem uma linha boa pra mostrar. Ele só falou: lembra de mim.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3e",
+   "texto": "E Jesus não leu a lista. Ele respondeu:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Hoje você vai estar comigo no paraíso.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3f",
+   "texto": "Uma frase. E a página dele virou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3g",
+   "texto": "Então a pergunta não é o tamanho da sua lista. É na mão de quem você deixou ela.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4",
+   "texto": "E o quarto. O que só tem nome.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Quatro: o livro da vida.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Uma vez, os discípulos voltaram pulando de alegria. Até os demônios obedeciam eles! E Jesus falou: não é isso que importa.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "J2",
+   "texto": "Se alegrem porque o nome de vocês tá escrito no céu.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4d",
+   "texto": "Repara. Não é a lista dos famosos. Nem a lista de quem nunca errou. O ladrão entrou.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4d2",
+   "texto": "Paulo pediu ajuda pra duas mulheres que tavam brigadas na igreja. E, falando daquela turma, ele escreveu: o nome deles tá no livro da vida. Com briga e tudo.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4e",
+   "texto": "E dá pra você saber se o seu nome tá lá? Dá. Primeira João cinco, treze: eu escrevi isso pra vocês, que creem em Jesus, saberem que têm a vida eterna.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "Não é pra você torcer. Não é pra você adivinhar. É pra você saber.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4g",
+   "texto": "E, se você acha que não tem mais lugar pra você, escuta o que Jesus falou:",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "J3",
+   "texto": "Quem vem a mim, eu nunca vou mandar embora.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "F1",
+   "texto": "Os seus dias, ele escreveu. O seu bem, ele anotou. A sua dívida, ele riscou. E o seu nome… ele quer lá.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Agora pensa numa pessoa que você quer encontrar nesse livro. Manda pra ela. Escreve só o nome.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

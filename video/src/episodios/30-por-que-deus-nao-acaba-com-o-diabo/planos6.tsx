@@ -61,13 +61,13 @@ const c4 = (a: number) => { const r = 1 + 0.02 * s_(a * 2.6), espia = a > M.inim
   <g filter="url(#t2)">
     <Sombra a={a} />
     {espia && <Diabo26 x={lerp(2100, 1730, suave(a, M.inim - 1.1, M.inim - 0.2))} y={770} s={1.15} expr="sonso" olho={[-16, 4]} maoE={[-110, -110]} maoD={[80, -90]} fase={a * 5} />}
-    <Ps id="p6e4" a={a} k={4} x={840} y={730} s={1.55} rot={-90} {...EMP2} expr="olhos-fechados" maoE={[-40, -150]} maoD={[30, -130]} />
-    <g transform="translate(372 712)"><ChapeuPalha s={1.05} rot={-72} /></g>
+    <Ps id="p6e4" a={a} k={4} x={1500} y={700} s={1.45} rot={-90} {...EMP2} expr="olhos-fechados" maoE={[-40, -150]} maoD={[30, -130]} />
+    <g transform="translate(1082 682)"><ChapeuPalha s={1.05} rot={-72} /></g>
     <Ps id="p6d4" a={a} k={2} x={1560} y={900} s={2.15 * r} rot={-90} {...DONO30} expr="olhos-fechados" maoE={[-44, -150]} maoD={[34, -128]} />
     <g transform={`translate(${912} ${858 - 4 * s_(a * 2.6)})`}><ChapeuPalha s={1.55} rot={-74} /></g>
     <Ov id="p6o4" a={a} k={1} sentada x={420} y={1080} s={2.2} expr="reza" vira={0.5} incl={13 + 2 * s_(a * 2.6)} />
   </g>
-  <Zzz a={a} x={940} y={740} /><Zzz a={a} x={500} y={650} f={0.5} />
+  <Zzz a={a} x={940} y={750} /><Zzz a={a} x={500} y={650} f={0.5} />
 </V>; };
 // ---------------------------------------------------------------- P5 — o inimigo, na ponta do pé, joga semente roxa
 const c5 = (a: number) => {
@@ -129,7 +129,7 @@ const c9 = (a: number) => {
   return <V>
     <Campo27 id="p6k9" />
     <path d="M-200 660 Q960 630 2120 660 L2120 1400 L-200 1400 Z" fill="#8a5a36" stroke={L} strokeWidth={8} /><path d="M-200 700 Q960 670 2120 700" fill="none" stroke="#a8743f" strokeWidth={40} />{[[260, 800], [520, 920], [1560, 790], [1750, 950], [1390, 900], [120, 1000]].map(([x, yy]) => <ellipse key={x} cx={x} cy={yy} rx={34} ry={20} fill="#b08a5e" stroke={L} strokeWidth={4} />)}
-    <ellipse cx={1020} cy={800} rx={420} ry={230} fill="#c99560" opacity={0.75} filter="url(#bri2)" />
+    <ellipse cx={1020} cy={800} rx={420} ry={230} fill="#c99560" opacity={0.3} filter="url(#bri2)" />
     <g filter="url(#t2)">
       <g transform={`translate(0 ${y})`}>
         {raiz("M880 655 Q900 740 1010 770 Q1130 800 1140 900", "#cdb8dd")}{raiz("M880 655 Q820 760 870 830 Q900 880 840 930", "#cdb8dd", 9)}{raiz("M880 665 Q1000 700 1020 850 Q1030 900 970 940", "#cdb8dd", 8)}
@@ -209,9 +209,9 @@ const c15 = (a: number) => <V>
 </V>;
 // ---------------------------------------------------------------- P16 — três retratos, um por palavra
 const c16 = (a: number) => { const ts = [M.filho - 0.28, M.marido - 0.28, M.irma - 0.28], n = a >= ts[2] ? 2 : a >= ts[1] ? 1 : 0; return <V>
-  <Quarto6 a={a} mesa={800} janela={false} luzX={640 + n * 490} />
+  <Quarto6 a={a} mesa={800} janela={false} luzX={690 + n * 480} />
   <g filter="url(#t2)">
-    {ts.map((t, i) => { const e = salta(a, t, 0.34, 1.6); if (a < t) return null; return <g key={i} transform={`translate(${640 + i * 490} ${548 + 3 * s_(a * 2 + i)}) rotate(${(i - 1) * 2.5}) scale(${Math.max(0.05, e)})`}>
+    {ts.map((t, i) => { const e = salta(a, t, 0.34, 1.6); if (a < t) return null; return <g key={i} transform={`translate(${690 + i * 480} ${548 + 3 * s_(a * 2 + i)}) rotate(${(i - 1) * 2.5}) scale(${Math.max(0.05, e)})`}>
       <PortaRetrato30 id={`p6r16${i}`} s={1.3}>{i === 0 ? <Retrato id="p6f16" a={a} pre={FILHO30} /> : i === 1 ? <Retrato id="p6h16" a={a} k={5} pre={MARIDO6} /> : undefined}</PortaRetrato30>
     </g>; })}
     <Ov id="p6o16" a={a} k={1} x={240} y={1190} s={2.15} expr={n === 2 ? "surpresa" : "doce"} vira={0.6} olho={[20, -14]} incl={n === 2 ? 8 : 0} maoE={[-56, -90]} maoD={[104, -172 - 10 * n]} />
@@ -234,9 +234,9 @@ const c18 = (a: number) => {
     <CasaEstrada30 id="p6k18" a={a} />
     <ellipse cx={1430} cy={600} rx={420 + 120 * nasce} ry={190 + 80 * nasce} fill="#ffd98a" opacity={0.45 + 0.3 * nasce} filter="url(#bri2)" />
     <g filter="url(#t2)">
-      <g transform="translate(196 640)"><Calendario30 riscados={risc} a={a} s={0.8} titulo="" /></g>
-      <Ov id="p6o18" a={a} k={1} x={450} y={950} s={1.5} expr={ve ? "surpresa" : "feliz"} vira={ve ? 0.7 : -0.6} olho={ve ? [20, -4] : [-18, 0]} maoE={ve ? [-60, -90] : [-92, -188 + 10 * s_(a * 9)]} maoD={[60, -84]} />
-      <Ps id="p6m18" a={a} k={4} x={690} y={945} s={1.85} {...MAE30} expr={ve ? "sorri" : "calmo"} vira={0.8} maoE={[-60, -130]} maoD={[50, -322]} />
+      <g transform="translate(225 640)"><Calendario30 riscados={risc} a={a} s={0.8} titulo="" /></g>
+      <Ov id="p6o18" a={a} k={1} x={465} y={950} s={1.5} expr={ve ? "surpresa" : "feliz"} vira={ve ? 0.7 : -0.6} olho={ve ? [20, -4] : [-18, 0]} maoE={ve ? [-60, -90] : [-92, -188 + 10 * s_(a * 9)]} maoD={[60, -84]} />
+      <Ps id="p6m18" a={a} k={4} x={735} y={945} s={1.85} {...MAE30} expr={ve ? "sorri" : "calmo"} vira={0.8} maoE={[-60, -130]} maoD={[50, -322]} />
     </g>
     <circle cx={1430} cy={580} r={46 + 10 * s_(a * 6)} fill="#fff6c8" opacity={0.85} filter="url(#bri2)" />
     <g filter="url(#t2)"><Ps id="p6f18" a={a} k={2} x={lerp(1438, 1426, pt)} y={lerp(608, 618, pt) - 3 * abs(s_(a * 8))} s={lerp(0.24, 0.3, pt)} {...FILHO30} /></g>
