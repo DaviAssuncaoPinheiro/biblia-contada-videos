@@ -1,0 +1,254 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 41,
+ "slug": "41-jesus-parou-por-uma-pessoa",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 vezes que Jesus parou TUDO por uma pessoa só",
+ "decupagem": "claude/roteiro-41-jesus-parou-por-uma-pessoa.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Quatro vezes, Jesus parou tudo por uma pessoa só. E não era gente famosa. Tá escrito: Lucas sete."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que você incomoda Deus. Que tem gente com problema maior que o seu. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Olha quem fez ele parar. A terceira pessoa tinha ido lá pra prender ele.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta falou que só acreditava vendo.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: o homem que entrou pelo teto.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus tava ensinando numa casa, lotada. Não cabia ninguém, nem na porta.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "E chegaram quatro amigos, carregando um homem que não andava. E ninguém abria caminho.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "Eles subiram no telhado, e abriram um buraco.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Imagina a cena. Jesus falando, e caindo barro do teto. E desce um homem, numa maca, bem na frente dele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1f",
+   "texto": "Dava pra Jesus falar: agora não! Só que ele parou. Olhou pra ele. E falou:",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J1",
+   "texto": "Filho, os seus pecados tão perdoados.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I1g",
+   "texto": "E depois: levanta, pega a sua maca, e vai pra casa. Ele entrou pelo teto, e saiu pela porta. Andando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1h",
+   "texto": "Você acha que a sua oração chega na hora errada. Com Jesus, não tem hora errada.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: a mãe que nem pediu ajuda.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Jesus vinha chegando numa cidade chamada Naim, com muita gente. E, na porta da cidade, vinha saindo um enterro.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Era o filho único de uma viúva. Ela já tinha perdido o marido. Agora, o filho.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Duas multidões, uma de frente pra outra. E, no meio daquela gente toda, Jesus viu ela.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Ninguém chamou. Ninguém pediu milagre. Ele chegou perto, e falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J2",
+   "texto": "Não chora.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2f",
+   "texto": "Aí ele encostou a mão onde o moço tava deitado. E o enterro parou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2g",
+   "texto": "Ele falou: moço, levanta. E o moço sentou. E começou a falar!",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2h",
+   "texto": "Lucas conta um detalhe lindo: Jesus entregou o filho pra mãe.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2i",
+   "texto": "Tem dia que você não consegue nem orar. Só chora. E ele vê você, no meio da multidão.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: o homem que foi lá pra prender ele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "Judas já tinha combinado tudo. Chegou um monte de gente armada, com espada e pedaço de pau. E Jesus nem correu.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Só que Pedro puxou a espada, e cortou a orelha de um deles. O nome dele era Malco.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "Pensa na hora. Jesus sendo preso. Sabendo que ia morrer. E ele falou:",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J3",
+   "texto": "Parem. Já chega.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3e",
+   "texto": "E, no meio da própria prisão, ele encostou na orelha de Malco. E curou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I3f",
+   "texto": "Foi a última cura que a Bíblia conta antes da cruz. E foi pra alguém do outro lado.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3g",
+   "texto": "Se você acha que foi longe demais, lembra do Malco. Ele veio pra prender Jesus. E Jesus parou por ele.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta pessoa. A que duvidou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Jesus morreu. E, no domingo, apareceu vivo pros amigos. Só que faltava um: Tomé.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Contaram pra ele. E Tomé falou: só acredito se eu colocar o dedo na marca dos pregos.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Você acha que Deus fica bravo com a sua dúvida? Que ele vira as costas, e vai embora?",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4e",
+   "texto": "Passou uma semana. A porta tava trancada. E Jesus voltou.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4f",
+   "texto": "Ele deu paz pra todo mundo. E foi direto no Tomé.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J4",
+   "texto": "Põe o dedo aqui. Olha as minhas mãos.",
+   "silencio_antes": 0.2,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4g",
+   "texto": "Espera. Quem contou pra ele? Jesus falou quase igual ao que Tomé tinha falado, uma semana antes. Ele ouviu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4h",
+   "texto": "E Tomé só conseguiu falar: meu Senhor, e meu Deus.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F1",
+   "texto": "O que entrou pelo teto. A que só chorava. O que foi prender ele. E o que duvidou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Ele parou pelos quatro. E ele para por você.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Manda pra alguém que acha que incomoda Deus.",
+   "silencio_antes": 0.28
+  }
+ ]
+}
