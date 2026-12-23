@@ -78,14 +78,14 @@ const c4 = (a: number) => { const X = [200, 510, 820, 1130]; return <V>
 </V>; };
 // P5 — Tomé chega com o pão e todo mundo fala ao mesmo tempo
 const c5 = (a: number) => { const k = suave(a, C.p5, P.contaram + 0.6), y = lerp(1290, 1370, k) - (k < 1 ? 18 * abs(s_(a * 10)) : 0), s = lerp(2.25, 2.6, k), falou = a >= P.falou - 0.15; return <V>
-  <Parede6 /><g transform="translate(960 860) scale(1.05)"><Porta6 /></g>
+  <Parede6 /><g transform="translate(960 860) scale(1.05)"><Porta6 fecha={1} /></g>
   <g filter="url(#t2)">
-    {[[PEDRO34, 370, 1, 1340], [ANDRE34, 1530, -1, 1340], [HOMENS38[1], 110, 1, 1220], [HOMENS38[2], 1810, -1, 1220]].map(([p, x, l, yy], i) => <Ps key={i} {...(p as typeof PEDRO34)} id={`p6a5${i}`} a={a + i} k={3} x={x as number} y={(yy as number) - 14 * abs(s_(a * 9 + i * 1.7))} s={2.15} expr={i % 2 ? "sorri" : "fala"} boca={0.4 + 0.6 * abs(s_(a * 13 + i))} vira={(l as number) * 0.55} incl={(l as number) * 6} maoE={l === 1 ? [-50, -130] : [-122, -200 + 22 * s_(a * 9 + i)]} maoD={l === 1 ? [122, -200 + 22 * s_(a * 9 + i)] : [50, -130]} />)}
+    {[[PEDRO34, 370, 1, 1340], [ANDRE34, 1530, -1, 1340], [HOMENS38[1], 110, 1, 1220], [HOMENS38[2], 1810, -1, 1220]].map(([p, x, l, yy], i) => <Ps key={i} {...(p as typeof PEDRO34)} id={`p6a5${i}`} a={a + i} k={3} x={x as number} y={(yy as number) - 14 * abs(s_(a * 9 + i * 1.7))} s={2.15} expr={i % 2 ? "sorri" : "fala"} boca={0.4 + 0.6 * abs(s_(a * 13 + i))} vira={(l as number) * 0.55} incl={(l as number) * 6} maoE={i > 1 ? [-54, -150] : l === 1 ? [-50, -130] : [-122, -200 + 22 * s_(a * 9 + i)]} maoD={i > 1 ? [54, -150 + 10 * s_(a * 9 + i)] : l === 1 ? [122, -200 + 22 * s_(a * 9 + i)] : [50, -130]} />)}
     <Ps {...TOME41} id="p6t5" a={a} x={960} y={y} s={s} expr={falou ? "firme" : "espanto"} vira={falou ? 0 : 0.5 * s_(a * 5)} maoE={[-52, -154]} maoD={[52, -154]} />
     <g transform={`translate(960 ${y}) scale(${s})`}><g transform="translate(0 -174) scale(0.6)"><Cesto6 /></g><Dedos6 pts={[[-52, -148], [52, -148]]} /></g>
     <Ov id="p6o5" a={a} k={1} x={660} y={1290} s={1.5} expr="ri" pulo={20 * abs(s_(a * 8))} vira={0.4} olho={[18, -20]} maoE={[-100, -180]} maoD={[106, -190]} />
   </g>
-  {([["sol", 470, 420, -1], ["coracao", 1420, 340, -1], ["exclama", 1740, 500, 1]] as const).map(([t, x, yy, l], i) => <g key={t} transform={`translate(${x} ${yy + 10 * s_(a * 6 + i * 2)})`}><Bolha6 tipo={t} lado={l} s={salta(a, P.contaram + 0.05 + i * 0.28, 0.25) * 0.95} /></g>)}
+  {([["sol", 470, 420, -1], ["coracao", 1420, 340, -1], ["exclama", 1755, 262, 1]] as const).map(([t, x, yy, l], i) => <g key={t} transform={`translate(${x} ${yy + 10 * s_(a * 6 + i * 2)})`}><Bolha6 tipo={t} lado={l} s={salta(a, P.contaram + 0.05 + i * 0.28, 0.25) * 0.95} /></g>)}
 </V>; };
 // P6 — só acredito se eu colocar
 const c6 = (a: number) => { const q = salta(a, P.acred - 0.05, 0.3, 1.4); return <V>
@@ -264,7 +264,7 @@ const c21 = (a: number) => { const ergue = P.meu2 + 0.22, de = a >= ergue, k = s
   <g filter="url(#t2)">
     {!de ? <g>
       <Ps {...JESUS2} id="p6j21" a={a} x={lerp(520, 700, m)} y={1350} s={2.8} expr="sorri" vira={0.5} olho={[20, 14]} incl={8} maoE={[-46, -110]} maoD={[lerp(66, 118, m), lerp(-120, -160, m)]} />
-      <g transform="translate(1200 1290) scale(3)"><Ajoelha38 {...TOME41} id="p6k21" a={a} expr={a > P.senhor + 0.3 ? "sorri" : "chora"} lagrima={1} vira={-0.4} olho={[-14, -10]} incl={-7} maoE={[-30, -190]} maoD={[30, -190]} /></g>
+      <g transform="translate(1200 1290) scale(3)"><Ajoelha38 {...TOME41} id="p6k21" a={a} expr={a > P.senhor + 0.3 ? "sorri" : "chora"} lagrima={1} vira={-0.4} incl={-7} maoE={[-30, -190]} maoD={[30, -190]} /></g>
     </g> : <g>
       <Ps {...TOME41} id="p6t21" a={a} x={lerp(1200, 1070, k)} y={lerp(1560, 1470, k)} s={2.9} expr="sorri" lagrima={1} vira={-0.35} incl={-8 * k} maoE={[-100, -168]} maoD={[30, -140]} />
       <Ps {...JESUS2} id="p6j21b" a={a} x={lerp(700, 760, k)} y={lerp(1350, 1470, k)} s={2.9} expr="sorri" vira={0.4} incl={7 * k} maoE={[-50, -120]} maoD={[lerp(118, 126, k), lerp(-160, -182, k)]} />

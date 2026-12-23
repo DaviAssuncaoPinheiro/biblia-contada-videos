@@ -52,3 +52,4 @@ As regras descrevem os vencedores, mas ainda não separam os vídeos novos.
 | 38 Mulheres que todo mundo julgou | 7/8 | 4:05 estimado; "você" por minuto baixo (vídeo de histórias); aposta em envio entre mulheres |
 | 39 Quatro que ninguém escolheria | 6/8 | 3:59 estimado; falta 1 s de duração e "você" por minuto; molde dos virais e 4º item guardado no gancho |
 | 40 Quatro coisas que Deus fez hoje | 7/8 | 3:58 estimado; falta só a duração (2 s); molde dos virais, 3º e 4º itens guardados no gancho |
+| 41 Quatro vezes que Jesus parou por uma pessoa | 6/8 | 3:48 estimado; faltam duração e um item do molde; 3ª e 4ª pessoas guardadas no gancho |

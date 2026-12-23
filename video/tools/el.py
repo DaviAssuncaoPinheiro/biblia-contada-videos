@@ -41,7 +41,7 @@ VOICE_SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use
 def tts_ts(text, voice_id, out_mp3, model="eleven_v4", fmt="mp3_44100_192", prev=None, nxt=None, lang="pt", seed=None):
     """TTS with character timestamps. Writes out_mp3 and out_mp3.json (alignment)."""
     body = {"text": text, "model_id": model, "voice_settings": dict(VOICE_SETTINGS)}
-    if model == "eleven_v4":
+    if model.startswith("eleven_v4"):
         body["voice_settings"] = {"stability": 0.5, "similarity_boost": 0.75}
     if lang and model != "eleven_multilingual_v2":
         body["language_code"] = lang

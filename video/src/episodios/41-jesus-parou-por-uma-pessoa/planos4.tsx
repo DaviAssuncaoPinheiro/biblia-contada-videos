@@ -226,7 +226,7 @@ const c18 = (a: number) => { const b = salta(a, M.moco - 0.08, 0.25), m = a > M.
     <g transform={`translate(${830 + m} 955) scale(1.5)`}><Maca41 id="p4m18" lenco /></g>
     <Ov id="p4o18" a={a} k={1} x={250} y={1140} s={2} expr="medo" vira={0.55} olho={[22, 8]} maoE={[-22, -150]} maoD={[22, -150]} />
   </g>
-  <Balao x={1330} y={150} w={780} h={165} txt={["MOÇO, *LEVANTA*"]} tam={82} ponta={[1470, 420]} s={b} />
+  <Balao x={1330} y={178} w={780} h={165} txt={["MOÇO, *LEVANTA*"]} tam={82} ponta={[1470, 420]} s={b} />
 </V>; };
 // 19 — o moço sentou (batida principal)
 const c19 = (a: number) => { const q = salta(a, SENTA, 0.36, 1.6), v = k01(a, SENTA, C.p20 + 0.2); return <V>
