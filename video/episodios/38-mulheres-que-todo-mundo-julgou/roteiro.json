@@ -1,0 +1,236 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 38,
+ "slug": "38-mulheres-que-todo-mundo-julgou",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 mulheres que todo mundo julgou. Menos Jesus",
+ "decupagem": "claude/roteiro-38-mulheres-que-todo-mundo-julgou.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Todo mundo já tinha julgado essa mulher. Jesus não. Tá escrito: João oito."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que Deus te vê do jeito que o povo te vê. Esquece.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Tem quatro mulheres na Bíblia que todo mundo julgou. Presta atenção no que Jesus fala pra cada uma.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta é essa aí. Já tavam com a pedra na mão.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: a mulher que entrou sem ser convidada.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Jesus tava comendo na casa de Simão, um homem religioso, respeitado. E entrou uma mulher que a cidade inteira chamava de pecadora.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Ela não falou nada. Só chorava. As lágrimas caíam no pé de Jesus, e ela secava com o próprio cabelo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "E Simão pensou: se ele soubesse quem é essa aí… Só pensou. E Jesus respondeu:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J1",
+   "texto": "Simão, tá vendo essa mulher? Você não me deu nem água pro pé. Ela lavou com as lágrimas.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I1e",
+   "texto": "E, pra ela, ele falou:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J2",
+   "texto": "Os seus pecados tão perdoados. Vai em paz.",
+   "silencio_antes": 0.15,
+   "voz": "jesus"
+  },
+  {
+   "id": "I1f",
+   "texto": "Talvez ainda tenha gente que te chama pelo seu erro. Simão viu o passado dela. Jesus viu o choro. E ele vê o seu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: a mulher que encostou nele escondido.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "Fazia doze anos que ela tava doente. Gastou tudo com médico, e só piorava. E, pela lei, ela era impura. Ninguém podia encostar nela.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2c",
+   "texto": "Então ela foi por trás, no meio da multidão, e tocou só na roupa dele. E sarou na hora.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "Dava pra ir embora quietinha. Só que Jesus parou, e perguntou: quem encostou em mim? E os discípulos: ué, tá todo mundo apertando o senhor!",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "Ela veio tremendo. Achou que ia levar bronca. E Jesus falou:",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J3",
+   "texto": "Filha, a sua fé te curou.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I2f",
+   "texto": "Filha. Nos evangelhos, é a única mulher que ele chama assim. Ela queria sair sem ninguém ver. E ele fez questão que todo mundo ouvisse.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2g",
+   "texto": "Se você tem uma dor que você esconde até dentro da sua casa, ele já sentiu.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: a mulher que ia no poço ao meio-dia.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "No sol mais quente, quando não tinha ninguém. Ela já tinha tido cinco maridos. E você sabe como o povo fala.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "E ela era samaritana. Judeu não usava nem o copo de samaritano. Aí Jesus, sentado no poço, pediu:",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "J4",
+   "texto": "Me dá um pouco de água?",
+   "silencio_antes": 0.16,
+   "voz": "jesus"
+  },
+  {
+   "id": "I3d",
+   "texto": "Ela até estranhou. E, conversando, ele falou da vida dela inteirinha. Dos cinco. E do que tava com ela agora.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3e",
+   "texto": "Ele sabia de tudo. E continuou sentado ali, conversando.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3f",
+   "texto": "Sabe o que ela fez? Largou o pote, e correu pra cidade. Foi atrás do mesmo povo que falava dela. E gritava: vem ver um homem que sabe tudo o que eu fiz! E muita gente acreditou em Jesus por causa dela.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3g",
+   "texto": "Você não precisa chegar pra Deus com a sua história arrumada. Ele já sabe a sua. E quer conversar com você.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A das pedras.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Pegaram ela traindo o marido, e jogaram no meio de todo mundo. E o homem? Ninguém trouxe.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "E perguntaram: a lei manda apedrejar. E o senhor, o que diz?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4d",
+   "texto": "Jesus não respondeu. Ele abaixou, e começou a escrever no chão, com o dedo. Eles insistiram. Aí ele levantou:",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "J5",
+   "texto": "Quem nunca pecou, joga a primeira pedra.",
+   "silencio_antes": 0.18,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4e",
+   "texto": "E ninguém jogou. Foram saindo, um por um. Os mais velhos primeiro.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I4f",
+   "texto": "Até que ficou só ela, e Jesus. O único ali que nunca tinha pecado. O único que podia jogar. E ele falou:",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "J6",
+   "texto": "Eu também não te condeno. Vai, e não peca mais.",
+   "silencio_antes": 0.2,
+   "voz": "jesus"
+  },
+  {
+   "id": "I4g",
+   "texto": "Ele não falou que tava certo. Só que, primeiro, ele tirou ela do meio das pedras. E com você é igual. Ele não começa pela pedra.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "O povo chamava de pecadora. De impura. De falada. E Jesus chamou de filha. Então, o que falaram de você não é a última palavra.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda pra uma mulher que precisa ouvir isso hoje.",
+   "silencio_antes": 0.28
+  }
+ ]
+}
