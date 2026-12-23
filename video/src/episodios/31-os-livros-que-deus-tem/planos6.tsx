@@ -50,7 +50,7 @@ const c2 = (a: number) => {
     <Luz x={1220} y={530} rx={620} ry={560} o={0.9} />
     <g transform="translate(1220 530)"><Raios27 a={a} r={640} op={0.5} /></g>
     <g filter="url(#t2)">
-      <g transform={`translate(1220 ${528 + 6 * s_(a * 3)}) scale(${1 + 0.05 * salta(a, M.vida - 0.05, 0.3) - 0.0})`}><LivroFechado31 qual="vida" s={1.68} />
+      <g transform={`translate(1220 ${528 + 6 * s_(a * 3)}) scale(${1 + 0.05 * salta(a, M.vida - 0.05, 0.3) - 0.0})`}><LivroFechado31 qual="vida" s={1.6} />
         <g fontFamily={FONTE.titulo} textAnchor="middle" fill="#fffaf0" stroke={L} strokeWidth={8} paintOrder="stroke"><text x={40} y={-90} fontSize={132}>LIVRO DA</text>{a > M.vida - 0.12 && <g transform={`translate(40 150) scale(${salta(a, M.vida - 0.12, 0.28)})`}><text fontSize={256} fill="#c8392b" stroke="#fffaf0" strokeWidth={20}>VIDA</text></g>}</g></g>
       <g transform="translate(440 1010)">{PILHA.map((c, i) => { const q = suave(a, ts[i] - 0.12, ts[i] + 0.06); return q <= 0 ? null : <g key={c} transform={`translate(${lerp(-700, (i % 2 ? 14 : -10), q)} ${-i * 64})`}><Deitado6 cor={c} /></g>; })}</g>
       <Ov id="p6b" a={a} k={1} x={440} y={1010 - h} s={1.75} expr={a > M.vida ? "ri" : "surpresa"} vira={0.7} olho={[22, -4]} pulo={pulo / 1.75} incl={6 * suave(a, ts[3], ts[3] + 0.3)} maoE={[-84, -170]} maoD={[108, -186 + 10 * s_(a * 7)]} />
@@ -74,9 +74,9 @@ const Discipulos: React.FC<{ a: number; id: string; dx?: number; freeze?: number
 const c3 = (a: number) => { const chega = Easing.out(Easing.quad)(k01(a, C.p3, M.pul)); return <V>
   <Terra29 id="p6t3" a={a} estrada />
   <g filter="url(#t2)">
-    <Discipulos a={a} id="p6d3" dx={lerp(-420, 40, chega)} chapeus />
+    <Discipulos a={a} id="p6d3" dx={lerp(-160, 60, chega)} chapeus />
     <Ps id="p6j3" a={a} k={2} x={1620} y={1130} s={2.35} {...JESUS2} expr="sorri" vira={-0.7} maoE={[-84, -170]} maoD={[68, -130]} />
-    <Ov id="p6c" a={a} k={1} x={lerp(60, 250, chega)} y={1130} s={1.85} expr="ri" vira={0.6} pulo={44 * abs(s_((a - C.p3) * 6))} maoE={[-96, -200]} maoD={[96, -200]} />
+    <Ov id="p6c" a={a} k={1} x={lerp(190, 250, chega)} y={1130} s={1.85} expr="ri" vira={0.6} pulo={44 * abs(s_((a - C.p3) * 6))} maoE={[-96, -200]} maoD={[96, -200]} />
   </g>
 </V>; };
 const c4 = (a: number) => { const q = Easing.in(Easing.quad)(k01(a, M.dem - 0.15, C.p5 + 0.2)), x = lerp(1330, 2160, q), pula = abs(s_(a * 9)); return <V>

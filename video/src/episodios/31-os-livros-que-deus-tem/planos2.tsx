@@ -218,18 +218,17 @@ const c15 = (a: number) => { const k = suave(a, M.mas + 0.15, M.escr2 + 0.5); re
 </V>; };
 // ---------------------------------------------------------------- P16 — GOLPE: o óleo dourado na cabeça dele
 const c16 = (a: number) => {
-  const q = suave(a, C.p16 + 0.05, UNG - 0.15), f = k01(a, UNG - 0.14, UNG), on = a >= UNG, hx = lerp(1320, 1100, q), hy = lerp(520, 345, q);
-  const DX = 900, DY = 1420, S = 2.6, topo = DY - 358 * S;
+  const q = suave(a, C.p16 + 0.05, UNG - 0.15), f = k01(a, UNG - 0.14, UNG), on = a >= UNG, hx = lerp(1300, 1090, q), hy = lerp(580, 430, q);
+  const DX = 900, DY = 1480, S = 2.6, topo = DY - 358 * S;
   return <V>
     <Sala chao={880} />
     {on && <><ellipse cx={DX} cy={600} rx={620} ry={520} fill="#ffe27a" opacity={0.85} filter="url(#bri2)" /><g transform={`translate(${DX} 620) rotate(${a * 14})`} opacity={0.5 * k01(a, UNG, UNG + 0.2)}>{Array.from({ length: 12 }, (_, i) => <path key={i} d="M0 0 L-70 -800 L70 -800 Z" fill="#fff6c8" transform={`rotate(${i * 30})`} />)}</g></>}
     <g filter="url(#t2)">
       {[0, 1, 2].map((i) => <Ps key={i} id={`p2ic${i}`} a={a} k={i + 2} x={110 + i * 195} y={1010 + (i % 2) * 30} s={1.6} {...IRMAOS31[i]} expr={on ? "espanto" : "calmo"} vira={0.6} />)}
-      <Ps id="p2sm16" a={a} k={5} x={1560} y={1340} s={2.7} {...SAMUEL31} expr="sorri" vira={-0.6} incl={-6} maoE={[(hx + 110 - 1560) / 2.7, (hy - 60 - 1340) / 2.7]} maoD={[60, -130]} />
+      <Ps id="p2sm16" a={a} k={5} x={1490} y={1400} s={3} {...SAMUEL31} expr="sorri" vira={-0.6} incl={-6} maoE={[(hx + 112 - 1490) / 3, (hy - 64 - 1400) / 3]} maoD={[60, -130]} />
       <Ps id="p2dv16" a={a} k={4} x={DX} y={DY} s={S} ss={amassa(a, [UNG], 0.05, 0.3)} {...DAVI31} expr={on ? (a > UNG + 0.25 ? "sorri" : "olhos-fechados") : "espanto"} vira={0.1} maoE={[-66, -128]} maoD={[66, -128]} />
-      <g transform={`translate(${hx} ${hy})`}><Chifre rot={lerp(20, -26, q)} /></g>
-      {f > 0 && <path d={`M${hx - 6} ${hy + 30} C${hx - 90} ${hy + 40} ${DX + 40} ${topo - 90} ${DX + 6} ${lerp(hy + 40, topo + 14, f)}`} fill="none" stroke={L} strokeWidth={36} strokeLinecap="round" />}
-      {f > 0 && <path d={`M${hx - 6} ${hy + 30} C${hx - 90} ${hy + 40} ${DX + 40} ${topo - 90} ${DX + 6} ${lerp(hy + 40, topo + 14, f)}`} fill="none" stroke="#f6c945" strokeWidth={26} strokeLinecap="round" />}
+      <g transform={`translate(${hx} ${hy})`}><Chifre s={1.25} rot={lerp(20, -26, q)} /></g>
+      {f > 0 && [[L, 36], ["#f6c945", 26]].map(([cor, sw]) => <path key={cor} d={`M${hx - 6} ${hy + 34} C${hx - 90} ${hy + 44} ${DX + 40} ${topo - 90} ${DX + 6} ${topo + 14}`} fill="none" stroke={cor as string} strokeWidth={sw as number} strokeLinecap="round" pathLength={1} strokeDasharray={`${f} 2`} />)}
       {on && (() => { const d = suave(a, UNG, UNG + 0.5); return <path d={`M${DX - 100 * (0.4 + 0.6 * d)} ${topo + 30} Q${DX} ${topo - 24} ${DX + 100 * (0.4 + 0.6 * d)} ${topo + 30} q4 ${40 + 90 * d} -16 ${44 + 94 * d} q-18 -6 -14 ${-40 - 60 * d} q-14 -22 -34 -4 q-8 ${20 + 30 * d} -22 ${10 + 20 * d} q-10 -26 -30 -32 q-30 -6 -42 20 q2 ${30 + 60 * d} -16 ${34 + 60 * d} q-20 -4 -12 ${-50 - 60 * d} q-14 -4 -14 -4 Z`} fill="#f6c945" stroke={L} strokeWidth={5} strokeLinejoin="round" />; })()}
       <Ov id="p2o16" a={a} k={1} x={360} y={1250} s={2} expr={on ? "ri" : "surpresa"} vira={0.6} olho={[20, -14]} pulo={on ? 30 * abs(s_((a - UNG) * 9)) : 0} maoE={on ? [-104, -172] : [-56, -90]} maoD={on ? [104, -172] : [108, -150]} />
     </g>
@@ -258,17 +257,17 @@ const c18 = (a: number) => { const k = suave(a, C.p18, C.p19), g = salta(a, M.ac
 // ---------------------------------------------------------------- P19 — a ovelha amassa o balão com o livro; Bia abraça o livro
 const c19 = (a: number) => {
   const bate = k01(a, PAF - 0.16, PAF), on = a >= PAF, m = k01(a, PAF, PAF + 0.35), voo = suave(a, PAF + 0.12, M.leu - 0.08), tem = voo >= 1;
-  const lx = lerp(lerp(560, 690, bate), 1130, voo), ly = lerp(lerp(440, 560, bate), 1350 - 158 * 2.7, voo) - 170 * s_(Math.PI * voo);
+  const lx = lerp(lerp(560, 690, bate), 1130, voo), ly = lerp(lerp(440, 560, bate), 1280 - 158 * 2.7, voo) - 170 * s_(Math.PI * voo);
   return <V>
     <Parque id="p2h19" />
     {tem && <ellipse cx={1150} cy={640} rx={520} ry={460} fill="#fff1b8" opacity={0.85} filter="url(#bri2)" />}
     <g filter="url(#t2)">
-      <Bia id="p2b19" a={a} k={3} x={1150} y={1350} s={2.7} ss={amassa(a, [M.leu - 0.08], 0.07, 0.3)} expr={tem ? "sorri" : on ? "espanto" : "triste"} vira={tem ? 0 : -0.5} incl={tem ? -5 + 2 * s_(a * 4) : 6} maoE={tem ? [-64, -142] : [-66, -128]} maoD={tem ? [64, -142] : [66, -128]} />
+      <Bia id="p2b19" a={a} k={3} x={1150} y={1280} s={2.7} ss={amassa(a, [M.leu - 0.08], 0.07, 0.3)} expr={tem ? "sorri" : on ? "espanto" : "triste"} vira={tem ? 0 : -0.5} incl={tem ? -5 + 2 * s_(a * 4) : 6} maoE={tem ? [-48, -142] : [-66, -128]} maoD={tem ? [48, -142] : [66, -128]} />
       <Ov id="p2o19" a={a} k={1} x={lerp(380, 470, bate)} y={1240 - 70 * s_(Math.PI * k01(a, PAF - 0.3, PAF + 0.1))} s={2.3} expr={tem ? "ri" : "firme"} vira={0.6} olho={[20, -10]} incl={lerp(-10, 12, bate)} maoE={[-56, -90]} maoD={voo > 0 ? [108, -120] : [lerp(60, 110, bate), lerp(-220, -150, bate)]} />
       {m < 1 && <g transform={`translate(${760 - 240 * m} ${420 + 500 * m * m}) rotate(${-4 - 60 * m}) scale(${1 - 0.65 * m} ${(1 - 0.65 * m) * (1 - 0.3 * Math.min(1, m * 5))})`}><BalaoFeio a={a} w={760} h={300} linhas={on ? [] : [["VOCÊ VEIO POR", 80], ["*ACIDENTE*", 120]]} /></g>}
       {on && Array.from({ length: 8 }, (_, i) => { const u = k01(a, PAF, PAF + 0.7), g = (i / 8) * Math.PI * 2; return u < 1 ? <path key={i} transform={`translate(${760 + Math.cos(g) * 460 * u} ${420 + Math.sin(g) * 300 * u + 300 * u * u}) rotate(${i * 45 + 300 * u}) scale(${1 - u * 0.6})`} d="M-40 -20 L30 -34 L14 32 Z" fill="#b9aec4" stroke={L} strokeWidth={5} strokeLinejoin="round" /> : null; })}
       <g transform={`translate(${lx} ${ly})`}><LivroFechado31 qual="dias" s={tem ? 0.62 : 0.5} rot={tem ? -5 + 2 * s_(a * 4) : lerp(-30, 14, bate) + 360 * voo} /></g>
-      {tem && [-1, 1].map((l) => <circle key={l} cx={1150 + l * 66 * 2.7} cy={1350 - 142 * 2.7} r={33} fill="#ecbd96" stroke={L} strokeWidth={9} />)}
+      {tem && [-1, 1].map((l) => <circle key={l} cx={1150 + l * 48 * 2.7} cy={1280 - 142 * 2.7} r={33} fill="#ecbd96" stroke={L} strokeWidth={9} />)}
     </g>
     {on && <Impacto a={a} de={PAF} x={760} y={430} r={330} n={12} />}
     {tem && <Brilhos a={a} pts={[[800, 500, 32], [1560, 460, 36], [1520, 830, 26]]} />}

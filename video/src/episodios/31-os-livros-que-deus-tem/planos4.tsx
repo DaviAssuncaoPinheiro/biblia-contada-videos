@@ -82,7 +82,7 @@ const c4 = (a: number) => {
     <g filter="url(#t2)">
       <g transform={`translate(1070 ${lerp(1500, 640, entra(a, C.p4 - 0.06))})`}><Livro31 qual="bem" a={a} s={1.38} rot={-1} vira={vira} linhas={vira < 0.5 ? 6 : 0}
         esq={vira >= 0.5 ? <g><g transform="translate(0 -40) scale(1.35)"><Casal /></g><path d="M-170 120 q45 -9 90 0 t90 0 t90 0 M-170 180 q45 -9 90 0 t90 0" fill="none" stroke="#a48d6f" strokeWidth={6} strokeLinecap="round" /></g> : undefined}
-        dir={vira >= 0.99 ? <g><clipPath id="p4n1"><rect x={-200} y={-130} width={400 * (linha ? 1 : lk)} height={140} /></clipPath><clipPath id="p4n2"><rect x={-200} y={10} width={400 * (linha ? lk : 0)} height={160} /></clipPath><g clipPath="url(#p4n1)"><text y={-36} fontFamily={FONTE.titulo} fontSize={100} fill={L} textAnchor="middle">ELI</text></g><g clipPath="url(#p4n2)"><text y={106} fontFamily={FONTE.titulo} fontSize={100} fill="#c8392b" textAnchor="middle">E NOA</text></g></g> : undefined} /></g>
+        dir={vira >= 0.99 ? <g><clipPath id="p4n1"><rect x={-200} y={-130} width={400 * (linha ? 1 : lk)} height={140} /></clipPath><clipPath id="p4n2"><rect x={-200} y={10} width={400 * (linha ? lk : 0)} height={160} /></clipPath><g clipPath="url(#p4n1)"><text y={-36} fontFamily={FONTE.titulo} fontSize={92} fill={L} textAnchor="middle">QUEM NÃO</text></g><g clipPath="url(#p4n2)"><text y={106} fontFamily={FONTE.titulo} fontSize={92} fill="#c8392b" textAnchor="middle">DESISTIU</text></g></g> : undefined} /></g>
       {a < M.escr - 0.05
         ? <g transform={`translate(${lerp(1640, 800, suave(a, M.mandou - 0.2, M.mandou + 0.35))} ${lerp(720, 470, s_(Math.PI * vira))}) rotate(66)`}><MaoDeus30 a={a} s={0.66} semLuz /></g>
         : <g transform={`translate(${px} ${py + 7 * s_(a * 30) * (k < 1 ? 1 : 0)})`}><Pena31 s={1.25} rot={8} /><g transform="translate(150 -250) rotate(64)"><MaoDeus30 a={a} s={0.56} semLuz /></g></g>}
@@ -233,14 +233,14 @@ const c15 = (a: number) => <V>
   <Rua a={a} id="p4k15" />
   <g filter="url(#t2)">
     <Montado a={a} x={620} y={1080} s={1.7} />
-    <Ps id="p4h15" a={a} k={3} x={1540} y={1180 - 8 * abs(s_(a * 8))} s={2.3} {...HAMA31} pele="#e8957a" expr="triste" vira={0.2} incl={8} maoE={[-96, -176]} maoD={[50, -130]} />
-    <Redea de={[1088, 560]} ate={[1540 - 96 * 2.3, 1180 - 176 * 2.3]} />
-    <circle cx={1540 - 96 * 2.3} cy={1180 - 176 * 2.3} r={26} fill="#e8957a" {...J} />
-    <Ov id="p4o15" a={a} k={1} x={960} y={1200} s={1.6} expr="surpresa" vira={0.7} olho={[22, -8]} maoE={[-56, -90]} maoD={[108, -176]} />
+    <Ps id="p4h15" a={a} k={3} x={1720} y={1180 - 8 * abs(s_(a * 8))} s={2.3} {...HAMA31} pele="#e8957a" expr="triste" vira={0.2} incl={8} maoE={[-96, -176]} maoD={[50, -130]} />
+    <Redea de={[1088, 560]} ate={[1720 - 96 * 2.3, 1180 - 176 * 2.3]} />
+    <circle cx={1720 - 96 * 2.3} cy={1180 - 176 * 2.3} r={26} fill="#e8957a" {...J} />
+    <Ov id="p4o15" a={a} k={1} x={1040} y={1190} s={1.7} expr="surpresa" vira={0.7} olho={[22, -8]} maoE={[-56, -90]} maoD={[108, -176]} />
   </g>
   <Petalas a={a} />
 </V>;
-const cam15 = (a: number) => camEntre(a, M.quem - 0.2, C.p16 - 0.1, [1.55, 620, 350], [1.45, 1320, 700]);
+const cam15 = (a: number) => camEntre(a, M.quem - 0.2, C.p16 - 0.1, [1.3, 760, 480], [1.4, 1400, 700]);
 // ---------------------------------------------------------------- P16 — Hamã, vermelho de vergonha; a ovelha ri
 const c16 = (a: number) => {
   const joga = k01(a, M.homem - 0.05, M.homem + 0.4), treme = 3 * s_(a * 34), hx = 1130, hy = 1420, hs = 3.1, mx = hx - 96 * hs, my = hy - 160 * hs;
@@ -295,7 +295,7 @@ const c19 = (a: number) => {
         esq={<g><g transform={`translate(0 -50) scale(${1.45 * L1})`}><Ic1 /></g><path d="M-170 130 L170 130" stroke={L} strokeWidth={8} strokeLinecap="round" /></g>}
         dir={<g><g transform="translate(0 -50)"><Conta4 s={1.45 * L2} pago={L2} /></g><path d="M-170 130 L170 130" stroke={L} strokeWidth={8} strokeLinecap="round" /></g>} /></g>}
       <Bia id="p4b19" a={a} k={3} x={480} y={1270} s={2.6} expr={feliz ? "sorri" : "triste"} vira={feliz ? 0.7 : 0} incl={feliz ? -3 : 6} maoE={[-40, -150]} maoD={[48, -150]} frente={<g transform="translate(6 -148)"><Prato4 /></g>} />
-      <Ov id="p4o19" a={a} k={1} x={880} y={1240} s={1.8} expr={a > M.ta ? "ri" : feliz ? "surpresa" : "triste"} vira={feliz ? 0.5 : -0.6} olho={feliz ? [18, -14] : [-20, -10]} ss={amassa(a, [M.ta + 0.1], 0.12, 0.3)} maoE={[-56, -90]} maoD={a > M.ta ? [90, -190] : [56, -90]} />
+      <Ov id="p4o19" a={a} k={1} x={880} y={1140} s={1.85} expr={a > M.ta ? "ri" : feliz ? "surpresa" : "triste"} vira={feliz ? 0.5 : -0.6} olho={feliz ? [18, -14] : [-20, -10]} ss={amassa(a, [M.ta + 0.1], 0.12, 0.3)} maoE={[-56, -90]} maoD={a > M.ta ? [90, -190] : [56, -90]} />
     </g>
     <Placa x={1360} y={200} w={880} rot={-3} linhas={[["TÁ *ANOTADO*", 130]]} s={a < M.ta ? 0 : lerp(1.8, 1, k01(a, M.ta, M.ta + 0.16))} />
     {car > 0 && <g transform={`translate(1700 800) rotate(-12) scale(${car})`}><circle r={96} fill="#fffaf0" opacity={0.95} /><circle r={96} fill="none" stroke="#c8392b" strokeWidth={14} /><path d="M-46 4 L-12 40 L52 -34" fill="none" stroke="#c8392b" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" /></g>}
