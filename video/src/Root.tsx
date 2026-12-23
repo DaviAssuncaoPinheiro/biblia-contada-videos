@@ -83,6 +83,8 @@ import { Capa31 } from "./episodios/31-os-livros-que-deus-tem/capa";
 import { Ep31, QUADROS_EP31 } from "./episodios/31-os-livros-que-deus-tem";
 import { Capa34 } from "./episodios/34-o-que-voce-leva-pro-ceu/capa";
 import { Ep34, QUADROS_EP34 } from "./episodios/34-o-que-voce-leva-pro-ceu";
+import { Capa35 } from "./episodios/35-o-que-jesus-nunca-fez/capa";
+import { Ep35, QUADROS_EP35 } from "./episodios/35-o-que-jesus-nunca-fez";
 import { Capa33 } from "./episodios/33-o-que-o-diabo-nao-sabe/capa";
 import { Ep33, QUADROS_EP33 } from "./episodios/33-o-que-o-diabo-nao-sabe";
 import { Capa32 } from "./episodios/32-o-que-jesus-ta-fazendo-agora/capa";
@@ -275,6 +277,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Levar34Mudo" component={Ep34} durationInFrames={QUADROS_EP34} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaLevar34" component={Capa34} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaLevar34Vertical" component={Capa34} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
+    <Composition id="Jesus35" component={Ep35} durationInFrames={QUADROS_EP35} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Jesus35Mudo" component={Ep35} durationInFrames={QUADROS_EP35} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaJesus35" component={Capa35} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaJesus35Vertical" component={Capa35} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="Diabo33" component={Ep33} durationInFrames={QUADROS_EP33} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
     <Composition id="Diabo33Mudo" component={Ep33} durationInFrames={QUADROS_EP33} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="CapaDiabo33" component={Capa33} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
