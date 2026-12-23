@@ -1,0 +1,98 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-11",
+ "slug": "curto-11-por-que-tres",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "teatro de papel recortado em profundidade: a câmera só anda para a frente, sem nenhum corte, e PARA uma única vez, no segundo dia",
+ "titulo": "Maria perdeu Jesus duas vezes (por que três?)",
+ "base": "Lc 2:41-46 · Jo 19:25 · Lc 24:1-7 · Gn 22:4 e Hb 11:19 · Jn 1:17 e 2:10 · Os 6:2",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.27
+  }
+ },
+ "silencio_padrao": 0.1,
+ "silencio_inicial": 0,
+ "silencio_final": 0.35,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Maria perdeu Jesus por três dias. Duas vezes."
+  },
+  {
+   "id": "H3",
+   "texto": "E talvez você esteja num desses dias agora."
+  },
+  {
+   "id": "A1",
+   "texto": "Na primeira, ele tinha doze anos. Era Páscoa, em Jerusalém. Na volta pra casa... cadê o menino?"
+  },
+  {
+   "id": "A2",
+   "texto": "Três dias depois, ela achou ele no templo."
+  },
+  {
+   "id": "B1",
+   "texto": "Uns vinte anos depois: mesma cidade, mesma festa. E ela perde ele de novo. Dessa vez, numa cruz."
+  },
+  {
+   "id": "B2",
+   "texto": "Mas no terceiro dia, o túmulo tava vazio."
+  },
+  {
+   "id": "E1",
+   "texto": "Só que tem um dia que ninguém conta. O segundo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "E2",
+   "texto": "No primeiro, dói. No terceiro, Deus responde. No segundo... não acontece nada.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "E3",
+   "texto": "Talvez seja aí que você tá hoje.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "P1",
+   "texto": "E eu fiz uma coisa pra te fazer companhia nesse dia.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "C0",
+   "texto": "E olha quem já passou por esse dia.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "C1",
+   "texto": "Abraão andou três dias achando que ia perder o filho. No terceiro, Deus devolveu."
+  },
+  {
+   "id": "J1",
+   "texto": "Jonas passou três dias dentro do peixe. E saiu vivo."
+  },
+  {
+   "id": "D1",
+   "texto": "Por que três? A Bíblia não explica. Mas o desenho se repete: no terceiro dia, a história vira."
+  },
+  {
+   "id": "E4",
+   "texto": "Então o segundo dia não é o fim da história. É o meio.",
+   "silencio_antes": 0.12
+  }
+ ],
+ "cta": "~40 s, dentro do segundo dia (o ponto em que a pessoa se reconhece), com a história ainda aberta; depois vêm Abraão, Jonas e a virada"
+}
