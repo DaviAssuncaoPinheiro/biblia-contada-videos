@@ -1,4 +1,4 @@
-// Curto 11 — "Maria perdeu Jesus duas vezes" (por que três?). Vertical 1080x1920, teatro de papel em profundidade, tudo claro, ovelhinha em TODAS as cenas.
+// Curto 11 — "Maria perdeu Jesus por três dias. Duas vezes. Por que três?". Vertical 1080x1920, teatro de papel em profundidade, tudo claro, ovelhinha em TODAS as cenas.
 import React from "react";
 import { Easing } from "remotion";
 import words from "../../../episodios/curto-11-por-que-tres/audio/words.json";
@@ -7,7 +7,7 @@ import { M } from "../../estilo/v2/ovelha2";
 export type Pt = [number, number];
 export type Palavra = { text: string; start: number; end: number; block: string };
 export const W = words as { total: number; blocks: { id: string; start: number; end: number }[]; words: Palavra[] };
-export const FPS = 30, DURACAO = W.total + 0.4, QUADROS = Math.round(DURACAO * FPS);
+export const FPS = 30, DURACAO = Math.round(W.total * 30) / 30, QUADROS = Math.round(DURACAO * FPS);
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9-]/g, "");
 const acha = (b: string, txt: string, n = 1) => { const l = W.words.filter((x) => x.block === b && norm(x.text) === norm(txt)); if (!l[n - 1]) throw new Error(`palavra não achada: ${b} ${txt} ${n}`); return l[n - 1]; };
 /** início / fim da n-ésima ocorrência de uma palavra no bloco (s) */

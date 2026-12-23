@@ -62,7 +62,7 @@ import { Curto5, CapaCurto5, QUADROS_CURTO5 } from "./curtos/05-celular-na-cama"
 import { Curto6, CapaCurto6, QUADROS_CURTO6 } from "./curtos/06-anjo-na-casa";
 import { Curto7, CapaCurto7, QUADROS_CURTO7 } from "./curtos/07-castigo";
 import { Curto8, Curto8B, CapaCurto8, CapaCurto8B, QUADROS_CURTO8 } from "./curtos/08-oracao-rapida";
-import { PorQueTres11, QUADROS as QUADROS_CURTO11 } from "./episodios/curto-11-por-que-tres";
+import { Capa11 as CapaCurto11, PorQueTres11, QUADROS as QUADROS_CURTO11 } from "./episodios/curto-11-por-que-tres";
 import { Matusalem10, CapaMatusalem10, QUADROS as QUADROS_CURTO10 } from "./episodios/curto-10-matusalem";
 import { Curto9, CapaCurto9, QUADROS_CURTO9 } from "./curtos/09-portas";
 import { Sonhos19, CapaSonhos19, QUADROS_EP19 } from "./episodios/19-deus-fala-por-sonho";
@@ -201,6 +201,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CapaLagrimas" component={Capa15} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaLagrimasVertical" component={Capa15} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="PorQueTres" component={PorQueTres11} durationInFrames={QUADROS_CURTO11} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="CapaPorQueTres" component={CapaCurto11} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="PorQueTresMudo" component={PorQueTres11} durationInFrames={QUADROS_CURTO11} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
     <Composition id="Matusalem" component={Matusalem10} durationInFrames={QUADROS_CURTO10} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
     <Composition id="MatusalemMudo" component={Matusalem10} durationInFrames={QUADROS_CURTO10} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
