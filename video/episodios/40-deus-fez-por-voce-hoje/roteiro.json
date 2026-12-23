@@ -1,0 +1,225 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 40,
+ "slug": "40-deus-fez-por-voce-hoje",
+ "formato": "horizontal 1920x1080, 30 fps",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "4 coisas que Deus já fez por você HOJE. E você nem viu",
+ "decupagem": "claude/roteiro-40-deus-fez-por-voce-hoje.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus já fez quatro coisas por você hoje. E você nem viu. Tá escrito: Atos dezessete."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que o seu dia começou quando você pegou o celular. Esquece. Começou bem antes.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "H3",
+   "texto": "Olha o que ele fez antes de você levantar da cama. A terceira aconteceu pelas suas costas.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta tá na Bíblia, e quase ninguém te contou.",
+   "silencio_antes": 0.14
+  },
+  {
+   "id": "I1",
+   "texto": "Um: ele te deu ar.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1b",
+   "texto": "Lá no começo, Deus fez o homem do pó da terra. Tava pronto. Olho, mão, boca. Mas não se mexia.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I1c",
+   "texto": "Aí Deus soprou no nariz dele. E o boneco de barro abriu o olho.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d",
+   "texto": "E ele não soprou só naquele dia. Paulo falou, em Atos dezessete: é Deus quem dá pra todo mundo a vida, e a respiração.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1d2",
+   "texto": "O livro de Jó fala: se Deus puxasse esse ar de volta, todo mundo virava pó de novo. Na mesma hora.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I1e",
+   "texto": "Você respira umas vinte mil vezes por dia. Quantas você pediu? Nenhuma.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Respira fundo aí. Isso que entrou agora foi presente. E ele nem mandou a conta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: ele começou você de novo.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I2b",
+   "texto": "No deserto, o povo tava com fome. E Deus mandou comida do céu. Toda manhã, o chão amanhecia branquinho.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I2b2",
+   "texto": "O povo olhou e perguntou: o que é isso? E o nome ficou esse mesmo. Maná quer dizer: o que é isso?",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2c",
+   "texto": "Só que tinha uma regra: pega só o de hoje. E teve gente que guardou pra amanhã, com medo de faltar.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2d",
+   "texto": "No outro dia, foram olhar. Cheio de bicho. E um fedor!",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2e",
+   "texto": "E lá fora? Tinha maná novinho, no chão, de graça.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I2f",
+   "texto": "A misericórdia de Deus é assim. Lamentações três fala: ela se renova toda manhã.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I2g",
+   "texto": "Então, se você errou feio ontem, a de ontem já foi. A de hoje chegou antes de você acordar. Fresquinha, que nem o maná.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3",
+   "texto": "Três: ele te livrou, e nem te avisou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I3b",
+   "texto": "O rei Saul queria matar Davi. De inveja. Davi não tinha feito nada pra ele. E, um dia, Saul quase conseguiu.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "I3c",
+   "texto": "Tinha uma montanha. Davi corria de um lado. Saul vinha pelo outro lado, com o exército, fechando o cerco. Mais uma curva, e acabou.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3d",
+   "texto": "E, bem nessa hora, chega um mensageiro correndo: rei, volta! Os filisteus invadiram a nossa terra!",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3e",
+   "texto": "E Saul teve que dar meia-volta. Ali, na última curva.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I3f",
+   "texto": "Deram até nome pra aquele lugar: Pedra da Separação.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I3g",
+   "texto": "Davi não viu o mensageiro saindo de casa. Quando ele tava com medo, a ajuda já tava na estrada.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I3h",
+   "texto": "Aquele ônibus que você perdeu. Aquela porta que fechou. Quantas vezes Deus já parou uma coisa no meio do caminho, e você nunca vai saber?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A que quase ninguém te contou.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4b",
+   "texto": "Você acha que Deus olha pra você, e balança a cabeça. Que ele só te aguenta. Que você dá trabalho demais, e ele já tá cansado.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "I4c",
+   "texto": "Agora abre num livro que quase ninguém lê: Sofonias. Três capítulos. É quase tudo bronca, porque o povo tinha errado feio.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I4d",
+   "texto": "Só que, lá no final, olha o que tá escrito: o Senhor, seu Deus, tá no meio de você. Ele vai ficar muito feliz com você.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "I4e",
+   "texto": "E ele vai se alegrar em você cantando.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4f",
+   "texto": "Cantando. Deus. Por sua causa.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4g",
+   "texto": "Que nem mãe com o filho no colo. O filho nem entende a música. Mas ele conhece aquela voz. E para de chorar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4h",
+   "texto": "Talvez hoje ninguém tenha falado que tá feliz de te ver. Deus falou. Tá escrito.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "O ar que você respirou. A chance nova. O livramento que você nem viu. E uma música, por sua causa.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Você nem viu. Mas ele viu você. E o dia ainda nem acabou.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F3",
+   "texto": "Manda pra alguém que acordou desanimado hoje.",
+   "silencio_antes": 0.28
+  }
+ ]
+}

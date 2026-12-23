@@ -41,7 +41,7 @@ export const ESPIAO39: Pre[] = [{ tunica: "#b9a37a", faixa: "#6b4a30", cabeca: "
 export const SOLDADO39: Pre = { tunica: "#9a5b4a", faixa: "#5a3420", cabeloTipo: "nenhum", barba: "curta", barbaCor: "#3a2419", pele: PELE.media };
 export const MATEUS39: Pre = { tunica: "#4f8a68", faixa: "#e0b04a", manto: { tipo: "xale", cor: "#e9d3a4" }, cabeloTipo: "curto", cabelo: "#5a3420", barba: "cheia", barbaCor: "#5a3420", pele: PELE.media };
 /** JOÃO MARCOS, novo */
-export const MARCOS39: Pre = { tunica: "#e9b44c", faixa: "#8a5631", cabeloTipo: "cacheado", cabelo: "#7a4526", barba: "nenhuma", pele: PELE.clara };
+export const MARCOS39: Pre = { tunica: "#df7a62", faixa: "#8a5631", cabeloTipo: "cacheado", cabelo: "#7a4526", barba: "nenhuma", pele: PELE.clara };
 export const BARNABE39: Pre = { tunica: "#7fb3c8", faixa: "#4f7f96", manto: { tipo: "capa", cor: "#e2905a", cor2: "#b86a3c" }, cabeca: "touca", cabecaCor: "#fbf2de", barba: "cheia", barbaCor: "#8a5631", cabelo: "#8a5631", pele: PELE.media };
 
 // ------------------------------------------------------------------ objetos
