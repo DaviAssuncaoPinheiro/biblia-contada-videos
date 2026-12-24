@@ -16,4 +16,4 @@ export const sai = (a: number, t0: number, t1: number) => Easing.out(Easing.cubi
 export const salta = (a: number, t0: number, dur = 0.26, sobra = 1.6) => (a < t0 ? 0 : Easing.out(Easing.back(sobra))(k01(a, t0, t0 + dur)));
 export const pulo = (a: number, t0: number, alt = 40, dur = 0.42) => { const k = k01(a, t0, t0 + dur); return alt * 4 * k * (1 - k); };
 /** baque: 1 no instante, some em d segundos */
-export const baque = (a: number, t0: number, d = 0.4) => (a < t0 || a > t0 + d ? 0 : Math.pow(1 - (a - t0) / d, 1.7));
+export const baque = (a: number, t0: number, d = 0.4) => (a < t0 || a > t0 + d ? 0 : Math.pow(Math.max(0, 1 - (a - t0) / d), 1.7));

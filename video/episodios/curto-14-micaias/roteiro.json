@@ -1,0 +1,101 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-14",
+ "slug": "curto-14-micaias",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "ovelhinha do canal em ação, amanhecer laranja",
+ "titulo": "Quatrocentos profetas erraram no mesmo dia",
+ "base": "1Rs 22:6-8, 10-14, 17, 24-37 · Dt 18:22",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.5,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Quatrocentos profetas erraram no mesmo dia.",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "E o único que acertou... levou um tapa na cara.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "P1",
+   "texto": "Já te profetizaram uma coisa que não aconteceu?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P2",
+   "texto": "Então escuta.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "R1",
+   "texto": "O rei Acabe queria ir pra guerra. E os quatrocentos falaram: vai, que Deus te dá a vitória!",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R2",
+   "texto": "Faltava um: Micaías. E o rei: eu odeio esse homem, ele nunca fala coisa boa de mim!",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "M1",
+   "texto": "Micaías avisou: se você for, vai dar errado.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "T1",
+   "texto": "Levou o tapa. E foi preso, a pão e água.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "B1",
+   "texto": "O rei foi pra guerra mesmo assim. Só que disfarçado, pra ninguém achar ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "B2",
+   "texto": "Aí um soldado puxou o arco... e atirou, sem saber em quem.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "CT",
+   "texto": "Comenta EU QUERO, que eu te mando a Bíblia onde você lê a conversa dos personagens.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "A flecha achou o rei. Bem na brecha da armadura.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Quatrocentos falaram bonito. Um falou a verdade.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D1",
+   "texto": "A Bíblia diz: se o profeta falou e não aconteceu, não foi Deus. Não tenha medo dele.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "E1",
+   "texto": "Tem gente entrando em dois mil e vinte e sete com medo de profecia. Mostra isso pra ela.",
+   "silencio_antes": 0.25
+  }
+ ]
+}
