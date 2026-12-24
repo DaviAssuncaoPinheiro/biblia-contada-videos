@@ -1,0 +1,136 @@
+{
+ "origem": "reaproveitado de anuncio-v1 e anuncio-v2 (sem geração nova)",
+ "mix": {
+  "dur": 29.923,
+  "musica_fala_db": -16,
+  "musica_silencio_db": -10,
+  "fade_final_s": 0.5,
+  "musica_secoes": [
+   {
+    "de": 0,
+    "fala_db": -17.5,
+    "silencio_db": -11
+   },
+   {
+    "de": 7.7,
+    "fala_db": -16,
+    "silencio_db": -10
+   }
+  ],
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "armadura",
+    "t": 0,
+    "pico": -22,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "whoosh",
+    "t": 2.071,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 4.609,
+    "pico": -14,
+    "alinha": true,
+    "duck": -4
+   },
+   {
+    "sfx": "whoosh",
+    "t": 7.858,
+    "pico": -22,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 10.43,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 13.324,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 16.504,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 17.885,
+    "pico": -23,
+    "alinha": false,
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 19.432,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.932,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 21.361,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 22.076,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 22.176,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 24.605,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 26.105,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 28.02,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   }
+  ]
+ }
+}

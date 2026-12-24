@@ -1,0 +1,60 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "anuncio-v1-57-quilos",
+ "slug": "anuncio-v1-57-quilos",
+ "formato": "vertical 1080x1920, 30 fps, anúncio pago (Meta), ~27 s",
+ "estilo": "abertura Estilo Mascote (v2) + celular com o site atual (branco/lavanda) + cartão de oferta no estilo do site",
+ "titulo": "A couraça de Golias pesava 57 quilos",
+ "modelagem": "número específico no quadro 0 (1Sm 17:5; 1SA/livro.yaml: 5 mil siclos ≈ 57 kg) · preço cedo (faixa R$ 27 desde o quadro 0) · produto até 3 s · CTA no meio e no fim · ancoragem R$ 0,41 por livro · garantia 7 dias · v2 (pedido do dono 19/12): voz mais calma (tempo 1,12) e produto mais cedo: H2 curto, sem H3",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "A couraça de Golias pesava cinquenta e sete quilos."
+  },
+  {
+   "id": "H2",
+   "texto": "Tá escrito na Bíblia: cinco mil siclos de bronze.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "No Bíblia Contada, os sessenta e seis livros viram cenas ilustradas, com a explicação do lado, em português simples.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "Tem mapa, linha do tempo e quiz pra fixar o que você leu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O1",
+   "texto": "Tudo por vinte e sete reais, uma vez só. Dá quarenta e um centavos por livro.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "O2",
+   "texto": "E se não gostar, em sete dias você pede o dinheiro de volta.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "CTA",
+   "texto": "Toca em saiba mais e vê por dentro.",
+   "silencio_antes": 0.2
+  }
+ ]
+}
