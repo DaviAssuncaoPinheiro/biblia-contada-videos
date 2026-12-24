@@ -1,0 +1,36 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-13b",
+ "slug": "curto-13-jonatas-b",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "2D fofo de época (cabeça grande, traço redondo), ação de dia",
+ "titulo": "Quem subiria uma montanha contigo pra enfrentar um exército?",
+ "base": "1Sm 13:5-7, 19-22; 14:1-23",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.5,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Quem subiria uma montanha contigo pra enfrentar um exército?",
+   "silencio_antes": 0
+  },
+  {
+   "id": "H2",
+   "texto": "Esses dois subiram. E o exército inteiro correu.",
+   "silencio_antes": 0.1
+  }
+ ]
+}

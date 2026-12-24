@@ -1,0 +1,389 @@
+{
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -21,
+  "musica_silencio_db": -14,
+  "fade_final_s": 0.25,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "tambor_hit",
+    "t": 0.02,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pedras",
+    "t": 0.35,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 1.35,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 2.176,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 2.921,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pouso_heroi",
+    "t": 3.593,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "corrida",
+    "t": 4.493,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tremor_chao",
+    "t": 5.673,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "espada_saca",
+    "t": 6.971,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 8.791,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pisada",
+    "t": 10.197,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 11.053,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "exercito_murmurio",
+    "t": 12.767,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 14.445,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pop",
+    "t": 16.503,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada",
+    "t": 18.587,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada",
+    "t": 18.779,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.555,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 20.227,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "passaros",
+    "t": 21.099,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "passos_corrida",
+    "t": 22.85,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 25.687,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 26.859,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 28.856,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 31.864,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "risada_multidao",
+    "t": 33.688,
+    "pico": -21.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 36.06,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 37.38,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 38.25,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 38.254,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 40.09,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 42.362,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pedras",
+    "t": 44.667,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 46.073,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_terra",
+    "t": 47.033,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 47.567,
+    "pico": -18.9,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pouso_heroi",
+    "t": 48.087,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "espada_golpe",
+    "t": 48.833,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 49.093,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "espada_golpe",
+    "t": 49.353,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 49.613,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 49.833,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 50.033,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "tremor_chao",
+    "t": 51.225,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam",
+    "t": 53.255,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "baque",
+    "t": 53.755,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 54.255,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "baque",
+    "t": 54.705,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 56.403,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 57.573,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 58.789,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "ding",
+    "t": 59.8,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 61.695,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 63.039,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -8
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-13",
+ "slug": "curto-13-jonatas",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "2D fofo de época (cabeça grande, traço redondo), ação de dia",
+ "titulo": "Você sabia que dois homens já botaram um exército inteiro pra correr?",
+ "base": "1Sm 13:5-7, 19-22; 14:1-23",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.5,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Você sabia que dois homens já botaram um exército inteiro pra correr?",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "E um deles, a Bíblia nem fala o nome.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "C1",
+   "texto": "Esse aqui é Jônatas, filho de Saul, o rei de Israel.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "C2",
+   "texto": "Os filisteus tinham invadido a terra dele. Era tanto soldado que parecia areia da praia.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "C3",
+   "texto": "O povo se escondeu em caverna. E espada, só duas: a do rei e a dele.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "L1",
+   "texto": "Enquanto o rei esperava, Jônatas chamou o ajudante que carregava as armas dele: bora lá. Talvez Deus faça alguma coisa por nós.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "L2",
+   "texto": "Talvez. E o ajudante respondeu: vai, eu tô contigo.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "S1",
+   "texto": "Os inimigos zombaram: saíram do buraco! Sobe aqui!",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "CT",
+   "texto": "Comenta EU QUERO, que eu te mando a Bíblia onde você lê a conversa dos personagens.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "S2",
+   "texto": "Era o sinal que Jônatas tava esperando.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "S3",
+   "texto": "Eles subiram a pedra, com a mão e com o pé.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "A1",
+   "texto": "Lá em cima, os dois derrubaram uns vinte!",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "A2",
+   "texto": "Aí a terra tremeu. E os filisteus começaram a lutar uns contra os outros.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Naquele dia, Deus salvou Israel. E começou com dois.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "Todo mundo quer ser o Jônatas. Mas quem é que sobe a pedra contigo?",
+   "silencio_antes": 0.25
+  }
+ ]
+}

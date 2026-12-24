@@ -1,0 +1,382 @@
+{
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -21,
+  "musica_silencio_db": -14,
+  "fade_final_s": 0.25,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "choque_espadas",
+    "t": 0.02,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "choque_espadas",
+    "t": 0.62,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 1.292,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 1.472,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam",
+    "t": 2.12,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "corrida",
+    "t": 2.75,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 4.61,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada_saca",
+    "t": 6.471,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 8.291,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pisada",
+    "t": 9.697,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 10.553,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "exercito_murmurio",
+    "t": 12.267,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 13.945,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pop",
+    "t": 16.003,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada",
+    "t": 18.087,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "espada",
+    "t": 18.279,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.055,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.727,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "passaros",
+    "t": 20.599,
+    "pico": -22.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "passos_corrida",
+    "t": 22.35,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 25.187,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 26.359,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 28.356,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 31.364,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "risada_multidao",
+    "t": 33.188,
+    "pico": -21.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 35.56,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 36.88,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 37.75,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 37.754,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 39.59,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 41.862,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pedras",
+    "t": 44.167,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 45.573,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_terra",
+    "t": 46.533,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 47.067,
+    "pico": -18.9,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pouso_heroi",
+    "t": 47.587,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "espada_golpe",
+    "t": 48.333,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 48.593,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "espada_golpe",
+    "t": 48.853,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 49.113,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 49.333,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 49.533,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "tremor_chao",
+    "t": 50.725,
+    "pico": -17.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam",
+    "t": 52.755,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "baque",
+    "t": 53.255,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 53.755,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "baque",
+    "t": 54.205,
+    "pico": -20.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 55.903,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 57.073,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 58.289,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "ding",
+    "t": 59.3,
+    "pico": -21.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 61.195,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 62.539,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -8
+   }
+  ]
+ }
+}
