@@ -1,0 +1,86 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-15",
+ "slug": "curto-15-ceia-perfeita",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "ovelhinha do canal com roupa de Natal",
+ "titulo": "A ceia perfeita esqueceu o aniversariante",
+ "base": "história inventada, inspirada em Ap 3:20",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.7,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Isso aqui parece a ceia de Natal perfeita.",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "Mas esqueceram o aniversariante do lado de fora.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "H1",
+   "texto": "Jesus bateu em quatro casas. Só uma recebeu ele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "A1",
+   "texto": "Na primeira, a música tava tão alta que ninguém ouviu.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "A2",
+   "texto": "Na segunda, ouviram. Mas tavam brigando por causa de uva-passa.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "A3",
+   "texto": "Na terceira, abriram uma frestinha: agora não, a gente tá tirando foto!",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "CT",
+   "texto": "Quer abrir a sua? Comenta EU QUERO que eu te mando a Bíblia em forma de conversa.",
+   "silencio_antes": 0.75
+  },
+  {
+   "id": "D1",
+   "texto": "Aí ele chegou na última casa. Sem festa, sem peru, um prato só.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "D2",
+   "texto": "A ovelhinha abriu a porta e falou: entra! É pouco, mas dá pra nós dois.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "D3",
+   "texto": "E foi a ceia mais cheia daquela noite.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "E1",
+   "texto": "Tá escrito: eis que estou à porta e bato.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "E2",
+   "texto": "Ainda falta uma casa. A sua.",
+   "silencio_antes": 0.3
+  }
+ ]
+}
