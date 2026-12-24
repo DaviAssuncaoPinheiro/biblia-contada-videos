@@ -1,0 +1,291 @@
+{
+ "sfx": {},
+ "mix": {
+  "musica_fala_db": -21,
+  "musica_silencio_db": -14,
+  "fade_final_s": 0.25,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "tambor_hit",
+    "t": 0.02,
+    "pico": -18,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 0.75,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_terra",
+    "t": 1.4,
+    "pico": -18,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 2.76,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam_grande",
+    "t": 3.17,
+    "pico": -16.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam",
+    "t": 4.518,
+    "pico": -17.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "tum",
+    "t": 7.363,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pisada",
+    "t": 7.811,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pisada",
+    "t": 8.899,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "corrida",
+    "t": 9.695,
+    "pico": -20.8,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tremor_chao",
+    "t": 9.891,
+    "pico": -17.9,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "asas",
+    "t": 13.669,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pouso_heroi",
+    "t": 14.169,
+    "pico": -16.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 14.585,
+    "pico": -18.9,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 15.001,
+    "pico": -16.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 15.983,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_hit",
+    "t": 16.85,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "luz",
+    "t": 17.533,
+    "pico": -19.5,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "impacto_luz",
+    "t": 20.172,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "chicote",
+    "t": 21.804,
+    "pico": -17.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "tum",
+    "t": 21.934,
+    "pico": -18.2,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "baque",
+    "t": 22.473,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "slam",
+    "t": 25.233,
+    "pico": -16.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "pop",
+    "t": 29.117,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 30.689,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 31.521,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 31.793,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 33.229,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 35.529,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh_rev",
+    "t": 36.939,
+    "pico": -20.8,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 41.135,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 43.468,
+    "pico": -21.4,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 44.748,
+    "pico": -18.9,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 47.046,
+    "pico": -21.4,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 49.77,
+    "pico": -20.8,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 51.833,
+    "pico": -18.9,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "asas",
+    "t": 51.933,
+    "pico": -20.1,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tambor_hit",
+    "t": 55.411,
+    "pico": -17.9,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "tum",
+    "t": 57.679,
+    "pico": -20.1,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 58.671,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-12b",
+ "slug": "curto-12-jaco-b",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "anime 2D próprio, luta com arrasto de pano/cabelo, amanhecer laranja",
+ "titulo": "Até onde você iria pra receber a sua bênção?",
+ "base": "Gn 27:1, 18-19, 41 · Gn 32:6-7, 24-31 · Os 12:4",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.5,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Até onde você iria pra receber a sua bênção?",
+   "silencio_antes": 0
+  },
+  {
+   "id": "H2",
+   "texto": "Esse homem agarrou um anjo... e não soltou.",
+   "silencio_antes": 0.1
+  }
+ ]
+}

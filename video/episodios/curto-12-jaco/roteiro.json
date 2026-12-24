@@ -1,0 +1,101 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-12",
+ "slug": "curto-12-jaco",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "anime 2D próprio, luta com arrasto de pano/cabelo, amanhecer laranja",
+ "titulo": "Você sabia que um homem já agarrou um anjo?",
+ "base": "Gn 27:1, 18-19, 41 · Gn 32:6-7, 24-31 · Os 12:4",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.5,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Você sabia que um homem já agarrou um anjo?",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "E falou na cara dele: só te solto se você me abençoar!",
+   "silencio_antes": 0.08
+  },
+  {
+   "id": "M1",
+   "texto": "Jacó tava com medo. O irmão que jurou matar ele vinha chegando... com quatrocentos homens.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "L1",
+   "texto": "Ele ficou sozinho. E do nada, um homem partiu pra cima dele!",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "L2",
+   "texto": "Os dois lutaram até o dia nascer.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "Q1",
+   "texto": "Aí o anjo encostou na coxa dele... e o quadril saiu do lugar.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "Q2",
+   "texto": "Qualquer um soltava. Jacó não soltou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "N1",
+   "texto": "Então o anjo fez uma pergunta estranha: qual é o teu nome?",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "CT",
+   "texto": "Comenta EU QUERO, que eu te mando a Bíblia onde você lê essa conversa inteira. Porque esse nome muda tudo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Anos antes, o pai dele, quase cego, perguntou a mesma coisa: quem é você?",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "E Jacó mentiu: eu sou Esaú. Mentiu, pra ganhar a bênção.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "V1",
+   "texto": "Dessa vez, ele falou a verdade: eu sou Jacó.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "V2",
+   "texto": "E foi ali que ele foi abençoado.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Saiu mancando, com um nome novo: Israel.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "E você... ia segurar, ou ia soltar?",
+   "silencio_antes": 0.25
+  }
+ ]
+}
