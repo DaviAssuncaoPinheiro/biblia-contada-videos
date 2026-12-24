@@ -7,8 +7,8 @@ Modelo: "Jesus bateu em 7 casas na noite de Natal" (Short brasileiro, 2 mi de vi
 - **H1** Jesus bateu em quatro casas. Só uma recebeu ele.
 - **A1** Na primeira, a música tava tão alta que ninguém ouviu.
 - **A2** Na segunda, ouviram. Mas tavam brigando por causa de uva-passa.
-- **A3** Na terceira, abriram uma frestinha: agora não, a gente tá tirando foto!
-- **CT** Quer abrir a sua? Comenta EU QUERO que eu te mando a Bíblia em forma de conversa.
+- **A3** Na terceira, abriram só uma fresta: agora não, a gente tá tirando foto!
+- **CT** Quer abrir a sua? Comenta EU QUERO que eu te mando uma Bíblia diferente, em conversa e explicada.
 - **D1** Aí ele chegou na última casa. Sem festa, sem peru, um prato só.
 - **D2** A ovelhinha abriu a porta e falou: entra! É pouco, mas dá pra nós dois.
 - **D3** E foi a ceia mais cheia daquela noite.

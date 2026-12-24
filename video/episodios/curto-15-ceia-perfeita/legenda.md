@@ -11,5 +11,5 @@ Comenta EU QUERO que eu te mando. Não é uma Bíblia comum: você lê a convers
 Na sua casa o arroz é com ou sem uva-passa? 👇
 
 ## Base bíblica
-História inventada (avisado na tela), inspirada em Ap 3:20: "Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele comigo."
+História inspirada em Ap 3:20 (as quatro casas são criação nossa): "Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele comigo."
 No texto, a frase é de Jesus para a igreja de Laodiceia (Ap 3:14-22).
