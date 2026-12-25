@@ -22,4 +22,7 @@ O filho esquecido já está no canto do quadro 0. Ele só ganha destaque quando 
 | C1 a C5 | Agora, abre. É uma túnica. Jacó mandou fazer uma só. Pro José. Os irmãos viram, e não conseguiam mais nem falar direito com ele. Jogaram o José num poço, e venderam o próprio irmão. Terceiro: ter um filho preferido. | Gn 37:3-4, 37:24, 37:28 |
 | F1 e F2 | Não faltou amor. Sobrou pra um só. Agora manda no grupo da família e pergunta: quem é o preferido? | |
 
-Tempos em `audio/words.json` são estimados até a voz ser gravada (Victor Power, tempo 1.25, uns 340 créditos).
+## Som
+- Voz: Victor Power (`eleven_v4_turbo`, tempo 1.25), 850 caracteres, 17 blocos conferidos palavra a palavra.
+- Trilha: composição própria em MIDI (`tools/musica_preferido18.py`), sem crédito. O tema do gancho volta devagar no piano quando sai o 3º jeito.
+- Efeitos: acervo + síntese (`tools/som_preferido18.py`), sem crédito. Mix em -14 LUFS (`tools/mix.py`).

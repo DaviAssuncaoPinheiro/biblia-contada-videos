@@ -12,7 +12,7 @@ export type Pt = [number, number];
 export type Palavra = { text: string; start: number; end: number; block: string };
 export const W = words as unknown as { total: number; blocks: { id: string; start: number; end: number }[]; words: Palavra[] };
 /** sobra no fim: dá tempo de ler as respostas do grupo e volta ao quadro 0 (loop) */
-export const DURACAO = W.total + 1.1;
+export const DURACAO = W.total;
 export const QUADROS = Math.round(DURACAO * FPS);
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9-]/g, "");
 export const w = (b: string, txt: string, n = 1) => {

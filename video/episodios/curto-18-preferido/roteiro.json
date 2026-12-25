@@ -7,8 +7,12 @@
  "titulo": "3 jeitos de estragar um filho",
  "base": "1Sm 2:12-17, 3:13, 4:11; 1Rs 1:5-6, 2:25; Gn 37:3-4, 37:24-28",
  "silencio_padrao": 0.12,
- "silencio_final": 0.5,
- "voz": "Victor Power (eleven_v4_turbo), tempo 1.25",
+ "silencio_final": 1.6,
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
  "blocos": [
   {
    "id": "H1",
@@ -78,5 +82,12 @@
    "id": "F2",
    "texto": "Agora manda no grupo da família e pergunta: quem é o preferido?"
   }
- ]
+ ],
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ }
 }
