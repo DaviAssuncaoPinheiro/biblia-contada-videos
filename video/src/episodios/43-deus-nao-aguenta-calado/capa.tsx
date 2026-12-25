@@ -1,2 +1,13 @@
+// Capas do ep. 43: a mão gigante carregando a pilha de sacos, a ovelhinha jogando mais um, título do quadro 0 e o carimbo NÃO.
 import React from "react";
-export const Capa43: React.FC = () => null; export const CapaV43: React.FC = () => null;
+import { AbsoluteFill } from "remotion";
+import { FONTE12, J, TINTA } from "./comum";
+import { Ceu } from "./cenarios";
+import { Campo } from "./cenas1";
+import { Brilho, Mao, O, Saco } from "./pecas43";
+const T: React.FC<{ x: number; y: number; t: string; tam: number; cor?: string; r?: number }> = ({ x, y, t, tam, cor = "#fff8e6", r = -2 }) => <g transform={`translate(${x} ${y}) rotate(${r})`} fontFamily={FONTE12} fontSize={tam} textAnchor="middle" strokeLinejoin="round"><text x={tam * 0.05} y={tam * 0.07} fill="#c8301f" stroke="#c8301f" strokeWidth={tam * 0.2}>{t}</text><text fill={cor} stroke={TINTA} strokeWidth={tam * 0.17} paintOrder="stroke">{t}</text></g>;
+const Nao: React.FC<{ x: number; y: number; s: number; r?: number }> = ({ x, y, s, r = -10 }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><rect x={-190} y={-112} width={380} height={224} rx={30} fill="#fffdf6" {...J} strokeWidth={12} /><rect x={-164} y={-86} width={328} height={172} rx={18} fill="none" stroke="#e0322a" strokeWidth={13} /><text textAnchor="middle" y={58} fontFamily={FONTE12} fontSize={168} fill="#e0322a">NÃO.</text></g>;
+const Pilha: React.FC = () => <>{([[-270, 12, -4, "reclama"], [-40, 12, 2, "desculpa"], [-156, -186, 3, "domingo"]] as const).map(([x, y, r, c], i) => <Saco key={i} c={c} x={x} y={y} s={0.92} r={r} />)}</>;
+const Base: React.FC<{ v?: boolean; children: React.ReactNode }> = ({ v, children }) => <AbsoluteFill style={{ background: "#7cc9ee" }}><svg viewBox={v ? "0 0 1080 1920" : "0 0 1920 1080"} width="100%" height="100%">{children}</svg></AbsoluteFill>;
+export const Capa43: React.FC = () => <Base><Ceu a={1.2} id="cp" sol={[180, 170, 80]} /><Campo a={1.2} /><Brilho id="cpb" x={1300} y={640} r={620} o={0.75} /><Mao x={1330} y={850} s={1}><Pilha /></Mao><O id="cpo" a={1.2} x={360} y={1015} s={2} expr="ri" vira={0.75} maoE={[-60, -190]} maoD={[70, -226]} /><Saco c="fofoca" x={520} y={575} s={0.8} r={-8} /><T x={960} y={214} t="DEUS AGUENTA TUDO" tam={170} /><T x={960} y={382} t="CALADO?" tam={176} cor="#ffd84a" /><Nao x={1600} y={440} s={0.92} r={9} /></Base>;
+export const CapaV43: React.FC = () => <Base v><g transform="translate(-520 840)"><g transform="translate(0 -840)"><Ceu a={1.2} id="cv" sol={[700, 300, 90]} /></g><Campo a={1.2} /></g><Brilho id="cvb" x={600} y={1130} r={620} o={0.75} /><Mao x={600} y={1260} s={1}><Pilha /></Mao><O id="cvo" a={1.2} x={300} y={1800} s={1.7} expr="ri" vira={0.7} olhar={[3, -5]} maoE={[-100, -222]} maoD={[92, -170]} /><T x={540} y={450} t="DEUS AGUENTA" tam={164} /><T x={540} y={624} t="TUDO CALADO?" tam={164} cor="#ffd84a" /><Nao x={790} y={1610} s={0.95} r={-8} /></Base>;
