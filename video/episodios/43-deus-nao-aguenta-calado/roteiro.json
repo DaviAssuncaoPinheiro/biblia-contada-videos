@@ -1,0 +1,209 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 43,
+ "slug": "43-deus-nao-aguenta-calado",
+ "formato": "horizontal 1920x1080, 30 fps, 4:00 exatos",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Deus NÃO aguenta tudo calado (4 coisas que cansam Deus)",
+ "decupagem": "claude/roteiro-43-deus-nao-aguenta-calado.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.1
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.09,
+ "silencio_inicial": 0,
+ "silencio_final": 0.2,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Você acha que Deus aguenta tudo que você faz, calado? Pra sempre? Não. Tá escrito: Isaías um, quatorze."
+  },
+  {
+   "id": "D0",
+   "texto": "Eu já tô cansado.",
+   "voz": "deus"
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que ele vê, balança a cabeça, e deixa pra lá. Esquece."
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia mostra quatro coisas que cansam Deus. E a primeira, tem alguém na sua casa fazendo agora."
+  },
+  {
+   "id": "H4",
+   "texto": "E na quarta, ele cansou de verdade. Sentou, com sede. Por causa de uma pessoa."
+  },
+  {
+   "id": "I1",
+   "texto": "Um: reclamar de tudo."
+  },
+  {
+   "id": "I1b",
+   "texto": "Deus abriu o mar pra esse povo passar. E, no deserto, todo dia caía pão do céu. De graça."
+  },
+  {
+   "id": "I1c",
+   "texto": "E sabe o que eles falaram? Ai, que saudade do peixe do Egito. Do Egito! Onde eles eram escravos."
+  },
+  {
+   "id": "I1d",
+   "texto": "Aí Deus respondeu: vocês querem carne?"
+  },
+  {
+   "id": "D1",
+   "texto": "Então vão comer um mês inteiro. Até sair pelo nariz.",
+   "voz": "deus"
+  },
+  {
+   "id": "I1e",
+   "texto": "Não fui eu que inventei. Números onze."
+  },
+  {
+   "id": "I1f",
+   "texto": "Da montanha até a porta da terra prometida, eram onze dias. Eles levaram quarenta anos pra entrar."
+  },
+  {
+   "id": "I1g",
+   "texto": "E você conhece alguém assim. Ganha o pão… e reclama do sabor."
+  },
+  {
+   "id": "C2",
+   "texto": "Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando."
+  },
+  {
+   "id": "I2",
+   "texto": "Dois: a desculpa bonita."
+  },
+  {
+   "id": "I2b",
+   "texto": "Malaquias dois, dezessete: vocês cansam Deus com o que vocês falam. E o povo ainda perguntou: ué, falando o quê?"
+  },
+  {
+   "id": "I2c",
+   "texto": "Falando que quem faz o mal também é bom pra Deus. Que ele nem liga."
+  },
+  {
+   "id": "I2d",
+   "texto": "Hoje a frase mudou. Hoje é: ah, Deus conhece o meu coração."
+  },
+  {
+   "id": "I2e",
+   "texto": "Conhece mesmo. Esse é o problema!"
+  },
+  {
+   "id": "I2f",
+   "texto": "O homem deve dinheiro pro amigo, some, troca de número… e posta: Deus no comando."
+  },
+  {
+   "id": "I2g",
+   "texto": "Quem erra e pede perdão, Deus recebe. Agora, enfeitar o erro com o nome dele… isso cansa."
+  },
+  {
+   "id": "I3",
+   "texto": "Três: a fé que só funciona no domingo."
+  },
+  {
+   "id": "I3b",
+   "texto": "Volta em Isaías um. O povo fazia tudo certinho: festa, oferta, oração comprida. E Deus falou:"
+  },
+  {
+   "id": "D2",
+   "texto": "Para de trazer isso. Pode orar o quanto quiser. Eu não vou ouvir.",
+   "voz": "deus"
+  },
+  {
+   "id": "I3c",
+   "texto": "Por quê? Porque a mão que levantava na oração era a mesma que machucava os outros."
+  },
+  {
+   "id": "I3d",
+   "texto": "Séculos depois, Jesus deu um nome pra isso: fermento. Um pouquinho que ninguém vê, e toma a massa toda."
+  },
+  {
+   "id": "I3e",
+   "texto": "Canta no domingo, com a mão pra cima. E, na segunda, humilha a moça do caixa."
+  },
+  {
+   "id": "I3f",
+   "texto": "E sabe o que Deus pediu no lugar da festa? Aprende a fazer o bem. Cuida da viúva, e de quem não tem pai."
+  },
+  {
+   "id": "I4",
+   "texto": "E a quarta. A vez que ele cansou de verdade."
+  },
+  {
+   "id": "I4b",
+   "texto": "João quatro. Meio-dia. Jesus vinha de longe, a pé. E a Bíblia fala: cansado da viagem, ele sentou na beira de um poço."
+  },
+  {
+   "id": "I4c",
+   "texto": "Pensa nisso. Aquele que fez o mar… com sede."
+  },
+  {
+   "id": "I4d",
+   "texto": "Aí chega uma mulher. Sozinha, no pior sol do dia. Já tinha passado por cinco casamentos. E ele fala:"
+  },
+  {
+   "id": "J1",
+   "texto": "Me dá um pouco de água?",
+   "voz": "jesus"
+  },
+  {
+   "id": "I4e",
+   "texto": "Ela até estranhou. Gente do povo dele nem falava com o povo dela."
+  },
+  {
+   "id": "I4f",
+   "texto": "E ele sabia tudo. Cada casamento, cada erro. Contou a vida dela na frente dela. E continuou ali, sentado."
+  },
+  {
+   "id": "I4g",
+   "texto": "Ela largou o balde, e foi contar pra cidade inteira."
+  },
+  {
+   "id": "I4g2",
+   "texto": "Tem dia que você tá assim: cansado, carregando um balde que esvazia de novo no dia seguinte. E ele já tá lá, te esperando."
+  },
+  {
+   "id": "I4h",
+   "texto": "Ele andou até cansar. E encontrou quem ninguém procurava."
+  },
+  {
+   "id": "F1",
+   "texto": "Aí você me pergunta: mas a Bíblia não fala que Deus não se cansa? Fala. Isaías quarenta. A força dele não acaba nunca."
+  },
+  {
+   "id": "F2",
+   "texto": "O que a gente cansa é a paciência. E olha como o versículo continua: ele dá força pra quem tá cansado."
+  },
+  {
+   "id": "F3",
+   "texto": "Da desculpa, Deus cansa. De você, não."
+  },
+  {
+   "id": "F4",
+   "texto": "Agora manda esse vídeo pra quem reclama de tudo. Vai reclamar do vídeo também."
+  }
+ ]
+}
