@@ -1,24 +1,24 @@
 # Ep. 43: Deus NÃO aguenta tudo calado (4 coisas que cansam Deus)
 
-Horizontal, 4:00 exatos. Molde dos vídeos de 1 milhão. Gancho reescrito a pedido do dono: "Você acha que Deus aguenta tudo que você faz, calado? Não." Estimativa pela narração real do ep. 30: 4:00; o ajuste fino pra 4:00 é feito nos silêncios, depois da voz.
+Horizontal, 4:00 exatos. Molde dos vídeos de 1 milhão. Gancho reescrito a pedido do dono: "Você acha que Deus aguenta tudo que você faz, calado? Não." Estimativa pela narração real do ep. 30: 3:57; o ajuste fino pra 4:00 é feito nos silêncios, depois da voz.
 
 **Capa / quadro 0:** "DEUS AGUENTA TUDO CALADO?" + carimbo NÃO.
 
 ## Texto
 - **H1** Você acha que Deus aguenta tudo que você faz, calado? Pra sempre? Não. Tá escrito: Isaías um, quatorze.
 - **D0** (voz de Deus) Eu já tô cansado.
-- **H2** Você imagina que ele vê, balança a cabeça, e deixa pra lá. Esquece.
-- **H3** A Bíblia mostra quatro coisas que cansam Deus. E a primeira, tem alguém na sua casa fazendo agora.
-- **H4** E na quarta, ele cansou de verdade. Sentou, com sede. Por causa de uma pessoa.
+- **H2** Você imagina que ele vê, e deixa pra lá. Esquece.
+- **H3** São quatro coisas que cansam Deus. E a primeira, tem alguém na sua casa fazendo agora.
+- **H4** E na quarta, ele cansou de verdade. Por causa de uma pessoa.
 - **I1** Um: reclamar de tudo.
-- **I1b** Deus abriu o mar pra esse povo passar. E, no deserto, todo dia caía pão do céu. De graça.
+- **I1b** Deus abriu o mar pra esse povo passar. E, todo dia, caía pão do céu. De graça.
 - **I1c** E sabe o que eles falaram? Ai, que saudade do peixe do Egito. Do Egito! Onde eles eram escravos.
 - **I1d** Aí Deus respondeu: vocês querem carne?
 - **D1** (voz de Deus) Então vão comer um mês inteiro. Até sair pelo nariz.
 - **I1e** Não fui eu que inventei. Números onze.
-- **I1f** Da montanha até a porta da terra prometida, eram onze dias. Eles levaram quarenta anos pra entrar.
-- **I1g** E você conhece alguém assim. Ganha o pão… e reclama do sabor.
 - **C2** Não é uma Bíblia comum: tem a conversa dos personagens, quiz e leitura pra como você tá. Comenta EU QUERO que eu te mando.
+- **I1f** E reclamar saiu caro. Da montanha até a porta da terra prometida, eram onze dias. Eles levaram quarenta anos pra entrar.
+- **I1g** E você conhece alguém assim. Ganha o pão… e reclama do sabor.
 - **I2** Dois: a desculpa bonita.
 - **I2b** Malaquias dois, dezessete: vocês cansam Deus com o que vocês falam. E o povo ainda perguntou: ué, falando o quê?
 - **I2c** Falando que quem faz o mal também é bom pra Deus. Que ele nem liga.
