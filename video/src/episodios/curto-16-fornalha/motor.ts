@@ -29,7 +29,7 @@ const tela = (a: RGB, b: RGB, k: number): RGB => [255 - (255 - a[0]) * (1 - (b[0
 export type Luz = { dir: V; cor: string; f: number; som: string; fs: number; amb: string; fa: number };
 export let LZ: Luz = { dir: [-0.5, -0.86], cor: "#ffb45a", f: 0.8, som: "#3a2a80", fs: 0.7, amb: "#ffffff", fa: 0 };
 export const luz = (l: Partial<Luz>) => { LZ = { ...LZ, ...l }; const n = hypot(...LZ.dir) || 1; LZ.dir = [LZ.dir[0] / n, LZ.dir[1] / n]; };
-const local = (c: C): V => { const m = c.getTransform(), det = m.a * m.d - m.b * m.c || 1e-6, [x, y] = LZ.dir, lx = (m.d * x - m.c * y) / det, ly = (-m.b * x + m.a * y) / det, n = hypot(lx, ly) || 1; return [lx / n, ly / n]; };
+export const local = (c: C): V => { const m = c.getTransform(), det = m.a * m.d - m.b * m.c || 1e-6, [x, y] = LZ.dir, lx = (m.d * x - m.c * y) / det, ly = (-m.b * x + m.a * y) / det, n = hypot(lx, ly) || 1; return [lx / n, ly / n]; };
 export const corLuz = (h: string, k = 0) => { let r = mult(rgb(h), rgb(LZ.amb), LZ.fa); r = k < 0 ? mult(r, rgb(LZ.som), LZ.fs * -k) : tela(r, rgb(LZ.cor), LZ.f * k); return css(r); };
 export type FO = { s?: number; r?: number; g?: [string, V, V]; kr?: number };
 /** pinta uma forma (ou união de formas) com sombra do lado oposto à luz e fio de contraluz do lado da luz. s = largura da sombra, r = largura do fio */
