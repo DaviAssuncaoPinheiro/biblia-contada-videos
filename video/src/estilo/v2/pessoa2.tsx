@@ -18,6 +18,8 @@ export type Pessoa2Props = {
   barba?: "cheia" | "curta" | "longa" | "nenhuma"; barbaCor?: string;
   mulher?: boolean; aureola?: boolean; asas?: boolean; lagrima?: number; dedoD?: boolean; cajado?: boolean; piscar?: boolean; boca?: number;
   objD?: React.ReactNode; objE?: React.ReactNode;
+  /** desenho recortado dentro da túnica (listras, remendos) */
+  estampa?: React.ReactNode;
 };
 
 export const PELE = { clara: "#f8d3b4", media: "#ecbd96", morena: "#d8a077", escura: "#b27a54" } as const;
@@ -75,7 +77,7 @@ const BocaP: React.FC<{ expr: ExprP2; y: number; cor: string }> = ({ expr, y, co
 export const Pessoa2: React.FC<Pessoa2Props> = ({
   id, expr = "calmo", maoE = [-66, -128], maoD = [66, -128], vira = 0, incl = 0, larg = 1, tunica = "#fffaf0", faixa = M.faixa, pele = PELE.media, manto,
   cabelo = "#6b4329", cabeloTipo = "longo", cabeca = "nenhum", cabecaCor = M.pano, cabecaCor2 = M.faixa, barba = "nenhuma", barbaCor, mulher, aureola, asas,
-  lagrima = 0, dedoD, cajado, objD, objE, piscar, boca,
+  lagrima = 0, dedoD, cajado, objD, objE, piscar, boca, estampa,
 }) => {
   const exprB: ExprP2 = (expr === "fala" || expr === "clama") && boca !== undefined && boca < 0.35 ? "calmo" : expr;
   const exprO: ExprP2 = piscar && expr !== "sorri" ? "olhos-fechados" : expr;
@@ -132,6 +134,7 @@ export const Pessoa2: React.FC<Pessoa2Props> = ({
       {/* túnica */}
       <g transform={`scale(${larg} 1)`}>
         <Forma id={`${id}tn`} d={TUN} fill={tunica} linha={L} sw={SW} peso={0} pig={false}>
+          {estampa}
           <Somb d="M24 -250 C40 -200 44 -170 42 -156 C52 -108 62 -62 66 -20 L100 -20 L100 -250 Z" op={0.13} />
           <Fio d="M-22 -138 C-26 -100 -32 -66 -38 -36 M18 -138 C22 -100 28 -68 34 -34 M-2 -120 C-2 -96 -4 -72 -6 -48" sw={2.6} op={0.4} cor={L} />
           <Fio d="M-22 -240 C-12 -228 12 -228 22 -240" sw={3} op={0.8} cor={L} />

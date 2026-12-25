@@ -310,6 +310,8 @@ export type CordeirinhoProps = {
   /** "tudo" | "corpo" (sem braços) | "bracos" (só braços+objetos) — p/ pôr um cobertor no meio */
   camada?: "tudo" | "corpo" | "bracos";
   sombra?: boolean;
+  /** troca cores (ex.: pijama do irmão) */
+  cor?: Partial<Record<keyof typeof COR_FILHO, string>>;
 };
 
 /**
@@ -319,9 +321,9 @@ export type CordeirinhoProps = {
  * Ex.: orando ajoelhado → pose="ajoelhado" expr="reza" maoE/maoD = FILHO_REF.maos.reza (somar ajoelhadoDesce no y).
  */
 export const Cordeirinho: React.FC<CordeirinhoProps> = ({
-  id, expr = "feliz", pose = "pe", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], boca, objD, objE, orelha, piscar, reacao, camada = "tudo", sombra,
+  id, expr = "feliz", pose = "pe", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], boca, objD, objE, orelha, piscar, reacao, camada = "tudo", sombra, cor,
 }) => {
-  const c = COR_FILHO;
+  const c = { ...COR_FILHO, ...cor };
   const sentado = pose === "sentado", ajoelhado = pose === "ajoelhado";
   const oy = ajoelhado ? 30 : 0;
   const omb = (l: number): Pt => [l * 40, -86 + oy];
