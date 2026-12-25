@@ -16,6 +16,6 @@ export const PLANOS: S.Plano[] = [
   { de: ct, cena: R.cta(ct, w("CT", "EU"), w("CT", "diferente"), w("CT", "explicada"), v1) },
   { de: v1, cena: R.jogou(v1, v1b) }, { de: v1b, cena: R.termica(v1b, N4), hud: R.hudTermica(N4, v1b) }, { de: v2, cena: R.soltos(v2, w("V2", "Andando"), p1) },
   { de: p1, cena: R.fio(p1, w("P1", "duzentos")) }, { de: p1b, cena: R.chapa200(p1b, w("P1", "chega")) }, { de: p2, cena: R.lente(p2, w("P2", "fio")) }, { de: p2b, cena: R.cheiro(p2b, w("P2", "fumaça")) }, { de: p3, cena: R.corda(p3, w("P3", "corda")) },
-  { de: e1, cena: R.saida(e1, w("E1", "quarto"), w("E1", "não"), e2) }, { de: e2, cena: R.fim(e2, w("E2", "gente"), T.total) },
+  { de: e1, cena: R.saida(e1, w("E1", "quarto"), w("E1", "não"), e2) }, { de: e2, cena: R.fim(e2, w("E2", "fogo") - 0.12, T.total) },
 ];
 export const FORA: [number, number][] = [[ct, v1]];
