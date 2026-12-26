@@ -1,0 +1,121 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-19",
+ "slug": "curto-19-livramento",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "Tinta e Papel / mascote v2, personagens novos (jumentinha, anjo)",
+ "titulo": "Mais 1 passo e ele morre",
+ "base": "Números 22:5-7, 12, 17, 21-33",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_final": 1.4,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Mais um passo, e esse homem morre."
+  },
+  {
+   "id": "G2",
+   "texto": "E ele tá batendo em quem tá salvando ele."
+  },
+  {
+   "id": "G3",
+   "texto": "Você já fez isso e nem percebeu."
+  },
+  {
+   "id": "R1",
+   "texto": "Volta a fita."
+  },
+  {
+   "id": "A1",
+   "texto": "Esse é Balaão. Um rei ofereceu uma fortuna pra ele amaldiçoar um povo."
+  },
+  {
+   "id": "A2",
+   "texto": "Ele foi. E Deus não gostou."
+  },
+  {
+   "id": "B1",
+   "texto": "Primeira vez: a jumenta sai da estrada, do nada. E apanha."
+  },
+  {
+   "id": "B2",
+   "texto": "É a vaga que era tua, e deram pra outro."
+  },
+  {
+   "id": "C1",
+   "texto": "Segunda: ela esmaga o pé dele no muro. Apanha de novo."
+  },
+  {
+   "id": "C2",
+   "texto": "É o namoro que acabou do nada."
+  },
+  {
+   "id": "D1",
+   "texto": "Terceira: ela deita, e trava tudo."
+  },
+  {
+   "id": "D2",
+   "texto": "É o carro que não pega no dia da viagem."
+  },
+  {
+   "id": "D3",
+   "texto": "Ele desce a vara. E aí, a jumenta fala."
+  },
+  {
+   "id": "Q1",
+   "texto": "Já conto. Comenta EU QUERO, que eu te mando uma Bíblia com a conversa dos personagens e quiz."
+  },
+  {
+   "id": "E1",
+   "texto": "Ela disse: o que eu te fiz, pra você me bater três vezes?"
+  },
+  {
+   "id": "E2",
+   "texto": "Aí Deus abriu os olhos dele."
+  },
+  {
+   "id": "E3",
+   "texto": "Tinha um anjo na frente, de espada na mão."
+  },
+  {
+   "id": "E4",
+   "texto": "Se ela não desviasse as três vezes, ele tava morto."
+  },
+  {
+   "id": "F1",
+   "texto": "A vaga.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "F2",
+   "texto": "O namoro.",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "F3",
+   "texto": "O carro.",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "F4",
+   "texto": "Parecia azar. Era livramento.",
+   "silencio_antes": 0.42
+  },
+  {
+   "id": "F5",
+   "texto": "Manda pra quem tá chorando por um livramento."
+  }
+ ]
+}
