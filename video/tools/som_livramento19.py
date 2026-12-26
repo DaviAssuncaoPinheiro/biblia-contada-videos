@@ -1,6 +1,6 @@
 """Efeitos do curto 19: recorta do acervo (sem gastar crédito), sintetiza cascos e motor engasgando e escreve som.json preso às palavras.
 Uso: python3 tools/som_livramento19.py  &&  python3 tools/mix.py episodios/curto-19-livramento
-Prévia sem voz: python3 tools/som_livramento19.py previa  (escreve audio/previa.wav: trilha + efeitos, -14 LUFS)"""
+Prévia sem voz: python3 tools/som_livramento19.py previa  (escreve out/previa-19.wav: trilha + efeitos, -14 LUFS)"""
 import json, os, subprocess, sys
 EP = "episodios/curto-19-livramento/"; A = EP + "audio/"; X = A + "sfx/"; os.makedirs(X, exist_ok=True)
 W = json.load(open(A + "words.json")); b = {k["id"]: k["start"] for k in W["blocks"]}; FIM = W["total"]
@@ -73,4 +73,4 @@ if "previa" in sys.argv:
         x = som.setdefault(h["sfx"], le(X + h["sfx"] + ".mp3")); k = int(h["t"] * SR) - (int(np.argmax(np.abs(x).max(1))) if h["alinha"] else 0); y = x[max(0, -k):]; k = max(0, k); y = y[:N - k]; m[k:k + len(y)] += y * db(h["pico"] + 3) / (np.abs(x).max() + 1e-9)
     pcm = (np.clip(m, -1, 1) * 32767).astype("<i2").tobytes(); en = ["ffmpeg", "-y", "-hide_banner", "-f", "s16le", "-ar", str(SR), "-ac", "2", "-i", "-"]
     r = subprocess.run(en + ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], input=pcm, capture_output=True).stderr.decode(); g = -14 - float(json.loads(r[r.rindex("{"):r.rindex("}") + 1])["input_i"])
-    subprocess.run(en + ["-af", f"volume={g:.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=0", A + "previa.wav"], input=pcm, capture_output=True, check=True); print("previa.wav ganho", round(g, 2))
+    subprocess.run(en + ["-af", f"volume={g:.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=0", "out/previa-19.wav"], input=pcm, capture_output=True, check=True); print("out/previa-19.wav ganho", round(g, 2))
