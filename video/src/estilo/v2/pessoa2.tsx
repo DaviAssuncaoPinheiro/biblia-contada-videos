@@ -16,7 +16,7 @@ export type Pessoa2Props = {
   cabelo?: string; cabeloTipo?: "longo" | "curto" | "cacheado" | "nenhum";
   cabeca?: "touca" | "turbante" | "veu" | "coroa" | "nenhum"; cabecaCor?: string; cabecaCor2?: string;
   barba?: "cheia" | "curta" | "longa" | "nenhuma"; barbaCor?: string;
-  mulher?: boolean; aureola?: boolean; asas?: boolean; lagrima?: number; dedoD?: boolean; cajado?: boolean; piscar?: boolean; boca?: number;
+  mulher?: boolean; /** sem a sombra no chão (personagem deitado) */ semSombra?: boolean; aureola?: boolean; asas?: boolean; lagrima?: number; dedoD?: boolean; cajado?: boolean; piscar?: boolean; boca?: number;
   objD?: React.ReactNode; objE?: React.ReactNode;
   /** desenho recortado dentro da túnica (listras, remendos) */
   estampa?: React.ReactNode;
@@ -76,7 +76,7 @@ const BocaP: React.FC<{ expr: ExprP2; y: number; cor: string }> = ({ expr, y, co
 
 export const Pessoa2: React.FC<Pessoa2Props> = ({
   id, expr = "calmo", maoE = [-66, -128], maoD = [66, -128], vira = 0, incl = 0, larg = 1, tunica = "#fffaf0", faixa = M.faixa, pele = PELE.media, manto,
-  cabelo = "#6b4329", cabeloTipo = "longo", cabeca = "nenhum", cabecaCor = M.pano, cabecaCor2 = M.faixa, barba = "nenhuma", barbaCor, mulher, aureola, asas,
+  cabelo = "#6b4329", cabeloTipo = "longo", cabeca = "nenhum", cabecaCor = M.pano, cabecaCor2 = M.faixa, barba = "nenhuma", barbaCor, mulher, semSombra, aureola, asas,
   lagrima = 0, dedoD, cajado, objD, objE, piscar, boca, estampa,
 }) => {
   const exprB: ExprP2 = (expr === "fala" || expr === "clama") && boca !== undefined && boca < 0.35 ? "calmo" : expr;
@@ -108,7 +108,7 @@ export const Pessoa2: React.FC<Pessoa2Props> = ({
   const bocaCor = temBarba && !claro(bc) ? "#f6dcbc" : L;
   return (
     <g>
-      <ellipse cx={4} cy={3} rx={96 * larg} ry={12} fill={L} opacity={0.14} />
+      {!semSombra && <ellipse cx={4} cy={3} rx={96 * larg} ry={12} fill={L} opacity={0.14} />}
       {aureola && (
         <g transform={`rotate(${incl} 0 -246)`}>
           <circle cx={0} cy={-300} r={82} fill="#f8dc8f" stroke="#c99538" strokeWidth={SW} />
