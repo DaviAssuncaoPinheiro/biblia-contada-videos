@@ -7,5 +7,5 @@ import { Papel } from "../../stories/01-site/comum";
 import { React, COR } from "./comum";
 import { CenaCarro, HudGancho, Tr } from "./cenas1";
 const Capa21: React.FC = () => <AbsoluteFill style={{ background: COR.papel }}><svg width={0} height={0} style={{ position: "absolute" }}><TintaDefs /><Defs2 /></svg>
-  <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}><g transform="translate(59 14) scale(0.89)"><Tr><CenaCarro a={0} id="cp" hits={false} /></Tr><g filter="url(#t2)"><HudGancho a={0} /></g></g></svg><Papel /></AbsoluteFill>;
+  <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}><g transform="translate(64 66) scale(0.88)"><Tr><CenaCarro a={0} id="cp" hits={false} /></Tr><g filter="url(#t2)"><HudGancho a={0} /></g></g></svg><Papel /></AbsoluteFill>;
 registerRoot(() => <Composition id="Capa21" component={Capa21} durationInFrames={1} fps={30} width={1080} height={1920} />);
