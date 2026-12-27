@@ -51,5 +51,5 @@ qd, en, vo = w("F1", "quando") - .12, w("F1", "entra"), FIM - 1.35; s("whoosh_mo
 s("porta", en - .34, -19); s("boing", en - .12, -23); s("tum", en + .1, -17, -5, True); s("botao", vo - .04, -14, -4); s("risco_disco", vo - .02, -18, -4); s("pop", vo + .04, -17, -5, True); s("buzina", vo + .55, -24)
 s("whoosh_mole", FIM - .42, -22)
 json.dump({"musica": {"origem": "composição própria em MIDI (tools/musica_mundo21.py) com o soundfont FluidR3 GM; sem crédito"}, "sfx": {}, "sfx_origem": "acervo dos episódios anteriores + síntese local (tools/som_mundo21.py)",
-    "mix": {"musica_fala_db": -17.5, "musica_silencio_db": -9.5, "fade_final_s": .05, "camas": [], "batidas": sorted(B, key=lambda x: x["t"])}}, open(EP + "som.json", "w"), ensure_ascii=False, indent=1)
+    "mix": {"musica_fala_db": -15.5, "musica_silencio_db": -7.5, "fade_final_s": .05, "camas": [], "batidas": sorted(B, key=lambda x: x["t"])}}, open(EP + "som.json", "w"), ensure_ascii=False, indent=1)
 print(len(B), "efeitos")

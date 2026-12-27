@@ -6,28 +6,109 @@
  "estilo": "Tinta e Papel / mascote v2, 2D chapado (molde dos curtos 18 e 20)",
  "titulo": "Ouvir música do mundo é pecado?",
  "base": "Ct 1:2; Dn 3:4-7, 12, 18; Am 5:11, 21-23",
- "voz": { "nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "model": "eleven_v4_turbo" },
- "vozes": { "narr": { "nome": "Victor Power", "voice_id": "YNOujSUmHtgN6anjqXPf", "tempo": 1.25 } },
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
  "silencio_padrao": 0.12,
  "silencio_final": 1.7,
  "blocos": [
-  { "id": "G1", "texto": "Ouvir música do mundo é pecado?" },
-  { "id": "G2", "texto": "Três músicas da Bíblia respondem. E a terceira, Deus mandou desligar.", "silencio_antes": 0.3 },
-  { "id": "A1", "texto": "Primeira: música de casal." },
-  { "id": "A2", "texto": "Tem um livro inteiro da Bíblia que é música de amor. E já começa pedindo um beijo." },
-  { "id": "A3", "texto": "E Deus deixou lá." },
-  { "id": "B1", "texto": "Segunda: a música do mundo mesmo." },
-  { "id": "B2", "texto": "Na Babilônia, quando a banda do rei tocava, todo mundo se ajoelhava pra uma estátua." },
-  { "id": "B3", "texto": "Três amigos ouviram a mesma música. E ficaram de pé." },
-  { "id": "Q1", "texto": "Antes da terceira, comenta EU QUERO: eu te mando uma Bíblia com a conversa dos personagens e quiz." },
-  { "id": "C1", "texto": "Terceira: a que Deus mandou desligar." },
-  { "id": "C2", "texto": "E não era do mundo. Era louvor." },
-  { "id": "C3", "texto": "Deus falou: tira esse barulho de perto de mim." },
-  { "id": "C4", "texto": "Porque eles cantavam bonito lá dentro, e lá fora pisavam no pobre." },
-  { "id": "D1", "texto": "Então, é pecado?" },
-  { "id": "D2", "texto": "Deus não reclamou do ritmo. Reclamou do que eles faziam depois da música." },
-  { "id": "D3", "texto": "Se ela te leva de volta pro ex, ou pra garrafa, desliga." },
-  { "id": "D4", "texto": "Se só te faz cantar no carro, canta." },
-  { "id": "F1", "texto": "E manda pra quem troca de música quando o pastor entra no carro." }
- ]
+  {
+   "id": "G1",
+   "texto": "Ouvir música do mundo é pecado?"
+  },
+  {
+   "id": "G2",
+   "texto": "Três músicas da Bíblia respondem. E a terceira, Deus mandou desligar.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "A1",
+   "texto": "Primeira: música de casal."
+  },
+  {
+   "id": "A2",
+   "texto": "Tem um livro inteiro da Bíblia que é música de amor. E já começa pedindo um beijo."
+  },
+  {
+   "id": "A3",
+   "texto": "E Deus deixou lá."
+  },
+  {
+   "id": "B1",
+   "texto": "Segunda: a música do mundo mesmo."
+  },
+  {
+   "id": "B2",
+   "texto": "Na Babilônia, quando a banda do rei tocava, todo mundo se ajoelhava pra uma estátua."
+  },
+  {
+   "id": "B3",
+   "texto": "Três amigos ouviram a mesma música. E ficaram de pé."
+  },
+  {
+   "id": "Q1",
+   "texto": "Antes da terceira, comenta EU QUERO: eu te mando uma Bíblia com a conversa dos personagens e quiz."
+  },
+  {
+   "id": "C1",
+   "texto": "Terceira: a que Deus mandou desligar."
+  },
+  {
+   "id": "C2",
+   "texto": "E não era do mundo. Era louvor."
+  },
+  {
+   "id": "C3",
+   "texto": "Deus falou: tira esse barulho de perto de mim."
+  },
+  {
+   "id": "C4",
+   "texto": "Porque eles cantavam bonito lá dentro, e lá fora pisavam no pobre."
+  },
+  {
+   "id": "D1",
+   "texto": "Então, é pecado?"
+  },
+  {
+   "id": "D2",
+   "texto": "Deus não reclamou do ritmo. Reclamou do que eles faziam depois da música."
+  },
+  {
+   "id": "D3",
+   "texto": "Se ela te leva de volta pro ex, ou pra garrafa, desliga."
+  },
+  {
+   "id": "D4",
+   "texto": "Se só te faz cantar no carro, canta."
+  },
+  {
+   "id": "F1",
+   "texto": "E manda pra quem troca de música quando o pastor entra no carro."
+  }
+ ],
+ "aperto": {
+  "dentro": 0.32,
+  "fim": 0.3,
+  "por_bloco": {
+   "G2": 0.42,
+   "B3": 0.5,
+   "C2": 0.45,
+   "C3": 0.45,
+   "C4": 0.42,
+   "D1": 0.38,
+   "D3": 0.42
+  },
+  "palavras": {
+   "B3:pé": 27.08
+  }
+ }
 }
