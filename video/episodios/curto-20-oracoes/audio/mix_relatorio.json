@@ -133,7 +133,7 @@
     "input_i": "-14.00",
     "input_tp": "-1.51",
     "input_lra": "2.40",
-    "input_thresh": "-24.52"
+    "input_thresh": "-24.53"
   },
   "voz_rms_fala_dBFS": -15.6,
   "musica_rms_sob_fala_dBFS": -33.3,
@@ -418,7 +418,7 @@
       "tipo": "batida",
       "sfx": "whoosh_mole",
       "t": 16.64,
-      "pico": -27.9,
+      "pico": -27.8,
       "alvo": -22
     },
     {
@@ -907,8 +907,8 @@
     {
       "tipo": "batida",
       "sfx": "slam",
-      "t": 50.32,
-      "pico": -17.3,
+      "t": 49.98,
+      "pico": -19.7,
       "alvo": -15
     },
     {
@@ -971,7 +971,7 @@
       "tipo": "batida",
       "sfx": "carimbo",
       "t": 53.99,
-      "pico": -21.4,
+      "pico": -21.3,
       "alvo": -16
     },
     {
@@ -1363,7 +1363,7 @@
     {
       "sfx": "whoosh_mole",
       "t": 16.64,
-      "pico_sob_fala_dBFS": -27.9
+      "pico_sob_fala_dBFS": -27.8
     },
     {
       "sfx": "despertador",
@@ -1708,12 +1708,12 @@
     {
       "sfx": "multidao",
       "t": 49.85,
-      "pico_sob_fala_dBFS": -25.4
+      "pico_sob_fala_dBFS": -25.2
     },
     {
       "sfx": "slam",
-      "t": 50.32,
-      "pico_sob_fala_dBFS": -18.3
+      "t": 49.98,
+      "pico_sob_fala_dBFS": -19.7
     },
     {
       "sfx": "luz",
@@ -1758,7 +1758,7 @@
     {
       "sfx": "carimbo",
       "t": 53.99,
-      "pico_sob_fala_dBFS": -21.4
+      "pico_sob_fala_dBFS": -21.3
     },
     {
       "sfx": "susto",
