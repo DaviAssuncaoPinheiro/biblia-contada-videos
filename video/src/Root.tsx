@@ -98,6 +98,8 @@ import { Capa41 } from "./episodios/41-jesus-parou-por-uma-pessoa/capa";
 import { Ep39, QUADROS_EP39 } from "./episodios/39-ninguem-escolheria";
 import { Ep40, QUADROS_EP40 } from "./episodios/40-deus-fez-por-voce-hoje";
 import { Ep41, QUADROS_EP41 } from "./episodios/41-jesus-parou-por-uma-pessoa";
+import { Capa44Img } from "./episodios/44-tatuagem/capa";
+import { Ep44, QUADROS_EP44 } from "./episodios/44-tatuagem";
 import { Capa33 } from "./episodios/33-o-que-o-diabo-nao-sabe/capa";
 import { Ep33, QUADROS_EP33 } from "./episodios/33-o-que-o-diabo-nao-sabe";
 import { Capa32 } from "./episodios/32-o-que-jesus-ta-fazendo-agora/capa";
@@ -315,6 +317,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Escolhidos39Mudo" component={Ep39} durationInFrames={QUADROS_EP39} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="Hoje40Mudo" component={Ep40} durationInFrames={QUADROS_EP40} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
     <Composition id="Parou41Mudo" component={Ep41} durationInFrames={QUADROS_EP41} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="Tatuagem44" component={Ep44} durationInFrames={QUADROS_EP44} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="Tatuagem44Mudo" component={Ep44} durationInFrames={QUADROS_EP44} fps={30} width={1920} height={1080} defaultProps={{ semAudio: true }} />
+    <Composition id="CapaTatuagem44" component={Capa44Img} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
+    <Composition id="CapaTatuagem44Vertical" component={Capa44Img} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ vertical: true }} />
     <Composition id="CapaEscolhidos39" component={Capa39} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaHoje40" component={Capa40} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
     <Composition id="CapaParou41" component={Capa41} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ vertical: false }} />
