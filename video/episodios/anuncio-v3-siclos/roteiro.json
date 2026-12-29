@@ -1,0 +1,64 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "anuncio-v3-siclos",
+ "slug": "anuncio-v3-siclos",
+ "formato": "vertical 1080x1920, 30 fps, anúncio pago (Meta) + corte 4:5",
+ "titulo": "Cinco mil siclos. Quanto pesa isso?",
+ "modelagem": "versículo difícil → explicação na tela do produto (mesma ideia do 'O que esse versículo quer dizer?' da /conheca) · produto no quadro 0 · CTA no meio e no fim",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Cinco mil siclos de bronze. Quanto pesa isso?"
+  },
+  {
+   "id": "H2",
+   "texto": "Uns cinquenta e sete quilos. Era só a couraça de Golias.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P1",
+   "texto": "No Bíblia Contada, o que trava a leitura vem explicado assim, em português simples.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "C1",
+   "texto": "Toca em saiba mais e vê por dentro.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "São os sessenta e seis livros em cenas ilustradas, com mapa, linha do tempo e quiz.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "O1",
+   "texto": "Vinte e sete reais, uma vez só. Sem mensalidade, e com sete dias de garantia.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "CTA",
+   "texto": "Toca em saiba mais.",
+   "silencio_antes": 0.2
+  }
+ ],
+ "falas_reaproveitadas": {
+  "C1": "anuncio-v1-57-quilos/CTA",
+  "O1": "anuncio-v2-sentimentos/O1",
+  "CTA": "anuncio-v2-sentimentos/CTA"
+ }
+}

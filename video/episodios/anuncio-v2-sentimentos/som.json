@@ -1,0 +1,139 @@
+{
+ "origem": "reaproveitado, sem geração nova: trilha de 04-como-vai-ser-o-ceu ('New earth - pastoral', a partir de 29,0 s, audio/musica.mp3 já cortada) e efeitos de 15-deus-guarda-suas-lagrimas/audio/sfx (passaros = passaros.mp3; passaros_canto = passaros.mp3 de 5,4 a 8,0 s)",
+ "mix": {
+  "dur": 25.657,
+  "musica_fala_db": -16,
+  "musica_silencio_db": -10,
+  "fade_final_s": 1.2,
+  "musica_secoes": [
+   {
+    "de": 0.0,
+    "fala_db": -16,
+    "silencio_db": -10
+   }
+  ],
+  "camas": [
+   {
+    "sfx": "passaros",
+    "de": 0.0,
+    "ate": 5.0,
+    "pico": -27,
+    "duck": -6
+   }
+  ],
+  "batidas": [
+   {
+    "sfx": "passaros_canto",
+    "t": 2.179,
+    "pico": -24,
+    "alinha": false,
+    "palavra": "H1:passarinhos.",
+    "duck": -6
+   },
+   {
+    "sfx": "carimbo",
+    "t": 3.812,
+    "pico": -20,
+    "alinha": false,
+    "palavra": "H2:seis.",
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 4.783,
+    "pico": -23,
+    "alinha": true,
+    "palavra": "P1:No",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 6.454,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P1:toca",
+    "duck": -8
+   },
+   {
+    "sfx": "luz",
+    "t": 7.168,
+    "pico": -25,
+    "alinha": false,
+    "palavra": "P1:sentindo",
+    "duck": -10
+   },
+   {
+    "sfx": "pagina",
+    "t": 8.49,
+    "pico": -24,
+    "alinha": false,
+    "palavra": "P1:passagens",
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 12.512,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "P2:doze",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 14.512,
+    "pico": -22,
+    "alinha": false,
+    "palavra": "P2:sessenta",
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 17.31,
+    "pico": -23,
+    "alinha": true,
+    "palavra": "O1:Vinte",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 17.41,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "O1:Vinte",
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.839,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "O1:Sem",
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo",
+    "t": 21.339,
+    "pico": -20,
+    "alinha": false,
+    "palavra": "O1:sete",
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 23.204,
+    "pico": -23,
+    "alinha": false,
+    "palavra": "CTA:Toca",
+    "duck": -10
+   },
+   {
+    "sfx": "pop",
+    "t": 23.896,
+    "pico": -21,
+    "alinha": false,
+    "palavra": "CTA:saiba",
+    "duck": -8
+   }
+  ]
+ }
+}

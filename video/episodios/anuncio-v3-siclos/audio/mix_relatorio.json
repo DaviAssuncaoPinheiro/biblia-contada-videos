@@ -1,0 +1,251 @@
+{
+  "vaos_sem_fala_s": [
+    [
+      1.83,
+      2.07
+    ],
+    [
+      3.06,
+      3.34
+    ],
+    [
+      5.12,
+      5.36
+    ],
+    [
+      7.17,
+      7.8
+    ],
+    [
+      12.71,
+      13.28
+    ],
+    [
+      15.51,
+      15.95
+    ],
+    [
+      21.42,
+      21.8
+    ],
+    [
+      24.19,
+      24.43
+    ],
+    [
+      27.44,
+      28.01
+    ],
+    [
+      29.46,
+      29.87
+    ]
+  ],
+  "loudnorm": {
+    "input_i": "-14.03",
+    "input_tp": "-1.54",
+    "input_lra": "2.30",
+    "input_thresh": "-24.38"
+  },
+  "voz_rms_fala_dBFS": -16.2,
+  "musica_rms_sob_fala_dBFS": -31.2,
+  "musica_rms_silencios_dBFS": -28.6,
+  "musica_vs_voz_na_fala_dB": -15.0,
+  "musica_vs_voz_nos_silencios_dB": -12.4,
+  "sfx_picos_dBFS": [
+    {
+      "tipo": "batida",
+      "sfx": "armadura",
+      "t": 0.0,
+      "pico": -31.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 1.68,
+      "pico": -30.0,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "slam_grande",
+      "t": 4.5,
+      "pico": -17.9,
+      "alvo": -14
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 7.46,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 10.43,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 13.32,
+      "pico": -28.9,
+      "alvo": -21
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 16.5,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pagina",
+      "t": 17.89,
+      "pico": -33.1,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 19.43,
+      "pico": -31.3,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 19.93,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 21.36,
+      "pico": -28.2,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "whoosh",
+      "t": 21.68,
+      "pico": -30.9,
+      "alvo": -23
+    },
+    {
+      "tipo": "batida",
+      "sfx": "carimbo_forte",
+      "t": 22.18,
+      "pico": -27.9,
+      "alvo": -20
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 24.61,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 26.11,
+      "pico": -29.9,
+      "alvo": -22
+    },
+    {
+      "tipo": "batida",
+      "sfx": "pop",
+      "t": 28.02,
+      "pico": -28.9,
+      "alvo": -21
+    }
+  ],
+  "sfx_sobre_palavra": [
+    {
+      "sfx": "armadura",
+      "t": 0.0,
+      "pico_sob_fala_dBFS": -31.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 1.68,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "slam_grande",
+      "t": 4.5,
+      "pico_sob_fala_dBFS": -17.9
+    },
+    {
+      "sfx": "whoosh",
+      "t": 7.46,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "pop",
+      "t": 10.43,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 13.32,
+      "pico_sob_fala_dBFS": -28.9
+    },
+    {
+      "sfx": "pop",
+      "t": 16.5,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "pagina",
+      "t": 17.89,
+      "pico_sob_fala_dBFS": -33.1
+    },
+    {
+      "sfx": "pop",
+      "t": 19.43,
+      "pico_sob_fala_dBFS": -31.3
+    },
+    {
+      "sfx": "pop",
+      "t": 19.93,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "pop",
+      "t": 21.36,
+      "pico_sob_fala_dBFS": -28.2
+    },
+    {
+      "sfx": "whoosh",
+      "t": 21.68,
+      "pico_sob_fala_dBFS": -30.9
+    },
+    {
+      "sfx": "carimbo_forte",
+      "t": 22.18,
+      "pico_sob_fala_dBFS": -27.9
+    },
+    {
+      "sfx": "pop",
+      "t": 24.61,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "pop",
+      "t": 26.11,
+      "pico_sob_fala_dBFS": -29.9
+    },
+    {
+      "sfx": "pop",
+      "t": 28.02,
+      "pico_sob_fala_dBFS": -28.9
+    }
+  ]
+}

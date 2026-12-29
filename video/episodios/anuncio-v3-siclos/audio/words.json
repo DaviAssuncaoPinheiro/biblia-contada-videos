@@ -1,0 +1,512 @@
+{
+ "total": 29.923,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 3.144,
+   "speechStart": 0.0,
+   "speechEnd": 3.143
+  },
+  {
+   "id": "H2",
+   "start": 3.394,
+   "end": 7.608,
+   "speechStart": 3.394,
+   "speechEnd": 7.68
+  },
+  {
+   "id": "P1",
+   "start": 7.858,
+   "end": 13.074,
+   "speechStart": 7.858,
+   "speechEnd": 13.144
+  },
+  {
+   "id": "C1",
+   "start": 13.324,
+   "end": 15.754,
+   "speechStart": 13.324,
+   "speechEnd": 15.824
+  },
+  {
+   "id": "P2",
+   "start": 16.004,
+   "end": 21.926,
+   "speechStart": 16.004,
+   "speechEnd": 21.932
+  },
+  {
+   "id": "O1",
+   "start": 22.176,
+   "end": 27.82,
+   "speechStart": 22.176,
+   "speechEnd": 27.819
+  },
+  {
+   "id": "CTA",
+   "start": 28.02,
+   "end": 29.523,
+   "speechStart": 28.02,
+   "speechEnd": 29.591
+  }
+ ],
+ "words": [
+  {
+   "text": "Cinco",
+   "start": 0.0,
+   "end": 0.357,
+   "block": "H1"
+  },
+  {
+   "text": "mil",
+   "start": 0.5,
+   "end": 0.643,
+   "block": "H1"
+  },
+  {
+   "text": "siclos",
+   "start": 0.786,
+   "end": 1.143,
+   "block": "H1"
+  },
+  {
+   "text": "de",
+   "start": 1.179,
+   "end": 1.214,
+   "block": "H1"
+  },
+  {
+   "text": "bronze.",
+   "start": 1.286,
+   "end": 1.893,
+   "block": "H1"
+  },
+  {
+   "text": "Quanto",
+   "start": 2.071,
+   "end": 2.286,
+   "block": "H1"
+  },
+  {
+   "text": "pesa",
+   "start": 2.357,
+   "end": 2.643,
+   "block": "H1"
+  },
+  {
+   "text": "isso?",
+   "start": 2.75,
+   "end": 3.143,
+   "block": "H1"
+  },
+  {
+   "text": "Uns",
+   "start": 3.394,
+   "end": 3.609,
+   "block": "H2"
+  },
+  {
+   "text": "cinquenta",
+   "start": 3.716,
+   "end": 4.109,
+   "block": "H2"
+  },
+  {
+   "text": "e",
+   "start": 4.18,
+   "end": 4.251,
+   "block": "H2"
+  },
+  {
+   "text": "sete",
+   "start": 4.359,
+   "end": 4.537,
+   "block": "H2"
+  },
+  {
+   "text": "quilos.",
+   "start": 4.609,
+   "end": 5.43,
+   "block": "H2"
+  },
+  {
+   "text": "Era",
+   "start": 5.466,
+   "end": 5.68,
+   "block": "H2"
+  },
+  {
+   "text": "só",
+   "start": 5.751,
+   "end": 5.859,
+   "block": "H2"
+  },
+  {
+   "text": "a",
+   "start": 5.894,
+   "end": 5.966,
+   "block": "H2"
+  },
+  {
+   "text": "couraça",
+   "start": 6.073,
+   "end": 6.394,
+   "block": "H2"
+  },
+  {
+   "text": "de",
+   "start": 6.466,
+   "end": 6.537,
+   "block": "H2"
+  },
+  {
+   "text": "Golias.",
+   "start": 6.573,
+   "end": 7.68,
+   "block": "H2"
+  },
+  {
+   "text": "No",
+   "start": 7.858,
+   "end": 7.93,
+   "block": "P1"
+  },
+  {
+   "text": "Bíblia",
+   "start": 8.073,
+   "end": 8.287,
+   "block": "P1"
+  },
+  {
+   "text": "Contada,",
+   "start": 8.358,
+   "end": 9.073,
+   "block": "P1"
+  },
+  {
+   "text": "o",
+   "start": 9.108,
+   "end": 9.144,
+   "block": "P1"
+  },
+  {
+   "text": "que",
+   "start": 9.215,
+   "end": 9.358,
+   "block": "P1"
+  },
+  {
+   "text": "trava",
+   "start": 9.394,
+   "end": 9.644,
+   "block": "P1"
+  },
+  {
+   "text": "a",
+   "start": 9.668,
+   "end": 9.691,
+   "block": "P1"
+  },
+  {
+   "text": "leitura",
+   "start": 9.715,
+   "end": 10.215,
+   "block": "P1"
+  },
+  {
+   "text": "vem",
+   "start": 10.287,
+   "end": 10.358,
+   "block": "P1"
+  },
+  {
+   "text": "explicado",
+   "start": 10.43,
+   "end": 10.858,
+   "block": "P1"
+  },
+  {
+   "text": "assim,",
+   "start": 10.93,
+   "end": 11.549,
+   "block": "P1"
+  },
+  {
+   "text": "em",
+   "start": 11.597,
+   "end": 11.644,
+   "block": "P1"
+  },
+  {
+   "text": "português",
+   "start": 11.751,
+   "end": 12.144,
+   "block": "P1"
+  },
+  {
+   "text": "simples.",
+   "start": 12.287,
+   "end": 13.144,
+   "block": "P1"
+  },
+  {
+   "text": "Toca",
+   "start": 13.324,
+   "end": 13.538,
+   "block": "C1"
+  },
+  {
+   "text": "em",
+   "start": 13.609,
+   "end": 13.681,
+   "block": "C1"
+  },
+  {
+   "text": "saiba",
+   "start": 13.752,
+   "end": 14.038,
+   "block": "C1"
+  },
+  {
+   "text": "mais",
+   "start": 14.109,
+   "end": 14.538,
+   "block": "C1"
+  },
+  {
+   "text": "e",
+   "start": 14.609,
+   "end": 14.681,
+   "block": "C1"
+  },
+  {
+   "text": "vê",
+   "start": 14.752,
+   "end": 14.895,
+   "block": "C1"
+  },
+  {
+   "text": "por",
+   "start": 14.966,
+   "end": 15.038,
+   "block": "C1"
+  },
+  {
+   "text": "dentro.",
+   "start": 15.181,
+   "end": 15.824,
+   "block": "C1"
+  },
+  {
+   "text": "São",
+   "start": 16.004,
+   "end": 16.218,
+   "block": "P2"
+  },
+  {
+   "text": "os",
+   "start": 16.289,
+   "end": 16.361,
+   "block": "P2"
+  },
+  {
+   "text": "sessenta",
+   "start": 16.504,
+   "end": 16.789,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 16.861,
+   "end": 16.932,
+   "block": "P2"
+  },
+  {
+   "text": "seis",
+   "start": 16.968,
+   "end": 17.146,
+   "block": "P2"
+  },
+  {
+   "text": "livros",
+   "start": 17.218,
+   "end": 17.575,
+   "block": "P2"
+  },
+  {
+   "text": "em",
+   "start": 17.682,
+   "end": 17.789,
+   "block": "P2"
+  },
+  {
+   "text": "cenas",
+   "start": 17.885,
+   "end": 18.075,
+   "block": "P2"
+  },
+  {
+   "text": "ilustradas,",
+   "start": 18.146,
+   "end": 19.146,
+   "block": "P2"
+  },
+  {
+   "text": "com",
+   "start": 19.218,
+   "end": 19.289,
+   "block": "P2"
+  },
+  {
+   "text": "mapa,",
+   "start": 19.432,
+   "end": 19.896,
+   "block": "P2"
+  },
+  {
+   "text": "linha",
+   "start": 19.932,
+   "end": 20.146,
+   "block": "P2"
+  },
+  {
+   "text": "do",
+   "start": 20.218,
+   "end": 20.289,
+   "block": "P2"
+  },
+  {
+   "text": "tempo",
+   "start": 20.361,
+   "end": 20.837,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 20.885,
+   "end": 20.932,
+   "block": "P2"
+  },
+  {
+   "text": "quiz.",
+   "start": 21.361,
+   "end": 21.932,
+   "block": "P2"
+  },
+  {
+   "text": "Vinte",
+   "start": 22.176,
+   "end": 22.39,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 22.462,
+   "end": 22.533,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 22.64,
+   "end": 22.819,
+   "block": "O1"
+  },
+  {
+   "text": "reais,",
+   "start": 22.89,
+   "end": 23.462,
+   "block": "O1"
+  },
+  {
+   "text": "uma",
+   "start": 23.533,
+   "end": 23.605,
+   "block": "O1"
+  },
+  {
+   "text": "vez",
+   "start": 23.676,
+   "end": 23.89,
+   "block": "O1"
+  },
+  {
+   "text": "só.",
+   "start": 23.926,
+   "end": 24.533,
+   "block": "O1"
+  },
+  {
+   "text": "Sem",
+   "start": 24.605,
+   "end": 24.747,
+   "block": "O1"
+  },
+  {
+   "text": "mensalidade,",
+   "start": 24.855,
+   "end": 25.676,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 25.712,
+   "end": 25.747,
+   "block": "O1"
+  },
+  {
+   "text": "com",
+   "start": 25.819,
+   "end": 26.033,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 26.105,
+   "end": 26.39,
+   "block": "O1"
+  },
+  {
+   "text": "dias",
+   "start": 26.462,
+   "end": 26.676,
+   "block": "O1"
+  },
+  {
+   "text": "de",
+   "start": 26.747,
+   "end": 26.783,
+   "block": "O1"
+  },
+  {
+   "text": "garantia.",
+   "start": 26.819,
+   "end": 27.819,
+   "block": "O1"
+  },
+  {
+   "text": "Toca",
+   "start": 28.02,
+   "end": 28.377,
+   "block": "CTA"
+  },
+  {
+   "text": "em",
+   "start": 28.484,
+   "end": 28.591,
+   "block": "CTA"
+  },
+  {
+   "text": "saiba",
+   "start": 28.662,
+   "end": 28.948,
+   "block": "CTA"
+  },
+  {
+   "text": "mais.",
+   "start": 29.02,
+   "end": 29.591,
+   "block": "CTA"
+  }
+ ]
+}
