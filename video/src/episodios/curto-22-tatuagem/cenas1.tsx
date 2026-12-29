@@ -5,8 +5,8 @@ import { Balao, Placa, Raios, Tira } from "../curto-18-preferido/pecas";
 import { OculosE, Pastor } from "../curto-21-musica/pecas21";
 import { tremor } from "../../estilo/dinamica";
 import { Impacto } from "../04-como-vai-ser-o-ceu/kit";
-import { BARBEIRO44, CadeiraB44, CAIM44, Capa44, CelMao44, Espuma44, Lupa26, MaoGrande44, Pagina44, Pelos44, Post44, Quadrinho, Sinal44, Tesoura, Tio, Y44 } from "../44-tatuagem/kit44";
-import { BarbV, BracoMaq, CadeiraT, EstudioV, G, Ov, OvJoao, PagV, Ps, Tinta, Tr } from "./pecas22";
+import { BARBEIRO44, CadeiraB44, Capa44, CelMao44, Espuma44, Lupa26, MaoGrande44, Pagina44, Pelos44, Post44, Quadrinho, Sinal44, Tesoura, Tio, Y44 } from "../44-tatuagem/kit44";
+import { BarbV, BracoMaq, CadeiraT, CAIM22, EstudioV, G, Ov, OvJoao, PagV, Ps, Tinta, Tr } from "./pecas22";
 // ================================================================== GANCHO
 export const H = { tat: w("G1", "tatuagem"), pec: w("G1", "pecado"), mar: w("G2", "marcas"), bib: w("G2", "biblia"), e: w("G2", "e"), ter: w("G2", "terceira"), mao: w("G2", "mao"), deus: w("G2", "deus") };
 /** ovelha na cadeira com o coração JOÃO; em "pecado" o pastor brota, a agulha foge e a lã fecha */
@@ -27,7 +27,7 @@ export const GANCHO: Plano[] = [
   { de: 0, semLegenda: true, cam: (a) => [ir(a, 0, H.pec - 0.1, 1, 1.05) + 0.06 * eo(k_(a, H.pec - 0.08, H.pec + 0.2)), 540, 930], cena: (a) => <Tr d={tremor(a, [H.pec + 0.02], 22)}><CenaCadeira a={a} id="g0" /></Tr>, hud: (a) => <HudGancho a={a} /> },
   { de: T.G2 - 0.1, semLegenda: true, cam: leve(1, 1.05, 540, 1050), cena: (a) => <Tr><Raios a={a} c1="#cfe8ec" c2="#b5dbe4" y={1100} />
     <Carta a={a} t={T.G2 - 0.14} id="c1" x={92} y={650} wd={420} h={440} n="1" rot={-3} fundo="#fbf1d6"><G x={0} y={-470} s={0.25}><Pagina44 m={{ 28: 1 }} /></G></Carta>
-    <Carta a={a} t={H.mar} id="c2" x={572} y={660} wd={420} h={440} n="2" rot={3} fundo="#cfe8ef"><Ps id="g2c" a={a} x={0} y={380} s={1.62} {...CAIM44} expr="triste" frente={<Sinal44 a={a} />} /></Carta>
+    <Carta a={a} t={H.mar} id="c2" x={572} y={660} wd={420} h={440} n="2" rot={3} fundo="#cfe8ef"><Ps id="g2c" a={a} x={0} y={380} s={1.62} {...CAIM22} expr="triste" frente={<Sinal44 a={a} />} /></Carta>
     <Carta a={a} t={H.bib} id="c3" x={250} y={1170} wd={580} h={470} n="3" rot={-1.5} fundo="#ffe9a8"><G x={0} y={-10} s={0.5}><MaoGrande44 a={a} abre={0.1 * Math.abs(s_(a * 6))} /></G></Carta></Tr>, hud: (a) => <Placa a={a} de={T.G2 - 0.18} x={530} y={420} linhas={[{ t: "3 MARCAS", tam: 150, cor: VERM }, { t: "DA BÍBLIA RESPONDEM", tam: 84 }]} /> },
   { de: H.e - 0.08, semLegenda: true, cam: (a) => [ir(a, H.e, T.A1, 1, 1.09), 540, 1150], cena: (a) => { const pu = Math.abs(s_(a * 9)); return <Tr d={tremor(a, [H.mao + 0.02], 9)}><MaoFechada a={a} s={1.14} y={1110} abre={a > H.mao ? 0.12 * Math.abs(s_(a * 9)) : 0.02} />
     <Ov id="g3o" x={210} y={1730 - 12 * pu} s={1.75} rot={7} a={a} expr={a > H.deus ? "surpresa" : "firme"} reacao={a > H.deus} vira={0.6} olho={[16, -14]} maoE={[64, -132 - 6 * pu]} maoD={[108, -190 - 6 * pu]} /></Tr>; }, hud: (a) => <Placa a={a} de={H.ter - 0.06} x={530} y={420} linhas={[{ t: "A 3ª TÁ NA", tam: 116 }, { t: "MÃO DE DEUS", tam: 158, cor: VERM }]} bate={H.deus} /> },

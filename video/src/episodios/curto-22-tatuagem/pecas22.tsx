@@ -1,9 +1,11 @@
 // Curto 22 — peças verticais: estúdio de tatuagem, cadeira, braço com a maquininha, página de Levítico 19, barbearia, João embaixo do dragão, régua de Paulo.
 import { React, FONTE, J, L, OURO, c01, mix, s_ } from "./comum";
-import { Barbearia44, Dragao44, FlorTatu, Maquina44, Pagina44, PeitoTatu, TatuNome } from "../44-tatuagem/kit44";
+import { Barbearia44, CAIM44, Dragao44, FlorTatu, Maquina44, Pagina44, PeitoTatu, TatuNome } from "../44-tatuagem/kit44";
 import { Ov, Ps } from "../14-trombetas-nao-sao-o-fim/comum";
 export { BibliaTerno } from "../18-nunca-te-conheci/terno";
 export { Ov, Ps };
+/** Caim com a mesma pele de quem aponta pra ele: "marca de Caim = pele escura" foi mentira usada pra defender a escravidão, então o desenho não pode sugerir isso */
+export const CAIM22: typeof CAIM44 = { ...CAIM44, pele: "#f8d3b4", cabelo: "#94613a", barbaCor: "#94613a", tunica: "#5f9a8c", faixa: "#8a5631" };
 export type OvP = React.ComponentProps<typeof Ov>;
 export const Tr: React.FC<{ children: React.ReactNode; d?: [number, number] }> = ({ children, d = [0, 0] }) => <g filter="url(#t2)" transform={`translate(${d[0].toFixed(1)} ${d[1].toFixed(1)})`}>{children}</g>;
 export const G: React.FC<{ x: number; y: number; s?: number; r?: number; o?: number; children: React.ReactNode }> = ({ x, y, s = 1, r = 0, o = 1, children }) => (o <= 0 || s <= 0.001 ? null : <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(3)})`} opacity={o}>{children}</g>);

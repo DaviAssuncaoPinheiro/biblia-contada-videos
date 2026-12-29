@@ -19,13 +19,19 @@ Lista de 3 com a resposta só no final, no molde do curto 21 (música do mundo).
 | 48,4 | Gravou. E nunca cobriu. | O dragão tenta cobrir e foge |
 | 50,6 | Então, é pecado? Aquele versículo falava de luto e de outros deuses. Não da florzinha no pé da tua prima. | Ídolo e gente de luto; pé com florzinha |
 | 57,0 | Paulo deixou a régua: ficou na dúvida, não faz. E se for o nome do João, também não. | A régua barra a agulha duas vezes |
-| 62,6 | E manda pra quem tem um João embaixo do dragão. | A ovelha mostra o dragão; o pastor ri, e do paletó dele escapa outro, com MARIA embaixo |
+| 62,6 | E manda pra quem tem um João embaixo do dragão. | A ovelha mostra o dragão; o pastor ri, e do paletó dele escapa outro, com CLEIDE embaixo |
 
 ## Base bíblica
 - Levítico 19:27-28: não aparar as pontas da barba; não fazer cortes pelos mortos nem tatuagens.
 - Gênesis 4:15: o sinal em Caim, para que ninguém o matasse.
 - Isaías 49:16: "eu gravei você na palma das minhas mãos".
 - Romanos 14:23: quem tem dúvida e faz, se condena, porque não faz com fé.
+
+## Revisão de ofensa e fidelidade (29/12/2026)
+- Caim foi redesenhado com a mesma pele de quem aponta pra ele: a ideia de que a "marca de Caim" era a pele negra já foi usada pra defender a escravidão. Usar `CAIM22` (pecas22.tsx) em vídeos novos, não `CAIM44`.
+- O nome no paletó do pastor passou de MARIA pra CLEIDE: num canal de Bíblia, MARIA coberta por um dragão lembra a mãe de Jesus e o dragão de Apocalipse 12.
+- Ponto debatido: "falava de luto e de outros deuses". O luto está escrito no verso (nos cortes); "outros deuses" é a leitura tradicional do contexto. Huehnergard e Liebowitz (Vetus Testamentum 63, 2013) defendem que a tatuagem proibida era marca de escravidão.
+- Isaías 49:16 foi dito a Sião (Jerusalém); Romanos 14:23 fala de comida. Os dois são aplicados no vídeo.
 
 A resposta é uma leitura (contexto de luto e idolatria + consciência de Romanos 14). Algumas igrejas têm regra própria sobre tatuagem. Fontes detalhadas no roteiro do ep. 44.
 
