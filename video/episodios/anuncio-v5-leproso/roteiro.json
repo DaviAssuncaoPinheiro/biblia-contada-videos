@@ -1,0 +1,63 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "anuncio-v5-leproso",
+ "slug": "anuncio-v5-leproso",
+ "formato": "vertical 1080x1920, 30 fps, anúncio pago (Meta) + corte 4:5",
+ "titulo": "O toque que muita gente lê e passa direto",
+ "modelagem": "curiosidade com a resposta mostrada na tela real do app",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Olha o que Jesus fez com um homem que ninguém queria por perto."
+  },
+  {
+   "id": "H2",
+   "texto": "Ele encostou nele.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "Muita gente lê isso em Marcos e passa direto.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P2",
+   "texto": "Aqui, a explicação vem junto: a lei mandava quem tinha lepra morar sozinho, fora do acampamento.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P3",
+   "texto": "É assim nos sessenta e seis livros. Cena por cena, em português simples.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "O1",
+   "texto": "Vinte e sete reais, uma vez só. Sem mensalidade, e com sete dias de garantia.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "CTA",
+   "texto": "Toca em saiba mais.",
+   "silencio_antes": 0.2
+  }
+ ],
+ "falas_reaproveitadas": {
+  "O1": "anuncio-v2-sentimentos/O1",
+  "CTA": "anuncio-v2-sentimentos/CTA"
+ }
+}

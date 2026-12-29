@@ -1,0 +1,13 @@
+// uso: node tools/imagens_lote3.mjs <pasta> [escala=0.5] [I6,I7,I8]   (um bundle, todas as imagens 4:5 e 9:16)
+import { bundle } from "@remotion/bundler";
+import { renderStill, getCompositions } from "@remotion/renderer";
+import path from "node:path"; import fs from "node:fs";
+const [dir, escala = "0.5", so] = process.argv.slice(2), base = "/opt/pw-browsers", NOMES = { ImagemI6: "I6_2027", ImagemI7: "I7_levitico", ImagemI8: "I8_sem_mensalidade" };
+const browserExecutable = fs.readdirSync(base).filter((d) => d.startsWith("chromium_headless_shell-")).flatMap((d) => fs.readdirSync(`${base}/${d}`).map((s) => `${base}/${d}/${s}/chrome-headless-shell`)).find((p) => fs.existsSync(p));
+const serveUrl = await bundle({ entryPoint: path.resolve("src/entradas/lote3-imagens.tsx"), publicDir: path.resolve(process.env.PUB || "public") });
+fs.mkdirSync(dir, { recursive: true });
+await Promise.all((await getCompositions(serveUrl, { browserExecutable })).filter((c) => !so || so.split(",").some((s) => c.id.includes(s))).map((composition) => {
+  const feed = composition.id.endsWith("Feed"), output = `${dir}/${NOMES[composition.id.replace("Feed", "")]}_${feed ? "4x5" : "9x16"}.jpg`;
+  return renderStill({ composition, serveUrl, output, imageFormat: "jpeg", jpegQuality: 93, scale: Number(escala), browserExecutable, timeoutInMilliseconds: 120000 }).then(() => console.log(output));
+}));
+fs.rmSync(serveUrl, { recursive: true, force: true });

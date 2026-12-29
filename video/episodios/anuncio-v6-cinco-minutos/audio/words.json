@@ -1,0 +1,512 @@
+{
+ "total": 28.651,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 3.001,
+   "speechStart": 0.0,
+   "speechEnd": 3.0
+  },
+  {
+   "id": "P1",
+   "start": 3.251,
+   "end": 8.378,
+   "speechStart": 3.251,
+   "speechEnd": 8.394
+  },
+  {
+   "id": "P2",
+   "start": 8.628,
+   "end": 12.493,
+   "speechStart": 8.628,
+   "speechEnd": 12.557
+  },
+  {
+   "id": "P3",
+   "start": 12.743,
+   "end": 16.178,
+   "speechStart": 12.743,
+   "speechEnd": 16.172
+  },
+  {
+   "id": "P4",
+   "start": 16.428,
+   "end": 20.654,
+   "speechStart": 16.428,
+   "speechEnd": 20.714
+  },
+  {
+   "id": "O1",
+   "start": 20.904,
+   "end": 26.548,
+   "speechStart": 20.904,
+   "speechEnd": 26.547
+  },
+  {
+   "id": "CTA",
+   "start": 26.748,
+   "end": 28.251,
+   "speechStart": 26.748,
+   "speechEnd": 28.319
+  }
+ ],
+ "words": [
+  {
+   "text": "Cinco",
+   "start": 0.0,
+   "end": 0.25,
+   "block": "H1"
+  },
+  {
+   "text": "minutos.",
+   "start": 0.286,
+   "end": 1.036,
+   "block": "H1"
+  },
+  {
+   "text": "Passa",
+   "start": 1.214,
+   "end": 1.429,
+   "block": "H1"
+  },
+  {
+   "text": "rapidinho",
+   "start": 1.607,
+   "end": 1.929,
+   "block": "H1"
+  },
+  {
+   "text": "rolando",
+   "start": 2.0,
+   "end": 2.286,
+   "block": "H1"
+  },
+  {
+   "text": "o",
+   "start": 2.31,
+   "end": 2.333,
+   "block": "H1"
+  },
+  {
+   "text": "feed,",
+   "start": 2.357,
+   "end": 2.679,
+   "block": "H1"
+  },
+  {
+   "text": "né?",
+   "start": 2.714,
+   "end": 3.0,
+   "block": "H1"
+  },
+  {
+   "text": "Nesses",
+   "start": 3.251,
+   "end": 3.609,
+   "block": "P1"
+  },
+  {
+   "text": "mesmos",
+   "start": 3.68,
+   "end": 4.037,
+   "block": "P1"
+  },
+  {
+   "text": "cinco",
+   "start": 4.109,
+   "end": 4.323,
+   "block": "P1"
+  },
+  {
+   "text": "minutos,",
+   "start": 4.394,
+   "end": 5.001,
+   "block": "P1"
+  },
+  {
+   "text": "você",
+   "start": 5.037,
+   "end": 5.251,
+   "block": "P1"
+  },
+  {
+   "text": "lê",
+   "start": 5.323,
+   "end": 5.394,
+   "block": "P1"
+  },
+  {
+   "text": "Davi",
+   "start": 5.466,
+   "end": 5.823,
+   "block": "P1"
+  },
+  {
+   "text": "e",
+   "start": 5.859,
+   "end": 5.894,
+   "block": "P1"
+  },
+  {
+   "text": "Golias",
+   "start": 5.966,
+   "end": 6.537,
+   "block": "P1"
+  },
+  {
+   "text": "e",
+   "start": 6.573,
+   "end": 6.609,
+   "block": "P1"
+  },
+  {
+   "text": "entende",
+   "start": 6.68,
+   "end": 7.18,
+   "block": "P1"
+  },
+  {
+   "text": "cada",
+   "start": 7.251,
+   "end": 7.537,
+   "block": "P1"
+  },
+  {
+   "text": "cena.",
+   "start": 7.609,
+   "end": 8.394,
+   "block": "P1"
+  },
+  {
+   "text": "Não",
+   "start": 8.628,
+   "end": 8.699,
+   "block": "P2"
+  },
+  {
+   "text": "lembra",
+   "start": 8.842,
+   "end": 9.057,
+   "block": "P2"
+  },
+  {
+   "text": "quem",
+   "start": 9.128,
+   "end": 9.199,
+   "block": "P2"
+  },
+  {
+   "text": "é",
+   "start": 9.271,
+   "end": 9.342,
+   "block": "P2"
+  },
+  {
+   "text": "quem?",
+   "start": 9.378,
+   "end": 10.057,
+   "block": "P2"
+  },
+  {
+   "text": "Toca",
+   "start": 10.128,
+   "end": 10.271,
+   "block": "P2"
+  },
+  {
+   "text": "no",
+   "start": 10.307,
+   "end": 10.342,
+   "block": "P2"
+  },
+  {
+   "text": "personagem",
+   "start": 10.414,
+   "end": 11.128,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 11.199,
+   "end": 11.271,
+   "block": "P2"
+  },
+  {
+   "text": "vê",
+   "start": 11.342,
+   "end": 11.485,
+   "block": "P2"
+  },
+  {
+   "text": "quem",
+   "start": 11.521,
+   "end": 11.628,
+   "block": "P2"
+  },
+  {
+   "text": "ele",
+   "start": 11.699,
+   "end": 11.842,
+   "block": "P2"
+  },
+  {
+   "text": "é.",
+   "start": 11.985,
+   "end": 12.557,
+   "block": "P2"
+  },
+  {
+   "text": "No",
+   "start": 12.743,
+   "end": 12.886,
+   "block": "P3"
+  },
+  {
+   "text": "final,",
+   "start": 13.065,
+   "end": 13.386,
+   "block": "P3"
+  },
+  {
+   "text": "tem",
+   "start": 13.458,
+   "end": 13.529,
+   "block": "P3"
+  },
+  {
+   "text": "uma",
+   "start": 13.601,
+   "end": 13.672,
+   "block": "P3"
+  },
+  {
+   "text": "pergunta",
+   "start": 13.743,
+   "end": 14.172,
+   "block": "P3"
+  },
+  {
+   "text": "rápida",
+   "start": 14.243,
+   "end": 14.601,
+   "block": "P3"
+  },
+  {
+   "text": "pra",
+   "start": 14.672,
+   "end": 14.743,
+   "block": "P3"
+  },
+  {
+   "text": "ver",
+   "start": 14.815,
+   "end": 14.886,
+   "block": "P3"
+  },
+  {
+   "text": "se",
+   "start": 14.958,
+   "end": 15.029,
+   "block": "P3"
+  },
+  {
+   "text": "você",
+   "start": 15.065,
+   "end": 15.315,
+   "block": "P3"
+  },
+  {
+   "text": "pegou.",
+   "start": 15.386,
+   "end": 16.172,
+   "block": "P3"
+  },
+  {
+   "text": "São",
+   "start": 16.428,
+   "end": 16.571,
+   "block": "P4"
+  },
+  {
+   "text": "os",
+   "start": 16.642,
+   "end": 16.785,
+   "block": "P4"
+  },
+  {
+   "text": "sessenta",
+   "start": 16.928,
+   "end": 17.285,
+   "block": "P4"
+  },
+  {
+   "text": "e",
+   "start": 17.357,
+   "end": 17.428,
+   "block": "P4"
+  },
+  {
+   "text": "seis",
+   "start": 17.499,
+   "end": 17.642,
+   "block": "P4"
+  },
+  {
+   "text": "livros",
+   "start": 17.714,
+   "end": 17.999,
+   "block": "P4"
+  },
+  {
+   "text": "da",
+   "start": 18.071,
+   "end": 18.214,
+   "block": "P4"
+  },
+  {
+   "text": "Bíblia,",
+   "start": 18.249,
+   "end": 18.749,
+   "block": "P4"
+  },
+  {
+   "text": "explicados",
+   "start": 18.785,
+   "end": 19.357,
+   "block": "P4"
+  },
+  {
+   "text": "no",
+   "start": 19.428,
+   "end": 19.499,
+   "block": "P4"
+  },
+  {
+   "text": "seu",
+   "start": 19.571,
+   "end": 19.714,
+   "block": "P4"
+  },
+  {
+   "text": "celular.",
+   "start": 19.785,
+   "end": 20.714,
+   "block": "P4"
+  },
+  {
+   "text": "Vinte",
+   "start": 20.904,
+   "end": 21.118,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 21.19,
+   "end": 21.261,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 21.368,
+   "end": 21.547,
+   "block": "O1"
+  },
+  {
+   "text": "reais,",
+   "start": 21.618,
+   "end": 22.19,
+   "block": "O1"
+  },
+  {
+   "text": "uma",
+   "start": 22.261,
+   "end": 22.333,
+   "block": "O1"
+  },
+  {
+   "text": "vez",
+   "start": 22.404,
+   "end": 22.618,
+   "block": "O1"
+  },
+  {
+   "text": "só.",
+   "start": 22.654,
+   "end": 23.261,
+   "block": "O1"
+  },
+  {
+   "text": "Sem",
+   "start": 23.333,
+   "end": 23.475,
+   "block": "O1"
+  },
+  {
+   "text": "mensalidade,",
+   "start": 23.583,
+   "end": 24.404,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 24.44,
+   "end": 24.475,
+   "block": "O1"
+  },
+  {
+   "text": "com",
+   "start": 24.547,
+   "end": 24.761,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 24.833,
+   "end": 25.118,
+   "block": "O1"
+  },
+  {
+   "text": "dias",
+   "start": 25.19,
+   "end": 25.404,
+   "block": "O1"
+  },
+  {
+   "text": "de",
+   "start": 25.475,
+   "end": 25.511,
+   "block": "O1"
+  },
+  {
+   "text": "garantia.",
+   "start": 25.547,
+   "end": 26.547,
+   "block": "O1"
+  },
+  {
+   "text": "Toca",
+   "start": 26.748,
+   "end": 27.105,
+   "block": "CTA"
+  },
+  {
+   "text": "em",
+   "start": 27.212,
+   "end": 27.319,
+   "block": "CTA"
+  },
+  {
+   "text": "saiba",
+   "start": 27.391,
+   "end": 27.676,
+   "block": "CTA"
+  },
+  {
+   "text": "mais.",
+   "start": 27.748,
+   "end": 28.319,
+   "block": "CTA"
+  }
+ ]
+}

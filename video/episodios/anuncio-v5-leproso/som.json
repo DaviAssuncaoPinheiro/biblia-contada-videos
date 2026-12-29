@@ -1,0 +1,152 @@
+{
+ "origem": "reaproveitado de anuncio-v1 e anuncio-v2 (sem geração nova)",
+ "mix": {
+  "dur": 29.211,
+  "musica_fala_db": -16,
+  "musica_silencio_db": -10,
+  "fade_final_s": 0.6,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "whoosh",
+    "t": 1.83,
+    "pico": -26,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "sub_drop",
+    "t": 4.36,
+    "pico": -21,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "luz",
+    "t": 4.38,
+    "pico": -21,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 5.75,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 7.95,
+    "pico": -24,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 9.3,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 9.75,
+    "pico": -23,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 11.7,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pagina",
+    "t": 13.22,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 15.27,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 16.2,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 18.65,
+    "pico": -23,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 18.65,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 19.62,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 19.62,
+    "pico": -23,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 21.35,
+    "pico": -23,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "carimbo_forte",
+    "t": 21.46,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.85,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 25.35,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "sino",
+    "t": 27.3,
+    "pico": -24,
+    "alinha": false,
+    "duck": -8
+   }
+  ]
+ }
+}

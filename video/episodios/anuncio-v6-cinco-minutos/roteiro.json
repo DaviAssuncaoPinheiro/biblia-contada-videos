@@ -1,0 +1,63 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "anuncio-v6-cinco-minutos",
+ "slug": "anuncio-v6-cinco-minutos",
+ "formato": "vertical 1080x1920, 30 fps, anúncio pago (Meta) + corte 4:5",
+ "titulo": "Cinco minutos de feed ou uma história da Bíblia",
+ "modelagem": "troca da rolagem por uma história (Sanctum: Replace Scrolling with God's Word)",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Cinco minutos. Passa rapidinho rolando o feed, né?"
+  },
+  {
+   "id": "P1",
+   "texto": "Nesses mesmos cinco minutos, você lê Davi e Golias e entende cada cena.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "Não lembra quem é quem? Toca no personagem e vê quem ele é.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P3",
+   "texto": "No final, tem uma pergunta rápida pra ver se você pegou.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P4",
+   "texto": "São os sessenta e seis livros da Bíblia, explicados no seu celular.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "O1",
+   "texto": "Vinte e sete reais, uma vez só. Sem mensalidade, e com sete dias de garantia.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "CTA",
+   "texto": "Toca em saiba mais.",
+   "silencio_antes": 0.2
+  }
+ ],
+ "falas_reaproveitadas": {
+  "O1": "anuncio-v2-sentimentos/O1",
+  "CTA": "anuncio-v2-sentimentos/CTA"
+ }
+}
