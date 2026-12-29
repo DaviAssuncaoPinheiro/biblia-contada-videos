@@ -1,7 +1,5 @@
 # Lote 3: telas e artes atuais do Bíblia Contada
 
-> No repositório ficam só as capturas e artes usadas nos anúncios do lote 3. As demais citadas aqui não foram versionadas; dá para refazê-las a partir do código do site.
-
 **Todas as capturas são locais** (29/12/2026): build da branch `site-main` do `dark-gospel` (mesmo código da `main`), em `localhost:3100`, com Mercado Pago e Supabase simulados. O site no ar não foi capturado porque a Vercel bloqueia o navegador automático.
 
 - Telas internas: modo comprador (acesso completo e devocional), sem cadeado nem botão de compra. `home` e `conheca-topo`: visitante.
