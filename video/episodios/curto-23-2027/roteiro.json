@@ -1,0 +1,115 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-23",
+ "slug": "curto-23-2027",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "Tinta e Papel / mascote v2, 2D chapado (molde dos curtos 21 e 22)",
+ "titulo": "O que Deus não vai te contar sobre 2027",
+ "base": "Gn 12:1-4; Hb 11:8; Gn 37:5-28; At 7:9; Mt 28:20; Mt 6:34",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true,
+   "tempo": 1.06
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_final": 1.5,
+ "aperto": {
+  "dentro": 0.3,
+  "fim": 0.28,
+  "por_bloco": {
+   "G1": 0.34,
+   "G2": 0.4,
+   "A2": 0.36,
+   "A3": 0.44,
+   "B2": 0.4,
+   "B3": 0.55,
+   "Q1": 0.4,
+   "C2": 0.45,
+   "V1": 0.45,
+   "C3": 0.42,
+   "D1": 0.4,
+   "D2": 0.42
+  }
+ },
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Deus já viu o teu dois mil e vinte e sete inteiro. E tem coisa que ele não vai te contar."
+  },
+  {
+   "id": "G2",
+   "texto": "São três. E a terceira ele já contou, e quase ninguém ouviu."
+  },
+  {
+   "id": "A1",
+   "texto": "Primeira: o caminho."
+  },
+  {
+   "id": "A2",
+   "texto": "Deus falou pra Abraão: vai. E não falou pra onde."
+  },
+  {
+   "id": "A3",
+   "texto": "Ele saiu com setenta e cinco anos, sem saber o endereço. Imagina explicar isso pra Sara."
+  },
+  {
+   "id": "B1",
+   "texto": "Segunda: o buraco."
+  },
+  {
+   "id": "B2",
+   "texto": "Deus mostrou pra José a família se curvando pra ele. Só não avisou do poço. E que os próprios irmãos iam jogar ele lá dentro."
+  },
+  {
+   "id": "B3",
+   "texto": "Se avisasse, você sairia de casa?"
+  },
+  {
+   "id": "Q1",
+   "texto": "Antes da terceira, comenta EU QUERO: eu te mando a Bíblia explicada. Tem conversa dos personagens, Você Sabia, Aprofunde e quiz."
+  },
+  {
+   "id": "C1",
+   "texto": "Terceira: a que ele já contou."
+  },
+  {
+   "id": "C2",
+   "texto": "Você quer saber o que vai acontecer. Ele só contou quem vai com você."
+  },
+  {
+   "id": "V1",
+   "voz": "deus",
+   "texto": "Eu estou com vocês todos os dias."
+  },
+  {
+   "id": "C3",
+   "texto": "Todos. Janeiro, boleto, segunda-feira."
+  },
+  {
+   "id": "D1",
+   "texto": "Abraão foi sem mapa, mas não foi sozinho. José caiu no buraco, e Deus tava com ele."
+  },
+  {
+   "id": "D2",
+   "texto": "Então para de espiar o ano inteiro. Hoje, só abre a folha de hoje."
+  },
+  {
+   "id": "F1",
+   "texto": "E manda pra quem já tá sofrendo por dezembro de dois mil e vinte e sete."
+  }
+ ]
+}

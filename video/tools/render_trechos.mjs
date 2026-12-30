@@ -7,7 +7,7 @@ import fs from "node:fs";
 const [comp, dir, ...faixas] = process.argv.slice(2);
 const browserExecutable = fs.readdirSync("/opt/pw-browsers").filter((d) => d.startsWith("chromium_headless_shell-")).map((d) => { const sub = fs.readdirSync(`/opt/pw-browsers/${d}`).find((s) => fs.existsSync(`/opt/pw-browsers/${d}/${s}/chrome-headless-shell`)); return `/opt/pw-browsers/${d}/${sub}/chrome-headless-shell`; })[0];
 const chromiumOptions = { gl: process.env.GL || "swangle" };
-const serveUrl = await bundle({ entryPoint: path.resolve(process.env.ENTRY || "src/index.ts"), publicDir: path.resolve("public") });
+const serveUrl = await bundle({ entryPoint: path.resolve(process.env.ENTRY || "src/index.ts"), publicDir: path.resolve(process.env.PUB || "public") });
 const composition = await selectComposition({ serveUrl, id: comp, browserExecutable, chromiumOptions });
 fs.mkdirSync(dir, { recursive: true }); const t0 = Date.now(), fila = faixas.map((f) => f.split("-").map(Number)).sort((x, y) => y[1] - y[0] - (x[1] - x[0]));
 await Promise.all([0, 1, 2, 3].map(async () => { for (let x = fila.shift(); x; x = fila.shift()) {
