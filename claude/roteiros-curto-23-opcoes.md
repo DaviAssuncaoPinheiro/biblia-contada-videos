@@ -4,7 +4,7 @@ Mesmo molde do "Ouvir música do mundo é pecado?", com abertura diferente em ca
 
 Procura: maior número de views achado no YouTube em 30/12 para a pergunta. Mostra interesse no assunto, não garante alcance no Instagram.
 
-## A. Beber na virada é pecado? (recomendado)
+## A. Beber na virada é pecado? (recusado pelo dono em 30/12: já tem um)
 **Por que:** 5,6 milhões de views na pergunta parecida ("É pecado beber vinho, cerveja?"). O vídeo do canal que falava de cerveja teve 3,4% de envio. E a virada é agora.
 
 **0 a 5 s**
@@ -74,3 +74,48 @@ Procura: maior número de views achado no YouTube em 30/12 para a pergunta. Most
 
 **Base:** 2Sm 12:3; Jn 4:11; Is 11:6; Lc 12:6.
 **Cuidado:** a Bíblia não responde direto, e o vídeo diz isso.
+
+---
+
+# Temas novos, fora do "é pecado?" (30/12/2026)
+
+## D. O que Deus não vai te contar sobre 2027 (recomendado, publicar até 2/1)
+**Por que:** segue o ponto comum dos maiores do perfil (Deus + "não" + você). Conselho preso a uma data é o formato com mais contas na lista de fé e espiritualidade do Volume de 29/12 (8 contas, 33x o normal de cada uma); a maioria é de astrologia em inglês, então vale como sinal de curiosidade, não como prova para Bíblia.
+
+**0 a 5 s:** a ovelha no alto de uma escada, espiando a folha de um calendário gigante de 2027. Uma mão de luz fecha a folha no nariz dela, a escada balança e ela fica pendurada na folha.
+
+**Texto**
+- Deus já viu o teu 2027 inteiro. E tem coisa que ele não vai te contar.
+- São três. E a terceira, ele já contou, e quase ninguém ouviu.
+- Primeira: o caminho.
+- Deus falou pra Abraão: vai. E não falou pra onde. Ele saiu sem saber o endereço.
+- Segunda: o buraco.
+- Deus mostrou pra José a família se curvando pra ele. Só não avisou que antes tinha um poço, e que os irmãos iam jogar ele lá dentro.
+- Se avisasse, você sairia de casa?
+- **[CTA fixo]**
+- Terceira: a que ele já contou.
+- Você quer saber o que vai acontecer. Ele só contou quem vai com você: eu estou com vocês todos os dias.
+- Todos. Janeiro, boleto, segunda-feira.
+- Então para de tentar ver a folha de dezembro. Hoje ainda é a de hoje.
+- E manda pra quem já tá ansioso com 2027, e o ano nem começou.
+
+**Base:** Hb 11:8; Gn 37:5-10, 23-28; Mt 28:20; Mt 6:34; Tg 4:14.
+**Cuidado:** publicado depois do dia 1º, a última frase vira "e o ano mal começou".
+
+## E. A mensagem que Deus apagou pra todos
+**Por que:** cena que todo mundo já viveu, como a do carro no vídeo da música. O assunto é o do Juízo final do perfil (6,7% de envio).
+
+**0 a 5 s:** a ovelha digita rindo, manda, e o nome do grupo aparece: FAMÍLIA. O sorriso cai, ela aperta "apagar" sem parar, e os dois risquinhos ficam azuis.
+
+**Texto**
+- Já mandou mensagem no grupo errado?
+- A Bíblia fala de três. E a terceira, Deus apagou pra todos.
+- Primeira: a que você cochichou. Jesus falou: o que vocês disseram no quarto vai ser gritado do telhado.
+- Segunda: a que você mandou sem pensar. Ele disse que cada palavra à toa vai ser cobrada. Cada uma. Até aquele "kkk" que era maldade.
+- **[CTA fixo]**
+- Terceira: a que Deus apagou. A lista dos teus erros. Ele falou: eu apago, e não lembro mais.
+- Você apaga a mensagem, e todo mundo sabe que tinha alguma coisa ali. Deus apaga, e não fica nem o aviso.
+- Então pede perdão pra ele. E depois pra quem leu.
+- E manda pra quem já apagou mensagem correndo. No grupo certo, tá?
+
+**Base:** Lc 12:2-3; Mt 12:36; Is 43:25.

@@ -10,7 +10,19 @@ Medida em 30/12/2026, em 30 Reels publicados de 17 a 29/12. São correlações, 
 ## Promessa do canal
 "Essa dúvida é minha, e a Bíblia responde de um jeito que eu não esperava."
 
-## O que os números mostram
+## Os maiores do perfil (5 a 11/12, lidos em 30/12/2026)
+| Vídeo | Alcance | Pulo | Envio |
+|---|---|---|---|
+| Tem oração que Deus não ouve | 4.238.181 | 53,6% | 3,8% |
+| 4 coisas que o diabo não pode fazer com você | 1.198.342 | 34,3% | 2,4% |
+| O céu não é nuvem | 1.197.844 | 38,4% | 7,2% |
+| 4 coisas que Deus não pode fazer com você | 919.971 | 44,4% | 1,6% |
+| Juízo final ("tudo que você falou em segredo") | 388.311 | 35,1% | 6,7% |
+| 7 coisas que Deus odeia | 278.320 | 50,3% | 3,6% |
+
+Ponto comum: Deus (ou o céu, ou o diabo) + "não" + você, no presente. "É pecado?" é um caminho que funciona, mas não é o maior. São os vídeos longos; a tabela abaixo é das semanas seguintes.
+
+## O que os números mostram (17 a 29/12)
 | Vídeo | Alcance | Pulo | Envio | Por quê |
 |---|---|---|---|---|
 | Ouvir música do mundo é pecado? | 137.551 | 36,2% | 3,2% | Todo mundo faz; cena de flagra; a 3ª resposta contradiz o esperado |
