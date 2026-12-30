@@ -54,6 +54,14 @@ O tema tem procura (vídeos de 3,8 e 3,3 milhões de views no YouTube). O proble
 9. **Não repetir** a abertura, o objeto ou o personagem que flagra do vídeo anterior.
 10. **Intervalo:** um tema por vez, 12 h ou mais entre posts.
 
+## Jeito de contar (30/12/2026)
+O dono avisou: os temas agradam, o jeito de contar é que está sendo pulado. O curto 23 (2027, lista de 3 com placas) foi mal na avaliação dele. Pesquisa e números: `claude/pesquisa-jeito-de-contar.md`.
+1. **Não repetir a lista de 3** narrada por cima de placas; foi usada em três curtos seguidos.
+2. **Preferir esquete:** personagem falando em 1ª pessoa, vozes diferentes, uma briga ou injustiça de casa.
+3. **Deixar um julgamento aberto** ("eu tô errado?") que divide quem assiste.
+4. **A Bíblia entra na virada**, por volta da metade, na mesma cena (hoje vira a época de Jesus). É teste: começar sem citar Deus não mudou o pulo sozinho.
+5. **Conferir em 48 h:** pulo abaixo de 45% e envio acima de 3% = repetir. Molde: `src/episodios/curto-24-irmao/`.
+
 ## CTA fixo (aprovado pelo dono, não mexer)
 - Peça: `video/src/estilo/ctaBiblia.tsx` (`<CtaBiblia>`), ~7 s; versão horizontal de 12 s em `src/episodios/44-tatuagem/cta44.tsx`. As duas estão no branch `claude/stoic-wright-50jy1i`.
 - Entra "antes da terceira". Telas reais do app, COMENTA EU QUERO em cima, lista sendo marcada (Conversa, Você sabia?, Aprofunde, Quiz), círculo vermelho e recorte grande.
