@@ -1,10 +1,66 @@
 {
   "skills": {
+    "ad-copy": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "1886eea55d1cf943d85854a6e0cbc199f786c0b92cfc5f354489be5c24666cb5",
+      "skillPath": "ad-copy/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "ad-creative": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "2225a25c17ed564b1563e22f491d90e6d211e2bca7699bfb710918e3dbf48d14",
+      "skillPath": "skills/ad-creative/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ads": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+      "skillPath": "skills/ads/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
     "agents": {
       "commit": "6be8ff288ff1cf1b89e7095f3d6b8a097b562df7",
       "computedHash": "2ca8e9f8b520a98cbe5e032e12f28776e9474b90ade8ae67c5bc5d230ebdd75f",
       "skillPath": "agents/SKILL.md",
       "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "angle-finder": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "3f7373e512c681bd5ec75f364309c65c59ccd1d1ef2d55227ddae100f281d617",
+      "skillPath": "angle-finder/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "animation-principles": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "21637766f8ae115f427ab086ec903106b3dfa5eac7fdf05d9926e4b557bff892",
+      "skillPath": "skills/animation-principles/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "channel-formula": {
+      "commit": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f",
+      "computedHash": "09481f40157f79505d8fcd19ed7d3b56f727eb1af4623ee05f1b38151bb88bd3",
+      "skillPath": "skills/channel-formula/SKILL.md",
+      "source": "yaxeen/storytelling-skills",
+      "sourceType": "github"
+    },
+    "compliance-checker": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "2d7b66767e87c75e0e6c51d470b3dca32ea5cf7cf35a1a005d9228d81ca3b8c9",
+      "skillPath": "compliance-checker/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
     "dubbing": {
@@ -21,11 +77,25 @@
       "source": "elevenlabs/skills",
       "sourceType": "github"
     },
+    "motion-art-direction": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "0337edf7c93b8e130bd7658e3d43f546c46f333cacbb2bb970613d65d340c5de",
+      "skillPath": "skills/motion-art-direction/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
     "music": {
       "commit": "6be8ff288ff1cf1b89e7095f3d6b8a097b562df7",
       "computedHash": "526c5156d1c711c459c6ad8688a8bee245a6605545a59c0c46decc948337a701",
       "skillPath": "music/SKILL.md",
       "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "offers": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c",
+      "skillPath": "skills/offers/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
     "onboarding": {
@@ -126,6 +196,13 @@
       "source": "remotion-dev/skills",
       "sourceType": "github"
     },
+    "retention-audit": {
+      "commit": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f",
+      "computedHash": "a1daf05109fdd1cb905682439e062cf525d48af774d4e5a98cb6d83ff6d004f9",
+      "skillPath": "skills/retention-audit/SKILL.md",
+      "source": "yaxeen/storytelling-skills",
+      "sourceType": "github"
+    },
     "setup-api-key": {
       "commit": "6be8ff288ff1cf1b89e7095f3d6b8a097b562df7",
       "computedHash": "a2ba053366a4c07c6f845c3673f6d2aea97a8a9a45f91806c80405f8bf429af8",
@@ -154,6 +231,20 @@
       "source": "elevenlabs/skills",
       "sourceType": "github"
     },
+    "static-ad": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "72c0ca33ba750aa6d7f80cdabf9fb4872ad279c10ce6647966d07249e2e82eef",
+      "skillPath": "static-ad/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "storytelling-hooks": {
+      "commit": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f",
+      "computedHash": "5a2fae7641373f485a92e69638846aeb1c567dd83f14af9f17a5deb45829a264",
+      "skillPath": "skills/storytelling-hooks/SKILL.md",
+      "source": "yaxeen/storytelling-skills",
+      "sourceType": "github"
+    },
     "text-to-speech": {
       "commit": "6be8ff288ff1cf1b89e7095f3d6b8a097b562df7",
       "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e",
@@ -168,6 +259,13 @@
       "source": "elevenlabs/skills",
       "sourceType": "github"
     },
+    "virality": {
+      "commit": "542ed54b2c3684597157d8d91b79d3ae7ec2e137",
+      "computedHash": "7f89ccda95e4e77a8c7ad84e8e61cf02d6f69aec8d74699544ddcf8e13e9c521",
+      "skillPath": "virality/SKILL.md",
+      "source": "Ootto-AI/claude-virality-skill",
+      "sourceType": "github"
+    },
     "voice-changer": {
       "commit": "6be8ff288ff1cf1b89e7095f3d6b8a097b562df7",
       "computedHash": "c7dbca7fbc40c9216f0065d2d4aaa015e297280922dec2a6659a3ffd4d3b416c",
@@ -180,62 +278,6 @@
       "computedHash": "8bc07ba491ce751835f29027fb879f54e518851bcb60fd29d1e0c39cc3a2547d",
       "skillPath": "voice-isolator/SKILL.md",
       "source": "elevenlabs/skills",
-      "sourceType": "github"
-    },
-    "ad-creative": {
-      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
-      "computedHash": "2225a25c17ed564b1563e22f491d90e6d211e2bca7699bfb710918e3dbf48d14",
-      "skillPath": "skills/ad-creative/SKILL.md",
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github"
-    },
-    "ads": {
-      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
-      "computedHash": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
-      "skillPath": "skills/ads/SKILL.md",
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github"
-    },
-    "copywriting": {
-      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
-      "computedHash": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
-      "skillPath": "skills/copywriting/SKILL.md",
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github"
-    },
-    "offers": {
-      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
-      "computedHash": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c",
-      "skillPath": "skills/offers/SKILL.md",
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github"
-    },
-    "static-ad": {
-      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
-      "computedHash": "72c0ca33ba750aa6d7f80cdabf9fb4872ad279c10ce6647966d07249e2e82eef",
-      "skillPath": "static-ad/SKILL.md",
-      "source": "robpalmer99/claude-code-copywriting-skills",
-      "sourceType": "github"
-    },
-    "angle-finder": {
-      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
-      "computedHash": "3f7373e512c681bd5ec75f364309c65c59ccd1d1ef2d55227ddae100f281d617",
-      "skillPath": "angle-finder/SKILL.md",
-      "source": "robpalmer99/claude-code-copywriting-skills",
-      "sourceType": "github"
-    },
-    "ad-copy": {
-      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
-      "computedHash": "1886eea55d1cf943d85854a6e0cbc199f786c0b92cfc5f354489be5c24666cb5",
-      "skillPath": "ad-copy/SKILL.md",
-      "source": "robpalmer99/claude-code-copywriting-skills",
-      "sourceType": "github"
-    },
-    "compliance-checker": {
-      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
-      "computedHash": "2d7b66767e87c75e0e6c51d470b3dca32ea5cf7cf35a1a005d9228d81ca3b8c9",
-      "skillPath": "compliance-checker/SKILL.md",
-      "source": "robpalmer99/claude-code-copywriting-skills",
       "sourceType": "github"
     }
   },

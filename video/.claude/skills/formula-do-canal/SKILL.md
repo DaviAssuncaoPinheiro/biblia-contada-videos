@@ -1,0 +1,54 @@
+---
+name: formula-do-canal
+description: Fórmula de vídeo do canal Bíblia Contada tirada dos números do próprio perfil. Ler ANTES de escolher tema, escrever gancho ou roteiro de qualquer curto novo, e depois de publicar para atualizar a tabela. Vale mais que as skills genéricas quando houver conflito.
+---
+
+# Fórmula do canal
+
+Medida em 30/12/2026, em 30 Reels publicados de 17 a 29/12. São correlações, não teste controlado. Os posts mais novos ainda somam alcance.
+
+## Promessa do canal
+"Essa dúvida é minha, e a Bíblia responde de um jeito que eu não esperava."
+
+## O que os números mostram
+| Vídeo | Alcance | Pulo | Envio | Por quê |
+|---|---|---|---|---|
+| Ouvir música do mundo é pecado? | 137.551 | 36,2% | 3,2% | Todo mundo faz; cena de flagra; a 3ª resposta contradiz o esperado |
+| Deus fala por sonho? | 49.044 | 43,1% | 2,5% | Todo mundo sonha |
+| 3 jeitos de estragar um filho | 37.006 | 33,7% | 3,2% | Fala da vida de quem assiste; 3º item guardado |
+| Cerveja, palavrão, morar junto | 26.516 | 47,7% | 3,4% | "É pecado?" com humor de família |
+| Jacó e o anjo | 23.544 | 28,6% | 0,1% | Prende, mas ninguém envia: é história do personagem |
+| Fazer tatuagem é pecado? (curto) | 2.273 | 62,8% | 1,8% | Ver abaixo |
+| Tatuagem é pecado? (longo) | 365 | 43,3% | 4,4% | Alcance pequeno demais para concluir |
+
+## Por que o curto da tatuagem caiu (hipóteses, da mais forte para a mais fraca)
+1. **A cena acaba em 1,5 s.** Vira cartaz com três quadros e depois um punho parado. No da música, o rádio liga, sua e morre na tela.
+2. **É a mesma abertura do dia anterior.** Ovelha de óculos, pastor aparecendo, "3 X da Bíblia respondem".
+3. **A 3ª resposta não contradiz nada.** "Tá na mão de Deus" é bonito; "Deus mandou desligar o louvor" dá curiosidade.
+4. **Menos gente se vê na cena.** Todo mundo ouve música; nem todo mundo pensa em tatuagem.
+5. **Dois vídeos de tatuagem em 16 horas.**
+
+O tema tem procura (vídeos de 3,8 e 3,3 milhões de views no YouTube). O problema foi mais a abertura que o assunto.
+
+## Regras para o próximo curto
+1. **Tema:** algo que a pessoa faz ou viu alguém fazer nesta semana. Pergunta sim/não com resposta que divide a família.
+2. **Quadro 0:** a pessoa sendo flagrada fazendo aquilo, já em movimento, entendível sem som.
+3. **Até 1,5 s:** a cena vira (alguém chega, algo quebra, todo mundo disfarça).
+4. **1,5 a 5 s:** a promessa também é cena, nunca cartaz parado. O 3º item aparece vivo e muda de estado.
+5. **3º item:** contradiz o esperado (Deus recusou o que parecia santo, ou usou o que parecia errado).
+6. **Resposta só no fim**, em duas frases: quando é, quando não é.
+7. **Última frase:** "manda pra quem…" com um hábito engraçado, emendando na primeira cena.
+8. **Duração:** 55 a 65 s.
+9. **Não repetir** a abertura, o objeto ou o personagem que flagra do vídeo anterior.
+10. **Intervalo:** um tema por vez, 12 h ou mais entre posts.
+
+## CTA fixo (aprovado pelo dono, não mexer)
+- Peça: `video/src/estilo/ctaBiblia.tsx` (`<CtaBiblia>`), ~7 s; versão horizontal de 12 s em `src/episodios/44-tatuagem/cta44.tsx`. As duas estão no branch `claude/stoic-wright-50jy1i`.
+- Entra "antes da terceira". Telas reais do app, COMENTA EU QUERO em cima, lista sendo marcada (Conversa, Você sabia?, Aprofunde, Quiz), círculo vermelho e recorte grande.
+- Fala: "Antes da terceira, comenta EU QUERO: eu te mando a Bíblia explicada. Tem conversa dos personagens, Você Sabia, Aprofunde e quiz."
+- Sem preço, sem Devocional, sem celular digitando comentário.
+
+## Ordem de uso das skills
+1. `formula-do-canal` (tema e regras) → 2. `storytelling-hooks` (5 ganchos) → 3. `virality` (primeiros 3 s, quadro a quadro) → 4. `biblia-contada` + `estilo-mascote` (produção) → 5. `motion-art-direction` e `animation-principles` (movimento) → 6. depois de publicar, `retention-audit` e `channel-formula` (atualizar esta tabela).
+
+Temas recusados pelo dono: cremação, arrebatamento/volta de Jesus. O tema é sempre validado com ele antes de produzir.
