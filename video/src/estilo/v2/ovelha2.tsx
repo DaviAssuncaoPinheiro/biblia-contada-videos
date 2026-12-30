@@ -10,6 +10,7 @@ export type Expr2 = "feliz" | "ri" | "triste" | "chora" | "surpresa" | "reza" | 
 export type Ovelha2Props = {
   id?: string; expr?: Expr2; maoE?: Pt; maoD?: Pt; vira?: number; incl?: number; olhar?: Pt; passo?: number; sentada?: boolean;
   cajado?: boolean; objD?: React.ReactNode; objE?: React.ReactNode; objFrente?: React.ReactNode; objPeito?: React.ReactNode; lagrima?: number; reacao?: boolean; orelha?: number; piscar?: boolean; boca?: number;
+  /** sem touca, pano e faixa (roupa de hoje) */ semPano?: boolean; /** desenho preso à cabeça (gira junto com ela): boné, barba, óculos */ objCabeca?: React.ReactNode;
 };
 
 /** cores do mascote */
@@ -144,7 +145,7 @@ export const Lamparina2: React.FC = () => (
 );
 
 export const Ovelha2: React.FC<Ovelha2Props> = ({
-  id = "o2", expr = "feliz", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], passo = 0, sentada, cajado, objD, objE, objFrente, objPeito, lagrima = 0, reacao, orelha = 0, piscar, boca,
+  id = "o2", expr = "feliz", maoE, maoD, vira = 0, incl = 0, olhar = [0, 0], passo = 0, sentada, cajado, objD, objE, objFrente, objPeito, lagrima = 0, reacao, orelha = 0, piscar, boca, semPano, objCabeca,
 }) => {
   // boca (0..1) = sincronia labial: abaixo de 0,35 a boca de "fala" fecha num sorriso
   const exprB: Expr2 = expr === "fala" && boca !== undefined && boca < 0.35 ? "feliz" : expr;
@@ -183,14 +184,14 @@ export const Ovelha2: React.FC<Ovelha2Props> = ({
         <Somb d={sentada ? "M-110 -40 C-50 -18 40 -22 110 -70 L110 10 L-110 10 Z" : "M-90 -46 C-40 -22 30 -26 90 -74 L90 -8 L-90 -8 Z"} op={0.16} />
         <Fio d={sentada ? "M-56 -30 q14 -14 30 -4 M30 -22 q14 -12 28 -2 M-10 -8 q10 -8 22 0" : "M-40 -38 q12 -12 26 -3 M18 -34 q12 -10 24 -2 M-48 -96 q8 -8 18 -2"} sw={2.6} op={0.75} cor={L} />
         {/* faixa da cintura */}
-        <path d={sentada ? "M-96 -86 C-40 -70 40 -70 96 -86 L96 -70 C40 -54 -40 -54 -96 -70 Z" : "M-80 -88 C-30 -74 30 -74 80 -88 L80 -73 C30 -59 -30 -59 -80 -73 Z"} fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+        {!semPano && <path d={sentada ? "M-96 -86 C-40 -70 40 -70 96 -86 L96 -70 C40 -54 -40 -54 -96 -70 Z" : "M-80 -88 C-30 -74 30 -74 80 -88 L80 -73 C30 -59 -30 -59 -80 -73 Z"} fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" />}
       </Forma>
       {/* pontas da faixa caindo */}
-      <g transform={`translate(${sentada ? 58 : 40} ${sentada ? -68 : -70})`}>
+      {!semPano && <g transform={`translate(${sentada ? 58 : 40} ${sentada ? -68 : -70})`}>
         <path d="M0 0 L16 -3 L24 44 L8 48 Z" fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
         <path d="M-12 2 L4 0 L4 40 L-12 38 Z" fill={M.faixaS} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
         <path d="M-10 -6 C-2 -10 14 -10 20 -6 C22 2 14 8 4 8 C-6 8 -12 2 -10 -6 Z" fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
-      </g>
+      </g>}
       {sentada && [-1, 1].map((l) => (
         <g key={l} transform={`translate(${l * 50} -16)`}>
           <ellipse rx={19} ry={22} fill={M.casco} stroke={L} strokeWidth={SW} />
@@ -202,9 +203,9 @@ export const Ovelha2: React.FC<Ovelha2Props> = ({
       {/* cabeça */}
       <g transform={`translate(0 ${oy}) rotate(${incl} 0 -134)`}>
         {/* pano caindo por trás: curto à esquerda, comprido à direita */}
-        <path d="M-58 -232 C-72 -204 -78 -172 -72 -142 C-62 -136 -50 -138 -44 -146 L-40 -230 Z" fill={M.panoS} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
+        {!semPano && <><path d="M-58 -232 C-72 -204 -78 -172 -72 -142 C-62 -136 -50 -138 -44 -146 L-40 -230 Z" fill={M.panoS} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
         <path d="M44 -236 C66 -210 78 -168 80 -118 C68 -110 52 -112 44 -122 L36 -230 Z" fill={M.pano} stroke={L} strokeWidth={SW} strokeLinejoin="round" />
-        <Fio d="M58 -206 C66 -176 68 -150 66 -124" sw={2.4} op={0.6} cor={L} />
+        <Fio d="M58 -206 C66 -176 68 -150 66 -124" sw={2.4} op={0.6} cor={L} /></>}
         {/* orelhas caídas */}
         {[-1, 1].map((l) => (
           <g key={l} transform={`translate(${dxF * 0.6} 0) scale(${l} 1) rotate(${cai + 9} 52 -214) translate(52 -214) scale(0.86) translate(-52 214)`}>
@@ -235,11 +236,12 @@ export const Ovelha2: React.FC<Ovelha2Props> = ({
           ))}
         </g>
         {/* touca + faixa */}
-        <Forma id={`${id}t`} d="M-64 -222 C-70 -270 -40 -296 0 -296 C40 -296 70 -270 64 -222 C56 -230 48 -226 42 -232 C30 -224 16 -228 8 -234 C-2 -226 -18 -228 -26 -234 C-36 -226 -50 -228 -64 -222 Z" fill={M.pano} linha={L} sw={SW} peso={0} pig={false}>
+        {!semPano && <><Forma id={`${id}t`} d="M-64 -222 C-70 -270 -40 -296 0 -296 C40 -296 70 -270 64 -222 C56 -230 48 -226 42 -232 C30 -224 16 -228 8 -234 C-2 -226 -18 -228 -26 -234 C-36 -226 -50 -228 -64 -222 Z" fill={M.pano} linha={L} sw={SW} peso={0} pig={false}>
           <Somb d="M24 -300 C56 -292 76 -266 72 -220 L40 -232 C46 -256 42 -280 24 -300 Z" op={0.2} />
           <Fio d="M34 -290 C40 -284 42 -278 42 -272" sw={2.4} op={0.6} cor={L} />
         </Forma>
-        <path d="M-66 -246 C-40 -262 40 -262 66 -246 L65 -230 C40 -246 -40 -246 -65 -230 Z" fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" transform="rotate(-3 0 -240)" />
+        <path d="M-66 -246 C-40 -262 40 -262 66 -246 L65 -230 C40 -246 -40 -246 -65 -230 Z" fill={M.faixa} stroke={L} strokeWidth={SW} strokeLinejoin="round" transform="rotate(-3 0 -240)" /></>}
+        {objCabeca}
         {reacao && <Fio d="M98 -276 l18 -14 M82 -298 l7 -22 M110 -250 l22 -4" sw={3.6} op={1} cor={L} />}
       </g>
       {bracoNaFrente && bracos}

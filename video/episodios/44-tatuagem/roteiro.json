@@ -1,0 +1,234 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 44,
+ "slug": "44-tatuagem",
+ "formato": "horizontal 1920x1080, 30 fps, ~4:10",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Tatuagem é pecado? (4 marcas da Bíblia)",
+ "decupagem": "claude/roteiro-44-tatuagem.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.04
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  }
+ },
+ "silencio_padrao": 0.32,
+ "silencio_inicial": 0,
+ "silencio_final": 2.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Tatuagem é pecado? Tem um versículo que fala disso. Um só. Levítico dezenove, vinte e oito."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina Deus na porta do céu, conferindo braço por braço. Esquece.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "H3",
+   "texto": "A Bíblia fala de quatro marcas. E a primeira pega justo quem mais critica tatuagem.",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta tá na mão do próprio Deus. É um nome. E você conhece esse nome.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: a linha de cima.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "I1b",
+   "texto": "O versículo fala: não façam tatuagem em vocês. Tá escrito mesmo.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1c",
+   "texto": "Agora lê a linha de cima. Vinte e sete: não aparem as pontas da barba.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1d",
+   "texto": "Ou seja: o homem manda o vinte e oito no grupo da família… sentado na cadeira do barbeiro.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1e",
+   "texto": "Mesma página. Uma linha ele grita. A outra, ele pula.",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "C1",
+   "texto": "Rapidinho: comenta EU QUERO, que eu te mando a Bíblia inteira explicada. Com os personagens conversando entre si, o Você Sabia, o Aprofunde, e um quiz pra testar.",
+   "silencio_antes": 0.34
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: a marca do desespero.",
+   "silencio_antes": 0.7
+  },
+  {
+   "id": "I2b",
+   "texto": "O versículo inteiro é assim: não façam cortes no corpo por causa dos mortos, nem tatuagem."
+  },
+  {
+   "id": "I2c",
+   "texto": "Naquele tempo, os povos em volta se machucavam pra chamar a atenção dos deuses."
+  },
+  {
+   "id": "I2d",
+   "texto": "Os profetas de Baal gritaram da manhã até a tarde. Se feriram. E ninguém respondeu."
+  },
+  {
+   "id": "I2e",
+   "texto": "Em Deuteronômio quatorze, Deus dá o motivo da regra:"
+  },
+  {
+   "id": "D1",
+   "texto": "Vocês são meus filhos.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I2f",
+   "texto": "Filho não precisa se machucar pro pai ouvir."
+  },
+  {
+   "id": "I2g",
+   "texto": "É desse mundo que o versículo fala. De luto, de medo, de outros deuses. Não da florzinha no tornozelo da tua prima."
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: a marca de Caim.",
+   "silencio_antes": 0.7
+  },
+  {
+   "id": "I3b",
+   "texto": "Caim matou o próprio irmão. E Deus pôs um sinal nele. Gênesis quatro."
+  },
+  {
+   "id": "I3c",
+   "texto": "Todo mundo acha que era castigo. Lê de novo: era pra ninguém matar Caim."
+  },
+  {
+   "id": "I3d",
+   "texto": "Era proteção. Deus olhou pro homem mais errado que existia… e falou: nesse aqui, ninguém encosta.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I3e",
+   "texto": "E hoje tem gente que voltou da porta da igreja, por causa de um olhar no braço."
+  },
+  {
+   "id": "I3f",
+   "texto": "Sabe o que tá escrito naquela mesma página, dez versículos acima da tatuagem? Ame o seu próximo como a si mesmo."
+  },
+  {
+   "id": "I3g",
+   "texto": "Esse, ninguém manda no grupo.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A que tá na mão de Deus.",
+   "silencio_antes": 0.7
+  },
+  {
+   "id": "I4b",
+   "texto": "Tem gente que tatua o nome do namorado. Dois meses depois, acabou. E o João… vira um dragão."
+  },
+  {
+   "id": "I4c",
+   "texto": "Agora olha Isaías quarenta e nove. O povo tava longe de casa, e falou: Deus me esqueceu."
+  },
+  {
+   "id": "I4d",
+   "texto": "E ele respondeu:"
+  },
+  {
+   "id": "D2",
+   "texto": "Eu nunca vou me esquecer de você. Eu gravei você na palma das minhas mãos.",
+   "voz": "deus",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I4e",
+   "texto": "Gravei. Não é caneta. É marca que não sai.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I4f",
+   "texto": "Ele já sabia de tudo que você ia fazer. Gravou mesmo assim. E nunca cobriu."
+  },
+  {
+   "id": "I4g",
+   "texto": "Séculos depois, Jesus abre a mão na frente de Tomé:"
+  },
+  {
+   "id": "J1",
+   "texto": "Olha as minhas mãos.",
+   "voz": "jesus",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "I4h",
+   "texto": "E tinha marca. De prego.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I4i",
+   "texto": "A marca que te leva pro céu nunca esteve no teu braço. Tá na mão dele.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "O1",
+   "texto": "Tá, mas e aí: é pecado ou não?",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "O2",
+   "texto": "A Bíblia não fala que tatuagem manda alguém pro inferno. E também não manda ninguém fazer."
+  },
+  {
+   "id": "O3",
+   "texto": "Paulo deixou uma régua em Romanos quatorze: se você faz com dúvida no coração, pra você é pecado. Então não faz."
+  },
+  {
+   "id": "O4",
+   "texto": "Tem igreja que pensa diferente. Conversa, respeita."
+  },
+  {
+   "id": "O5",
+   "texto": "E, pelo amor de Deus: não tatua o nome do João."
+  },
+  {
+   "id": "F1",
+   "texto": "O teu nome já tá na mão dele. Com tatuagem ou sem.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F2",
+   "texto": "Agora manda esse vídeo pra quem tem tatuagem. E pra quem vive mandando o vinte e oito no grupo… de barba feita."
+  }
+ ]
+}

@@ -11,7 +11,7 @@ const composition = await selectComposition({ serveUrl, id: comp, browserExecuta
 fs.mkdirSync(dir, { recursive: true });
 const fila = so ? so.split(",").map(Number) : c.slice(0, -1).map((_, i) => i), t0 = Date.now(); let falhas = 0;
 await Promise.all([0, 1, 2, 3].map(async () => { while (fila.length) { const i = fila.shift(), out = `${dir}/p${String(i).padStart(2, "0")}.mp4`;
-  try { await renderMedia({ composition, serveUrl, codec: "h264", crf: 21, colorSpace: "bt709", pixelFormat: "yuv420p", outputLocation: out, muted: true, frameRange: [c[i], c[i + 1] - 1], concurrency: 1, browserExecutable, chromiumOptions, timeoutInMilliseconds: 300000, imageFormat: "jpeg", jpegQuality: 95, logLevel: "error" }); console.log("ok", i, c[i + 1] - c[i], "quadros", ((Date.now() - t0) / 1000).toFixed(0) + "s"); }
+  try { await renderMedia({ composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 21), colorSpace: "bt709", pixelFormat: "yuv420p", outputLocation: out, muted: true, frameRange: [c[i], c[i + 1] - 1], concurrency: 1, browserExecutable, chromiumOptions, timeoutInMilliseconds: 300000, imageFormat: "jpeg", jpegQuality: 95, logLevel: "error" }); console.log("ok", i, c[i + 1] - c[i], "quadros", ((Date.now() - t0) / 1000).toFixed(0) + "s"); }
   catch (e) { falhas++; console.log("FALHA", i, String(e).slice(0, 300)); } } }));
 fs.rmSync(serveUrl, { recursive: true, force: true });
 console.log("FIM", falhas, "falhas"); process.exit(falhas ? 1 : 0);

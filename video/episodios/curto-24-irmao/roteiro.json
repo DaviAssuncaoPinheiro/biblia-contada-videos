@@ -1,0 +1,139 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-24",
+ "slug": "curto-24-irmao",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "Tinta e Papel / mascote v2, 2D chapado; história em primeira pessoa com 4 vozes",
+ "titulo": "Meu irmão torrou a herança e ganhou um churrasco",
+ "base": "Lc 15:11-32 (o irmão mais velho: v. 25-32)",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.27
+  },
+  "irmao": {
+   "nome": "Augusto Norte - Brasil",
+   "voice_id": "KbMqd9nQU3VmbdKwrzfS",
+   "tempo": 1.2
+  },
+  "pai": {
+   "nome": "Antônio",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.08
+  },
+  "tia": {
+   "nome": "Bianca",
+   "voice_id": "9LwXyqQB0mUwtLRsS227",
+   "tempo": 1.15
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_final": 0.7,
+ "aperto": {
+  "dentro": 0.24,
+  "fim": 0.24,
+  "por_bloco": {
+   "G2": 0.3,
+   "A2": 0.34,
+   "B2": 0.3,
+   "C2": 0.6,
+   "N2": 0.3,
+   "Q1": 0.42,
+   "P1": 0.6,
+   "N5": 0.36
+  }
+ },
+ "blocos": [
+  {
+   "id": "G1",
+   "voz": "irmao",
+   "texto": "Meu irmão pediu a herança com o nosso pai vivo. Torrou tudo. E quando voltou, ganhou um churrasco."
+  },
+  {
+   "id": "G2",
+   "voz": "irmao",
+   "texto": "Me fala se eu tô errado."
+  },
+  {
+   "id": "A1",
+   "voz": "irmao",
+   "texto": "Eu fiquei. Eu pagava o boleto, levava o pai no médico, consertava o telhado."
+  },
+  {
+   "id": "A2",
+   "voz": "irmao",
+   "texto": "Sabe quantas festas eu ganhei? Nenhuma. Nem um espetinho!"
+  },
+  {
+   "id": "B1",
+   "voz": "irmao",
+   "texto": "Aí eu chego do serviço, morto de cansado, e escuto música. Que festa é essa?"
+  },
+  {
+   "id": "B2",
+   "voz": "tia",
+   "texto": "Teu irmão voltou!"
+  },
+  {
+   "id": "B3",
+   "voz": "irmao",
+   "texto": "Ele tava com a melhor roupa do meu pai. E de anel no dedo!"
+  },
+  {
+   "id": "C1",
+   "voz": "irmao",
+   "texto": "Eu não entrei. E meu pai saiu atrás de mim."
+  },
+  {
+   "id": "C2",
+   "voz": "irmao",
+   "texto": "Pai, eu nunca te dei trabalho. E você nunca fez uma festa pra mim!"
+  },
+  {
+   "id": "N1",
+   "voz": "narr",
+   "texto": "Essa briga tem dois mil anos. O churrasco era um novilho. E quem contou essa história foi Jesus."
+  },
+  {
+   "id": "N2",
+   "voz": "narr",
+   "texto": "Todo mundo lembra do filho que foi embora. Quase ninguém fala do que ficou."
+  },
+  {
+   "id": "Q1",
+   "voz": "narr",
+   "texto": "Antes da resposta do pai, comenta EU QUERO: eu te mando a Bíblia explicada. Tem conversa dos personagens, Você Sabia, Aprofunde e quiz."
+  },
+  {
+   "id": "P1",
+   "voz": "pai",
+   "texto": "Filho, você tá sempre comigo. Tudo o que é meu é teu."
+  },
+  {
+   "id": "N3",
+   "voz": "narr",
+   "texto": "Esse pai é Deus. E naquele dia ele saiu de casa duas vezes."
+  },
+  {
+   "id": "N4",
+   "voz": "narr",
+   "texto": "Uma, pra abraçar quem errou. Outra, pra buscar quem cansou de ser o certo."
+  },
+  {
+   "id": "N5",
+   "voz": "narr",
+   "texto": "E Jesus parou a história aí. Ninguém sabe se o irmão entrou."
+  },
+  {
+   "id": "F1",
+   "voz": "narr",
+   "texto": "Você entrava? Manda pra quem segura a tua família nas costas."
+  }
+ ]
+}

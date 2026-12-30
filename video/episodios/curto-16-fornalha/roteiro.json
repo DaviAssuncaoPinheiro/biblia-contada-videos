@@ -1,0 +1,131 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-16",
+ "slug": "curto-16-fornalha",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "luz de fogo: 2D sem contorno, contraluz e sombra por forma, fogo por shader, acabamento de cinema",
+ "titulo": "Quem jogou, morreu",
+ "base": "Daniel 1:1-7; 2:49; 3:1-27",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_inicial": 0,
+ "silencio_final": 0.7,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Os soldados que jogaram eles no fogo morreram.",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "Eles, que caíram lá dentro, não.",
+   "silencio_antes": 0.12
+  },
+  {
+   "id": "C1",
+   "texto": "Esses três foram levados da terra deles ainda jovens, pra servir o rei que destruiu a cidade deles.",
+   "silencio_antes": 0.75
+  },
+  {
+   "id": "C2",
+   "texto": "Trocaram até o nome deles. E eles viraram chefes na Babilônia.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "S1",
+   "texto": "Aí o rei fez uma estátua de ouro de quase trinta metros.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "S2",
+   "texto": "Tocou a música, ajoelha. Quem não ajoelhar, fogo.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "S3",
+   "texto": "Só que eles só se ajoelhavam pra Deus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "S4",
+   "texto": "A música tocou, todo mundo caiu. Menos três. E correram pra contar pro rei.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "R1",
+   "texto": "O rei deu mais uma chance: quem vai tirar vocês da minha mão?",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "R2",
+   "texto": "E eles: Deus pode. E se não tirar, a gente não ajoelha do mesmo jeito.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F1",
+   "texto": "Ele mandou esquentar sete vezes mais.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "F2",
+   "texto": "Ficou tão quente que matou os soldados na porta.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "K1",
+   "texto": "Aí o rei olhou lá dentro, e a conta não fechou.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "CT",
+   "texto": "Comenta EU QUERO que eu te mando uma Bíblia diferente, em conversa e explicada.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "V1",
+   "texto": "Ele jogou três, amarrados. E contou: um, dois, três... quatro.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "V2",
+   "texto": "Soltos. Andando.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P1",
+   "texto": "Cabelo estraga com uns duzentos graus. Tua chapinha chega nisso.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "P2",
+   "texto": "O deles? Nem um fio. Nem cheiro de fumaça.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "P3",
+   "texto": "Só uma coisa sumiu: a corda.",
+   "silencio_antes": 0.15
+  },
+  {
+   "id": "E1",
+   "texto": "Os três saíram. O quarto, a Bíblia não mostra saindo.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "E2",
+   "texto": "Vai ver ainda tinha gente no fogo.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

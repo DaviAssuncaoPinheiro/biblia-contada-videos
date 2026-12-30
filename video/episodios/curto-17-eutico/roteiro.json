@@ -1,0 +1,106 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-17",
+ "slug": "curto-17-eutico",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "anime 2D: tinta grossa-fina, sombra dura, luz de cena por forma, acabamento de cinema",
+ "titulo": "Dormiu na pregação",
+ "base": "Atos 20:7-12",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  }
+ },
+ "silencio_padrao": 0.15,
+ "silencio_inicial": 0,
+ "silencio_final": 0.7,
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "A Bíblia tem um cara que dormiu na pregação...",
+   "silencio_antes": 0
+  },
+  {
+   "id": "G2",
+   "texto": "e caiu do terceiro andar.",
+   "silencio_antes": 0.1
+  },
+  {
+   "id": "A1",
+   "texto": "O nome dele era Êutico.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "A2",
+   "texto": "E o inimigo dele, naquela noite, era o sono.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "Do outro lado, Paulo. Ele ia viajar no dia seguinte.",
+   "silencio_antes": 0.85
+  },
+  {
+   "id": "P2",
+   "texto": "Então falou, falou, falou... até meia-noite.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "J1",
+   "texto": "E Êutico sentou onde? Na janela.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "L1",
+   "texto": "Primeira piscada: ele resistiu.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "L2",
+   "texto": "Segunda: ele lutou.",
+   "silencio_antes": 0.55
+  },
+  {
+   "id": "L3",
+   "texto": "Terceira...",
+   "silencio_antes": 2.3
+  },
+  {
+   "id": "CT",
+   "texto": "Segura ele aí. Comenta EU QUERO, que eu te mando a Bíblia onde você lê essas histórias.",
+   "silencio_antes": 1.5
+  },
+  {
+   "id": "F1",
+   "texto": "Caiu. Morto.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "F2",
+   "texto": "Paulo desceu, abraçou o rapaz e falou: calma, ele tá vivo.",
+   "silencio_antes": 0.8
+  },
+  {
+   "id": "E1",
+   "texto": "Aí acabou o culto, né? Não.",
+   "silencio_antes": 0.6
+  },
+  {
+   "id": "E2",
+   "texto": "Paulo subiu, comeu... e pregou até o sol nascer.",
+   "silencio_antes": 0.35
+  },
+  {
+   "id": "E3",
+   "texto": "Manda pra quem dorme no culto.",
+   "silencio_antes": 0.3
+  }
+ ]
+}

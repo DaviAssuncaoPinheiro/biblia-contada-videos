@@ -1,0 +1,55 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "anuncio-v2-sentimentos",
+ "slug": "anuncio-v2-sentimentos",
+ "formato": "vertical 1080x1920, 30 fps, anúncio pago (Meta), ~27 s",
+ "estilo": "abertura Estilo Mascote (v2) + celular com o site atual (branco/lavanda) + cartão de oferta no estilo do site",
+ "titulo": "Jesus falou de ansiedade olhando pros passarinhos",
+ "modelagem": "fato surpreendente com Jesus no quadro 0 (Mt 6:25-34, leitura 'As aves e os lírios' do Como estou) · nunca afirmar o sentimento de quem assiste (política da Meta) · preço só no fim · 12 sentimentos + 66 livros · v2 (pedido do dono 19/12): voz mais calma (tempo 1,12) e produto mais cedo: H2 curto, sem H3",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.12
+  }
+ },
+ "silencio_padrao": 0.2,
+ "silencio_inicial": 0,
+ "silencio_final": 0.4,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Jesus falou de ansiedade olhando pros passarinhos."
+  },
+  {
+   "id": "H2",
+   "texto": "Tá em Mateus seis.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "P1",
+   "texto": "No Bíblia Contada, você toca no que tá sentindo e lê as passagens certas, explicadas em português simples.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "P2",
+   "texto": "São doze sentimentos, junto com os sessenta e seis livros contados em cenas.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "O1",
+   "texto": "Vinte e sete reais, uma vez só. Sem mensalidade, e com sete dias de garantia.",
+   "silencio_antes": 0.25
+  },
+  {
+   "id": "CTA",
+   "texto": "Toca em saiba mais.",
+   "silencio_antes": 0.2
+  }
+ ]
+}

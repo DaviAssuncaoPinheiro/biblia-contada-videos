@@ -1,0 +1,578 @@
+{
+ "total": 30.43,
+ "blocks": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "end": 3.29,
+   "speechStart": 0.0,
+   "speechEnd": 3.286
+  },
+  {
+   "id": "H2",
+   "start": 3.49,
+   "end": 6.707,
+   "speechStart": 3.49,
+   "speechEnd": 6.704
+  },
+  {
+   "id": "P1",
+   "start": 6.957,
+   "end": 14.103,
+   "speechStart": 6.957,
+   "speechEnd": 14.1
+  },
+  {
+   "id": "P2",
+   "start": 14.303,
+   "end": 18.091,
+   "speechStart": 14.303,
+   "speechEnd": 18.161
+  },
+  {
+   "id": "O1",
+   "start": 18.341,
+   "end": 23.485,
+   "speechStart": 18.341,
+   "speechEnd": 23.484
+  },
+  {
+   "id": "O2",
+   "start": 23.685,
+   "end": 27.4,
+   "speechStart": 23.685,
+   "speechEnd": 27.471
+  },
+  {
+   "id": "CTA",
+   "start": 27.6,
+   "end": 30.03,
+   "speechStart": 27.6,
+   "speechEnd": 30.1
+  }
+ ],
+ "words": [
+  {
+   "text": "A",
+   "start": 0.0,
+   "end": 0.071,
+   "block": "H1"
+  },
+  {
+   "text": "couraça",
+   "start": 0.143,
+   "end": 0.5,
+   "block": "H1"
+  },
+  {
+   "text": "de",
+   "start": 0.536,
+   "end": 0.571,
+   "block": "H1"
+  },
+  {
+   "text": "Golias",
+   "start": 0.643,
+   "end": 1.071,
+   "block": "H1"
+  },
+  {
+   "text": "pesava",
+   "start": 1.143,
+   "end": 1.571,
+   "block": "H1"
+  },
+  {
+   "text": "cinquenta",
+   "start": 1.679,
+   "end": 2.071,
+   "block": "H1"
+  },
+  {
+   "text": "e",
+   "start": 2.143,
+   "end": 2.286,
+   "block": "H1"
+  },
+  {
+   "text": "sete",
+   "start": 2.393,
+   "end": 2.607,
+   "block": "H1"
+  },
+  {
+   "text": "quilos.",
+   "start": 2.714,
+   "end": 3.286,
+   "block": "H1"
+  },
+  {
+   "text": "Tá",
+   "start": 3.49,
+   "end": 3.561,
+   "block": "H2"
+  },
+  {
+   "text": "escrito",
+   "start": 3.668,
+   "end": 3.99,
+   "block": "H2"
+  },
+  {
+   "text": "na",
+   "start": 4.026,
+   "end": 4.061,
+   "block": "H2"
+  },
+  {
+   "text": "Bíblia:",
+   "start": 4.133,
+   "end": 4.847,
+   "block": "H2"
+  },
+  {
+   "text": "cinco",
+   "start": 4.918,
+   "end": 5.204,
+   "block": "H2"
+  },
+  {
+   "text": "mil",
+   "start": 5.347,
+   "end": 5.49,
+   "block": "H2"
+  },
+  {
+   "text": "siclos",
+   "start": 5.633,
+   "end": 5.99,
+   "block": "H2"
+  },
+  {
+   "text": "de",
+   "start": 6.061,
+   "end": 6.097,
+   "block": "H2"
+  },
+  {
+   "text": "bronze.",
+   "start": 6.133,
+   "end": 6.704,
+   "block": "H2"
+  },
+  {
+   "text": "No",
+   "start": 6.957,
+   "end": 7.1,
+   "block": "P1"
+  },
+  {
+   "text": "Bíblia",
+   "start": 7.171,
+   "end": 7.385,
+   "block": "P1"
+  },
+  {
+   "text": "Contada,",
+   "start": 7.528,
+   "end": 8.1,
+   "block": "P1"
+  },
+  {
+   "text": "os",
+   "start": 8.171,
+   "end": 8.242,
+   "block": "P1"
+  },
+  {
+   "text": "sessenta",
+   "start": 8.314,
+   "end": 8.742,
+   "block": "P1"
+  },
+  {
+   "text": "e",
+   "start": 8.79,
+   "end": 8.838,
+   "block": "P1"
+  },
+  {
+   "text": "seis",
+   "start": 8.885,
+   "end": 9.028,
+   "block": "P1"
+  },
+  {
+   "text": "livros",
+   "start": 9.171,
+   "end": 9.528,
+   "block": "P1"
+  },
+  {
+   "text": "viram",
+   "start": 9.6,
+   "end": 9.885,
+   "block": "P1"
+  },
+  {
+   "text": "cenas",
+   "start": 9.921,
+   "end": 10.171,
+   "block": "P1"
+  },
+  {
+   "text": "ilustradas,",
+   "start": 10.242,
+   "end": 11.1,
+   "block": "P1"
+  },
+  {
+   "text": "com",
+   "start": 11.171,
+   "end": 11.242,
+   "block": "P1"
+  },
+  {
+   "text": "a",
+   "start": 11.267,
+   "end": 11.29,
+   "block": "P1"
+  },
+  {
+   "text": "explicação",
+   "start": 11.314,
+   "end": 11.814,
+   "block": "P1"
+  },
+  {
+   "text": "do",
+   "start": 11.885,
+   "end": 11.957,
+   "block": "P1"
+  },
+  {
+   "text": "lado,",
+   "start": 12.028,
+   "end": 12.528,
+   "block": "P1"
+  },
+  {
+   "text": "em",
+   "start": 12.6,
+   "end": 12.671,
+   "block": "P1"
+  },
+  {
+   "text": "português",
+   "start": 12.778,
+   "end": 13.171,
+   "block": "P1"
+  },
+  {
+   "text": "simples.",
+   "start": 13.314,
+   "end": 14.1,
+   "block": "P1"
+  },
+  {
+   "text": "Tem",
+   "start": 14.303,
+   "end": 14.446,
+   "block": "P2"
+  },
+  {
+   "text": "mapa,",
+   "start": 14.518,
+   "end": 15.089,
+   "block": "P2"
+  },
+  {
+   "text": "linha",
+   "start": 15.196,
+   "end": 15.303,
+   "block": "P2"
+  },
+  {
+   "text": "do",
+   "start": 15.375,
+   "end": 15.446,
+   "block": "P2"
+  },
+  {
+   "text": "tempo",
+   "start": 15.518,
+   "end": 15.946,
+   "block": "P2"
+  },
+  {
+   "text": "e",
+   "start": 16.053,
+   "end": 16.161,
+   "block": "P2"
+  },
+  {
+   "text": "quiz",
+   "start": 16.303,
+   "end": 16.446,
+   "block": "P2"
+  },
+  {
+   "text": "pra",
+   "start": 16.518,
+   "end": 16.589,
+   "block": "P2"
+  },
+  {
+   "text": "fixar",
+   "start": 16.661,
+   "end": 17.018,
+   "block": "P2"
+  },
+  {
+   "text": "o",
+   "start": 17.089,
+   "end": 17.125,
+   "block": "P2"
+  },
+  {
+   "text": "que",
+   "start": 17.161,
+   "end": 17.232,
+   "block": "P2"
+  },
+  {
+   "text": "você",
+   "start": 17.268,
+   "end": 17.446,
+   "block": "P2"
+  },
+  {
+   "text": "leu.",
+   "start": 17.518,
+   "end": 18.161,
+   "block": "P2"
+  },
+  {
+   "text": "Tudo",
+   "start": 18.341,
+   "end": 18.555,
+   "block": "O1"
+  },
+  {
+   "text": "por",
+   "start": 18.627,
+   "end": 18.841,
+   "block": "O1"
+  },
+  {
+   "text": "vinte",
+   "start": 18.912,
+   "end": 19.127,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 19.174,
+   "end": 19.222,
+   "block": "O1"
+  },
+  {
+   "text": "sete",
+   "start": 19.269,
+   "end": 19.484,
+   "block": "O1"
+  },
+  {
+   "text": "reais,",
+   "start": 19.555,
+   "end": 20.127,
+   "block": "O1"
+  },
+  {
+   "text": "uma",
+   "start": 20.198,
+   "end": 20.269,
+   "block": "O1"
+  },
+  {
+   "text": "vez",
+   "start": 20.341,
+   "end": 20.555,
+   "block": "O1"
+  },
+  {
+   "text": "só.",
+   "start": 20.591,
+   "end": 21.198,
+   "block": "O1"
+  },
+  {
+   "text": "Dá",
+   "start": 21.234,
+   "end": 21.341,
+   "block": "O1"
+  },
+  {
+   "text": "quarenta",
+   "start": 21.412,
+   "end": 21.805,
+   "block": "O1"
+  },
+  {
+   "text": "e",
+   "start": 21.841,
+   "end": 21.877,
+   "block": "O1"
+  },
+  {
+   "text": "um",
+   "start": 21.912,
+   "end": 21.984,
+   "block": "O1"
+  },
+  {
+   "text": "centavos",
+   "start": 22.055,
+   "end": 22.484,
+   "block": "O1"
+  },
+  {
+   "text": "por",
+   "start": 22.555,
+   "end": 22.627,
+   "block": "O1"
+  },
+  {
+   "text": "livro.",
+   "start": 22.698,
+   "end": 23.484,
+   "block": "O1"
+  },
+  {
+   "text": "E",
+   "start": 23.685,
+   "end": 23.756,
+   "block": "O2"
+  },
+  {
+   "text": "se",
+   "start": 23.828,
+   "end": 23.899,
+   "block": "O2"
+  },
+  {
+   "text": "não",
+   "start": 23.947,
+   "end": 24.042,
+   "block": "O2"
+  },
+  {
+   "text": "gostar,",
+   "start": 24.078,
+   "end": 24.721,
+   "block": "O2"
+  },
+  {
+   "text": "em",
+   "start": 24.756,
+   "end": 24.971,
+   "block": "O2"
+  },
+  {
+   "text": "sete",
+   "start": 25.078,
+   "end": 25.328,
+   "block": "O2"
+  },
+  {
+   "text": "dias",
+   "start": 25.399,
+   "end": 25.614,
+   "block": "O2"
+  },
+  {
+   "text": "você",
+   "start": 25.685,
+   "end": 25.971,
+   "block": "O2"
+  },
+  {
+   "text": "pede",
+   "start": 26.042,
+   "end": 26.149,
+   "block": "O2"
+  },
+  {
+   "text": "o",
+   "start": 26.185,
+   "end": 26.256,
+   "block": "O2"
+  },
+  {
+   "text": "dinheiro",
+   "start": 26.328,
+   "end": 26.542,
+   "block": "O2"
+  },
+  {
+   "text": "de",
+   "start": 26.614,
+   "end": 26.685,
+   "block": "O2"
+  },
+  {
+   "text": "volta.",
+   "start": 26.792,
+   "end": 27.471,
+   "block": "O2"
+  },
+  {
+   "text": "Toca",
+   "start": 27.6,
+   "end": 27.814,
+   "block": "CTA"
+  },
+  {
+   "text": "em",
+   "start": 27.886,
+   "end": 27.957,
+   "block": "CTA"
+  },
+  {
+   "text": "saiba",
+   "start": 28.029,
+   "end": 28.314,
+   "block": "CTA"
+  },
+  {
+   "text": "mais",
+   "start": 28.386,
+   "end": 28.814,
+   "block": "CTA"
+  },
+  {
+   "text": "e",
+   "start": 28.886,
+   "end": 28.957,
+   "block": "CTA"
+  },
+  {
+   "text": "vê",
+   "start": 29.029,
+   "end": 29.172,
+   "block": "CTA"
+  },
+  {
+   "text": "por",
+   "start": 29.243,
+   "end": 29.314,
+   "block": "CTA"
+  },
+  {
+   "text": "dentro.",
+   "start": 29.457,
+   "end": 30.1,
+   "block": "CTA"
+  }
+ ]
+}
