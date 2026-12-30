@@ -1,4 +1,4 @@
-// uso: node tools/imagens_lote3.mjs <pasta> [escala=0.5] [I6,I7,I8]   (um bundle, todas as imagens 4:5 e 9:16)
+// uso: node tools/imagens_lote3.mjs <pasta> [escala=0.5] [I6,I7,I8]   (um bundle, todas as imagens 4:5, 9:16 e 1:1; "Quad" = só as 1:1)
 import { bundle } from "@remotion/bundler";
 import { renderStill, getCompositions } from "@remotion/renderer";
 import path from "node:path"; import fs from "node:fs";
@@ -7,7 +7,7 @@ const browserExecutable = fs.readdirSync(base).filter((d) => d.startsWith("chrom
 const serveUrl = await bundle({ entryPoint: path.resolve("src/entradas/lote3-imagens.tsx"), publicDir: path.resolve(process.env.PUB || "public") });
 fs.mkdirSync(dir, { recursive: true });
 await Promise.all((await getCompositions(serveUrl, { browserExecutable })).filter((c) => !so || so.split(",").some((s) => c.id.includes(s))).map((composition) => {
-  const feed = composition.id.endsWith("Feed"), output = `${dir}/${NOMES[composition.id.replace("Feed", "")]}_${feed ? "4x5" : "9x16"}.jpg`;
+  const formato = composition.id.endsWith("Feed") ? "4x5" : composition.id.endsWith("Quad") ? "1x1" : "9x16", output = `${dir}/${NOMES[composition.id.replace(/Feed|Quad/, "")]}_${formato}.jpg`;
   return renderStill({ composition, serveUrl, output, imageFormat: "jpeg", jpegQuality: 93, scale: Number(escala), browserExecutable, timeoutInMilliseconds: 120000 }).then(() => console.log(output));
 }));
 fs.rmSync(serveUrl, { recursive: true, force: true });

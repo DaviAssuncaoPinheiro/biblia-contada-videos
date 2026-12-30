@@ -1,12 +1,12 @@
 # Lote 3: textos e links dos 5 anúncios
 
 Botão nos cinco: **Saiba mais**. Descrição do link: deixe vazia.
-Em cada anúncio, use o arquivo **4x5** no feed e o **9x16** em Stories e Reels.
+Nas imagens, use o **1x1** onde a Meta pedir quadrado, o **4x5** se ela aceitar no feed e o **9x16** em Stories e Reels. Nos vídeos, use **4x5** e **9x16**.
 O nome do anúncio é igual ao `utm_content`, para o resultado bater com o arquivo.
 
 ## 1. I6 2027 (imagem) · ângulo: começo de ano
 
-Arquivos: `I6_2027_4x5.jpg` e `I6_2027_9x16.jpg`
+Arquivos: `I6_2027_1x1.jpg`, `I6_2027_4x5.jpg` e `I6_2027_9x16.jpg`
 
 **Texto principal**
 
@@ -24,7 +24,7 @@ Validade: rode até o fim de janeiro.
 
 ## 2. I7 Levítico (imagem) · ângulo: a parte difícil
 
-Arquivos: `I7_levitico_4x5.jpg` e `I7_levitico_9x16.jpg`
+Arquivos: `I7_levitico_1x1.jpg`, `I7_levitico_4x5.jpg` e `I7_levitico_9x16.jpg`
 
 **Texto principal**
 
@@ -40,7 +40,7 @@ https://www.bibliacontada.app/conheca?utm_source=meta&utm_medium=paid&utm_campai
 
 ## 3. I8 Sem mensalidade (imagem) · ângulo: preço e assinatura
 
-Arquivos: `I8_sem_mensalidade_4x5.jpg` e `I8_sem_mensalidade_9x16.jpg`
+Arquivos: `I8_sem_mensalidade_1x1.jpg`, `I8_sem_mensalidade_4x5.jpg` e `I8_sem_mensalidade_9x16.jpg`
 
 **Texto principal**
 
