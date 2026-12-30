@@ -1,0 +1,548 @@
+{
+ "musica": {
+  "origem": "arranjo próprio em MIDI (tools/musica_natal15.py) com o soundfont FluidR3 GM: Jingle Bells, Deck the Halls e Noite Feliz, em domínio público; sem crédito"
+ },
+ "sfx": {
+  "toc": {
+   "prompt": "three firm quick knuckle knocks on a wooden front door, close, dry, no reverb",
+   "s": 1.0,
+   "influencia": 0.7
+  },
+  "camera": {
+   "prompt": "single camera shutter click with flash pop, close, clean",
+   "s": 0.6,
+   "influencia": 0.7
+  },
+  "porta_abre": {
+   "prompt": "old wooden house door creaks open gently, short, close",
+   "s": 1.4,
+   "influencia": 0.7
+  }
+ },
+ "mix": {
+  "musica_fala_db": -20,
+  "musica_silencio_db": -13,
+  "fade_final_s": 0.25,
+  "camas": [],
+  "batidas": [
+   {
+    "sfx": "sinos_alegria",
+    "t": 0,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tum",
+    "t": 0.36,
+    "pico": -17.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 0.75,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 0.98,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 1.6,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 1.83,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 2.35,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 2.436,
+    "pico": -20,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "toc1",
+    "t": 2.58,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 3.3,
+    "pico": -17,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 3.55,
+    "pico": -17,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "whoosh",
+    "t": 3.964,
+    "pico": -22,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "chuva1",
+    "t": 4.004,
+    "pico": -25,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "whoosh",
+    "t": 5.44,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 5.84,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 6.26,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 6.68,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 7.1,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 7.324,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 7.554,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 7.714,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 7.874,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 8.06,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "toc1",
+    "t": 9.403,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 9.653,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 10.103,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 10.353,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 10.803,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 11.053,
+    "pico": -14.5,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 12.809,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 13.029,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 13.539,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "ding",
+    "t": 13.581,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 14.449,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 14.749,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "boing",
+    "t": 15.659,
+    "pico": -17.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "chuva2",
+    "t": 16.773,
+    "pico": -25,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "toc1",
+    "t": 16.893,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 17.113,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 17.373,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "porta_abre",
+    "t": 18.045,
+    "pico": -17,
+    "alinha": false,
+    "duck": -4
+   },
+   {
+    "sfx": "pop",
+    "t": 19.201,
+    "pico": -18.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "slam",
+    "t": 19.947,
+    "pico": -19.5,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "camera",
+    "t": 20.197,
+    "pico": -17,
+    "alinha": true,
+    "duck": -4
+   },
+   {
+    "sfx": "sinos_alegria",
+    "t": 21.784,
+    "pico": -23,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "pop",
+    "t": 23.096,
+    "pico": -19,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.494,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.574,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.654,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.734,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.814,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pop",
+    "t": 23.894,
+    "pico": -25,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "whoosh",
+    "t": 24.108,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "tilintar",
+    "t": 24.408,
+    "pico": -18,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 25.652,
+    "pico": -19,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "marca_texto",
+    "t": 26.26,
+    "pico": -21,
+    "alinha": false,
+    "duck": -8
+   },
+   {
+    "sfx": "ding",
+    "t": 26.31,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "chuva3",
+    "t": 27.587,
+    "pico": -25,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "chuva4",
+    "t": 32.587,
+    "pico": -25,
+    "alinha": false,
+    "duck": -6
+   },
+   {
+    "sfx": "toc1",
+    "t": 32.647,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 32.867,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "porta_abre",
+    "t": 33.123,
+    "pico": -16.5,
+    "alinha": false,
+    "duck": -4
+   },
+   {
+    "sfx": "tilintar",
+    "t": 34.567,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "pao",
+    "t": 35.731,
+    "pico": -20,
+    "alinha": true,
+    "duck": -8
+   },
+   {
+    "sfx": "coral_brilho",
+    "t": 38.109,
+    "pico": -22,
+    "alinha": false,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 40.277,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 40.517,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 40.757,
+    "pico": -15,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 42.669,
+    "pico": -14,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 42.889,
+    "pico": -14,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 44.255,
+    "pico": -17,
+    "alinha": true,
+    "duck": -5
+   },
+   {
+    "sfx": "toc1",
+    "t": 45.579,
+    "pico": -15,
+    "alinha": true,
+    "duck": -3
+   },
+   {
+    "sfx": "toc1",
+    "t": 45.799,
+    "pico": -15,
+    "alinha": true,
+    "duck": -3
+   },
+   {
+    "sfx": "toc1",
+    "t": 46.019,
+    "pico": -15,
+    "alinha": true,
+    "duck": -3
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 """Gera audio/words.json ESTIMADO (sem gastar crédito) para animar antes da narração existir.
 O ritmo é ajustado nas narrações reais do Victor Power (eps. 25, 26 e 27). Quando a voz real for gerada (tools/voz.py),
 o words.json é substituído e as cenas se reajustam sozinhas, porque os cortes são presos às palavras.
-uso: python3 tools/voz_estimada.py episodios/<slug> | --teste"""
+uso: python3 tools/voz_estimada.py episodios/<slug> [--base=slug1,slug2,slug3] | --teste   (--base: narrações reais usadas no ajuste; nos curtos a 1,25x, usar curtos)"""
 import json, sys
 from pathlib import Path
 import numpy as np
@@ -21,7 +21,7 @@ def ajusta(ss):
 T = ["25-quem-ja-morreu", "26-como-e-o-inferno", "27-nao-vai-existir-no-ceu"]
 if sys.argv[1] == "--teste":
     c = ajusta(T[:2]); X, Y = dados(T[2]); print(f"ep27 sem ter sido usado no ajuste: real {Y.sum():.1f}s, estimado {(X @ c).sum():.1f}s, erro por palavra {np.abs(X @ c - Y).mean():.2f}s"); sys.exit()
-c = ajusta(T); ep = Path(sys.argv[1]); R = json.loads((ep / "roteiro.json").read_text()); t = 0; words = []; blocks = []
+BASE = next((a[7:].split(",") for a in sys.argv if a.startswith("--base=")), T); c = ajusta(BASE); ep = Path(sys.argv[1]); R = json.loads((ep / "roteiro.json").read_text()); t = 0; words = []; blocks = []
 real = json.loads((EP / T[2] / "audio/words.json").read_text())
 for i, b in enumerate(R["blocos"]):
     t += b.get("silencio_antes", R["silencio_padrao"]) if i else 0; t0 = t

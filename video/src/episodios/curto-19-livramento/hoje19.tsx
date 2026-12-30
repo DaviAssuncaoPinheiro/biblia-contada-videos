@@ -1,0 +1,58 @@
+// Curto 19 — cenas de HOJE: escritório da vaga, praça do namoro (ex com rabo de lobo), carro na estrada (ponte caída).
+import { React, FONTE, J, L, OURO, VERM, c01, eo, mix, resp, s_ } from "./comum";
+
+import { Coracao } from "./pecas";
+import { Ov } from "../14-trombetas-nao-sao-o-fim/comum";
+import { Lobo } from "../14-trombetas-nao-sao-o-fim/elenco";
+import { laPath } from "../../estilo/v2/base";
+import { Arvore2, Flores2, Morro2, Nuvem2, Pedra2, Sol2, Tufos } from "../../estilo/v2/cenario2";
+const f = (n: number) => n.toFixed(1);
+
+// ------------------------------------------------------------------ CARRO fofo (virado pra direita, chão na origem, ≈ 560 de largura)
+export const Carrinho: React.FC<{ a: number; capo?: number; fumaca?: number; treme?: number; cor?: string; cor2?: string }> = ({ a, capo = 0, fumaca = 0, treme = 0, cor = "#e8604c", cor2 = "#c94a3a" }) => {
+  const ty = treme * 6 * s_(a * 58), roda = (x: number) => <g transform={`translate(${x} -52)`}><circle r={56} fill="#3a3032" {...J} strokeWidth={8} /><circle r={26} fill="#efe6d6" {...J} strokeWidth={6} /><circle r={7} fill={L} /></g>;
+  return <g><ellipse cy={4} rx={310} ry={20} fill={L} opacity={0.17} /><g transform={`translate(0 ${f(ty)})`}>
+    {/* malas no teto */}
+    <g transform={`rotate(${f(treme * 2 * s_(a * 40))} -70 -330)`}><rect x={-196} y={-432} width={150} height={94} rx={14} fill="#e2a44a" {...J} /><path d="M-160 -432 L-160 -338 M-82 -432 L-82 -338" {...J} strokeWidth={5} /><rect x={-40} y={-410} width={104} height={72} rx={12} fill="#6fa8b8" {...J} /><path d="M-6 -410 q18 -26 36 0" fill="none" {...J} strokeWidth={6} /><g transform="translate(-120 -462)"><circle r={34} fill="#fffaf0" {...J} strokeWidth={6} /><path d="M-34 0 Q0 -20 34 0 M0 -34 Q-18 0 0 34" fill="none" stroke={VERM} strokeWidth={7} /></g><path d="M-214 -336 L84 -336" {...J} strokeWidth={11} /></g>
+    <path d="M-286 -78 C-300 -178 -262 -196 -214 -200 C-192 -290 -160 -326 -84 -328 L16 -328 C76 -326 98 -290 128 -204 L232 -190 C282 -182 300 -150 294 -78 C292 -54 272 -48 252 -48 L-250 -48 C-274 -48 -284 -58 -286 -78 Z" fill={cor} {...J} strokeWidth={8} />
+    <path d="M-288 -96 L294 -96 L292 -70 C290 -52 272 -48 252 -48 L-250 -48 C-274 -48 -286 -58 -288 -96 Z" fill={cor2} />
+    <path d="M-184 -204 C-166 -272 -144 -296 -88 -298 L-52 -298 L-52 -204 Z M-26 -298 L10 -298 C56 -296 74 -268 96 -204 L-26 -204 Z" fill="#cfeaf2" {...J} strokeWidth={6} /><path d="M-150 -222 l34 -52 M0 -222 l34 -52" stroke="#fff" strokeWidth={9} strokeLinecap="round" />
+    <path d="M-40 -200 L-40 -52" {...J} strokeWidth={5} opacity={0.6} /><path d="M-20 -166 l34 0" {...J} strokeWidth={8} /><ellipse cx={276} cy={-138} rx={16} ry={22} fill="#fff3b8" {...J} strokeWidth={6} /><rect x={-300} y={-150} width={22} height={34} rx={8} fill="#fbe08a" {...J} strokeWidth={6} />
+    {capo > 0.02 && <><path d="M132 -204 L262 -186 L262 -168 L132 -172 Z" fill="#4a3a36" {...J} strokeWidth={5} /><g transform={`translate(132 -204) rotate(${f(-56 * capo)})`}><path d="M0 -10 L136 8 L134 22 L0 6 Z" fill={cor} {...J} strokeWidth={7} /></g></>}
+  </g>{roda(-168)}{roda(172)}
+    {fumaca > 0.02 && Array.from({ length: 6 }, (_, i) => { const t = (a * 0.75 + i / 6) % 1; return <circle key={i} cx={f(200 + 36 * s_(i * 2.4 + a * 2) + 40 * t)} cy={f(-210 - 250 * t)} r={f((26 + 52 * t) * fumaca)} fill={i % 2 ? "#d9d2ca" : "#efe9e0"} {...J} strokeWidth={5} opacity={f(Math.min(1, (1 - t) * 2.2))} />; })}
+  </g>;
+};
+/** estrada de viagem: praia no fundo, asfalto claro; `ponte` 0..1 = quanto do buraco já apareceu (rolagem pra direita) */
+export const EstradaHoje: React.FC<{ a: number; ponte?: number }> = ({ a, ponte = 0 }) => { const dx = -760 * ponte; return <g><rect x={-300} y={-300} width={1700} height={1500} fill="#bfe6ee" /><Sol2 x={820} y={560} r={76} /><Nuvem2 x={240 + a * 7 + dx * 0.1} y={610} s={1.4} /><Nuvem2 x={780 - a * 5 + dx * 0.1} y={760} s={1} op={0.9} />
+  <g transform={`translate(${f(dx * 0.4)} 0)`}><Morro2 longe d="M-300 1010 Q160 850 520 980 Q900 830 1900 990 L1900 2300 L-300 2300 Z" cor="#cfe3b4" /></g>
+  <g transform={`translate(${f(dx)} 0)`}><path d="M1060 1176 L1740 1176 L1740 2300 L1060 2300 Z" fill="#8a6558" {...J} strokeWidth={7} /><path d="M1060 1480 Q1400 1440 1740 1480 L1740 2300 L1060 2300 Z" fill="#5b4148" /><path d="M1060 1700 Q1400 1660 1740 1700 L1740 2300 L1060 2300 Z" fill="#3d2c36" />{[1230, 1390, 1540].map((x, i) => <path key={x} d={`M${x} ${1230 + i * 40} l24 120 M${x + 40} ${1420 + i * 30} l-16 110`} stroke={L} strokeWidth={5} opacity={0.35} strokeLinecap="round" />)}
+    <path d="M-300 1130 Q300 1080 1110 1120 L1150 1280 L1120 1440 L1190 1640 L1160 2300 L-300 2300 Z" fill="#a9cd7f" {...J} strokeWidth={8} /><path d="M1700 1120 Q1900 1090 2300 1120 L2300 2300 L1660 2300 L1640 1700 L1700 1500 L1655 1300 Z" fill="#a9cd7f" {...J} strokeWidth={8} />
+    <Arvore2 x={60} y={1150} s={1.5} seed={2} /><Arvore2 x={960} y={1140} s={1.25} seed={5} /><Flores2 pts={[[250, 1170, 1.4], [760, 1165, 1.3]]} />
+    {/* asfalto */}<path d="M-300 1230 L1138 1230 L1108 1300 L1146 1360 L1120 1432 L-300 1432 Z" fill="#8f8b93" {...J} strokeWidth={8} /><path d="M2300 1230 L1676 1230 L1700 1290 L1662 1350 L1690 1432 L2300 1432 Z" fill="#8f8b93" {...J} strokeWidth={8} />{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-250 + i * 160} 1330 l84 0`} stroke="#fff3b8" strokeWidth={13} strokeLinecap="round" />)}
+    <path d="M-300 1452 L1120 1452" stroke={L} strokeWidth={5} opacity={0.35} />{/* ponte quebrada + aviso */}<path d="M1108 1262 L1236 1300 L1222 1336 L1112 1316 Z M1112 1372 L1206 1430 L1190 1462 L1116 1424 Z" fill="#c98a56" {...J} strokeWidth={7} /><path d="M1690 1262 L1584 1296 L1598 1330 L1684 1318 Z" fill="#c98a56" {...J} strokeWidth={7} /><g transform="translate(1010 1236)"><rect x={-9} y={-210} width={18} height={214} fill="#a37450" {...J} strokeWidth={6} /><path d="M0 -376 L92 -218 L-92 -218 Z" fill="#fbd24a" {...J} strokeWidth={9} /><path d="M-9 -326 L9 -326 L5 -270 L-5 -270 Z" fill={L} /><circle cy={-248} r={8} fill={L} /></g>
+    <Tufos pts={[[120, 1560, 1.7], [520, 1620, 1.7], [900, 1570, 1.7]]} /></g></g>; };
+
+// ------------------------------------------------------------------ ESCRITÓRIO da vaga. `ruina` 0..1 = o que a vaga virou
+export const Escritorio: React.FC<{ ruina?: boolean }> = ({ ruina }) => <g><rect x={-300} y={-300} width={1700} height={1560} fill={ruina ? "#d9d2c2" : "#d6ecd9"} />{Array.from({ length: 12 }, (_, i) => <rect key={i} x={-280 + i * 150} y={-300} width={70} height={1520} fill={ruina ? "#cfc6b2" : "#c6e2cb"} opacity={0.8} />)}
+  <g transform="translate(250 760)"><rect x={-140} y={-170} width={280} height={300} fill={ruina ? "#b9c6cf" : "#aadcec"} {...J} strokeWidth={9} />{!ruina && <path d="M-136 70 Q-60 20 20 62 Q80 30 136 66 L136 126 L-136 126 Z" fill="#a9cd86" />}<path d="M0 -170 L0 130 M-140 -20 L140 -20" {...J} strokeWidth={8} />{ruina && <path d="M-120 -150 L-40 -60 L-90 -20 L-10 60 M30 -150 L70 -70 L40 -30 L110 90" fill="none" stroke="#fff" strokeWidth={8} strokeLinejoin="round" />}</g>
+  {ruina && <path d="M560 -300 L600 520 L540 640 L640 760 L590 900 M600 520 L700 600 M640 760 L560 800" fill="none" {...J} strokeWidth={8} opacity={0.75} />}
+  <path d="M-300 1240 L1400 1240 L1400 2300 L-300 2300 Z" fill={ruina ? "#b8a68c" : "#e2b98a"} {...J} strokeWidth={8} />{Array.from({ length: 7 }, (_, i) => <path key={i} d={`M${-200 + i * 260} 1246 l-70 420`} stroke={L} strokeWidth={4} opacity={0.18} />)}</g>;
+/** cadeira de escritório (assento em y = -150) */
+export const Cadeira: React.FC<{ cor?: string }> = ({ cor = "#5f8fc4" }) => <g><ellipse cy={6} rx={130} ry={14} fill={L} opacity={0.15} /><path d="M-100 0 L0 -36 L100 0 M0 -140 L0 -30" fill="none" {...J} strokeWidth={15} />{[-100, 0, 100].map((x) => <circle key={x} cx={x} cy={x ? 2 : -14} r={15} fill="#4a3a36" {...J} strokeWidth={5} />)}<path d="M-124 -420 C-124 -470 124 -470 124 -420 L112 -170 L-112 -170 Z" fill={cor} {...J} strokeWidth={8} /><path d="M-134 -184 L134 -184 C146 -184 146 -136 128 -136 L-128 -136 C-146 -136 -146 -184 -134 -184 Z" fill={cor} {...J} strokeWidth={8} /></g>;
+export const Gravata: React.FC<{ x: number; y: number; s: number; cor?: string }> = ({ x, y, s, cor = VERM }) => <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M-11 -136 L11 -136 L7 -122 L17 -82 L0 -64 L-17 -82 L-7 -122 Z" fill={cor} {...J} strokeWidth={4} /></g>;
+
+// ------------------------------------------------------------------ PRAÇA do namoro
+export const Praca: React.FC<{ a: number; noite?: boolean }> = ({ a, noite }) => <g><rect x={-300} y={-300} width={1700} height={1500} fill={noite ? "#cdb7dc" : "#fbd9c6"} /><Sol2 x={250} y={620} r={80} /><Nuvem2 x={700 + a * 6} y={580} s={1.3} /><Nuvem2 x={420 - a * 5} y={760} s={0.9} op={0.9} />
+  <Morro2 longe d="M-300 1000 Q200 860 560 980 Q860 880 1400 990 L1400 2300 L-300 2300 Z" cor="#d9dba0" /><path d="M-300 1110 Q540 1070 1400 1110 L1400 2300 L-300 2300 Z" fill="#aed088" {...J} strokeWidth={8} /><Arvore2 x={930} y={1140} s={1.7} seed={4} cor="#f0a9a0" /><Arvore2 x={90} y={1130} s={1.3} seed={7} cor="#f3bfae" /><path d="M-300 1290 Q540 1250 1400 1290 L1400 1470 Q540 1430 -300 1470 Z" fill="#f0dcb0" {...J} strokeWidth={6} /><Flores2 pts={[[180, 1230, 1.6], [560, 1210, 1.4], [820, 1236, 1.6], [320, 1530, 1.8], [760, 1540, 1.8]]} /><Pedra2 x={90} y={1560} s={1.2} /></g>;
+/** coração que racha: k 0..1 */
+export const Rachado: React.FC<{ x: number; y: number; s: number; k: number }> = ({ x, y, s, k }) => <g transform={`translate(${x} ${y}) scale(${s})`}>{k <= 0.02 ? <Coracao /> : <><clipPath id="rchE"><path d="M-80 -80 L4 -80 L-10 -42 L12 -18 L-8 8 L4 60 L-80 60 Z" /></clipPath><clipPath id="rchD"><path d="M80 -80 L4 -80 L-10 -42 L12 -18 L-8 8 L4 60 L80 60 Z" /></clipPath><g transform={`translate(${-16 * k} ${10 * k * k}) rotate(${-16 * k})`}><g clipPath="url(#rchE)"><Coracao /></g></g><g transform={`translate(${16 * k} ${14 * k * k}) rotate(${18 * k})`}><g clipPath="url(#rchD)"><Coracao /></g></g></>}</g>;
+/** quem terminou: ovelha de laço, com um rabo cinza escapando atrás. `tira` 0..1 = tira a máscara e aparece o lobo */
+const CAPUZ = laPath(0, -192, 80, 72, 14, 5, 0.2);
+export const Ex: React.FC<{ a: number; x: number; y: number; s: number; tira?: number; esp?: boolean }> = ({ a, x, y, s, tira = 0, esp }) => { const m = esp ? -1 : 1, [sx, sy] = resp(a, 4); return <g>
+  <g transform={`translate(${x} ${y}) scale(${s * m} ${s})`}><g transform={`rotate(${f(8 * s_(a * 7))} -60 -50)`}><path d="M-58 -44 C-110 -30 -150 -60 -152 -104 C-128 -98 -112 -100 -96 -112 C-88 -88 -66 -78 -50 -74 Z" fill="#a39fab" {...J} strokeWidth={4.5} /><path d="M-152 -104 C-128 -98 -112 -100 -96 -112 L-108 -84 L-128 -92 L-134 -74 Z" fill="#fffaf0" {...J} strokeWidth={4} /></g></g>
+  <Ov id="ex" x={x} y={y} s={s} ss={[sx, sy]} esp={esp} a={a} expr={tira > 0.1 ? "ri" : "feliz"} vira={0.4} maoD={tira > 0.1 ? [104, -236] : [104, -196 + 14 * s_(a * 13)]} maoE={[-66, -66]} />
+  {tira > 0.1 && <g transform={`translate(${x} ${y}) scale(${s * m} ${s})`}><path d={CAPUZ} fill="#fff7ea" {...J} strokeWidth={4} transform={`translate(${-30 * eo(tira)} ${-18 * eo(tira)}) rotate(${-14 * eo(tira)} 0 -192)`} /><g transform={`translate(4 -192) scale(${(0.86 * eo(tira)).toFixed(3)})`}><Lobo olho={3 * s_(a * 6)} /></g></g>}
+  {tira <= 0.1 && <g transform={`translate(${x + 40 * m * s} ${y - 252 * s}) scale(${s * m} ${s}) rotate(16)`}><path d="M0 0 C-30 -28 -46 -16 -40 6 C-46 24 -26 30 0 0 C30 -28 46 -16 40 6 C46 24 26 30 0 0 Z" fill="#e2604f" {...J} strokeWidth={4} /><circle r={9} fill="#e2604f" {...J} strokeWidth={4} /></g>}
+</g>; };
+export { OURO, FONTE, c01, mix };

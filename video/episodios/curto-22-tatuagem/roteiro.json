@@ -1,0 +1,128 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": "curto-22",
+ "slug": "curto-22-tatuagem",
+ "formato": "vertical 1080x1920, 30 fps",
+ "estilo": "Tinta e Papel / mascote v2, 2D chapado (molde do curto 21)",
+ "titulo": "Fazer tatuagem é pecado?",
+ "base": "Lv 19:27-28; Gn 4:8-15; Is 49:16; Rm 14:23",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.25
+  },
+  "deus": {
+   "nome": "Victor Power grave com eco",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.84,
+   "eco": true,
+   "tempo": 1.06
+  }
+ },
+ "silencio_padrao": 0.12,
+ "silencio_final": 1.7,
+ "aperto": {
+  "dentro": 0.32,
+  "fim": 0.3,
+  "por_bloco": {
+   "G2": 0.42,
+   "A3": 0.48,
+   "B2": 0.42,
+   "B3": 0.5,
+   "Q1": 0.4,
+   "C2": 0.45,
+   "C3": 0.4,
+   "V1": 0.5,
+   "C4": 0.5,
+   "D1": 0.38,
+   "D3": 0.36,
+   "D4": 0.46
+  }
+ },
+ "blocos": [
+  {
+   "id": "G1",
+   "texto": "Fazer tatuagem é pecado?"
+  },
+  {
+   "id": "G2",
+   "texto": "Três marcas da Bíblia respondem. E a terceira tá na mão de Deus.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "A1",
+   "texto": "Primeira: a do versículo."
+  },
+  {
+   "id": "A2",
+   "texto": "Levítico dezenove: não façam tatuagem. Tá escrito mesmo."
+  },
+  {
+   "id": "A3",
+   "texto": "Só que a linha de cima diz: não apare as pontas da barba. E essa, o tio não manda no grupo da família."
+  },
+  {
+   "id": "B1",
+   "texto": "Segunda: a marca de Caim."
+  },
+  {
+   "id": "B2",
+   "texto": "Ele matou o próprio irmão, e Deus pôs uma marca nele. Todo mundo acha que era castigo."
+  },
+  {
+   "id": "B3",
+   "texto": "Era proteção. Pra ninguém encostar nele."
+  },
+  {
+   "id": "Q1",
+   "texto": "Antes da terceira, comenta EU QUERO: eu te mando a Bíblia explicada. Tem conversa dos personagens, Você Sabia, Aprofunde e quiz."
+  },
+  {
+   "id": "C1",
+   "texto": "Terceira: a que tá na mão de Deus."
+  },
+  {
+   "id": "C2",
+   "texto": "Tem gente que tatua o nome do João. Acaba o namoro, e o João vira um dragão."
+  },
+  {
+   "id": "C3",
+   "texto": "Agora olha o que Deus falou:"
+  },
+  {
+   "id": "V1",
+   "voz": "deus",
+   "texto": "Eu gravei você na palma das minhas mãos."
+  },
+  {
+   "id": "C4",
+   "texto": "Gravou. E nunca cobriu."
+  },
+  {
+   "id": "D1",
+   "texto": "Então, é pecado?"
+  },
+  {
+   "id": "D2",
+   "texto": "Aquele versículo falava de luto e de outros deuses. Não da florzinha no pé da tua prima."
+  },
+  {
+   "id": "D3",
+   "texto": "Paulo deixou a régua: ficou na dúvida, não faz."
+  },
+  {
+   "id": "D4",
+   "texto": "E se for o nome do João, também não."
+  },
+  {
+   "id": "F1",
+   "texto": "E manda pra quem tem um João embaixo do dragão."
+  }
+ ]
+}

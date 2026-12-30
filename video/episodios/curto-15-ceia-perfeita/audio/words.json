@@ -1,0 +1,853 @@
+{
+ "total": 46.555,
+ "blocks": [
+  {
+   "id": "G1",
+   "start": 0.0,
+   "end": 2.376,
+   "speechStart": 0.0,
+   "speechEnd": 2.368
+  },
+  {
+   "id": "G2",
+   "start": 2.496,
+   "end": 5.25,
+   "speechStart": 2.496,
+   "speechEnd": 5.248
+  },
+  {
+   "id": "H1",
+   "start": 5.45,
+   "end": 8.913,
+   "speechStart": 5.45,
+   "speechEnd": 8.906
+  },
+  {
+   "id": "A1",
+   "start": 9.113,
+   "end": 12.569,
+   "speechStart": 9.113,
+   "speechEnd": 12.569
+  },
+  {
+   "id": "A2",
+   "start": 12.749,
+   "end": 16.653,
+   "speechStart": 12.749,
+   "speechEnd": 16.717
+  },
+  {
+   "id": "A3",
+   "start": 16.833,
+   "end": 21.194,
+   "speechStart": 16.833,
+   "speechEnd": 21.249
+  },
+  {
+   "id": "CT",
+   "start": 21.944,
+   "end": 27.397,
+   "speechStart": 21.944,
+   "speechEnd": 27.448
+  },
+  {
+   "id": "D1",
+   "start": 27.647,
+   "end": 32.447,
+   "speechStart": 27.647,
+   "speechEnd": 32.511
+  },
+  {
+   "id": "D2",
+   "start": 32.647,
+   "end": 37.191,
+   "speechStart": 32.647,
+   "speechEnd": 37.255
+  },
+  {
+   "id": "D3",
+   "start": 37.441,
+   "end": 39.937,
+   "speechStart": 37.441,
+   "speechEnd": 40.001
+  },
+  {
+   "id": "E1",
+   "start": 40.237,
+   "end": 43.315,
+   "speechStart": 40.237,
+   "speechEnd": 43.373
+  },
+  {
+   "id": "E2",
+   "start": 43.615,
+   "end": 45.855,
+   "speechStart": 43.615,
+   "speechEnd": 45.919
+  }
+ ],
+ "words": [
+  {
+   "text": "Isso",
+   "start": 0.0,
+   "end": 0.16,
+   "block": "G1"
+  },
+  {
+   "text": "aqui",
+   "start": 0.192,
+   "end": 0.448,
+   "block": "G1"
+  },
+  {
+   "text": "parece",
+   "start": 0.512,
+   "end": 0.768,
+   "block": "G1"
+  },
+  {
+   "text": "a",
+   "start": 0.832,
+   "end": 0.896,
+   "block": "G1"
+  },
+  {
+   "text": "ceia",
+   "start": 0.96,
+   "end": 1.088,
+   "block": "G1"
+  },
+  {
+   "text": "de",
+   "start": 1.152,
+   "end": 1.184,
+   "block": "G1"
+  },
+  {
+   "text": "Natal",
+   "start": 1.216,
+   "end": 1.472,
+   "block": "G1"
+  },
+  {
+   "text": "perfeita.",
+   "start": 1.536,
+   "end": 2.368,
+   "block": "G1"
+  },
+  {
+   "text": "Mas",
+   "start": 2.496,
+   "end": 2.688,
+   "block": "G2"
+  },
+  {
+   "text": "esqueceram",
+   "start": 2.752,
+   "end": 3.2,
+   "block": "G2"
+  },
+  {
+   "text": "o",
+   "start": 3.264,
+   "end": 3.296,
+   "block": "G2"
+  },
+  {
+   "text": "aniversariante",
+   "start": 3.328,
+   "end": 4.032,
+   "block": "G2"
+  },
+  {
+   "text": "do",
+   "start": 4.064,
+   "end": 4.096,
+   "block": "G2"
+  },
+  {
+   "text": "lado",
+   "start": 4.16,
+   "end": 4.352,
+   "block": "G2"
+  },
+  {
+   "text": "de",
+   "start": 4.416,
+   "end": 4.48,
+   "block": "G2"
+  },
+  {
+   "text": "fora.",
+   "start": 4.608,
+   "end": 5.248,
+   "block": "G2"
+  },
+  {
+   "text": "Jesus",
+   "start": 5.45,
+   "end": 5.77,
+   "block": "H1"
+  },
+  {
+   "text": "bateu",
+   "start": 5.834,
+   "end": 6.058,
+   "block": "H1"
+  },
+  {
+   "text": "em",
+   "start": 6.09,
+   "end": 6.218,
+   "block": "H1"
+  },
+  {
+   "text": "quatro",
+   "start": 6.282,
+   "end": 6.538,
+   "block": "H1"
+  },
+  {
+   "text": "casas.",
+   "start": 6.602,
+   "end": 7.37,
+   "block": "H1"
+  },
+  {
+   "text": "Só",
+   "start": 7.434,
+   "end": 7.626,
+   "block": "H1"
+  },
+  {
+   "text": "uma",
+   "start": 7.69,
+   "end": 7.882,
+   "block": "H1"
+  },
+  {
+   "text": "recebeu",
+   "start": 8.01,
+   "end": 8.298,
+   "block": "H1"
+  },
+  {
+   "text": "ele.",
+   "start": 8.33,
+   "end": 8.906,
+   "block": "H1"
+  },
+  {
+   "text": "Na",
+   "start": 9.113,
+   "end": 9.241,
+   "block": "A1"
+  },
+  {
+   "text": "primeira,",
+   "start": 9.369,
+   "end": 9.817,
+   "block": "A1"
+  },
+  {
+   "text": "a",
+   "start": 9.881,
+   "end": 9.913,
+   "block": "A1"
+  },
+  {
+   "text": "música",
+   "start": 9.945,
+   "end": 10.265,
+   "block": "A1"
+  },
+  {
+   "text": "tava",
+   "start": 10.297,
+   "end": 10.457,
+   "block": "A1"
+  },
+  {
+   "text": "tão",
+   "start": 10.649,
+   "end": 10.841,
+   "block": "A1"
+  },
+  {
+   "text": "alta",
+   "start": 11.001,
+   "end": 11.161,
+   "block": "A1"
+  },
+  {
+   "text": "que",
+   "start": 11.225,
+   "end": 11.289,
+   "block": "A1"
+  },
+  {
+   "text": "ninguém",
+   "start": 11.353,
+   "end": 11.673,
+   "block": "A1"
+  },
+  {
+   "text": "ouviu.",
+   "start": 11.737,
+   "end": 12.569,
+   "block": "A1"
+  },
+  {
+   "text": "Na",
+   "start": 12.749,
+   "end": 12.813,
+   "block": "A2"
+  },
+  {
+   "text": "segunda,",
+   "start": 12.941,
+   "end": 13.549,
+   "block": "A2"
+  },
+  {
+   "text": "ouviram.",
+   "start": 13.581,
+   "end": 14.317,
+   "block": "A2"
+  },
+  {
+   "text": "Mas",
+   "start": 14.349,
+   "end": 14.477,
+   "block": "A2"
+  },
+  {
+   "text": "tavam",
+   "start": 14.509,
+   "end": 14.669,
+   "block": "A2"
+  },
+  {
+   "text": "brigando",
+   "start": 14.733,
+   "end": 15.181,
+   "block": "A2"
+  },
+  {
+   "text": "por",
+   "start": 15.245,
+   "end": 15.309,
+   "block": "A2"
+  },
+  {
+   "text": "causa",
+   "start": 15.341,
+   "end": 15.501,
+   "block": "A2"
+  },
+  {
+   "text": "de",
+   "start": 15.565,
+   "end": 15.597,
+   "block": "A2"
+  },
+  {
+   "text": "uva-passa.",
+   "start": 15.629,
+   "end": 16.717,
+   "block": "A2"
+  },
+  {
+   "text": "Na",
+   "start": 16.833,
+   "end": 16.897,
+   "block": "A3"
+  },
+  {
+   "text": "terceira,",
+   "start": 16.961,
+   "end": 17.601,
+   "block": "A3"
+  },
+  {
+   "text": "abriram",
+   "start": 17.665,
+   "end": 18.049,
+   "block": "A3"
+  },
+  {
+   "text": "só",
+   "start": 18.113,
+   "end": 18.209,
+   "block": "A3"
+  },
+  {
+   "text": "uma",
+   "start": 18.241,
+   "end": 18.433,
+   "block": "A3"
+  },
+  {
+   "text": "fresta:",
+   "start": 18.465,
+   "end": 19.137,
+   "block": "A3"
+  },
+  {
+   "text": "agora",
+   "start": 19.201,
+   "end": 19.457,
+   "block": "A3"
+  },
+  {
+   "text": "não,",
+   "start": 19.521,
+   "end": 19.809,
+   "block": "A3"
+  },
+  {
+   "text": "a",
+   "start": 19.841,
+   "end": 19.905,
+   "block": "A3"
+  },
+  {
+   "text": "gente",
+   "start": 19.937,
+   "end": 20.097,
+   "block": "A3"
+  },
+  {
+   "text": "tá",
+   "start": 20.161,
+   "end": 20.225,
+   "block": "A3"
+  },
+  {
+   "text": "tirando",
+   "start": 20.257,
+   "end": 20.609,
+   "block": "A3"
+  },
+  {
+   "text": "foto!",
+   "start": 20.897,
+   "end": 21.249,
+   "block": "A3"
+  },
+  {
+   "text": "Quer",
+   "start": 21.944,
+   "end": 22.072,
+   "block": "CT"
+  },
+  {
+   "text": "abrir",
+   "start": 22.136,
+   "end": 22.264,
+   "block": "CT"
+  },
+  {
+   "text": "a",
+   "start": 22.328,
+   "end": 22.392,
+   "block": "CT"
+  },
+  {
+   "text": "sua?",
+   "start": 22.456,
+   "end": 23.032,
+   "block": "CT"
+  },
+  {
+   "text": "Comenta",
+   "start": 23.096,
+   "end": 23.48,
+   "block": "CT"
+  },
+  {
+   "text": "EU",
+   "start": 23.544,
+   "end": 23.672,
+   "block": "CT"
+  },
+  {
+   "text": "QUERO",
+   "start": 23.736,
+   "end": 24.056,
+   "block": "CT"
+  },
+  {
+   "text": "que",
+   "start": 24.088,
+   "end": 24.12,
+   "block": "CT"
+  },
+  {
+   "text": "eu",
+   "start": 24.152,
+   "end": 24.184,
+   "block": "CT"
+  },
+  {
+   "text": "te",
+   "start": 24.248,
+   "end": 24.312,
+   "block": "CT"
+  },
+  {
+   "text": "mando",
+   "start": 24.408,
+   "end": 24.504,
+   "block": "CT"
+  },
+  {
+   "text": "uma",
+   "start": 24.568,
+   "end": 24.632,
+   "block": "CT"
+  },
+  {
+   "text": "Bíblia",
+   "start": 24.696,
+   "end": 24.888,
+   "block": "CT"
+  },
+  {
+   "text": "diferente,",
+   "start": 24.952,
+   "end": 25.571,
+   "block": "CT"
+  },
+  {
+   "text": "em",
+   "start": 25.614,
+   "end": 25.656,
+   "block": "CT"
+  },
+  {
+   "text": "conversa",
+   "start": 25.752,
+   "end": 26.232,
+   "block": "CT"
+  },
+  {
+   "text": "e",
+   "start": 26.296,
+   "end": 26.328,
+   "block": "CT"
+  },
+  {
+   "text": "explicada.",
+   "start": 26.36,
+   "end": 27.448,
+   "block": "CT"
+  },
+  {
+   "text": "Aí",
+   "start": 27.647,
+   "end": 27.839,
+   "block": "D1"
+  },
+  {
+   "text": "ele",
+   "start": 27.935,
+   "end": 28.031,
+   "block": "D1"
+  },
+  {
+   "text": "chegou",
+   "start": 28.063,
+   "end": 28.287,
+   "block": "D1"
+  },
+  {
+   "text": "na",
+   "start": 28.351,
+   "end": 28.479,
+   "block": "D1"
+  },
+  {
+   "text": "última",
+   "start": 28.543,
+   "end": 28.863,
+   "block": "D1"
+  },
+  {
+   "text": "casa.",
+   "start": 28.927,
+   "end": 29.535,
+   "block": "D1"
+  },
+  {
+   "text": "Sem",
+   "start": 29.567,
+   "end": 29.759,
+   "block": "D1"
+  },
+  {
+   "text": "festa,",
+   "start": 29.823,
+   "end": 30.463,
+   "block": "D1"
+  },
+  {
+   "text": "sem",
+   "start": 30.527,
+   "end": 30.591,
+   "block": "D1"
+  },
+  {
+   "text": "peru,",
+   "start": 30.687,
+   "end": 31.199,
+   "block": "D1"
+  },
+  {
+   "text": "um",
+   "start": 31.231,
+   "end": 31.359,
+   "block": "D1"
+  },
+  {
+   "text": "prato",
+   "start": 31.423,
+   "end": 31.679,
+   "block": "D1"
+  },
+  {
+   "text": "só.",
+   "start": 31.743,
+   "end": 32.511,
+   "block": "D1"
+  },
+  {
+   "text": "A",
+   "start": 32.647,
+   "end": 32.711,
+   "block": "D2"
+  },
+  {
+   "text": "ovelhinha",
+   "start": 32.775,
+   "end": 33.159,
+   "block": "D2"
+  },
+  {
+   "text": "abriu",
+   "start": 33.223,
+   "end": 33.415,
+   "block": "D2"
+  },
+  {
+   "text": "a",
+   "start": 33.479,
+   "end": 33.543,
+   "block": "D2"
+  },
+  {
+   "text": "porta",
+   "start": 33.671,
+   "end": 33.82,
+   "block": "D2"
+  },
+  {
+   "text": "e",
+   "start": 33.841,
+   "end": 33.863,
+   "block": "D2"
+  },
+  {
+   "text": "falou:",
+   "start": 33.927,
+   "end": 34.535,
+   "block": "D2"
+  },
+  {
+   "text": "entra!",
+   "start": 34.567,
+   "end": 35.239,
+   "block": "D2"
+  },
+  {
+   "text": "É",
+   "start": 35.271,
+   "end": 35.399,
+   "block": "D2"
+  },
+  {
+   "text": "pouco,",
+   "start": 35.431,
+   "end": 35.975,
+   "block": "D2"
+  },
+  {
+   "text": "mas",
+   "start": 36.039,
+   "end": 36.103,
+   "block": "D2"
+  },
+  {
+   "text": "dá",
+   "start": 36.135,
+   "end": 36.231,
+   "block": "D2"
+  },
+  {
+   "text": "pra",
+   "start": 36.263,
+   "end": 36.295,
+   "block": "D2"
+  },
+  {
+   "text": "nós",
+   "start": 36.359,
+   "end": 36.487,
+   "block": "D2"
+  },
+  {
+   "text": "dois.",
+   "start": 36.551,
+   "end": 37.255,
+   "block": "D2"
+  },
+  {
+   "text": "E",
+   "start": 37.441,
+   "end": 37.505,
+   "block": "D3"
+  },
+  {
+   "text": "foi",
+   "start": 37.569,
+   "end": 37.697,
+   "block": "D3"
+  },
+  {
+   "text": "a",
+   "start": 37.761,
+   "end": 37.825,
+   "block": "D3"
+  },
+  {
+   "text": "ceia",
+   "start": 37.889,
+   "end": 38.145,
+   "block": "D3"
+  },
+  {
+   "text": "mais",
+   "start": 38.209,
+   "end": 38.529,
+   "block": "D3"
+  },
+  {
+   "text": "cheia",
+   "start": 38.593,
+   "end": 38.849,
+   "block": "D3"
+  },
+  {
+   "text": "daquela",
+   "start": 38.913,
+   "end": 39.169,
+   "block": "D3"
+  },
+  {
+   "text": "noite.",
+   "start": 39.233,
+   "end": 40.001,
+   "block": "D3"
+  },
+  {
+   "text": "Tá",
+   "start": 40.237,
+   "end": 40.333,
+   "block": "E1"
+  },
+  {
+   "text": "escrito:",
+   "start": 40.365,
+   "end": 41.197,
+   "block": "E1"
+  },
+  {
+   "text": "eis",
+   "start": 41.261,
+   "end": 41.517,
+   "block": "E1"
+  },
+  {
+   "text": "que",
+   "start": 41.549,
+   "end": 41.581,
+   "block": "E1"
+  },
+  {
+   "text": "estou",
+   "start": 41.677,
+   "end": 41.837,
+   "block": "E1"
+  },
+  {
+   "text": "à",
+   "start": 41.901,
+   "end": 41.965,
+   "block": "E1"
+  },
+  {
+   "text": "porta",
+   "start": 42.029,
+   "end": 42.477,
+   "block": "E1"
+  },
+  {
+   "text": "e",
+   "start": 42.541,
+   "end": 42.605,
+   "block": "E1"
+  },
+  {
+   "text": "bato.",
+   "start": 42.669,
+   "end": 43.373,
+   "block": "E1"
+  },
+  {
+   "text": "Ainda",
+   "start": 43.615,
+   "end": 43.871,
+   "block": "E2"
+  },
+  {
+   "text": "falta",
+   "start": 43.935,
+   "end": 44.127,
+   "block": "E2"
+  },
+  {
+   "text": "uma",
+   "start": 44.191,
+   "end": 44.319,
+   "block": "E2"
+  },
+  {
+   "text": "casa.",
+   "start": 44.383,
+   "end": 45.087,
+   "block": "E2"
+  },
+  {
+   "text": "A",
+   "start": 45.151,
+   "end": 45.215,
+   "block": "E2"
+  },
+  {
+   "text": "sua.",
+   "start": 45.279,
+   "end": 45.919,
+   "block": "E2"
+  }
+ ]
+}
