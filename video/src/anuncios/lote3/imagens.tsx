@@ -4,11 +4,11 @@ import React from "react";
 import { AbsoluteFill, Img } from "remotion";
 import { C, Celular, Check, FIG, FaixaOferta, LON, Marca, arte, tela } from "./comum";
 type F = { formato?: "9x16" | "4x5" | "1x1" };
-const Boneco: React.FC<{ n: string; x: number; y: number; h: number; flip?: boolean; rot?: number }> = ({ n, x, y, h, flip, rot = 0 }) => (
+export const Boneco: React.FC<{ n: string; x: number; y: number; h: number; flip?: boolean; rot?: number }> = ({ n, x, y, h, flip, rot = 0 }) => (
   <Img src={arte(n + ".png")} style={{ position: "absolute", left: x, top: y, height: h, transform: `${flip ? "scaleX(-1) " : ""}rotate(${rot}deg)` }} />
 );
-const Raios: React.FC<{ cx: number; cy: number; cor: string; op?: number }> = ({ cx, cy, cor, op = 1 }) => (
-  <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, opacity: op }}>{Array.from({ length: 18 }, (_, i) => { const a = (i * Math.PI) / 9, b = a + Math.PI / 18, R = 2200; return <path key={i} fill={cor} d={`M${cx} ${cy}L${cx + R * Math.cos(a)} ${cy + R * Math.sin(a)}L${cx + R * Math.cos(b)} ${cy + R * Math.sin(b)}Z`} />; })}</svg>
+export const Raios: React.FC<{ cx: number; cy: number; cor: string; op?: number; w?: number }> = ({ cx, cy, cor, op = 1, w = 1080 }) => (
+  <svg width={w} height={1920} style={{ position: "absolute", left: 0, top: 0, opacity: op }}>{Array.from({ length: 18 }, (_, i) => { const a = (i * Math.PI) / 9, b = a + Math.PI / 18, R = 2200; return <path key={i} fill={cor} d={`M${cx} ${cy}L${cx + R * Math.cos(a)} ${cy + R * Math.sin(a)}L${cx + R * Math.cos(b)} ${cy + R * Math.sin(b)}Z`} />; })}</svg>
 );
 const Rodape: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <div style={{ position: "absolute", left: 0, top: 1290, width: 1080, height: 630, overflow: "hidden", borderTop: `8px solid ${C.linha}` }}><Img src={arte("fundo-vale-de-ela.png")} style={{ position: "absolute", left: -20, top: -40, width: 1120 }} />{children}</div>
@@ -57,15 +57,11 @@ export const ImagemI7: React.FC<F> = ({ formato = "4x5" }) => {
 const Linha: React.FC<{ a: string; b: React.ReactNode; forte?: boolean }> = ({ a, b, forte }) => (
   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontWeight: forte ? 900 : 700, fontSize: 38, letterSpacing: -0.9, padding: "11px 0", borderBottom: `4px dashed ${C.pardo}`, whiteSpace: "nowrap" }}><span>{a}</span><span>{b}</span></div>
 );
-export const ImagemI8: React.FC<F> = ({ formato = "4x5" }) => {
-  const v = formato === "9x16", q = formato === "1x1", c = v || q, y0 = v ? 508 : q ? 284 : 356, R = 560;
+/** a conta: 560 de largura; c = versão compacta */
+export const Conta: React.FC<{ c?: boolean }> = ({ c }) => {
+  const R = 560;
   return (
-    <AbsoluteFill style={{ background: C.verm, overflow: "hidden", color: C.tinta, fontFamily: LON }}>
-      <Raios cx={540} cy={v ? 860 : q ? 540 : 760} cor="#9d3d2f" />
-      <div style={{ position: "absolute", left: 0, width: 1080, top: v ? 276 : q ? 36 : 46, textAlign: "center", color: "#fff", fontSize: c ? 114 : 138, lineHeight: 0.95, whiteSpace: "nowrap" }}>BÍBLIA EXPLICADA<br /><span style={{ color: C.amarelo }}>SEM MENSALIDADE</span></div>
-      <Celular x={c ? 70 : 46} y={y0 + 24} w={460} h={c ? 700 : 900} src={tela("biblioteca.png")} rot={-4} />
-      {/* a conta: papel com borda serrilhada */}
-      <div style={{ position: "absolute", left: c ? 448 : 470, top: y0, width: R, transform: "rotate(2.5deg)", filter: `drop-shadow(0 12px 0 ${C.linha})` }}>
+      <>
         <div style={{ background: "#fff", borderRadius: "26px 26px 0 0", padding: c ? "26px 38px 14px" : "34px 38px 26px", fontFamily: FIG }}>
           <div style={{ display: "flex", justifyContent: "center", marginBottom: c ? 10 : 20 }}><Marca tam={48} /></div>
           <Linha a="66 livros explicados" b={<Check s={40} />} />
@@ -77,6 +73,19 @@ export const ImagemI8: React.FC<F> = ({ formato = "4x5" }) => {
           <div style={{ textAlign: "center", fontWeight: 700, fontSize: 38, letterSpacing: -0.8, marginTop: c ? 12 : 22, color: C.certo }}>7 dias de garantia</div>
         </div>
         <svg width={R} height={28} style={{ display: "block" }}><path fill="#fff" d={`M0 0H${R}` + Array.from({ length: 20 }, (_, i) => `L${R - (i + 0.5) * (R / 20)} 26L${R - (i + 1) * (R / 20)} 0`).join("") + "Z"} /></svg>
+      </>
+  );
+};
+export const ImagemI8: React.FC<F> = ({ formato = "4x5" }) => {
+  const v = formato === "9x16", q = formato === "1x1", c = v || q, y0 = v ? 508 : q ? 284 : 356;
+  return (
+    <AbsoluteFill style={{ background: C.verm, overflow: "hidden", color: C.tinta, fontFamily: LON }}>
+      <Raios cx={540} cy={v ? 860 : q ? 540 : 760} cor="#9d3d2f" />
+      <div style={{ position: "absolute", left: 0, width: 1080, top: v ? 276 : q ? 36 : 46, textAlign: "center", color: "#fff", fontSize: c ? 114 : 138, lineHeight: 0.95, whiteSpace: "nowrap" }}>BÍBLIA EXPLICADA<br /><span style={{ color: C.amarelo }}>SEM MENSALIDADE</span></div>
+      <Celular x={c ? 70 : 46} y={y0 + 24} w={460} h={c ? 700 : 900} src={tela("biblioteca.png")} rot={-4} />
+      {/* a conta: papel com borda serrilhada */}
+      <div style={{ position: "absolute", left: c ? 448 : 470, top: y0, width: 560, transform: "rotate(2.5deg)", filter: `drop-shadow(0 12px 0 ${C.linha})` }}>
+        <Conta c={c} />
       </div>
       {!v && <Boneco n="ovelha-ri" x={24} y={q ? 738 : 850} h={q ? 326 : 500} />}
       {v && <Rodape><Boneco n="ovelha-ri" x={390} y={80} h={480} /></Rodape>}
