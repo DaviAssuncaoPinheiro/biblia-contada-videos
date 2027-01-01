@@ -31,10 +31,10 @@ export const fimFala = (id: string) => WORDS.blocks.find((x) => x.id === id)!.sp
 
 /** cortes alinhados ao quadro */
 export const D = (t: number) => Math.round(t * 30) / 30;
-/** início de cada parte: gancho · i1 a mãe · cta · i2 dinheiro dos outros · i3 menos paz · i4 a Bíblia aberta · obj não tem jeito · final Zaqueu */
-export const INI = { gancho: 0, i1: D(T.I1a - 0.08), cta: D(T.C1 - 0.12), i2: D(T.I2a - 0.1), i3: D(T.I3a - 0.1), i4: D(T.I4a - 0.1), obj: D(T.O1 - 0.12), final: D(T.F1 - 0.1) };
+/** início de cada parte: gancho · i1 a mãe · cta (no meio da casa 1) · volta (Corbã de hoje) · i2 dinheiro dos outros · i3 menos paz · i4 a Bíblia aberta · obj não tem jeito · final Zaqueu */
+export const INI = { gancho: 0, i1: D(T.I1a - 0.08), cta: D(T.C1 - 0.12), volta: D(T.I1f - 0.08), i2: D(T.I2a - 0.1), i3: D(T.I3a - 0.1), i4: D(T.I4a - 0.1), obj: D(T.O1 - 0.12), final: D(T.F1 - 0.1) };
 /** trechos com letreiro + placar no canto superior esquerdo (x < 900, y < 250) */
-export const noItem = (t: number) => (t >= INI.i1 && t < INI.cta) || (t >= INI.i2 && t < INI.obj);
+export const noItem = (t: number) => (t >= INI.i1 && t < INI.cta) || (t >= INI.volta && t < INI.obj);
 
 /** etiqueta (texto numa faixa de papel); no topo durante os itens, desvia do letreiro */
 export const ET = (texto: string, t: number, x: number, y: number, tam = 60, rot = -2, cor?: string, fundo?: string) => {

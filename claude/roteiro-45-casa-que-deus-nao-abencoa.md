@@ -1,10 +1,10 @@
 # Ep. 45: Tem casa que Deus NÃO abençoa
 
-Horizontal 1920x1080, 4:05 (7350 quadros), 30 qps. Molde dos vídeos longos que passaram de 1 milhão: afirmação que incomoda, "Esquece", 4 itens, CTA depois do primeiro, resposta só no fim.
+Horizontal 1920x1080, 4:05 (7350 quadros), 30 qps. Molde dos vídeos longos que passaram de 1 milhão: afirmação que incomoda, "Esquece", 4 itens, CTA aos 0:52 (no meio do primeiro), resposta só no fim.
 
 **Capa / quadro 0:** "TEM CASA QUE DEUS NÃO ABENÇOA", com a plaquinha "Deus abençoe este lar" batendo na cabeça da ovelha.
 
-**CTA em 1:09**, logo depois de "Liga pra ela. Hoje.": a ovelha sopra a poeira da Bíblia e o celular sobe de dentro. Telas reais do app (conversa, Você sabia?, Aprofunde, quiz) e fecho "essa não junta poeira", que planta a casa 4.
+**CTA em 0:52**, logo depois da fala de Jesus ("Vocês jogam fora o mandamento de Deus"); a narração volta com "Hoje ninguém fala Corbã": a ovelha sopra a poeira da Bíblia e o celular sobe de dentro. Telas reais do app (conversa, Você sabia?, Aprofunde, quiz) e fecho "essa não junta poeira", que planta a casa 4.
 
 **Laço:** no fim a ovelha vira a página do Salmo 91 e pendura a plaquinha de novo; ela entorta e o último quadro emenda no quadro 0.
 
@@ -24,13 +24,15 @@ Horizontal 1920x1080, 4:05 (7350 quadros), 30 qps. Molde dos vídeos longos que 
 - **I1d** (0:42) O filho saía de santo. E a mãe ficava sem o pão.
 - **I1e** (0:47) Jesus falou na cara deles:
 - **J1** (0:49) (voz de Jesus) Vocês jogam fora o mandamento de Deus.
-- **I1f** (0:52) Hoje ninguém fala Corbã. Fala: tô na correria, mãe. Depois eu ligo.
-- **M1** (0:58) (voz da mãe) Tá bom, filho. Fica com Deus.
-- **I1g** (1:01) E no domingo ele canta de mão levantada… e ela almoça sozinha, do lado do telefone.
-- **I1h** (1:07) Liga pra ela. Hoje.
 
-## 1:09 CTA (só tela real do app)
-- **C1** (1:09) Rapidinho: comenta EU QUERO, que eu te mando a Bíblia inteira explicada. Com os personagens conversando entre si, o Você Sabia, o Aprofunde, e um quiz pra testar. Essa não junta poeira.
+## 0:52 CTA (só tela real do app)
+- **C1** (0:52) Rapidinho: comenta EU QUERO, que eu te mando a Bíblia inteira explicada. Com os personagens conversando entre si, o Você Sabia, o Aprofunde, e um quiz pra testar. Essa não junta poeira.
+
+## 1:06 1. A casa que esqueceu a mãe (volta: o Corbã de hoje)
+- **I1f** (1:06) Hoje ninguém fala Corbã. Fala: tô na correria, mãe. Depois eu ligo.
+- **M1** (1:11) (voz da mãe) Tá bom, filho. Fica com Deus.
+- **I1g** (1:14) E no domingo ele canta de mão levantada… e ela almoça sozinha, do lado do telefone.
+- **I1h** (1:20) Liga pra ela. Hoje.
 
 ## 1:23 2. Dinheiro dos outros (Habacuque 2:9-11)
 - **I2a** (1:23) Dois: a casa feita com dinheiro dos outros.

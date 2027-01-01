@@ -1,4 +1,4 @@
-// Ep. 45 — CTA (depois da casa 1), no molde aprovado do ep. 44: telas REAIS do app, COMENTA EU QUERO em cima, lista sendo marcada, círculo vermelho e recorte grande.
+// Ep. 45 — CTA (0:52, no meio da casa 1, depois da fala de Jesus), no molde aprovado do ep. 44: telas REAIS do app, COMENTA EU QUERO em cima, lista sendo marcada, círculo vermelho e recorte grande.
 // Novidade: abre na Bíblia empoeirada — a ovelha sopra a poeira e o celular salta de dentro dela; fecha em "essa não junta poeira". Sem preço, sem devocional.
 import React from "react";
 import { Img, staticFile } from "remotion";

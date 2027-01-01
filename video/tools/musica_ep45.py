@@ -75,15 +75,15 @@ h2, pl, esq, h3, pes, h4, sua, i1 = b["H2"], w("H2", "Deus"), w("H2", "Esquece")
 pizz(h2, pl - .05, [0, 3, 4, 0], .32, 72, tema=ANDA, ch=15, tv=86); mel(12, LAR, pl, .34, 100, esq - .05); pad(pl, esq - .05, [0, 3], .34, 50, harpa=False); golpe(esq, .85); ac(11, tri(1, 0, ME), esq + .1, h3 - esq - .15, 56)
 pizz(h3, pes - .06, [0, 3, 0, 4], .34, 76, tema=FOFOCA, ch=3, tv=88); ac(1, tri(1, 5, ME), pes, h4 - pes - .05, 62); tensao(h4, sua - .06, 0, .28, 74, ME, 3); golpe(sua + .1, .8); ac(1, tri(0, 0, ME) + tri(1, 0, ME), sua + .2, i1 - sua - .3, 58); n(12, g(2, 4, ME), sua + .7, .9, 84)
 # ================= 1 a mãe =================
-i1b, pal, cor, i1c, mae, i1d, ema, i1e, j1, i1f, tc, m1, i1g, ela, i1h, c1 = b["I1b"], w("I1b", "Era"), w("I1b", "Corbã"), b["I1c"], w("I1c", "Não"), b["I1d"], w("I1d", "E"), b["I1e"], b["J1"], b["I1f"], w("I1f", "tô"), b["M1"], b["I1g"], w("I1g", "ela") - .15, b["I1h"], b["C1"]
+i1b, pal, cor, i1c, mae, i1d, ema, i1e, j1, i1f, tc, m1, i1g, ela, i1h, c1 = b["I1b"], w("I1b", "Era"), w("I1b", "Corbã"), b["I1c"], w("I1c", "Não"), b["I1d"], w("I1d", "E"), b["I1e"], b["J1"], b["I1f"], w("I1f", "tô"), b["M1"], b["I1g"], w("I1g", "ela") - .15, b["I1h"], b["I2a"]  # c1 = fim da casa 1
 golpe(i1 + .1, .85); pad(i1 + .2, i1b - .06, [5, 3], .5, 58, ME, tema=LAM, ch=7, tv=84)
 pizz(i1b, pal - .05, [0, 3, 4, 0], .34, 74, ME, tema=FOFOCA, ch=3, tv=86); tensao(pal, cor - .05, 4, .24, 72, ME, 3); golpe(cor, .9); ac(2, tri(1, 0, ME) + [g(2, 4, ME)], cor + .1, i1c - cor - .15, 70)
 pizz(i1c, mae - .05, [0, 1], .32, 72, ME); pad(mae, i1d - .08, [5, 4], .5, 58, ME, tema=LAM, ch=7, tv=88); cresc(2, tri(1, 0) + tri(2, 0), i1d, ema - .05, 40, 92); brilho(i1d + .2, 84); pad(ema, i1e - .06, [5, 0], .5, 54, ME, tema=[(4, 1), (2, 1), (0, 2)], ch=7, tv=84)
-cresc(11, tri(1, 4, ME), i1e, j1 - .03, 40, 100); golpe(j1, .8); pad(j1, i1f - .08, [0, 3], .42, 80, ME, coro=62, tema=[(4, 1), (7, 2)], ch=4, tv=98, passo=2)
+cresc(11, tri(1, 4, ME), i1e, j1 - .03, 40, 100); golpe(j1, .8); pad(j1, b["C1"] - .08, [0, 3], .42, 80, ME, coro=62, tema=[(4, 1), (7, 2)], ch=4, tv=98, passo=2)
 pizz(i1f, tc - .05, [0, 3], .32, 72, ME, tema=FOFOCA, ch=3, tv=84); marcha(tc, m1 - .08, [0, 1], .24, 80, ME, [(4, .5), (5, .5), (4, .5), (3, .5)], 3, 90); ac(1, tri(1, 5, ME), m1, i1g - m1 - .05, 48); mel(12, LAR, m1 + .1, .46, 90, i1g - .1)
 pad(i1g, ela - .05, [0, 3, 4, 0], .36, 76, coro=60, tema=LAR, ch=15, tv=94); pad(ela, i1h - .05, [5, 4, 5], .56, 50, ME, tema=LAM, ch=7, tv=82); ac(1, tri(1, 3) + [g(2, 3)], i1h, c1 - i1h - .1, 66); brilho(i1h + .2, 88)
 # ================= CTA =================
-groove(c1, b["I2a"] - .06, [0, 5, 3, 4], .25, 78)
+groove(b["C1"], i1f - .06, [0, 5, 3, 4], .25, 78)
 # ================= 2 dinheiro dos outros =================
 i2, i2b, he, di, i2c, so, pe, vi, i2d, ep, p1, p2, i2e, tro, deu, i3 = b["I2a"], b["I2b"], w("I2b", "A"), w("I2b", "A", 2), b["I2c"], w("I2c", "Só"), w("I2c", "pedra"), w("I2c", "viga"), b["I2d"], w("I2d", "E"), b["P1"], b["P2"], b["I2e"], w("I2e", "Pode", 2), w("I2e", "Deus"), b["I3a"]
 golpe(i2 + .1, .85); marcha(i2 + .2, i2b - .06, [0, 1], .3, 80, ME, FOFOCA, 3, 92)
