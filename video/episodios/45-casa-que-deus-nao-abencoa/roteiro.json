@@ -1,0 +1,268 @@
+{
+ "serie": "Bíblia Contada",
+ "episodio": 45,
+ "slug": "45-casa-que-deus-nao-abencoa",
+ "formato": "horizontal 1920x1080, 30 fps, 4:05",
+ "estilo": "Tinta e Papel + Estilo Mascote v2",
+ "titulo": "Tem casa que Deus NÃO abençoa (4 casas da Bíblia)",
+ "decupagem": "claude/roteiro-45-casa-que-deus-nao-abencoa.md",
+ "voz": {
+  "nome": "Victor Power",
+  "voice_id": "YNOujSUmHtgN6anjqXPf",
+  "model": "eleven_v4_turbo"
+ },
+ "vozes": {
+  "narr": {
+   "nome": "Victor Power",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "tempo": 1.06
+  },
+  "jesus": {
+   "nome": "Antônio - Deep, Warm, Calm Storyteller",
+   "voice_id": "oQtRiHTYSl1XeCm4tuUw",
+   "tempo": 1.0
+  },
+  "mae": {
+   "nome": "Livia - Warm, Expressive and Calm",
+   "voice_id": "UZ8QqWVrz7tMdxiglcLh",
+   "tempo": 0.95
+  },
+  "parede": {
+   "nome": "Victor Power grave com eco (a parede)",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 0.78,
+   "eco": true
+  },
+  "viga": {
+   "nome": "Victor Power agudo com eco (a viga)",
+   "voice_id": "YNOujSUmHtgN6anjqXPf",
+   "pitch": 1.16,
+   "eco": true
+  }
+ },
+ "silencio_padrao": 0.28,
+ "silencio_inicial": 0,
+ "silencio_final": 1.08,
+ "blocos": [
+  {
+   "id": "H1",
+   "texto": "Deus abençoa toda casa? Não. Tem casa que Deus não abençoa. Tá escrito: Provérbios três, trinta e três."
+  },
+  {
+   "id": "H2",
+   "texto": "Você imagina que é só pendurar a plaquinha: Deus abençoe este lar. Esquece.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "H3",
+   "texto": "São quatro casas. A primeira dá oferta na igreja… e esquece uma pessoa.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "H4",
+   "texto": "E a quarta… tem uma Bíblia aberta na sala. Pode ser a sua.",
+   "silencio_antes": 0.22
+  },
+  {
+   "id": "I1a",
+   "texto": "Um: a casa que esqueceu a mãe.",
+   "silencio_antes": 0.45
+  },
+  {
+   "id": "I1b",
+   "texto": "No tempo de Jesus, tinha um jeito bonito de não ajudar os pais. Era só falar uma palavra: Corbã.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1c",
+   "texto": "Quer dizer: esse dinheiro já é de Deus. Não dá pra te ajudar, mãe.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1d",
+   "texto": "O filho saía de santo. E a mãe ficava sem o pão.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I1e",
+   "texto": "Jesus falou na cara deles:",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "J1",
+   "voz": "jesus",
+   "texto": "Vocês jogam fora o mandamento de Deus.",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I1f",
+   "texto": "Hoje ninguém fala Corbã. Fala: tô na correria, mãe. Depois eu ligo.",
+   "silencio_antes": 0.34
+  },
+  {
+   "id": "M1",
+   "voz": "mae",
+   "texto": "Tá bom, filho. Fica com Deus.",
+   "silencio_antes": 0.2
+  },
+  {
+   "id": "I1g",
+   "texto": "E no domingo ele canta de mão levantada… e ela almoça sozinha, do lado do telefone.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I1h",
+   "texto": "Liga pra ela. Hoje.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "C1",
+   "texto": "Rapidinho: comenta EU QUERO, que eu te mando a Bíblia inteira explicada. Com os personagens conversando entre si, o Você Sabia, o Aprofunde, e um quiz pra testar. Essa não junta poeira.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "I2a",
+   "texto": "Dois: a casa feita com dinheiro dos outros.",
+   "silencio_antes": 0.55
+  },
+  {
+   "id": "I2b",
+   "texto": "O pedreiro que não recebeu. A herança que o irmão nunca viu. A dívida que você fingiu que esqueceu.",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "I2c",
+   "texto": "A casa fica linda. Só que o profeta Habacuque avisou: a pedra vai gritar da parede. E a viga do telhado vai responder.",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "I2d",
+   "texto": "Imagina você deitado, de madrugada. E a parede:",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "P1",
+   "voz": "parede",
+   "texto": "Paga o pedreiro!",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "P2",
+   "voz": "viga",
+   "texto": "E o teu irmão!",
+   "silencio_antes": 0.16
+  },
+  {
+   "id": "I2e",
+   "texto": "Você pode pintar por cima. Pode trocar o piso. Deus continua ouvindo a parede.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "I3a",
+   "texto": "Três: a casa que tem de tudo, menos paz.",
+   "silencio_antes": 0.55
+  },
+  {
+   "id": "I3b",
+   "texto": "Picanha na mesa. Televisão de setenta e cinco polegadas. E ninguém olha na cara de ninguém.",
+   "silencio_antes": 0.24
+  },
+  {
+   "id": "I3c",
+   "texto": "Da porta pra fora: a paz do Senhor, irmão. Da porta pra dentro: prato voando.",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "I3d",
+   "texto": "Provérbios dezessete, um: melhor um pedaço de pão seco, com paz… do que a casa cheia de carne, e cheia de briga.",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "I3e",
+   "texto": "Tem gente comendo pão com manteiga, rindo na cozinha, e achando que é pobre. Deus olha pra essa mesa… e chama de melhor.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "I4a",
+   "texto": "E a quarta. A da Bíblia aberta na sala.",
+   "silencio_antes": 0.55
+  },
+  {
+   "id": "I4b",
+   "texto": "Salmo noventa e um. Na mesma página. Desde dois mil e nove. Tem poeira até no versículo.",
+   "silencio_antes": 0.26
+  },
+  {
+   "id": "I4c",
+   "texto": "A pessoa deixa aberta pra proteger a casa. Só que Bíblia não é amuleto.",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "I4d",
+   "texto": "Jesus contou de duas casas. As duas ouviram a mesma Palavra. As duas pegaram a mesma chuva. E uma caiu.",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "I4e",
+   "texto": "Sabe qual era a diferença? Uma ouviu e fez. A outra… só ouviu.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "I4f",
+   "texto": "Bíblia aberta na sala não segura telhado. Bíblia aberta na vida, segura.",
+   "silencio_antes": 0.32
+  },
+  {
+   "id": "O1",
+   "texto": "Aí você olha em volta e pensa: pronto, a minha casa não tem jeito. Então escuta essa.",
+   "silencio_antes": 0.5
+  },
+  {
+   "id": "F1",
+   "texto": "Zaqueu tinha uma casa feita com dinheiro dos outros. Era a última casa da cidade que alguém ia abençoar.",
+   "silencio_antes": 0.34
+  },
+  {
+   "id": "F2",
+   "texto": "Jesus parou embaixo da árvore e falou:",
+   "silencio_antes": 0.28
+  },
+  {
+   "id": "J2",
+   "voz": "jesus",
+   "texto": "Desce depressa, Zaqueu. Hoje eu fico na tua casa.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F2b",
+   "texto": "A cidade inteira reclamou.",
+   "silencio_antes": 0.36
+  },
+  {
+   "id": "F3",
+   "texto": "Primeiro Jesus entrou. Depois a casa mudou. Zaqueu devolveu quatro vezes mais.",
+   "silencio_antes": 0.36
+  },
+  {
+   "id": "F3b",
+   "texto": "E aí Jesus falou a frase que todo mundo quer ouvir:",
+   "silencio_antes": 0.3
+  },
+  {
+   "id": "J3",
+   "voz": "jesus",
+   "texto": "Hoje a salvação entrou nesta casa.",
+   "silencio_antes": 0.18
+  },
+  {
+   "id": "F4",
+   "texto": "Deus não procura casa perfeita. Procura porta aberta.",
+   "silencio_antes": 0.4
+  },
+  {
+   "id": "F5",
+   "texto": "Agora manda esse vídeo pra quem tem a Bíblia aberta na sala… e nunca virou a página.",
+   "silencio_antes": 0.4
+  }
+ ]
+}
